@@ -1,0 +1,26 @@
+# Knowledge-base lab: coexistence with the classic game
+
+Work on the knowledge base lives on branch `feature/knowledge-base`. `main` stays buildable and unchanged.
+Full background and rules: `game-library/kb-seed/HANDOFF.md` and `REPORT.md`.
+
+## What the classic game uses (unchanged)
+- Question bank: `game-library/bank/questions.json` (schema 4), loaded through `CanonicalQuestionBank` / `QuestionBankRepository`.
+- Saves: `host-review.json` (`HostReviewStore`), SharedPreferences `host-audio`, imported packages in `filesDir/game-packages`.
+- App id `com.example.triviaparty`. No Room database, no product flavours.
+
+## What the lab adds (isolated)
+- Package `com.example.triviaparty.kb`: models, `KnowledgeBase` (indexes + integrity checks), `KbFeature` switch.
+- Data: `app/src/main/assets/kb-seed/` (categories, entities, facts, questions, media). Read-only; read by nothing in the classic game.
+- Reference material (relations proposals, phrasing templates, review sheets, Python generator): `game-library/kb-seed/`.
+- Switch: `KbFeature` (SharedPreferences `kb-lab`, key `experimental_mode`), **off by default**. While off, nothing loads the kb package.
+
+## Rules
+- Do not point the classic loader at the seed `questions.json`; it is not a drop-in replacement.
+- Never modify the classic bank files. Removed questions live in `game-library/kb-seed/retired.json`.
+- Extracted relations (`extracted/extracted_relations.json`) are proposals. Merge only rows marked "Accepter"/"Corriger" in a reviewed `relations_a_valider.xlsx`. The copy received on 2026-11-21 has no decisions filled in.
+- A separate `.lab` application id was deliberately not used: Google Cast is registered against `com.example.triviaparty`.
+
+## Baseline (before the lab)
+- Classic code at commit `0c8c106` on `main`; the full unit-test suite passed.
+- Classic bank at that commit: 1,441 questions, 1,531 subjects (schema 4).
+- Acceptance check: after any lab change, `./gradlew :app:testDebugUnitTest` still passes and no classic file under `game-library/bank/` or `app/src/main/java/.../data/` changed.

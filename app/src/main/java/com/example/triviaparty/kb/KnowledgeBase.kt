@@ -1,0 +1,82 @@
+package com.example.triviaparty.kb
+
+import kotlinx.serialization.builtins.ListSerializer
+import kotlinx.serialization.json.Json
+
+/** In-memory view of the seed with the indexes a question generator needs. */
+class KnowledgeBase(
+    val categories: List<KbCategory>,
+    val entities: List<KbEntity>,
+    val facts: List<KbFact>,
+    val questions: List<KbQuestion>,
+    val media: List<KbMedia>
+) {
+    val entitiesById: Map<String, KbEntity> = entities.associateBy { it.id }
+    val categoriesById: Map<String, KbCategory> = categories.associateBy { it.id }
+    val questionsById: Map<String, KbQuestion> = questions.associateBy { it.id }
+    val factsBySubject: Map<String, List<KbFact>> = facts.groupBy { it.subjectId }
+
+    /** Relations pointing at an entity (reverse lookup: who links to me). */
+    val relationsByTarget: Map<String, List<KbFact>> =
+        facts.filter { it.isRelation }.groupBy { it.targetId!! }
+
+    /** Every entity linked to [id] by any relation, in either direction. */
+    fun linkedEntityIds(id: String): Set<String> =
+        (factsBySubject[id].orEmpty().mapNotNull { it.targetId } +
+            relationsByTarget[id].orEmpty().map { it.subjectId }).toSet()
+
+    /**
+     * Integrity problems; an empty list means the seed is consistent. These are the checks
+     * the seed's REPORT.md says passed when it was produced.
+     */
+    fun validate(): List<String> {
+        val problems = mutableListOf<String>()
+        fun duplicates(label: String, ids: List<String>) {
+            if (ids.distinct().size != ids.size) problems += "duplicate $label ids"
+        }
+        duplicates("category", categories.map { it.id })
+        duplicates("entity", entities.map { it.id })
+        duplicates("question", questions.map { it.id })
+        categories.filter { it.parentId != null && it.parentId !in categoriesById }
+            .forEach { problems += "category ${it.id}: unknown parent ${it.parentId}" }
+        entities.forEach { e ->
+            e.categoryIds.filter { it !in categoriesById }.forEach { problems += "entity ${e.id}: unknown category $it" }
+        }
+        facts.filter { it.subjectId !in entitiesById }.forEach { problems += "fact subject ${it.subjectId} unknown" }
+        facts.filter { it.targetId != null && it.targetId !in entitiesById }
+            .forEach { problems += "fact ${it.subjectId} -> unknown target ${it.targetId}" }
+        questions.forEach { q ->
+            q.subjectIds.filter { it !in entitiesById }.forEach { problems += "question ${q.id}: unknown subject $it" }
+            q.categoryIds.filter { it !in categoriesById }.forEach { problems += "question ${q.id}: unknown category $it" }
+            if (q.difficulty != null && q.difficulty !in 0..5) problems += "question ${q.id}: difficulty out of range"
+            q.presentations.filter { it.kind == "multipleChoice" }.forEach { p ->
+                val index = p.correctOptionIndex
+                if (index == null || index !in p.options.indices) problems += "question ${q.id}: bad correctOptionIndex"
+            }
+        }
+        media.forEach { m ->
+            if (m.subjectId !in entitiesById) problems += "media ${m.path}: unknown subject ${m.subjectId}"
+            m.questionIds.filter { it !in questionsById }.forEach { problems += "media ${m.path}: unknown question $it" }
+        }
+        return problems
+    }
+
+    companion object {
+        private val json = Json { ignoreUnknownKeys = true }
+
+        /** Parses the five seed files; [read] returns a file's text by name (e.g. from assets/kb-seed). */
+        fun fromSeed(read: (String) -> String): KnowledgeBase = KnowledgeBase(
+            categories = json.decodeFromString(ListSerializer(KbCategory.serializer()), read("categories.json")),
+            entities = json.decodeFromString(ListSerializer(KbEntity.serializer()), read("entities.json")),
+            facts = json.decodeFromString(ListSerializer(KbFact.serializer()), read("facts.json")),
+            questions = json.decodeFromString(ListSerializer(KbQuestion.serializer()), read("questions.json")),
+            media = json.decodeFromString(ListSerializer(KbMedia.serializer()), read("media.json"))
+        )
+
+        /** Loads the seed bundled with the app. */
+        fun fromAssets(context: android.content.Context): KnowledgeBase =
+            fromSeed { name ->
+                context.assets.open("kb-seed/$name").bufferedReader(Charsets.UTF_8).use { it.readText() }
+            }
+    }
+}

@@ -1,0 +1,249 @@
+{
+ "friend_of": {
+  "symmetric": true,
+  "label": "ami de",
+  "ask_subject": "Qui est l'ami(e) de {t} ?",
+  "ask_target": "De qui {s} est-il (elle) l'ami(e) ?"
+ },
+ "enemy_of": {
+  "symmetric": true,
+  "label": "ennemi de",
+  "ask_subject": "Qui est l'ennemi de {t} ?",
+  "ask_target": "Qui est l'ennemi de {s} ?"
+ },
+ "rival_of": {
+  "symmetric": true,
+  "label": "rival de",
+  "ask_subject": "Qui est le rival de {t} ?",
+  "ask_target": "Qui est le rival de {s} ?"
+ },
+ "companion_of": {
+  "symmetric": false,
+  "label": "compagnon de",
+  "inverse": "has_companion",
+  "ask_subject": "Qui accompagne {t} ?",
+  "ask_target": "Qui {s} accompagne-t-il ?"
+ },
+ "parent_of": {
+  "symmetric": false,
+  "label": "parent de",
+  "inverse": "child_of",
+  "ask_subject": "Qui est un parent de {t} ?",
+  "ask_target": "Qui est un enfant de {s} ?"
+ },
+ "spouse_of": {
+  "symmetric": true,
+  "label": "conjoint de",
+  "ask_subject": "Qui est le conjoint de {t} ?",
+  "ask_target": "Qui est le conjoint de {s} ?"
+ },
+ "mentor_of": {
+  "symmetric": false,
+  "label": "mentor de",
+  "inverse": "student_of",
+  "ask_subject": "Qui est le mentor de {t} ?",
+  "ask_target": "De qui {s} est-il le mentor ?"
+ },
+ "member_of": {
+  "symmetric": false,
+  "label": "membre de",
+  "inverse": "has_member",
+  "ask_subject": "Qui fait partie de {t} ?",
+  "ask_target": "De quel groupe {s} fait-il partie ?"
+ },
+ "leader_of": {
+  "symmetric": false,
+  "label": "chef de",
+  "inverse": "led_by",
+  "ask_subject": "Qui est le chef de {t} ?",
+  "ask_target": "De qui {s} est-il le chef ?"
+ },
+ "partner_of": {
+  "symmetric": true,
+  "label": "partenaire de",
+  "ask_subject": "Qui est le partenaire de {t} ?",
+  "ask_target": "Qui est le partenaire de {s} ?"
+ },
+ "same_person_as": {
+  "symmetric": true,
+  "label": "est aussi",
+  "ask_subject": "Qui se cache derrière {t} ?",
+  "ask_target": "Quelle est l'autre identité de {s} ?"
+ },
+ "appears_in": {
+  "symmetric": false,
+  "label": "apparaît dans",
+  "inverse": "features",
+  "ask_subject": "Quel personnage apparaît dans {t} ?",
+  "ask_target": "Dans quelle œuvre apparaît {s} ?"
+ },
+ "created_by": {
+  "symmetric": false,
+  "label": "créé par",
+  "inverse": "creator_of",
+  "ask_subject": "Quelle œuvre a été créée par {t} ?",
+  "ask_target": "Qui a créé {s} ?"
+ },
+ "part_of_franchise": {
+  "symmetric": false,
+  "label": "fait partie de la série",
+  "inverse": "has_member_of_franchise",
+  "ask_subject": "Quel personnage appartient à l'univers de {t} ?",
+  "ask_target": "De quel univers fait partie {s} ?"
+ },
+ "related_to": {
+  "symmetric": true,
+  "label": "lié à",
+  "ask_subject": "Qui est lié à {t} ?",
+  "ask_target": "À quoi {s} est-il lié ?"
+ },
+ "located_in": {
+  "symmetric": false,
+  "label": "situé à / en",
+  "inverse": "contains",
+  "ask_subject": "Quel lieu se trouve à / en {t} ?",
+  "ask_target": "Où se trouve {s} ?"
+ },
+ "housed_in": {
+  "symmetric": false,
+  "label": "conservé à",
+  "inverse": "houses",
+  "ask_subject": "Quelle œuvre est conservée à / au {t} ?",
+  "ask_target": "Dans quel musée est conservé(e) {s} ?"
+ },
+ "in_style": {
+  "symmetric": false,
+  "label": "de style / mouvement",
+  "inverse": "style_of",
+  "ask_subject": "Quelle œuvre relève du style {t} ?",
+  "ask_target": "À quel style / mouvement se rattache {s} ?"
+ },
+ "depicts": {
+  "symmetric": false,
+  "label": "représente",
+  "inverse": "depicted_in",
+  "ask_subject": "Quelle œuvre représente {t} ?",
+  "ask_target": "Que représente {s} ?"
+ },
+ "commissioned_by": {
+  "symmetric": false,
+  "label": "commandé par",
+  "inverse": "commissioned",
+  "ask_subject": "Qu’a commandé {t} ?",
+  "ask_target": "Qui a commandé {s} ?"
+ },
+ "built_for": {
+  "symmetric": false,
+  "label": "construit pour",
+  "inverse": "occasioned",
+  "ask_subject": "Qu’a-t-on construit pour {t} ?",
+  "ask_target": "Pour quel événement a été construit {s} ?"
+ },
+ "made_for": {
+  "symmetric": false,
+  "label": "réalisé pour",
+  "inverse": "occasioned",
+  "ask_subject": "Quelle œuvre a été réalisée pour {t} ?",
+  "ask_target": "Pour quel événement a été réalisé {s} ?"
+ },
+ "built_under": {
+  "symmetric": false,
+  "label": "construit sous",
+  "inverse": "reign_of",
+  "ask_subject": "Quel édifice a été construit sous {t} ?",
+  "ask_target": "Sous quel règne a été construit {s} ?"
+ },
+ "inaugurated_by": {
+  "symmetric": false,
+  "label": "inauguré par",
+  "inverse": "inaugurated",
+  "ask_subject": "Qu’a inauguré {t} ?",
+  "ask_target": "Qui a inauguré {s} ?"
+ },
+ "residence_of": {
+  "symmetric": false,
+  "label": "résidence de",
+  "inverse": "resided_at",
+  "ask_subject": "Quel lieu fut la résidence de {t} ?",
+  "ask_target": "De qui {s} fut-il la résidence ?"
+ },
+ "given_by": {
+  "symmetric": false,
+  "label": "offert par",
+  "inverse": "gave",
+  "ask_subject": "Qu’a offert {t} ?",
+  "ask_target": "Qui a offert {s} ?"
+ },
+ "capital_of": {
+  "symmetric": false,
+  "label": "capitale de",
+  "inverse": "has_capital",
+  "ask_subject": "Quelle est la capitale de {t} ?",
+  "ask_target": "De quoi {s} est-elle la capitale ?"
+ },
+ "part_of": {
+  "symmetric": false,
+  "label": "fait partie de",
+  "inverse": "has_part",
+  "ask_subject": "Qu’est-ce qui fait partie de {t} ?",
+  "ask_target": "De quoi {s} fait-il partie ?"
+ },
+ "founded_by": {
+  "symmetric": false,
+  "label": "fondé par",
+  "inverse": "founded",
+  "ask_subject": "Qu’a fondé {t} ?",
+  "ask_target": "Qui a fondé {s} ?"
+ },
+ "born_in": {
+  "symmetric": false,
+  "label": "né à",
+  "inverse": "birthplace_of",
+  "ask_subject": "Qui est né à {t} ?",
+  "ask_target": "Où est né(e) {s} ?"
+ },
+ "named_after": {
+  "symmetric": false,
+  "label": "porte le nom de",
+  "inverse": "namesake_of",
+  "ask_subject": "Quoi porte le nom de {t} ?",
+  "ask_target": "De qui {s} porte-t-il le nom ?"
+ },
+ "symbol_of": {
+  "symmetric": false,
+  "label": "symbole de",
+  "inverse": "has_symbol",
+  "ask_subject": "Quel symbole représente {t} ?",
+  "ask_target": "De quoi {s} est-il le symbole ?"
+ },
+ "successor_of": {
+  "symmetric": false,
+  "label": "successeur de",
+  "inverse": "predecessor_of",
+  "ask_subject": "Qui a succédé à {t} ?",
+  "ask_target": "À qui {s} a-t-il succédé ?"
+ },
+ "killed": {
+  "symmetric": false,
+  "label": "a tué",
+  "inverse": "killed_by",
+  "ask_subject": "Qui a tué {t} ?",
+  "ask_target": "Qui {s} a-t-il tué ?"
+ },
+ "_dated_predicates": {
+  "artwork.creation": "année de création",
+  "building.completed": "année d’achèvement",
+  "event.date": "date (début ou année) de l’événement",
+  "founded": "année de fondation",
+  "inauguration": "année d’inauguration",
+  "construction.start": "début de la construction",
+  "person.birth": "année de naissance",
+  "person.death": "année de décès",
+  "publication": "année de publication",
+  "voyage": "année du voyage",
+  "took_office": "entrée en fonction",
+  "speech": "année du discours",
+  "joined.confederation": "entrée dans la Confédération",
+  "design.competition": "année du concours"
+ }
+}

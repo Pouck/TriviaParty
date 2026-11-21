@@ -1,0 +1,815 @@
+[
+ {
+  "reason": "Trop facile",
+  "rating": 1,
+  "original": {
+   "id": "architecture-qcm-moderne-20261011-05",
+   "legacyIds": [
+    "architecture-qcm-moderne-20261011-05"
+   ],
+   "topics": [
+    "Architecture"
+   ],
+   "prompt": "Où est la maison par rapport à la cascade ?",
+   "answers": [
+    "Au-dessus"
+   ],
+   "content": {
+    "basePoints": 15,
+    "penaltyPoints": 0,
+    "options": [
+     "A — Au-dessus",
+     "B — Sous l’eau",
+     "C — De l’autre côté d’un lac",
+     "D — Dans une grotte"
+    ],
+    "correctOptionIndex": 0,
+    "imageUrl": "media/0b2c423f31cd6730936f23c3.jpg"
+   },
+   "presentations": [
+    {
+     "id": "architecture-qcm-moderne-20261011-05",
+     "label": "Choix multiples",
+     "answerMode": "SIMULTANEOUS",
+     "topic": "Architecture",
+     "legacyCategory": "Architecture — Architecture moderne — QCM",
+     "legacyPackageId": "architecture-qcm-moderne-20261011",
+     "content": {
+      "kind": "multipleChoice"
+     }
+    }
+   ],
+   "legacyReviews": [
+    {
+     "questionId": "architecture-qcm-moderne-20261011-05",
+     "category": "Architecture — Architecture moderne — QCM",
+     "packageId": "architecture-qcm-moderne-20261011",
+     "prompt": "Où est la maison par rapport à la cascade ?",
+     "rating": 1,
+     "modification": ""
+    }
+   ],
+   "review": {
+    "questionId": "architecture-qcm-moderne-20261011-05",
+    "prompt": "Où est la maison par rapport à la cascade ?",
+    "rating": 1,
+    "modification": ""
+   },
+   "reviewHistory": [
+    {
+     "questionId": "architecture-qcm-moderne-20261011-05",
+     "legacyIds": [
+      "architecture-qcm-moderne-20261011-05"
+     ],
+     "topics": [
+      "Architecture"
+     ],
+     "prompt": "Où est la maison par rapport à la cascade ?",
+     "rating": 1,
+     "modification": ""
+    }
+   ],
+   "subjectIds": [
+    "question-subject-9b86d61b89d47510"
+   ]
+  }
+ },
+ {
+  "reason": "Supprimer",
+  "rating": 5,
+  "original": {
+   "id": "canada-qcm-international-20261011-08",
+   "legacyIds": [
+    "canada-qcm-international-20261011-08"
+   ],
+   "topics": [
+    "Histoire"
+   ],
+   "prompt": "Que désigne le Programme d’entraînement aérien du Commonwealth britannique pendant la Seconde Guerre mondiale ?",
+   "answers": [
+    "La formation de personnel navigant allié au Canada"
+   ],
+   "content": {
+    "basePoints": 15,
+    "penaltyPoints": 0,
+    "options": [
+     "A — La formation de personnel navigant allié au Canada",
+     "B — Un programme canadien d’artillerie",
+     "C — Un protocole de débarquement de croiseurs",
+     "D — La formation de troupes blindées"
+    ],
+    "correctOptionIndex": 0
+   },
+   "presentations": [
+    {
+     "id": "canada-qcm-international-20261011-08",
+     "label": "Choix multiples",
+     "answerMode": "SIMULTANEOUS",
+     "topic": "Histoire",
+     "legacyCategory": "Canada — Guerres et relations internationales — QCM — 2",
+     "legacyPackageId": "canada-qcm-international-20261011-part-2",
+     "content": {
+      "kind": "multipleChoice"
+     }
+    }
+   ],
+   "legacyReviews": [
+    {
+     "questionId": "canada-qcm-international-20261011-08",
+     "category": "Canada — Guerres et relations internationales — QCM — 2",
+     "packageId": "canada-qcm-international-20261011-part-2",
+     "prompt": "Que désigne le Programme d’entraînement aérien du Commonwealth britannique pendant la Seconde Guerre mondiale ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "review": {
+    "questionId": "canada-qcm-international-20261011-08",
+    "prompt": "Que désigne le Programme d’entraînement aérien du Commonwealth britannique pendant la Seconde Guerre mondiale ?",
+    "rating": 5,
+    "modification": ""
+   },
+   "reviewHistory": [
+    {
+     "questionId": "canada-qcm-international-20261011-08",
+     "legacyIds": [
+      "canada-qcm-international-20261011-08"
+     ],
+     "topics": [
+      "Histoire"
+     ],
+     "prompt": "Que désigne le Programme d’entraînement aérien du Commonwealth britannique pendant la Seconde Guerre mondiale ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "subjectIds": [
+    "question-subject-85714b3850594c95"
+   ]
+  }
+ },
+ {
+  "reason": "Trop difficile",
+  "rating": 0,
+  "original": {
+   "id": "canada-qcm-moderne-20261011-03",
+   "legacyIds": [
+    "canada-qcm-moderne-20261011-03"
+   ],
+   "topics": [
+    "Histoire"
+   ],
+   "prompt": "En quelle année Agnes Macphail devient-elle la première femme élue à la Chambre des communes du Canada ?",
+   "answers": [
+    "1921"
+   ],
+   "content": {
+    "basePoints": 15,
+    "penaltyPoints": 0,
+    "options": [
+     "A — 1921",
+     "B — 1917",
+     "C — 1929",
+     "D — 1935"
+    ],
+    "correctOptionIndex": 0
+   },
+   "presentations": [
+    {
+     "id": "canada-qcm-moderne-20261011-03",
+     "label": "Choix multiples",
+     "answerMode": "SIMULTANEOUS",
+     "topic": "Histoire",
+     "legacyCategory": "Canada — Jalons sociaux et politiques modernes — QCM — 1",
+     "legacyPackageId": "canada-qcm-moderne-20261011",
+     "content": {
+      "kind": "multipleChoice"
+     }
+    }
+   ],
+   "legacyReviews": [
+    {
+     "questionId": "canada-qcm-moderne-20261011-03",
+     "category": "Canada — Jalons sociaux et politiques modernes — QCM — 1",
+     "packageId": "canada-qcm-moderne-20261011",
+     "prompt": "En quelle année Agnes Macphail devient-elle la première femme élue à la Chambre des communes du Canada ?",
+     "rating": 0,
+     "modification": ""
+    }
+   ],
+   "review": {
+    "questionId": "canada-qcm-moderne-20261011-03",
+    "prompt": "En quelle année Agnes Macphail devient-elle la première femme élue à la Chambre des communes du Canada ?",
+    "rating": 0,
+    "modification": ""
+   },
+   "reviewHistory": [
+    {
+     "questionId": "canada-qcm-moderne-20261011-03",
+     "legacyIds": [
+      "canada-qcm-moderne-20261011-03"
+     ],
+     "topics": [
+      "Histoire"
+     ],
+     "prompt": "En quelle année Agnes Macphail devient-elle la première femme élue à la Chambre des communes du Canada ?",
+     "rating": 0,
+     "modification": ""
+    }
+   ],
+   "subjectIds": [
+    "question-subject-ceb6b9ee2deb7680"
+   ]
+  }
+ },
+ {
+  "reason": "Supprimer",
+  "rating": 5,
+  "original": {
+   "id": "canada-qcm-moderne-20261011-09",
+   "legacyIds": [
+    "canada-qcm-moderne-20261011-09"
+   ],
+   "topics": [
+    "Histoire"
+   ],
+   "prompt": "Quel est le résultat arrondi du référendum québécois de 1995 ?",
+   "answers": [
+    "50,58 % Non ; 49,42 % Oui"
+   ],
+   "content": {
+    "basePoints": 15,
+    "penaltyPoints": 0,
+    "options": [
+     "A — 54,20 % Non ; 45,80 % Oui",
+     "B — 51,10 % Non ; 48,90 % Oui",
+     "C — 50,58 % Non ; 49,42 % Oui",
+     "D — 50,12 % Non ; 49,88 % Oui"
+    ],
+    "correctOptionIndex": 2
+   },
+   "presentations": [
+    {
+     "id": "canada-qcm-moderne-20261011-09",
+     "label": "Choix multiples",
+     "answerMode": "SIMULTANEOUS",
+     "topic": "Histoire",
+     "legacyCategory": "Canada — Jalons sociaux et politiques modernes — QCM — 2",
+     "legacyPackageId": "canada-qcm-moderne-20261011-part-2",
+     "content": {
+      "kind": "multipleChoice"
+     }
+    }
+   ],
+   "legacyReviews": [
+    {
+     "questionId": "canada-qcm-moderne-20261011-09",
+     "category": "Canada — Jalons sociaux et politiques modernes — QCM — 2",
+     "packageId": "canada-qcm-moderne-20261011-part-2",
+     "prompt": "Quel est le résultat arrondi du référendum québécois de 1995 ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "review": {
+    "questionId": "canada-qcm-moderne-20261011-09",
+    "prompt": "Quel est le résultat arrondi du référendum québécois de 1995 ?",
+    "rating": 5,
+    "modification": ""
+   },
+   "reviewHistory": [
+    {
+     "questionId": "canada-qcm-moderne-20261011-09",
+     "legacyIds": [
+      "canada-qcm-moderne-20261011-09"
+     ],
+     "topics": [
+      "Histoire"
+     ],
+     "prompt": "Quel est le résultat arrondi du référendum québécois de 1995 ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "subjectIds": [
+    "question-subject-6efb6c2ba3b90f42"
+   ]
+  }
+ },
+ {
+  "reason": "Supprimer",
+  "rating": 5,
+  "original": {
+   "id": "canada-qcm-moderne-20261011-10",
+   "legacyIds": [
+    "canada-qcm-moderne-20261011-10"
+   ],
+   "topics": [
+    "Histoire"
+   ],
+   "prompt": "Quelle disposition permet de déroger pour au plus cinq ans aux articles 2 et 7 à 15 de la Charte, avec possibilité de renouvellement ?",
+   "answers": [
+    "La disposition de dérogation (article 33)"
+   ],
+   "content": {
+    "basePoints": 15,
+    "penaltyPoints": 0,
+    "options": [
+     "A — La clause de paix, ordre et bon gouvernement",
+     "B — La prérogative royale",
+     "C — La formule de modification",
+     "D — La disposition de dérogation (article 33)"
+    ],
+    "correctOptionIndex": 3
+   },
+   "presentations": [
+    {
+     "id": "canada-qcm-moderne-20261011-10",
+     "label": "Choix multiples",
+     "answerMode": "SIMULTANEOUS",
+     "topic": "Histoire",
+     "legacyCategory": "Canada — Jalons sociaux et politiques modernes — QCM — 2",
+     "legacyPackageId": "canada-qcm-moderne-20261011-part-2",
+     "content": {
+      "kind": "multipleChoice"
+     }
+    }
+   ],
+   "legacyReviews": [
+    {
+     "questionId": "canada-qcm-moderne-20261011-10",
+     "category": "Canada — Jalons sociaux et politiques modernes — QCM — 2",
+     "packageId": "canada-qcm-moderne-20261011-part-2",
+     "prompt": "Quelle disposition permet de déroger pour au plus cinq ans aux articles 2 et 7 à 15 de la Charte, avec possibilité de renouvellement ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "review": {
+    "questionId": "canada-qcm-moderne-20261011-10",
+    "prompt": "Quelle disposition permet de déroger pour au plus cinq ans aux articles 2 et 7 à 15 de la Charte, avec possibilité de renouvellement ?",
+    "rating": 5,
+    "modification": ""
+   },
+   "reviewHistory": [
+    {
+     "questionId": "canada-qcm-moderne-20261011-10",
+     "legacyIds": [
+      "canada-qcm-moderne-20261011-10"
+     ],
+     "topics": [
+      "Histoire"
+     ],
+     "prompt": "Quelle disposition permet de déroger pour au plus cinq ans aux articles 2 et 7 à 15 de la Charte, avec possibilité de renouvellement ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "subjectIds": [
+    "question-subject-3f01ee6182c6f51a"
+   ]
+  }
+ },
+ {
+  "reason": "Trop difficile",
+  "rating": 5,
+  "original": {
+   "id": "cinema-qcm-films-personnages-20261011-08",
+   "legacyIds": [
+    "cinema-qcm-films-personnages-20261011-08"
+   ],
+   "topics": [
+    "Cinéma"
+   ],
+   "prompt": "Quels sont les trois amis au centre de La Haine ?",
+   "answers": [
+    "Vinz, Saïd et Hubert"
+   ],
+   "content": {
+    "basePoints": 15,
+    "penaltyPoints": 0,
+    "options": [
+     "A — Vinz, Saïd et Hubert",
+     "B — Nino, Driss et Philippe",
+     "C — Hubert, Philippe et Saïd",
+     "D — Vinz, Nino et Driss"
+    ],
+    "correctOptionIndex": 0
+   },
+   "presentations": [
+    {
+     "id": "cinema-qcm-films-personnages-20261011-08",
+     "label": "Choix multiples",
+     "answerMode": "SIMULTANEOUS",
+     "topic": "Cinéma",
+     "legacyCategory": "Cinéma — Personnages et grands univers — QCM",
+     "legacyPackageId": "cinema-qcm-selection-variee-20261012",
+     "content": {
+      "kind": "multipleChoice"
+     }
+    }
+   ],
+   "legacyReviews": [
+    {
+     "questionId": "cinema-qcm-films-personnages-20261011-08",
+     "category": "Cinéma — Personnages et grands univers — QCM",
+     "packageId": "cinema-qcm-selection-variee-20261012",
+     "prompt": "Quels sont les trois amis au centre de La Haine ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "review": {
+    "questionId": "cinema-qcm-films-personnages-20261011-08",
+    "prompt": "Quels sont les trois amis au centre de La Haine ?",
+    "rating": 5,
+    "modification": ""
+   },
+   "reviewHistory": [
+    {
+     "questionId": "cinema-qcm-films-personnages-20261011-08",
+     "legacyIds": [
+      "cinema-qcm-films-personnages-20261011-08"
+     ],
+     "topics": [
+      "Cinéma"
+     ],
+     "prompt": "Quels sont les trois amis au centre de La Haine ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "subjectIds": [
+    "question-subject-bc7de32df09e6a54"
+   ]
+  }
+ },
+ {
+  "reason": "Supprimer",
+  "rating": 5,
+  "original": {
+   "id": "culture-qcm-anglophone-oeuvres-20261010-05",
+   "legacyIds": [
+    "culture-qcm-anglophone-oeuvres-20261010-05"
+   ],
+   "topics": [
+    "Littérature"
+   ],
+   "prompt": "Quel événement Clarissa prépare-t-elle au cours de la journée racontée dans Mrs Dalloway ?",
+   "answers": [
+    "Une réception en soirée"
+   ],
+   "content": {
+    "basePoints": 15,
+    "penaltyPoints": 0,
+    "options": [
+     "A — Un mariage",
+     "B — Une exposition",
+     "C — Des funérailles",
+     "D — Une réception en soirée"
+    ],
+    "correctOptionIndex": 3
+   },
+   "presentations": [
+    {
+     "id": "culture-qcm-anglophone-oeuvres-20261010-05",
+     "label": "Choix multiples",
+     "answerMode": "SIMULTANEOUS",
+     "topic": "Littérature",
+     "legacyCategory": "Littérature britannique et irlandaise — Œuvres : choix multiples — 1",
+     "legacyPackageId": "culture-qcm-anglophone-oeuvres-20261010",
+     "content": {
+      "kind": "multipleChoice"
+     }
+    }
+   ],
+   "legacyReviews": [
+    {
+     "questionId": "culture-qcm-anglophone-oeuvres-20261010-05",
+     "category": "Littérature britannique et irlandaise — Œuvres : choix multiples — 1",
+     "packageId": "culture-qcm-anglophone-oeuvres-20261010",
+     "prompt": "Quel événement Clarissa prépare-t-elle au cours de la journée racontée dans Mrs Dalloway ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "review": {
+    "questionId": "culture-qcm-anglophone-oeuvres-20261010-05",
+    "prompt": "Quel événement Clarissa prépare-t-elle au cours de la journée racontée dans Mrs Dalloway ?",
+    "rating": 5,
+    "modification": ""
+   },
+   "reviewHistory": [
+    {
+     "questionId": "culture-qcm-anglophone-oeuvres-20261010-05",
+     "legacyIds": [
+      "culture-qcm-anglophone-oeuvres-20261010-05"
+     ],
+     "topics": [
+      "Littérature"
+     ],
+     "prompt": "Quel événement Clarissa prépare-t-elle au cours de la journée racontée dans Mrs Dalloway ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "subjectIds": [
+    "question-subject-0b1118e141847203"
+   ]
+  }
+ },
+ {
+  "reason": "Supprimer",
+  "rating": 5,
+  "original": {
+   "id": "culture-qsj-rome-monuments-et-crises-20261010-02",
+   "legacyIds": [
+    "culture-qsj-rome-monuments-et-crises-20261010-02"
+   ],
+   "topics": [
+    "Histoire"
+   ],
+   "prompt": "Qui suis-je ?",
+   "answers": [
+    "Les réformes des Gracques"
+   ],
+   "content": {
+    "basePoints": 20,
+    "penaltyPoints": 5,
+    "clues": [
+     "Je réponds notamment aux tensions autour de l’occupation des terres publiques par de riches propriétaires.",
+     "Un tribun nommé Tiberius propose une redistribution de terres en 133 avant notre ère.",
+     "La mort violente de ce tribun est suivie, une décennie plus tard, par celle de son frère Caius.",
+     "Je désigne les réformes et les crises politiques associées aux frères Tiberius et Caius Gracchus."
+    ]
+   },
+   "presentations": [
+    {
+     "id": "culture-qsj-rome-monuments-et-crises-20261010-02",
+     "label": "Qui suis-je ?",
+     "answerMode": "BUZZER",
+     "topic": "Histoire",
+     "legacyCategory": "Qui suis-je ? — Rome antique — Monuments et pouvoirs",
+     "legacyPackageId": "culture-qsj-rome-monuments-et-crises-20261010",
+     "content": {
+      "kind": "guessWho"
+     }
+    }
+   ],
+   "legacyReviews": [
+    {
+     "questionId": "culture-qsj-rome-monuments-et-crises-20261010-02",
+     "category": "Qui suis-je ? — Rome antique — Monuments et pouvoirs",
+     "packageId": "culture-qsj-rome-monuments-et-crises-20261010",
+     "prompt": "Qui suis-je ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "review": {
+    "questionId": "culture-qsj-rome-monuments-et-crises-20261010-02",
+    "prompt": "Qui suis-je ?",
+    "rating": 5,
+    "modification": ""
+   },
+   "reviewHistory": [
+    {
+     "questionId": "culture-qsj-rome-monuments-et-crises-20261010-02",
+     "legacyIds": [
+      "culture-qsj-rome-monuments-et-crises-20261010-02"
+     ],
+     "topics": [
+      "Histoire"
+     ],
+     "prompt": "Qui suis-je ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "subjectIds": [
+    "question-subject-8a7b78396d8e8ece"
+   ]
+  }
+ },
+ {
+  "reason": "Supprimer",
+  "rating": 5,
+  "original": {
+   "id": "culture-qsj-rome-monuments-et-crises-20261010-04",
+   "legacyIds": [
+    "culture-qsj-rome-monuments-et-crises-20261010-04"
+   ],
+   "topics": [
+    "Histoire"
+   ],
+   "prompt": "Qui suis-je ?",
+   "answers": [
+    "L’année des quatre empereurs"
+   ],
+   "content": {
+    "basePoints": 20,
+    "penaltyPoints": 5,
+    "clues": [
+     "Je suis une crise de succession qui suit la mort de Néron, survenue en 68.",
+     "Galba, Othon, Vitellius et Vespasien occupent successivement le pouvoir au cours de mon année.",
+     "Les armées rivales imposent leurs candidats ; trois de ces quatre souverains trouvent une mort violente.",
+     "Je désigne l’année 69, au terme de laquelle Vespasien fonde la dynastie flavienne."
+    ]
+   },
+   "presentations": [
+    {
+     "id": "culture-qsj-rome-monuments-et-crises-20261010-04",
+     "label": "Qui suis-je ?",
+     "answerMode": "BUZZER",
+     "topic": "Histoire",
+     "legacyCategory": "Qui suis-je ? — Rome antique — Monuments et pouvoirs",
+     "legacyPackageId": "culture-qsj-rome-monuments-et-crises-20261010",
+     "content": {
+      "kind": "guessWho"
+     }
+    }
+   ],
+   "legacyReviews": [
+    {
+     "questionId": "culture-qsj-rome-monuments-et-crises-20261010-04",
+     "category": "Qui suis-je ? — Rome antique — Monuments et pouvoirs",
+     "packageId": "culture-qsj-rome-monuments-et-crises-20261010",
+     "prompt": "Qui suis-je ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "review": {
+    "questionId": "culture-qsj-rome-monuments-et-crises-20261010-04",
+    "prompt": "Qui suis-je ?",
+    "rating": 5,
+    "modification": ""
+   },
+   "reviewHistory": [
+    {
+     "questionId": "culture-qsj-rome-monuments-et-crises-20261010-04",
+     "legacyIds": [
+      "culture-qsj-rome-monuments-et-crises-20261010-04"
+     ],
+     "topics": [
+      "Histoire"
+     ],
+     "prompt": "Qui suis-je ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "subjectIds": [
+    "question-subject-117e6ab9230d0c41"
+   ]
+  }
+ },
+ {
+  "reason": "Supprimer",
+  "rating": 5,
+  "original": {
+   "id": "us-politique-et-grandes-figures-20261010-04",
+   "legacyIds": [
+    "us-politique-et-grandes-figures-20261010-04"
+   ],
+   "topics": [
+    "Histoire"
+   ],
+   "prompt": "Quel arrêt de 1803 affirma le pouvoir de la Cour suprême de déclarer une loi fédérale contraire à la Constitution ?",
+   "answers": [
+    "Marbury c. Madison"
+   ],
+   "content": {
+    "basePoints": 15,
+    "penaltyPoints": 0,
+    "options": [
+     "A — McCulloch c. Maryland",
+     "B — Dred Scott c. Sandford",
+     "C — Marbury c. Madison",
+     "D — Gibbons c. Ogden"
+    ],
+    "correctOptionIndex": 2
+   },
+   "presentations": [
+    {
+     "id": "us-politique-et-grandes-figures-20261010-04",
+     "label": "Choix multiples",
+     "answerMode": "SIMULTANEOUS",
+     "topic": "Histoire",
+     "legacyCategory": "Histoire des États-Unis — Figures et institutions — QCM",
+     "legacyPackageId": "histoire-etats-unis-politique-et-grandes-figures-20261010",
+     "content": {
+      "kind": "multipleChoice"
+     }
+    }
+   ],
+   "legacyReviews": [
+    {
+     "questionId": "us-politique-et-grandes-figures-20261010-04",
+     "category": "Histoire des États-Unis — Figures et institutions — QCM",
+     "packageId": "histoire-etats-unis-politique-et-grandes-figures-20261010",
+     "prompt": "Quel arrêt de 1803 affirma le pouvoir de la Cour suprême de déclarer une loi fédérale contraire à la Constitution ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "review": {
+    "questionId": "us-politique-et-grandes-figures-20261010-04",
+    "prompt": "Quel arrêt de 1803 affirma le pouvoir de la Cour suprême de déclarer une loi fédérale contraire à la Constitution ?",
+    "rating": 5,
+    "modification": ""
+   },
+   "reviewHistory": [
+    {
+     "questionId": "us-politique-et-grandes-figures-20261010-04",
+     "legacyIds": [
+      "us-politique-et-grandes-figures-20261010-04"
+     ],
+     "topics": [
+      "Histoire"
+     ],
+     "prompt": "Quel arrêt de 1803 affirma le pouvoir de la Cour suprême de déclarer une loi fédérale contraire à la Constitution ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "subjectIds": [
+    "question-subject-df2281ffa9aa1184"
+   ]
+  }
+ },
+ {
+  "reason": "Supprimer",
+  "rating": 5,
+  "original": {
+   "id": "fr-renaissance-lettres-et-savoirs-20261010-03",
+   "legacyIds": [
+    "fr-renaissance-lettres-et-savoirs-20261010-03"
+   ],
+   "topics": [
+    "Histoire"
+   ],
+   "prompt": "Quelle mesure linguistique célèbre figure dans l’ordonnance de Villers-Cotterêts de 1539 ?",
+   "answers": [
+    "L’emploi du français dans les actes judiciaires à la place du latin"
+   ],
+   "content": {
+    "basePoints": 15,
+    "penaltyPoints": 0,
+    "options": [
+     "A — L’interdiction de tous les textes protestants",
+     "B — L’autorisation du théâtre public",
+     "C — La création d’universités publiques",
+     "D — L’emploi du français dans les actes judiciaires à la place du latin"
+    ],
+    "correctOptionIndex": 3
+   },
+   "presentations": [
+    {
+     "id": "fr-renaissance-lettres-et-savoirs-20261010-03",
+     "label": "Choix multiples",
+     "answerMode": "SIMULTANEOUS",
+     "topic": "Histoire",
+     "legacyCategory": "Histoire de France — Renaissance — Lettres et savoirs",
+     "legacyPackageId": "histoire-france-renaissance-lettres-et-savoirs-20261010",
+     "content": {
+      "kind": "multipleChoice"
+     }
+    }
+   ],
+   "legacyReviews": [
+    {
+     "questionId": "fr-renaissance-lettres-et-savoirs-20261010-03",
+     "category": "Histoire de France — Renaissance — Lettres et savoirs",
+     "packageId": "histoire-france-renaissance-lettres-et-savoirs-20261010",
+     "prompt": "Quelle mesure linguistique célèbre figure dans l’ordonnance de Villers-Cotterêts de 1539 ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "review": {
+    "questionId": "fr-renaissance-lettres-et-savoirs-20261010-03",
+    "prompt": "Quelle mesure linguistique célèbre figure dans l’ordonnance de Villers-Cotterêts de 1539 ?",
+    "rating": 5,
+    "modification": ""
+   },
+   "reviewHistory": [
+    {
+     "questionId": "fr-renaissance-lettres-et-savoirs-20261010-03",
+     "legacyIds": [
+      "fr-renaissance-lettres-et-savoirs-20261010-03"
+     ],
+     "topics": [
+      "Histoire"
+     ],
+     "prompt": "Quelle mesure linguistique célèbre figure dans l’ordonnance de Villers-Cotterêts de 1539 ?",
+     "rating": 5,
+     "modification": ""
+    }
+   ],
+   "subjectIds": [
+    "question-subject-fc61e83978fbc2b4"
+   ]
+  }
+ }
+]

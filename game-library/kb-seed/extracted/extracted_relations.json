@@ -1,0 +1,7564 @@
+{
+ "note": "Proposed additions, not merged into entities.json / facts.json until reviewed. basis=stated: the cited sentence appears in the question. basis=knowledge: general knowledge, no source sentence, must be checked.",
+ "relations": [
+  {
+   "subjectId": "milou",
+   "predicate": "companion_of",
+   "targetId": "tintin-fictional-character",
+   "role": "chien",
+   "evidence": "Comment s’appelle le chien de Tintin ?",
+   "questionId": "bd-et-manga-milou",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "capitaine-haddock",
+   "predicate": "friend_of",
+   "targetId": "tintin-fictional-character",
+   "role": "capitaine",
+   "evidence": "Quel est le nom du capitaine ami de Tintin ?",
+   "questionId": "bd-et-manga-haddock",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "general-alcazar",
+   "predicate": "friend_of",
+   "targetId": "tintin-fictional-character",
+   "evidence": "Le général Alcazar est un ami de Tintin et dirigeant de la république de San Theodoros.",
+   "questionId": "bd-et-manga-general-alcazar",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "tchang",
+   "predicate": "friend_of",
+   "targetId": "tintin-fictional-character",
+   "evidence": "Tchang est un ami proche de Tintin, notamment dans Le Lotus bleu.",
+   "questionId": "bd-et-manga-tchang",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "tchang",
+   "predicate": "appears_in",
+   "targetId": "le-lotus-bleu",
+   "evidence": "Tchang est un ami proche de Tintin, notamment dans Le Lotus bleu.",
+   "questionId": "bd-et-manga-tchang",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "rascar-capac",
+   "predicate": "appears_in",
+   "targetId": "les-sept-boules-de-cristal",
+   "evidence": "La momie inca est au cœur des Sept Boules de cristal.",
+   "questionId": "bd-et-manga-rascar-capac",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "roberto-rastapopoulos",
+   "predicate": "enemy_of",
+   "targetId": "tintin-fictional-character",
+   "role": "principal adversaire",
+   "evidence": "Le milliardaire est l'un des principaux adversaires de Tintin.",
+   "questionId": "bd-et-manga-roberto-rastapopoulos",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "tintin-fictional-character",
+   "predicate": "created_by",
+   "targetId": "herge",
+   "evidence": "Tintin est le héros des Aventures de Tintin, créé par Hergé en 1929. Sa houppette est son signe distinctif. Illustration officielle Tintinimaginatio.",
+   "questionId": "bd-et-manga-tintin",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "obelix",
+   "predicate": "friend_of",
+   "targetId": "asterix-fictional-character",
+   "role": "ami inséparable",
+   "evidence": "Ami inséparable d'Astérix, il possède une force exceptionnelle depuis qu'il est tombé dans la potion magique enfant.",
+   "questionId": "bd-et-manga-obelix",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "idefix",
+   "predicate": "companion_of",
+   "targetId": "obelix",
+   "role": "chien",
+   "evidence": "Le petit chien d'Obélix est particulièrement attaché aux arbres.",
+   "questionId": "bd-et-manga-idefix",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "asterix-fictional-character",
+   "predicate": "created_by",
+   "targetId": "rene-goscinny",
+   "evidence": "Le héros gaulois a été créé par René Goscinny et Albert Uderzo.",
+   "questionId": "bd-et-manga-asterix",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "asterix-fictional-character",
+   "predicate": "created_by",
+   "targetId": "albert-uderzo",
+   "evidence": "Le héros gaulois a été créé par René Goscinny et Albert Uderzo.",
+   "questionId": "bd-et-manga-asterix",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "jolly-jumper",
+   "predicate": "companion_of",
+   "targetId": "lucky-luke-fictional-character",
+   "role": "cheval",
+   "evidence": "Quel cheval accompagne Lucky Luke ?",
+   "questionId": "bd-et-manga-jolly-jumper",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "billy-the-kid",
+   "predicate": "enemy_of",
+   "targetId": "lucky-luke-fictional-character",
+   "role": "adversaire",
+   "evidence": "Héros du Far West parodique, adversaire colérique de Lucky Luke et amateur de pâtisseries.",
+   "questionId": "bd-et-manga-billy-the-kid",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "les-dalton",
+   "predicate": "enemy_of",
+   "targetId": "lucky-luke-fictional-character",
+   "role": "affrontent souvent",
+   "evidence": "Nous affrontons souvent Lucky Luke.",
+   "questionId": "bd-et-manga-les-dalton",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "les-dalton",
+   "predicate": "part_of_franchise",
+   "targetId": "lucky-luke-franchise",
+   "evidence": "Nous affrontons souvent Lucky Luke.",
+   "questionId": "bd-et-manga-les-dalton",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "joe-dalton",
+   "predicate": "member_of",
+   "targetId": "les-dalton",
+   "evidence": "Joe est le plus petit et Averell le plus grand.",
+   "questionId": "bd-et-manga-les-dalton",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "averell-dalton",
+   "predicate": "member_of",
+   "targetId": "les-dalton",
+   "evidence": "Joe est le plus petit et Averell le plus grand.",
+   "questionId": "bd-et-manga-les-dalton",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "gargamel",
+   "predicate": "enemy_of",
+   "targetId": "les-schtroumpfs-franchise",
+   "evidence": "Mes ennemis sont les Schtroumpfs.",
+   "questionId": "bd-et-manga-gargamel",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "azrael",
+   "predicate": "companion_of",
+   "targetId": "gargamel",
+   "role": "chat",
+   "evidence": "Je suis le sorcier accompagné d’Azraël.",
+   "questionId": "bd-et-manga-gargamel",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-grand-schtroumpf",
+   "predicate": "leader_of",
+   "targetId": "les-schtroumpfs-franchise",
+   "role": "chef du village",
+   "evidence": "Le Grand Schtroumpf est le chef du village des Schtroumpfs, créé par Peyo.",
+   "questionId": "bd-et-manga-le-grand-schtroumpf",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "les-schtroumpfs-franchise",
+   "predicate": "created_by",
+   "targetId": "peyo",
+   "evidence": "La Schtroumpfette est un personnage des Schtroumpfs, série créée par Peyo.",
+   "questionId": "bd-et-manga-la-schtroumpfette",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "marsupilami-fictional-character",
+   "predicate": "created_by",
+   "targetId": "franquin",
+   "evidence": "Quel animal à longue queue est créé par Franquin ?",
+   "questionId": "bd-et-manga-le-marsupilami",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "spip",
+   "predicate": "companion_of",
+   "targetId": "spirou",
+   "role": "écureuil",
+   "evidence": "Un écureuil appelé Spip m’accompagne.",
+   "questionId": "bd-et-manga-spirou",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "fantasio",
+   "predicate": "friend_of",
+   "targetId": "spirou",
+   "role": "grand ami",
+   "evidence": "Fantasio est mon grand ami.",
+   "questionId": "bd-et-manga-spirou",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "monkey-d-luffy",
+   "predicate": "member_of",
+   "targetId": "equipage-au-chapeau-de-paille",
+   "role": "capitaine",
+   "evidence": "Capitaine de l'équipage au chapeau de paille, il rêve de devenir le roi des pirates.",
+   "questionId": "bd-et-manga-monkey-d-luffy",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "roronoa-zoro",
+   "predicate": "member_of",
+   "targetId": "equipage-au-chapeau-de-paille",
+   "role": "épéiste",
+   "evidence": "Combattant et épéiste de l'équipage au chapeau de paille.",
+   "questionId": "bd-et-manga-roronoa-zoro",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "nami",
+   "predicate": "member_of",
+   "targetId": "equipage-au-chapeau-de-paille",
+   "role": "navigatrice",
+   "evidence": "La navigatrice de l'équipage au chapeau de paille",
+   "questionId": "bd-et-manga-nami",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "usopp",
+   "predicate": "member_of",
+   "targetId": "equipage-au-chapeau-de-paille",
+   "role": "tireur d’élite",
+   "evidence": "Tireur d'élite et conteur de l'équipage au chapeau de paille.",
+   "questionId": "bd-et-manga-usopp",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "sanji",
+   "predicate": "member_of",
+   "targetId": "equipage-au-chapeau-de-paille",
+   "role": "cuisinier",
+   "evidence": "Cuisinier de l'équipage au chapeau de paille.",
+   "questionId": "bd-et-manga-sanji",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "tony-tony-chopper",
+   "predicate": "member_of",
+   "targetId": "equipage-au-chapeau-de-paille",
+   "role": "médecin",
+   "evidence": "Médecin de l'équipage au chapeau de paille.",
+   "questionId": "bd-et-manga-tony-tony-chopper",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "nico-robin",
+   "predicate": "member_of",
+   "targetId": "equipage-au-chapeau-de-paille",
+   "role": "archéologue",
+   "evidence": "Archéologue de l'équipage au chapeau de paille.",
+   "questionId": "bd-et-manga-nico-robin",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "franky",
+   "predicate": "member_of",
+   "targetId": "equipage-au-chapeau-de-paille",
+   "role": "charpentier naval",
+   "evidence": "Charpentier naval de l'équipage au chapeau de paille.",
+   "questionId": "bd-et-manga-franky",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "brook",
+   "predicate": "member_of",
+   "targetId": "equipage-au-chapeau-de-paille",
+   "role": "musicien",
+   "evidence": "Musicien de l'équipage au chapeau de paille.",
+   "questionId": "bd-et-manga-brook",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "jinbe",
+   "predicate": "member_of",
+   "targetId": "equipage-au-chapeau-de-paille",
+   "role": "timonier",
+   "evidence": "Timonier de l'équipage au chapeau de paille.",
+   "questionId": "bd-et-manga-jinbe",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "dragon-ball",
+   "predicate": "created_by",
+   "targetId": "akira-toriyama",
+   "evidence": "Qui a créé Dragon Ball ?",
+   "questionId": "bd-et-manga-akira-toriyama",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "vegeta",
+   "predicate": "rival_of",
+   "targetId": "son-goku",
+   "role": "puis allié",
+   "evidence": "Le prince des Saiyans est un rival puis un allié de Goku.",
+   "questionId": "bd-et-manga-vegeta",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "bulma",
+   "predicate": "friend_of",
+   "targetId": "son-goku",
+   "role": "amie de longue date",
+   "evidence": "Inventrice brillante et amie de longue date de Goku.",
+   "questionId": "bd-et-manga-bulma",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "son-goku",
+   "predicate": "parent_of",
+   "targetId": "son-gohan",
+   "evidence": "Fils de Goku et de Chichi.",
+   "questionId": "bd-et-manga-son-gohan",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "chichi",
+   "predicate": "parent_of",
+   "targetId": "son-gohan",
+   "evidence": "Fils de Goku et de Chichi.",
+   "questionId": "bd-et-manga-son-gohan",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "piccolo",
+   "predicate": "mentor_of",
+   "targetId": "son-gohan",
+   "role": "d’abord ennemi",
+   "evidence": "Guerrier namek, d'abord ennemi puis mentor de Gohan.",
+   "questionId": "bd-et-manga-piccolo",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "krilin",
+   "predicate": "friend_of",
+   "targetId": "son-goku",
+   "role": "compagnon d’entraînement",
+   "evidence": "Ami et compagnon d'entraînement de Goku.",
+   "questionId": "bd-et-manga-krilin",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "vegeta",
+   "predicate": "parent_of",
+   "targetId": "trunks",
+   "evidence": "Fils de Vegeta et Bulma.",
+   "questionId": "bd-et-manga-trunks",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "bulma",
+   "predicate": "parent_of",
+   "targetId": "trunks",
+   "evidence": "Fils de Vegeta et Bulma.",
+   "questionId": "bd-et-manga-trunks",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "yamcha",
+   "predicate": "friend_of",
+   "targetId": "son-goku",
+   "evidence": "Combattant et ancien bandit du désert, devenu l'ami de Goku.",
+   "questionId": "bd-et-manga-yamcha",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "chichi",
+   "predicate": "spouse_of",
+   "targetId": "son-goku",
+   "evidence": "Épouse de Goku et mère de Gohan et Goten.",
+   "questionId": "bd-et-manga-chichi",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "chichi",
+   "predicate": "parent_of",
+   "targetId": "goten",
+   "evidence": "Épouse de Goku et mère de Gohan et Goten.",
+   "questionId": "bd-et-manga-chichi",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "tortue-geniale",
+   "predicate": "mentor_of",
+   "targetId": "son-goku",
+   "evidence": "Maître d'arts martiaux de Goku et Krilin.",
+   "questionId": "bd-et-manga-tortue-geniale",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "tortue-geniale",
+   "predicate": "mentor_of",
+   "targetId": "krilin",
+   "evidence": "Maître d'arts martiaux de Goku et Krilin.",
+   "questionId": "bd-et-manga-tortue-geniale",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "videl",
+   "predicate": "spouse_of",
+   "targetId": "son-gohan",
+   "evidence": "Combattante, fille de Mr Satan et épouse de Gohan.",
+   "questionId": "bd-et-manga-videl",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "mr-satan",
+   "predicate": "parent_of",
+   "targetId": "videl",
+   "evidence": "Combattante, fille de Mr Satan et épouse de Gohan.",
+   "questionId": "bd-et-manga-videl",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "conan-edogawa",
+   "predicate": "same_person_as",
+   "targetId": "shinichi-kudo",
+   "evidence": "Collégien en apparence, il est en réalité le lycéen détective Shinichi Kudo, transformé par un poison.",
+   "questionId": "bd-et-manga-conan-edogawa",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "ran-mouri",
+   "predicate": "friend_of",
+   "targetId": "shinichi-kudo",
+   "role": "amie d’enfance",
+   "evidence": "Amie d'enfance de Shinichi Kudo et championne de karaté.",
+   "questionId": "bd-et-manga-ran-mouri",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "ai-haibara",
+   "predicate": "member_of",
+   "targetId": "organisation-des-hommes-en-noir",
+   "role": "ancienne membre",
+   "evidence": "Ancienne membre de l'Organisation des hommes en noir, elle a aussi été rajeunie par le poison.",
+   "questionId": "bd-et-manga-ai-haibara",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "hiroshi-agasa",
+   "predicate": "friend_of",
+   "targetId": "conan-edogawa",
+   "evidence": "Inventeur et ami de Conan, il l'aide avec des gadgets et protège son secret.",
+   "questionId": "bd-et-manga-hiroshi-agasa",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "heiji-hattori",
+   "predicate": "rival_of",
+   "targetId": "shinichi-kudo",
+   "role": "rival amical",
+   "evidence": "Lycéen détective d'Osaka, souvent présenté comme le rival amical de Shinichi.",
+   "questionId": "bd-et-manga-heiji-hattori",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "kazuha-toyama",
+   "predicate": "friend_of",
+   "targetId": "heiji-hattori",
+   "role": "amie d’enfance",
+   "evidence": "Amie d'enfance de Heiji Hattori et pratiquante d'aïkido.",
+   "questionId": "bd-et-manga-kazuha-toyama",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "kaito-kid",
+   "predicate": "rival_of",
+   "targetId": "conan-edogawa",
+   "role": "rival récurrent",
+   "evidence": "Cambrioleur de génie et rival récurrent de Conan.",
+   "questionId": "bd-et-manga-kaito-kid",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "shuichi-akai",
+   "predicate": "member_of",
+   "targetId": "fbi",
+   "role": "agent",
+   "evidence": "Agent du FBI et tireur d'élite connu sous le nom de code Silver Bullet.",
+   "questionId": "bd-et-manga-shuichi-akai",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "rei-furuya",
+   "predicate": "member_of",
+   "targetId": "organisation-des-hommes-en-noir",
+   "role": "infiltré",
+   "evidence": "Agent de la police secrète infiltré dans l'Organisation des hommes en noir sous le nom de Bourbon.",
+   "questionId": "bd-et-manga-rei-furuya",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "gin",
+   "predicate": "member_of",
+   "targetId": "organisation-des-hommes-en-noir",
+   "role": "membre influent",
+   "evidence": "Membre influent de l'Organisation des hommes en noir.",
+   "questionId": "bd-et-manga-gin",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "vodka",
+   "predicate": "partner_of",
+   "targetId": "gin",
+   "evidence": "Partenaire de Gin au sein de l'Organisation des hommes en noir.",
+   "questionId": "bd-et-manga-vodka",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "vodka",
+   "predicate": "member_of",
+   "targetId": "organisation-des-hommes-en-noir",
+   "evidence": "Partenaire de Gin au sein de l'Organisation des hommes en noir.",
+   "questionId": "bd-et-manga-vodka",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "vermouth",
+   "predicate": "member_of",
+   "targetId": "organisation-des-hommes-en-noir",
+   "role": "membre de haut rang",
+   "evidence": "Actrice et membre de haut rang de l'Organisation des hommes en noir.",
+   "questionId": "bd-et-manga-vermouth",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "kir",
+   "predicate": "member_of",
+   "targetId": "organisation-des-hommes-en-noir",
+   "role": "espionne infiltrée",
+   "evidence": "Espionne infiltrée au sein de l'Organisation des hommes en noir.",
+   "questionId": "bd-et-manga-kir",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "satoru-gojo",
+   "predicate": "member_of",
+   "targetId": "tokyo-jujutsu-high",
+   "role": "professeur",
+   "evidence": "A teacher at Tokyo Jujutsu High, widely regarded as the strongest sorcerer.",
+   "questionId": "bd-et-manga-satoru-gojo",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "aoi-todo",
+   "predicate": "member_of",
+   "targetId": "kyoto-jujutsu-high",
+   "role": "élève",
+   "evidence": "A powerful Kyoto Jujutsu High student known for his unusual questions and immense strength.",
+   "questionId": "bd-et-manga-aoi-todo",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "panda",
+   "predicate": "created_by",
+   "targetId": "principal-yaga",
+   "evidence": "A talking, sentient cursed corpse created by Principal Yaga.",
+   "questionId": "bd-et-manga-panda",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "astro-boy",
+   "predicate": "created_by",
+   "targetId": "osamu-tezuka",
+   "evidence": "Quel héros robot d’Osamu Tezuka est connu en français sous le nom Astro ?",
+   "questionId": "bd-et-manga-astro-boy",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "yakari",
+   "predicate": "created_by",
+   "targetId": "job",
+   "evidence": "Yakari est un personnage de la série Yakari, créée par Job et Derib.",
+   "questionId": "bd-et-manga-yakari",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "yakari",
+   "predicate": "created_by",
+   "targetId": "derib",
+   "evidence": "Yakari est un personnage de la série Yakari, créée par Job et Derib.",
+   "questionId": "bd-et-manga-yakari",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "thorgal",
+   "predicate": "created_by",
+   "targetId": "jean-van-hamme",
+   "evidence": "Thorgal est un personnage de la série Thorgal, créée par Jean Van Hamme et Grzegorz Rosiński.",
+   "questionId": "bd-et-manga-thorgal",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "thorgal",
+   "predicate": "created_by",
+   "targetId": "grzegorz-rosinski",
+   "evidence": "Thorgal est un personnage de la série Thorgal, créée par Jean Van Hamme et Grzegorz Rosiński.",
+   "questionId": "bd-et-manga-thorgal",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "leonard",
+   "predicate": "created_by",
+   "targetId": "turk",
+   "evidence": "Léonard est un personnage de la série humoristique Léonard, créée par Turk et Bob de Groot.",
+   "questionId": "bd-et-manga-leonard",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "leonard",
+   "predicate": "created_by",
+   "targetId": "bob-de-groot",
+   "evidence": "Léonard est un personnage de la série humoristique Léonard, créée par Turk et Bob de Groot.",
+   "questionId": "bd-et-manga-leonard",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "luna",
+   "predicate": "companion_of",
+   "targetId": "sailor-moon",
+   "role": "chatte parlante",
+   "evidence": "Luna, une chatte parlante, m’accompagne.",
+   "questionId": "bd-et-manga-sailor-moon",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "ryuk",
+   "predicate": "companion_of",
+   "targetId": "light-yagami",
+   "role": "dieu de la mort",
+   "evidence": "Un dieu de la mort nommé Ryuk me suit.",
+   "questionId": "bd-et-manga-light-yagami",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "pikachu",
+   "predicate": "companion_of",
+   "targetId": "sacha",
+   "evidence": "Je suis un compagnon de Sacha dans le dessin animé.",
+   "questionId": "jeux-video-pikachu",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "totoro",
+   "predicate": "friend_of",
+   "targetId": "mei",
+   "evidence": "Comment s’appelle le grand esprit de la forêt ami de Mei et Satsuki ?",
+   "questionId": "cinema-totoro",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "totoro",
+   "predicate": "friend_of",
+   "targetId": "satsuki",
+   "evidence": "Comment s’appelle le grand esprit de la forêt ami de Mei et Satsuki ?",
+   "questionId": "cinema-totoro",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "melusine-fictional-character",
+   "predicate": "related_to",
+   "targetId": "maison-de-lusignan",
+   "role": "associée à",
+   "evidence": "Quelle fée légendaire est associée à la famille de Lusignan ?",
+   "questionId": "contes-et-legendes-melusine",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "exposition-universelle-de-1889",
+   "predicate": "event.date",
+   "year": 1889,
+   "evidence": "Je suis construite pour l’Exposition universelle de 1889.",
+   "questionId": "architecture-la-tour-eiffel",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "eiffel-tower",
+   "predicate": "built_for",
+   "targetId": "exposition-universelle-de-1889",
+   "evidence": "Je suis construite pour l’Exposition universelle de 1889.",
+   "questionId": "architecture-la-tour-eiffel",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-mont-saint-michel",
+   "predicate": "located_in",
+   "targetId": "la-france",
+   "evidence": "Quel site français est célèbre pour son abbaye perchée sur un îlot rocheux au milieu d’une baie ?",
+   "questionId": "architecture-le-mont-saint-michel",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "big-ben",
+   "predicate": "located_in",
+   "targetId": "london",
+   "evidence": "Quel nom courant désigne cette célèbre tour de l’horloge londonienne ?",
+   "questionId": "architecture-big-ben",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "palace-of-versailles",
+   "predicate": "residence_of",
+   "targetId": "louis-xiv",
+   "evidence": "Quel roi, surnommé le Roi-Soleil, a fait de Versailles le siège de sa cour ?",
+   "questionId": "architecture-louis-xiv",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "arc-de-triomphe",
+   "predicate": "located_in",
+   "targetId": "paris",
+   "evidence": "Quel monument parisien voyez-vous ?",
+   "questionId": "architecture-larc-de-triomphe",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-sagrada-familia",
+   "predicate": "located_in",
+   "targetId": "barcelone",
+   "evidence": "Dans quelle ville espagnole se trouve la Sagrada Família ?",
+   "questionId": "architecture-barcelone",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "barcelone",
+   "predicate": "located_in",
+   "targetId": "espagne",
+   "evidence": "Dans quelle ville espagnole se trouve la Sagrada Família ?",
+   "questionId": "architecture-barcelone",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "burj-khalifa",
+   "predicate": "located_in",
+   "targetId": "dubai",
+   "evidence": "Quel est le nom de ce gratte-ciel de Dubaï ?",
+   "questionId": "architecture-burj-khalifa",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "palais-de-buckingham",
+   "predicate": "located_in",
+   "targetId": "london",
+   "evidence": "Dans quelle ville se trouve le palais de Buckingham ?",
+   "questionId": "architecture-londres",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "marina-bay-sands",
+   "predicate": "located_in",
+   "targetId": "singapour",
+   "evidence": "Dans quelle cité-État se trouve Marina Bay Sands, avec ses trois tours reliées par une terrasse ?",
+   "questionId": "architecture-singapour",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "habitat-67",
+   "predicate": "located_in",
+   "targetId": "montreal",
+   "evidence": "Quel ensemble résidentiel montréalais, construit pour l’Expo 67, voyez-vous ?",
+   "questionId": "architecture-habitat-67",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "habitat-67",
+   "predicate": "built_for",
+   "targetId": "expo-67",
+   "evidence": "Quel ensemble résidentiel montréalais, construit pour l’Expo 67, voyez-vous ?",
+   "questionId": "architecture-habitat-67",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "chrysler-building",
+   "predicate": "in_style",
+   "targetId": "lart-deco",
+   "evidence": "À quel style architectural associe-t-on le Chrysler Building de New York ?",
+   "questionId": "architecture-lart-deco",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "chrysler-building",
+   "predicate": "located_in",
+   "targetId": "new-york-city",
+   "evidence": "À quel style architectural associe-t-on le Chrysler Building de New York ?",
+   "questionId": "architecture-lart-deco",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "machu-picchu",
+   "predicate": "located_in",
+   "targetId": "le-perou",
+   "evidence": "Dans quel pays se trouve le site photographié, Machu Picchu ?",
+   "questionId": "architecture-le-perou",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-grande-pyramide-de-kheops",
+   "predicate": "located_in",
+   "targetId": "legypte",
+   "evidence": "Dans quel pays se trouve la grande pyramide de Khéops ?",
+   "questionId": "architecture-legypte",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "great-wall-of-china",
+   "predicate": "located_in",
+   "targetId": "la-chine",
+   "evidence": "Dans quel pays se trouve cette célèbre muraille ?",
+   "questionId": "architecture-la-chine",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-statue-de-la-liberte",
+   "predicate": "given_by",
+   "targetId": "la-france",
+   "evidence": "Quel pays a offert la statue de la Liberté aux États-Unis ?",
+   "questionId": "architecture-la-france",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "moai",
+   "predicate": "located_in",
+   "targetId": "lile-de-paques",
+   "evidence": "Sur quelle île se trouvent ces statues appelées moaï ?",
+   "questionId": "architecture-lile-de-paques",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "acropole",
+   "predicate": "located_in",
+   "targetId": "athenes",
+   "evidence": "Quelle ville grecque est dominée par l’Acropole et le Parthénon ?",
+   "questionId": "architecture-athenes",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "parthenon",
+   "predicate": "located_in",
+   "targetId": "athenes",
+   "evidence": "Quelle ville grecque est dominée par l’Acropole et le Parthénon ?",
+   "questionId": "architecture-athenes",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "petra",
+   "predicate": "capital_of",
+   "targetId": "les-nabateens",
+   "evidence": "Quel peuple a fait de Pétra sa capitale et y a sculpté des façades dans la roche ?",
+   "questionId": "architecture-les-nabateens",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "borobudur",
+   "predicate": "related_to",
+   "targetId": "le-bouddhisme",
+   "role": "tradition religieuse",
+   "evidence": "À quelle tradition religieuse le temple de Borobudur, sur l’île de Java, appartient-il ?",
+   "questionId": "architecture-le-bouddhisme",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "borobudur",
+   "predicate": "located_in",
+   "targetId": "java",
+   "evidence": "À quelle tradition religieuse le temple de Borobudur, sur l’île de Java, appartient-il ?",
+   "questionId": "architecture-le-bouddhisme",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "pantheon-rome",
+   "predicate": "located_in",
+   "targetId": "colosseum-building-or-site",
+   "evidence": "Quel élément caractéristique perce le sommet de la coupole du Panthéon de Rome ?",
+   "questionId": "architecture-un-oculus-circulaire",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "chateau-de-chenonceau",
+   "predicate": "related_to",
+   "targetId": "le-cher",
+   "role": "sa galerie enjambe la rivière",
+   "evidence": "Quelle rivière la galerie du château de Chenonceau enjambe-t-elle ?",
+   "questionId": "architecture-le-cher",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "cathedrale-de-chartres",
+   "predicate": "in_style",
+   "targetId": "gothique",
+   "evidence": "La cathédrale de Chartres est un chef-d’œuvre de quel style architectural ?",
+   "questionId": "architecture-gothique",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "cn-tower",
+   "predicate": "located_in",
+   "targetId": "toronto",
+   "evidence": "Dans quelle ville canadienne se trouve la tour CN ?",
+   "questionId": "architecture-toronto",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "toronto",
+   "predicate": "located_in",
+   "targetId": "canada",
+   "evidence": "Dans quelle ville canadienne se trouve la tour CN ?",
+   "questionId": "architecture-toronto",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "centre-pompidou",
+   "predicate": "located_in",
+   "targetId": "paris",
+   "evidence": "Quelle particularité architecturale distingue le Centre Pompidou, à Paris ?",
+   "questionId": "architecture-ses-reseaux-techniques-et-circulations",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "congres-national-du-bresil",
+   "predicate": "created_by",
+   "targetId": "oscar-niemeyer",
+   "role": "architecte",
+   "evidence": "Quel architecte a conçu plusieurs grands bâtiments publics de Brasília, dont le Congrès national ?",
+   "questionId": "architecture-oscar-niemeyer",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "congres-national-du-bresil",
+   "predicate": "located_in",
+   "targetId": "brasilia",
+   "evidence": "Quel architecte a conçu plusieurs grands bâtiments publics de Brasília, dont le Congrès national ?",
+   "questionId": "architecture-oscar-niemeyer",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "colosseum-building-or-site",
+   "predicate": "inauguration",
+   "year": 80,
+   "evidence": "Mon chantier commence sous Vespasien, puis Titus m’inaugure en 80 de notre ère.",
+   "questionId": "architecture-le-colisee",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "colosseum-building-or-site",
+   "predicate": "built_under",
+   "targetId": "vespasien",
+   "evidence": "Mon chantier commence sous Vespasien, puis Titus m’inaugure en 80 de notre ère.",
+   "questionId": "architecture-le-colisee",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "colosseum-building-or-site",
+   "predicate": "inaugurated_by",
+   "targetId": "titus",
+   "evidence": "Mon chantier commence sous Vespasien, puis Titus m’inaugure en 80 de notre ère.",
+   "questionId": "architecture-le-colisee",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "parthenon",
+   "predicate": "built_under",
+   "targetId": "pericles",
+   "evidence": "Je suis construit au Ve siècle avant notre ère, à l’époque de Périclès.",
+   "questionId": "architecture-le-parthenon",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "parthenon",
+   "predicate": "related_to",
+   "targetId": "athena",
+   "role": "consacré à",
+   "evidence": "J’étais consacré à Athéna et j’abritais une statue réalisée par Phidias.",
+   "questionId": "architecture-le-parthenon",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "angkor-wat",
+   "predicate": "built_under",
+   "targetId": "suryavarman-ii",
+   "evidence": "Je suis construit au XIIe siècle sous le roi Suryavarman II.",
+   "questionId": "architecture-angkor-vat",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "angkor-wat",
+   "predicate": "related_to",
+   "targetId": "vishnou",
+   "role": "consacré à",
+   "evidence": "À l’origine consacré à Vishnou, je deviens ensuite un lieu de culte bouddhiste.",
+   "questionId": "architecture-angkor-vat",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "sydney-opera-house-building-or-site",
+   "predicate": "design.competition",
+   "year": 1957,
+   "evidence": "Le projet de mon architecte danois remporte un concours international en 1957.",
+   "questionId": "architecture-lopera-de-sydney",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "fallingwater",
+   "predicate": "commissioned_by",
+   "targetId": "famille-kaufmann",
+   "evidence": "Je suis une résidence de week-end commandée par la famille Kaufmann en Pennsylvanie.",
+   "questionId": "architecture-fallingwater",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "fallingwater",
+   "predicate": "located_in",
+   "targetId": "pennsylvanie",
+   "evidence": "Je suis une résidence de week-end commandée par la famille Kaufmann en Pennsylvanie.",
+   "questionId": "architecture-fallingwater",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "notre-dame-de-paris-building-or-site",
+   "predicate": "related_to",
+   "targetId": "victor-hugo",
+   "role": "rendue célèbre par",
+   "evidence": "Victor Hugo m’a rendue célèbre dans un roman peuplé de Quasimodo et d’Esmeralda.",
+   "questionId": "architecture-notre-dame-de-paris",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-sagrada-familia",
+   "predicate": "construction.start",
+   "year": 1882,
+   "evidence": "Mon chantier débute en 1882 ; Antoni Gaudí en reprend la direction l’année suivante.",
+   "questionId": "architecture-la-sagrada-familia",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-sagrada-familia",
+   "predicate": "created_by",
+   "targetId": "antoni-gaudi",
+   "role": "architecte (reprend en 1883)",
+   "evidence": "Mon chantier débute en 1882 ; Antoni Gaudí en reprend la direction l’année suivante.",
+   "questionId": "architecture-la-sagrada-familia",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "palace-of-versailles",
+   "predicate": "commissioned_by",
+   "targetId": "louis-xiii",
+   "role": "pavillon de chasse",
+   "evidence": "À l’origine, je suis un pavillon de chasse de Louis XIII.",
+   "questionId": "architecture-le-chateau-de-versailles",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "palace-of-versailles",
+   "predicate": "created_by",
+   "targetId": "andre-le-notre",
+   "role": "jardins",
+   "evidence": "Mes jardins sont étroitement associés au travail d’André Le Nôtre.",
+   "questionId": "architecture-le-chateau-de-versailles",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-chateau-de-chambord",
+   "predicate": "construction.start",
+   "year": 1519,
+   "evidence": "François Ier lance mon chantier en 1519.",
+   "questionId": "architecture-le-chateau-de-chambord",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-chateau-de-chambord",
+   "predicate": "commissioned_by",
+   "targetId": "francois-ier",
+   "evidence": "François Ier lance mon chantier en 1519.",
+   "questionId": "architecture-le-chateau-de-chambord",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-chateau-de-chambord",
+   "predicate": "in_style",
+   "targetId": "renaissance",
+   "evidence": "Ma silhouette de la Renaissance rassemble tours, cheminées et terrasses.",
+   "questionId": "architecture-le-chateau-de-chambord",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "alhambra-building-or-site",
+   "predicate": "related_to",
+   "targetId": "dynastie-nasride",
+   "role": "héritage de",
+   "evidence": "Mes palais conservent un remarquable héritage de la dynastie nasride.",
+   "questionId": "architecture-lalhambra",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "taj-mahal",
+   "predicate": "commissioned_by",
+   "targetId": "shah-jahan",
+   "evidence": "Shah Jahan me fait construire en mémoire de Mumtaz Mahal.",
+   "questionId": "architecture-le-taj-mahal",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "hagia-sophia",
+   "predicate": "commissioned_by",
+   "targetId": "justinien",
+   "role": "reconstruite au VIe siècle",
+   "evidence": "L’empereur Justinien me fait reconstruire au VIe siècle.",
+   "questionId": "architecture-sainte-sophie",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "hagia-sophia",
+   "predicate": "in_style",
+   "targetId": "architecture-byzantine",
+   "evidence": "Ma vaste coupole est un symbole de l’architecture byzantine.",
+   "questionId": "architecture-sainte-sophie",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "taipei-101",
+   "predicate": "located_in",
+   "targetId": "taipei",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "taipei",
+   "predicate": "located_in",
+   "targetId": "taiwan",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "taipei-101",
+   "predicate": "created_by",
+   "targetId": "c-y-lee",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "taipei-101",
+   "predicate": "building.completed",
+   "year": 2004,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "oriental-pearl-tower",
+   "predicate": "located_in",
+   "targetId": "shanghai",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "shanghai",
+   "predicate": "located_in",
+   "targetId": "la-chine",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "oriental-pearl-tower",
+   "predicate": "building.completed",
+   "year": 1994,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-shard",
+   "predicate": "located_in",
+   "targetId": "london",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-shard",
+   "predicate": "created_by",
+   "targetId": "renzo-piano",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-shard",
+   "predicate": "building.completed",
+   "year": 2012,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "one-world-trade-center",
+   "predicate": "located_in",
+   "targetId": "new-york-city",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "one-world-trade-center",
+   "predicate": "created_by",
+   "targetId": "david-childs",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "one-world-trade-center",
+   "predicate": "building.completed",
+   "year": 2014,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "hearst-castle",
+   "predicate": "located_in",
+   "targetId": "san-simeon",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "san-simeon",
+   "predicate": "located_in",
+   "targetId": "etats-unis",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "hearst-castle",
+   "predicate": "created_by",
+   "targetId": "julia-morgan",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "kunsthaus-graz",
+   "predicate": "located_in",
+   "targetId": "graz",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "graz",
+   "predicate": "located_in",
+   "targetId": "autriche",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "kunsthaus-graz",
+   "predicate": "created_by",
+   "targetId": "peter-cook",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "kunsthaus-graz",
+   "predicate": "building.completed",
+   "year": 2003,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "brooklyn-bridge",
+   "predicate": "located_in",
+   "targetId": "new-york-city",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "brooklyn-bridge",
+   "predicate": "created_by",
+   "targetId": "john-a-roebling",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "brooklyn-bridge",
+   "predicate": "building.completed",
+   "year": 1883,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "30-st-mary-axe",
+   "predicate": "located_in",
+   "targetId": "london",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "30-st-mary-axe",
+   "predicate": "created_by",
+   "targetId": "norman-foster",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "30-st-mary-axe",
+   "predicate": "building.completed",
+   "year": 2004,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "casa-mila",
+   "predicate": "located_in",
+   "targetId": "barcelone",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "casa-mila",
+   "predicate": "created_by",
+   "targetId": "antoni-gaudi",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "casa-mila",
+   "predicate": "building.completed",
+   "year": 1912,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "petronas-towers",
+   "predicate": "located_in",
+   "targetId": "kuala-lumpur",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "kuala-lumpur",
+   "predicate": "located_in",
+   "targetId": "malaisie",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "petronas-towers",
+   "predicate": "created_by",
+   "targetId": "cesar-pelli",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "petronas-towers",
+   "predicate": "building.completed",
+   "year": 1998,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "flatiron-building",
+   "predicate": "located_in",
+   "targetId": "new-york-city",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "flatiron-building",
+   "predicate": "created_by",
+   "targetId": "daniel-burnham",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "flatiron-building",
+   "predicate": "building.completed",
+   "year": 1902,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "antwerp-port-house",
+   "predicate": "located_in",
+   "targetId": "anvers",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "anvers",
+   "predicate": "located_in",
+   "targetId": "belgique",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "antwerp-port-house",
+   "predicate": "created_by",
+   "targetId": "zaha-hadid",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "antwerp-port-house",
+   "predicate": "building.completed",
+   "year": 2016,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "beijing-national-stadium",
+   "predicate": "located_in",
+   "targetId": "forbidden-city-building-or-site",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "forbidden-city-building-or-site",
+   "predicate": "located_in",
+   "targetId": "la-chine",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "beijing-national-stadium",
+   "predicate": "building.completed",
+   "year": 2008,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "sacre-coeur-basilica",
+   "predicate": "located_in",
+   "targetId": "paris",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "sacre-coeur-basilica",
+   "predicate": "created_by",
+   "targetId": "paul-abadie",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "milwaukee-art-museum",
+   "predicate": "located_in",
+   "targetId": "milwaukee",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "milwaukee",
+   "predicate": "located_in",
+   "targetId": "etats-unis",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "milwaukee-art-museum",
+   "predicate": "created_by",
+   "targetId": "santiago-calatrava",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "milwaukee-art-museum",
+   "predicate": "building.completed",
+   "year": 2001,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "dancing-house",
+   "predicate": "located_in",
+   "targetId": "prague",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "prague",
+   "predicate": "located_in",
+   "targetId": "tchequie",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "dancing-house",
+   "predicate": "created_by",
+   "targetId": "frank-gehry",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "dancing-house",
+   "predicate": "building.completed",
+   "year": 1996,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "st-pauls-cathedral",
+   "predicate": "located_in",
+   "targetId": "london",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "st-pauls-cathedral",
+   "predicate": "created_by",
+   "targetId": "christopher-wren",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "st-pauls-cathedral",
+   "predicate": "building.completed",
+   "year": 1710,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "palace-of-westminster",
+   "predicate": "located_in",
+   "targetId": "london",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "saint-basils-cathedral",
+   "predicate": "located_in",
+   "targetId": "moscow",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "moscow",
+   "predicate": "located_in",
+   "targetId": "la-russie",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "saint-basils-cathedral",
+   "predicate": "building.completed",
+   "year": 1561,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "milan-cathedral",
+   "predicate": "located_in",
+   "targetId": "milan",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "milan",
+   "predicate": "located_in",
+   "targetId": "italie",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "casa-batllo",
+   "predicate": "located_in",
+   "targetId": "barcelone",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "casa-batllo",
+   "predicate": "created_by",
+   "targetId": "antoni-gaudi",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "casa-batllo",
+   "predicate": "building.completed",
+   "year": 1906,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "rietveld-schroder-house",
+   "predicate": "located_in",
+   "targetId": "utrecht",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "utrecht",
+   "predicate": "located_in",
+   "targetId": "pays-bas",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "rietveld-schroder-house",
+   "predicate": "created_by",
+   "targetId": "gerrit-rietveld",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "rietveld-schroder-house",
+   "predicate": "building.completed",
+   "year": 1924,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "guggenheim-museum-bilbao",
+   "predicate": "located_in",
+   "targetId": "bilbao",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "bilbao",
+   "predicate": "located_in",
+   "targetId": "espagne",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "guggenheim-museum-bilbao",
+   "predicate": "created_by",
+   "targetId": "frank-gehry",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "guggenheim-museum-bilbao",
+   "predicate": "building.completed",
+   "year": 1997,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "berlin-philharmonie",
+   "predicate": "located_in",
+   "targetId": "berlin",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "berlin",
+   "predicate": "located_in",
+   "targetId": "allemagne",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "berlin-philharmonie",
+   "predicate": "created_by",
+   "targetId": "hans-scharoun",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "berlin-philharmonie",
+   "predicate": "building.completed",
+   "year": 1963,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "tokyo-skytree",
+   "predicate": "located_in",
+   "targetId": "tokyo",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "tokyo",
+   "predicate": "located_in",
+   "targetId": "le-japon",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "tokyo-skytree",
+   "predicate": "building.completed",
+   "year": 2012,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "cn-tower",
+   "predicate": "building.completed",
+   "year": 1976,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "lincoln-memorial",
+   "predicate": "located_in",
+   "targetId": "washington",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "washington",
+   "predicate": "located_in",
+   "targetId": "etats-unis",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "lincoln-memorial",
+   "predicate": "created_by",
+   "targetId": "henry-bacon",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "lincoln-memorial",
+   "predicate": "building.completed",
+   "year": 1922,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "gateway-arch",
+   "predicate": "located_in",
+   "targetId": "saint-louis",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "saint-louis",
+   "predicate": "located_in",
+   "targetId": "etats-unis",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "gateway-arch",
+   "predicate": "created_by",
+   "targetId": "eero-saarinen",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "gateway-arch",
+   "predicate": "building.completed",
+   "year": 1965,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "great-mosque-of-djenne",
+   "predicate": "located_in",
+   "targetId": "djenne",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "djenne",
+   "predicate": "located_in",
+   "targetId": "mali",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "potala-palace",
+   "predicate": "located_in",
+   "targetId": "lhassa",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "lhassa",
+   "predicate": "located_in",
+   "targetId": "la-chine",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "pyramid-of-the-sun-teotihuacan",
+   "predicate": "located_in",
+   "targetId": "teotihuacan",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "teotihuacan",
+   "predicate": "located_in",
+   "targetId": "mexique",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "sultan-ahmed-mosque",
+   "predicate": "located_in",
+   "targetId": "istanbul",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "istanbul",
+   "predicate": "located_in",
+   "targetId": "turquie",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "sultan-ahmed-mosque",
+   "predicate": "created_by",
+   "targetId": "sedefkar-mehmed-aga",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "sultan-ahmed-mosque",
+   "predicate": "building.completed",
+   "year": 1616,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "hungarian-parliament-building",
+   "predicate": "located_in",
+   "targetId": "budapest",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "budapest",
+   "predicate": "located_in",
+   "targetId": "hongrie",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "hungarian-parliament-building",
+   "predicate": "created_by",
+   "targetId": "imre-steindl",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "hungarian-parliament-building",
+   "predicate": "building.completed",
+   "year": 1904,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "oslo-opera-house",
+   "predicate": "located_in",
+   "targetId": "oslo",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "oslo",
+   "predicate": "located_in",
+   "targetId": "norvege",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "oslo-opera-house",
+   "predicate": "created_by",
+   "targetId": "snohetta",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "oslo-opera-house",
+   "predicate": "building.completed",
+   "year": 2008,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "belem-tower",
+   "predicate": "located_in",
+   "targetId": "lisbonne",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "lisbonne",
+   "predicate": "located_in",
+   "targetId": "portugal",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "belem-tower",
+   "predicate": "created_by",
+   "targetId": "francisco-de-arruda",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "belem-tower",
+   "predicate": "building.completed",
+   "year": 1519,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "empire-state-building",
+   "predicate": "located_in",
+   "targetId": "new-york-city",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "empire-state-building",
+   "predicate": "created_by",
+   "targetId": "shreve-lamb-harmon",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "empire-state-building",
+   "predicate": "building.completed",
+   "year": 1931,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "burj-al-arab",
+   "predicate": "located_in",
+   "targetId": "dubai",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "burj-al-arab",
+   "predicate": "created_by",
+   "targetId": "tom-wright",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "burj-al-arab",
+   "predicate": "building.completed",
+   "year": 1999,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "church-of-the-holy-sepulchre",
+   "predicate": "located_in",
+   "targetId": "jerusalem",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "lloyds-building",
+   "predicate": "located_in",
+   "targetId": "london",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "lloyds-building",
+   "predicate": "created_by",
+   "targetId": "richard-rogers",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "lloyds-building",
+   "predicate": "building.completed",
+   "year": 1986,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "colosseum-building-or-site",
+   "predicate": "located_in",
+   "targetId": "italie",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "neuschwanstein-castle",
+   "predicate": "located_in",
+   "targetId": "schwangau",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "schwangau",
+   "predicate": "located_in",
+   "targetId": "allemagne",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "monticello",
+   "predicate": "located_in",
+   "targetId": "charlottesville",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "charlottesville",
+   "predicate": "located_in",
+   "targetId": "etats-unis",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "monticello",
+   "predicate": "created_by",
+   "targetId": "thomas-jefferson",
+   "role": "architecte",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "london",
+   "predicate": "located_in",
+   "targetId": "royaume-uni",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "new-york-city",
+   "predicate": "located_in",
+   "targetId": "etats-unis",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "paris",
+   "predicate": "located_in",
+   "targetId": "la-france",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "dubai",
+   "predicate": "located_in",
+   "targetId": "emirats-arabes-unis",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "montreal",
+   "predicate": "located_in",
+   "targetId": "canada",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "athenes",
+   "predicate": "located_in",
+   "targetId": "grece",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "le-baiser",
+   "predicate": "created_by",
+   "targetId": "auguste-rodin",
+   "role": "sculpteur",
+   "evidence": "Qui a sculpté Le Baiser, le célèbre couple enlacé ?",
+   "questionId": "arts-auguste-rodin-1",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "david",
+   "predicate": "located_in",
+   "targetId": "florence",
+   "evidence": "Dans quelle ville italienne se trouve le David original de Michel-Ange ?",
+   "questionId": "arts-florence",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "florence",
+   "predicate": "located_in",
+   "targetId": "italie",
+   "evidence": "Dans quelle ville italienne se trouve le David original de Michel-Ange ?",
+   "questionId": "arts-florence",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "impression-sunrise",
+   "predicate": "depicts",
+   "targetId": "le-havre",
+   "evidence": "Quel port français Monet représente-t-il dans Impression, soleil levant ?",
+   "questionId": "arts-le-havre",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-havre",
+   "predicate": "located_in",
+   "targetId": "la-france",
+   "evidence": "Quel port français Monet représente-t-il dans Impression, soleil levant ?",
+   "questionId": "arts-le-havre",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "the-great-wave-off-kanagawa",
+   "predicate": "depicts",
+   "targetId": "mount-fuji",
+   "evidence": "Quelle montagne japonaise apparaît au loin dans La Grande Vague de Hokusai ?",
+   "questionId": "arts-le-mont-fuji",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "mount-fuji",
+   "predicate": "located_in",
+   "targetId": "le-japon",
+   "evidence": "Quelle montagne japonaise apparaît au loin dans La Grande Vague de Hokusai ?",
+   "questionId": "arts-le-mont-fuji",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-statue-de-la-liberte",
+   "predicate": "created_by",
+   "targetId": "frederic-auguste-bartholdi",
+   "role": "sculpteur",
+   "evidence": "Quel sculpteur français a conçu la statue de la Liberté ?",
+   "questionId": "arts-frederic-auguste-bartholdi",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "the-starry-night",
+   "predicate": "artwork.creation",
+   "year": 1889,
+   "evidence": "Quel artiste a peint La Nuit étoilée de Saint-Rémy en 1889 ?",
+   "questionId": "arts-vincent-van-gogh-1",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "guernica",
+   "predicate": "made_for",
+   "targetId": "exposition-internationale-de-paris-1937",
+   "evidence": "J’ai été peint pour le pavillon espagnol de l’Exposition de Paris de 1937.",
+   "questionId": "arts-guernica",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "las-meninas",
+   "predicate": "depicts",
+   "targetId": "marguerite-therese",
+   "role": "l’infante au centre",
+   "evidence": "Quelle princesse est au centre des Ménines ?",
+   "questionId": "arts-marguerite-therese",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "les-nympheas-de-monet",
+   "predicate": "housed_in",
+   "targetId": "le-musee-de-lorangerie",
+   "evidence": "Quel musée parisien présente les Nymphéas dans deux salles ovales ?",
+   "questionId": "arts-le-musee-de-lorangerie",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-musee-de-lorangerie",
+   "predicate": "located_in",
+   "targetId": "paris",
+   "evidence": "Quel musée parisien présente les Nymphéas dans deux salles ovales ?",
+   "questionId": "arts-le-musee-de-lorangerie",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "impression-sunrise",
+   "predicate": "in_style",
+   "targetId": "limpressionnisme",
+   "role": "lui a donné son nom",
+   "evidence": "Le titre de ce tableau de Monet a donné son nom à quel mouvement ?",
+   "questionId": "arts-limpressionnisme",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "the-starry-night",
+   "predicate": "housed_in",
+   "targetId": "moma",
+   "evidence": "Quel musée conserve cette Nuit étoilée de 1889 ?",
+   "questionId": "arts-le-moma-a-new-york",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "moma",
+   "predicate": "located_in",
+   "targetId": "new-york-city",
+   "evidence": "Le MoMA à New York",
+   "questionId": "arts-le-moma-a-new-york",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-persistance-de-la-memoire",
+   "predicate": "artwork.creation",
+   "year": 1931,
+   "evidence": "Je suis une petite toile surréaliste achevée en 1931.",
+   "questionId": "arts-la-persistance-de-la-memoire",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-persistance-de-la-memoire",
+   "predicate": "in_style",
+   "targetId": "surrealisme",
+   "evidence": "Je suis une petite toile surréaliste achevée en 1931.",
+   "questionId": "arts-la-persistance-de-la-memoire",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "arnolfini-portrait",
+   "predicate": "artwork.creation",
+   "year": 1434,
+   "approximate": true,
+   "evidence": "Une inscription affirme que mon peintre était présent en 1434.",
+   "questionId": "arts-les-epoux-arnolfini",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "maman",
+   "predicate": "depicts_subject",
+   "value": "araignée",
+   "evidence": "Quel animal est représenté par Maman, la sculpture monumentale de Louise Bourgeois ?",
+   "questionId": "arts-une-araignee",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "venus-de-milo",
+   "predicate": "housed_in",
+   "targetId": "le-louvre",
+   "evidence": "Dans quel musée se trouve la Vénus de Milo ?",
+   "questionId": "arts-le-louvre",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-statue-de-la-liberte",
+   "predicate": "material",
+   "value": "cuivre",
+   "evidence": "Quel métal forme l’enveloppe extérieure de la statue de la Liberté ?",
+   "questionId": "arts-le-cuivre",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "winged-victory-of-samothrace",
+   "predicate": "depicts",
+   "targetId": "nike",
+   "evidence": "Quelle divinité grecque est représentée par la Victoire de Samothrace ?",
+   "questionId": "arts-nike",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "apollo-and-daphne",
+   "predicate": "created_by",
+   "targetId": "le-bernin",
+   "evidence": "Dans le groupe Apollon et Daphné du Bernin, en quel végétal Daphné se transforme-t-elle ?",
+   "questionId": "arts-un-laurier",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-david-en-bronze-de-donatello",
+   "predicate": "material",
+   "value": "bronze",
+   "evidence": "En quel matériau est le David de Donatello coiffé d’un chapeau ?",
+   "questionId": "arts-bronze",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-statue-de-la-liberte",
+   "predicate": "inauguration",
+   "year": 1886,
+   "evidence": "Cadeau de la France aux États-Unis, je suis inaugurée en 1886.",
+   "questionId": "arts-la-statue-de-la-liberte",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "the-burghers-of-calais",
+   "predicate": "related_to",
+   "targetId": "guerre-de-cent-ans",
+   "role": "évoque un siège pendant",
+   "evidence": "J’évoque un siège pendant la guerre de Cent Ans.",
+   "questionId": "arts-les-bourgeois-de-calais",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "bird-in-space",
+   "predicate": "created_by",
+   "targetId": "constantin-brancusi",
+   "evidence": "Je fais partie d’une série de sculptures de Constantin Brancusi.",
+   "questionId": "arts-loiseau-dans-lespace",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-david-en-bronze-de-donatello",
+   "predicate": "housed_in",
+   "targetId": "musee-du-bargello",
+   "evidence": "Je suis une œuvre de la Renaissance conservée au musée du Bargello.",
+   "questionId": "arts-le-david-en-bronze-de-donatello",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-david-en-bronze-de-donatello",
+   "predicate": "in_style",
+   "targetId": "renaissance",
+   "evidence": "Je suis une œuvre de la Renaissance conservée au musée du Bargello.",
+   "questionId": "arts-le-david-en-bronze-de-donatello",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "the-scream",
+   "predicate": "in_style",
+   "targetId": "expressionnisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "guernica",
+   "predicate": "housed_in",
+   "targetId": "musee-reina-sofia",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "musee-reina-sofia",
+   "predicate": "located_in",
+   "targetId": "madrid",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "guernica",
+   "predicate": "in_style",
+   "targetId": "cubisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "guernica",
+   "predicate": "artwork.creation",
+   "year": 1937,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-last-supper",
+   "predicate": "housed_in",
+   "targetId": "santa-maria-delle-grazie",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "santa-maria-delle-grazie",
+   "predicate": "located_in",
+   "targetId": "milan",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-last-supper",
+   "predicate": "in_style",
+   "targetId": "renaissance",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-last-supper",
+   "predicate": "artwork.creation",
+   "year": 1498,
+   "approximate": true,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "sunflowers",
+   "predicate": "in_style",
+   "targetId": "post-impressionnisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "sunflowers",
+   "predicate": "artwork.creation",
+   "year": 1888,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "liberty-leading-the-people",
+   "predicate": "housed_in",
+   "targetId": "le-louvre",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "le-louvre",
+   "predicate": "located_in",
+   "targetId": "paris",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "liberty-leading-the-people",
+   "predicate": "in_style",
+   "targetId": "romantisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-birth-of-venus-by-sandro-botticelli",
+   "predicate": "housed_in",
+   "targetId": "galerie-des-offices",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "galerie-des-offices",
+   "predicate": "located_in",
+   "targetId": "florence",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-birth-of-venus-by-sandro-botticelli",
+   "predicate": "in_style",
+   "targetId": "renaissance",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-birth-of-venus-by-alexandre-cabanel",
+   "predicate": "housed_in",
+   "targetId": "musee-dorsay",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "musee-dorsay",
+   "predicate": "located_in",
+   "targetId": "paris",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-birth-of-venus-by-alexandre-cabanel",
+   "predicate": "in_style",
+   "targetId": "academisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-birth-of-venus-by-alexandre-cabanel",
+   "predicate": "artwork.creation",
+   "year": 1863,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-birth-of-venus-by-william-adolphe-bouguereau",
+   "predicate": "housed_in",
+   "targetId": "musee-dorsay",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-birth-of-venus-by-william-adolphe-bouguereau",
+   "predicate": "in_style",
+   "targetId": "academisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-birth-of-venus-by-william-adolphe-bouguereau",
+   "predicate": "artwork.creation",
+   "year": 1879,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "girl-with-a-pearl-earring",
+   "predicate": "housed_in",
+   "targetId": "mauritshuis",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "mauritshuis",
+   "predicate": "located_in",
+   "targetId": "la-haye",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "girl-with-a-pearl-earring",
+   "predicate": "in_style",
+   "targetId": "age-dor-neerlandais",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "la-persistance-de-la-memoire",
+   "predicate": "housed_in",
+   "targetId": "moma",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "arnolfini-portrait",
+   "predicate": "housed_in",
+   "targetId": "national-gallery",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "national-gallery",
+   "predicate": "located_in",
+   "targetId": "london",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "nighthawks",
+   "predicate": "housed_in",
+   "targetId": "art-institute-of-chicago",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "art-institute-of-chicago",
+   "predicate": "located_in",
+   "targetId": "chicago",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "nighthawks",
+   "predicate": "in_style",
+   "targetId": "realisme-americain",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-kiss",
+   "predicate": "housed_in",
+   "targetId": "belvedere",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "belvedere",
+   "predicate": "located_in",
+   "targetId": "vienne",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-kiss",
+   "predicate": "in_style",
+   "targetId": "art-nouveau",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "bal-du-moulin-de-la-galette",
+   "predicate": "housed_in",
+   "targetId": "musee-dorsay",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "bal-du-moulin-de-la-galette",
+   "predicate": "in_style",
+   "targetId": "limpressionnisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "bal-du-moulin-de-la-galette",
+   "predicate": "artwork.creation",
+   "year": 1876,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "american-gothic",
+   "predicate": "housed_in",
+   "targetId": "art-institute-of-chicago",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "american-gothic",
+   "predicate": "in_style",
+   "targetId": "regionalisme-americain",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "american-gothic",
+   "predicate": "artwork.creation",
+   "year": 1930,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "impression-sunrise",
+   "predicate": "housed_in",
+   "targetId": "musee-marmottan-monet",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "musee-marmottan-monet",
+   "predicate": "located_in",
+   "targetId": "paris",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "impression-sunrise",
+   "predicate": "artwork.creation",
+   "year": 1872,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "mona-lisa",
+   "predicate": "housed_in",
+   "targetId": "le-louvre",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "mona-lisa",
+   "predicate": "in_style",
+   "targetId": "renaissance",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "mona-lisa",
+   "predicate": "artwork.creation",
+   "year": 1503,
+   "approximate": true,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "las-meninas",
+   "predicate": "housed_in",
+   "targetId": "musee-du-prado",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "musee-du-prado",
+   "predicate": "located_in",
+   "targetId": "madrid",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "las-meninas",
+   "predicate": "in_style",
+   "targetId": "baroque",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "las-meninas",
+   "predicate": "artwork.creation",
+   "year": 1656,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-starry-night",
+   "predicate": "in_style",
+   "targetId": "post-impressionnisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "olympia",
+   "predicate": "housed_in",
+   "targetId": "musee-dorsay",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "olympia",
+   "predicate": "in_style",
+   "targetId": "realisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "olympia",
+   "predicate": "artwork.creation",
+   "year": 1863,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-raft-of-the-medusa",
+   "predicate": "housed_in",
+   "targetId": "le-louvre",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-raft-of-the-medusa",
+   "predicate": "in_style",
+   "targetId": "romantisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-night-watch",
+   "predicate": "housed_in",
+   "targetId": "rijksmuseum",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "rijksmuseum",
+   "predicate": "located_in",
+   "targetId": "amsterdam",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-night-watch",
+   "predicate": "in_style",
+   "targetId": "age-dor-neerlandais",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-great-wave-off-kanagawa",
+   "predicate": "in_style",
+   "targetId": "ukiyo-e",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-great-wave-off-kanagawa",
+   "predicate": "artwork.creation",
+   "year": 1831,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-school-of-athens",
+   "predicate": "housed_in",
+   "targetId": "musees-du-vatican",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "musees-du-vatican",
+   "predicate": "located_in",
+   "targetId": "cite-du-vatican",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-school-of-athens",
+   "predicate": "in_style",
+   "targetId": "renaissance",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-school-of-athens",
+   "predicate": "artwork.creation",
+   "year": 1511,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-creation-of-adam",
+   "predicate": "in_style",
+   "targetId": "renaissance",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-creation-of-adam",
+   "predicate": "artwork.creation",
+   "year": 1512,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "saturn-devouring-his-son",
+   "predicate": "housed_in",
+   "targetId": "musee-du-prado",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "saturn-devouring-his-son",
+   "predicate": "in_style",
+   "targetId": "romantisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-garden-of-earthly-delights",
+   "predicate": "housed_in",
+   "targetId": "musee-du-prado",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "water-lilies",
+   "predicate": "in_style",
+   "targetId": "limpressionnisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-last-judgment",
+   "predicate": "in_style",
+   "targetId": "renaissance",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-last-judgment",
+   "predicate": "artwork.creation",
+   "year": 1541,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "madame-x",
+   "predicate": "housed_in",
+   "targetId": "metropolitan-museum-of-art",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "metropolitan-museum-of-art",
+   "predicate": "located_in",
+   "targetId": "new-york-city",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "madame-x",
+   "predicate": "artwork.creation",
+   "year": 1884,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-ambassadors",
+   "predicate": "housed_in",
+   "targetId": "national-gallery",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-ambassadors",
+   "predicate": "in_style",
+   "targetId": "renaissance",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-ambassadors",
+   "predicate": "artwork.creation",
+   "year": 1533,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "a-sunday-afternoon-on-the-island-of-la-grande-jatte",
+   "predicate": "housed_in",
+   "targetId": "art-institute-of-chicago",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "a-sunday-afternoon-on-the-island-of-la-grande-jatte",
+   "predicate": "in_style",
+   "targetId": "pointillisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "a-sunday-afternoon-on-the-island-of-la-grande-jatte",
+   "predicate": "artwork.creation",
+   "year": 1886,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "primavera",
+   "predicate": "housed_in",
+   "targetId": "galerie-des-offices",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "primavera",
+   "predicate": "in_style",
+   "targetId": "renaissance",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "irises",
+   "predicate": "housed_in",
+   "targetId": "j-paul-getty-museum",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "j-paul-getty-museum",
+   "predicate": "located_in",
+   "targetId": "los-angeles",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "irises",
+   "predicate": "in_style",
+   "targetId": "post-impressionnisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "irises",
+   "predicate": "artwork.creation",
+   "year": 1889,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-oath-of-the-horatii",
+   "predicate": "housed_in",
+   "targetId": "le-louvre",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-oath-of-the-horatii",
+   "predicate": "in_style",
+   "targetId": "neoclassicisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-oath-of-the-horatii",
+   "predicate": "artwork.creation",
+   "year": 1784,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-death-of-socrates",
+   "predicate": "housed_in",
+   "targetId": "metropolitan-museum-of-art",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-death-of-socrates",
+   "predicate": "in_style",
+   "targetId": "neoclassicisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-death-of-socrates",
+   "predicate": "artwork.creation",
+   "year": 1787,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "lady-with-an-ermine",
+   "predicate": "housed_in",
+   "targetId": "musee-czartoryski",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "musee-czartoryski",
+   "predicate": "located_in",
+   "targetId": "cracovie",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "lady-with-an-ermine",
+   "predicate": "in_style",
+   "targetId": "renaissance",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-third-of-may-1808",
+   "predicate": "housed_in",
+   "targetId": "musee-du-prado",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-third-of-may-1808",
+   "predicate": "in_style",
+   "targetId": "romantisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-third-of-may-1808",
+   "predicate": "artwork.creation",
+   "year": 1814,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-swing",
+   "predicate": "housed_in",
+   "targetId": "wallace-collection",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "wallace-collection",
+   "predicate": "located_in",
+   "targetId": "london",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-swing",
+   "predicate": "in_style",
+   "targetId": "rococo",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-swing",
+   "predicate": "artwork.creation",
+   "year": 1767,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "washington-crossing-the-delaware",
+   "predicate": "housed_in",
+   "targetId": "metropolitan-museum-of-art",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "washington-crossing-the-delaware",
+   "predicate": "artwork.creation",
+   "year": 1851,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-virgin-and-child-with-saint-anne",
+   "predicate": "housed_in",
+   "targetId": "le-louvre",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-virgin-and-child-with-saint-anne",
+   "predicate": "in_style",
+   "targetId": "renaissance",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-tower-of-babel",
+   "predicate": "housed_in",
+   "targetId": "kunsthistorisches-museum",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "kunsthistorisches-museum",
+   "predicate": "located_in",
+   "targetId": "vienne",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-tower-of-babel",
+   "predicate": "in_style",
+   "targetId": "renaissance",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-tower-of-babel",
+   "predicate": "artwork.creation",
+   "year": 1563,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "luncheon-on-the-grass",
+   "predicate": "housed_in",
+   "targetId": "musee-dorsay",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "luncheon-on-the-grass",
+   "predicate": "artwork.creation",
+   "year": 1863,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-death-of-marat",
+   "predicate": "housed_in",
+   "targetId": "musees-royaux-des-beaux-arts-de-belgique",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "musees-royaux-des-beaux-arts-de-belgique",
+   "predicate": "located_in",
+   "targetId": "bruxelles",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-death-of-marat",
+   "predicate": "in_style",
+   "targetId": "neoclassicisme",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-death-of-marat",
+   "predicate": "artwork.creation",
+   "year": 1793,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "whistlers-mother",
+   "predicate": "housed_in",
+   "targetId": "musee-dorsay",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "whistlers-mother",
+   "predicate": "artwork.creation",
+   "year": 1871,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "musee-rodin",
+   "predicate": "located_in",
+   "targetId": "paris",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "musee-du-bargello",
+   "predicate": "located_in",
+   "targetId": "florence",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "laocoon-and-his-sons",
+   "predicate": "housed_in",
+   "targetId": "musees-du-vatican",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-thinker",
+   "predicate": "housed_in",
+   "targetId": "musee-rodin",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-gates-of-hell",
+   "predicate": "housed_in",
+   "targetId": "musee-rodin",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "christ-the-redeemer",
+   "predicate": "located_in",
+   "targetId": "rio-de-janeiro",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "christ-the-redeemer",
+   "predicate": "artwork.creation",
+   "year": 1931,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "terracotta-army",
+   "predicate": "located_in",
+   "targetId": "xian",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "manneken-pis",
+   "predicate": "located_in",
+   "targetId": "bruxelles",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-little-mermaid",
+   "predicate": "located_in",
+   "targetId": "copenhague",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "the-little-mermaid",
+   "predicate": "artwork.creation",
+   "year": 1913,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "great-sphinx-of-giza",
+   "predicate": "located_in",
+   "targetId": "giza-pyramid-complex",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "angel-of-the-north",
+   "predicate": "located_in",
+   "targetId": "gateshead",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "angel-of-the-north",
+   "predicate": "artwork.creation",
+   "year": 1998,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "mamayev-kurgan",
+   "predicate": "located_in",
+   "targetId": "volgograd",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "mamayev-kurgan",
+   "predicate": "artwork.creation",
+   "year": 1967,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "statue-of-unity",
+   "predicate": "located_in",
+   "targetId": "gujarat",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "statue-of-unity",
+   "predicate": "artwork.creation",
+   "year": 2018,
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "puppy",
+   "predicate": "housed_in",
+   "targetId": "guggenheim-museum-bilbao",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "puppy",
+   "predicate": "created_by",
+   "targetId": "jeff-koons",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "la-statue-de-la-liberte",
+   "predicate": "located_in",
+   "targetId": "new-york-city",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "le-canadien-pacifique",
+   "predicate": "completed",
+   "year": 1885,
+   "evidence": "Quel chemin de fer transcontinental voit son dernier crampon posé en 1885 ?",
+   "questionId": "histoire-le-canadien-pacifique",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-quebec",
+   "predicate": "located_in",
+   "targetId": "canada",
+   "evidence": "Quelle province canadienne est la principale productrice mondiale de sirop d’érable ?",
+   "questionId": "histoire-le-quebec",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "the-maple-leaf-forever",
+   "predicate": "created_by",
+   "targetId": "alexander-muir",
+   "evidence": "Qui écrit la chanson The Maple Leaf Forever en 1867 ?",
+   "questionId": "histoire-alexander-muir",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "the-maple-leaf-forever",
+   "predicate": "publication",
+   "year": 1867,
+   "evidence": "Qui écrit la chanson The Maple Leaf Forever en 1867 ?",
+   "questionId": "histoire-alexander-muir",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-guerre-de-1812",
+   "predicate": "event.date",
+   "year": 1812,
+   "evidence": "La guerre de 1812",
+   "questionId": "histoire-la-guerre-de-1812",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-forteresse-de-louisbourg",
+   "predicate": "captured",
+   "year": 1745,
+   "evidence": "Quelle forteresse française du Cap-Breton est prise par les Britanniques en 1745 puis en 1758 ?",
+   "questionId": "histoire-la-forteresse-de-louisbourg",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-senat-du-canada",
+   "predicate": "part_of",
+   "targetId": "parlement-du-canada",
+   "evidence": "Au Parlement fédéral du Canada, quelle institution constitue la chambre haute ?",
+   "questionId": "histoire-le-senat-du-canada",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-reine-victoria",
+   "predicate": "leader_of",
+   "targetId": "canada",
+   "role": "souveraine lors de la Confédération (1867)",
+   "evidence": "Qui est la souveraine britannique lors de la Confédération canadienne en 1867 ?",
+   "questionId": "histoire-la-reine-victoria",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "confederation-canadienne",
+   "predicate": "event.date",
+   "year": 1867,
+   "evidence": "Qui est la souveraine britannique lors de la Confédération canadienne en 1867 ?",
+   "questionId": "histoire-la-reine-victoria",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "ruee-vers-lor-du-klondike",
+   "predicate": "located_in",
+   "targetId": "le-yukon",
+   "evidence": "Dans quel territoire canadien se déroule la ruée vers l’or du Klondike, commencée en 1896 ?",
+   "questionId": "histoire-le-yukon",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "ruee-vers-lor-du-klondike",
+   "predicate": "event.date",
+   "year": 1896,
+   "evidence": "Dans quel territoire canadien se déroule la ruée vers l’or du Klondike, commencée en 1896 ?",
+   "questionId": "histoire-le-yukon",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "o-canada",
+   "predicate": "symbol_of",
+   "targetId": "canada",
+   "role": "hymne national",
+   "evidence": "Quel est le titre de l’hymne national du Canada ?",
+   "questionId": "histoire-o-canada",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "jean-cabot",
+   "predicate": "voyage",
+   "year": 1497,
+   "evidence": "Quel explorateur atteint l’Amérique du Nord en 1497 à bord du Matthew ?",
+   "questionId": "histoire-jean-cabot",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "terre-neuve-aujourdhui-terre-neuve-et-labrador",
+   "predicate": "joined.confederation",
+   "year": 1949,
+   "evidence": "Quelle province entre dans la Confédération en 1949 ?",
+   "questionId": "histoire-terre-neuve-aujourdhui-terre-neuve-et",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "lile-du-prince-edouard",
+   "predicate": "joined.confederation",
+   "year": 1873,
+   "evidence": "Quelle province entre dans la Confédération en 1873 après avoir accumulé une importante dette ferroviaire ?",
+   "questionId": "histoire-lile-du-prince-edouard",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "expo-67",
+   "predicate": "located_in",
+   "targetId": "montreal",
+   "evidence": "Quelle exposition universelle se tient à Montréal pour le centenaire canadien en 1967 ?",
+   "questionId": "histoire-expo-67",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "expo-67",
+   "predicate": "event.date",
+   "year": 1967,
+   "evidence": "Quelle exposition universelle se tient à Montréal pour le centenaire canadien en 1967 ?",
+   "questionId": "histoire-expo-67",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "titanic",
+   "predicate": "related_to",
+   "targetId": "terre-neuve",
+   "role": "coule au large de",
+   "evidence": "Au large de quelle île canadienne le Titanic sombre-t-il en 1912 ?",
+   "questionId": "histoire-terre-neuve",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "titanic",
+   "predicate": "event.date",
+   "year": 1912,
+   "evidence": "Au large de quelle île canadienne le Titanic sombre-t-il en 1912 ?",
+   "questionId": "histoire-terre-neuve",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "port-royal",
+   "predicate": "founded_by",
+   "targetId": "pierre-dugua-de-mons",
+   "evidence": "Quel établissement français est fondé en Acadie en 1605 par l’expédition de Pierre Dugua de Mons et de Champlain ?",
+   "questionId": "histoire-port-royal",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "port-royal",
+   "predicate": "founded",
+   "year": 1605,
+   "evidence": "Quel établissement français est fondé en Acadie en 1605 par l’expédition de Pierre Dugua de Mons et de Champlain ?",
+   "questionId": "histoire-port-royal",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "lacte-de-quebec",
+   "predicate": "event.date",
+   "year": 1774,
+   "evidence": "Quelle loi britannique de 1774 protège la pratique du catholicisme et rétablit le droit civil français au Québec ?",
+   "questionId": "histoire-lacte-de-quebec",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "louis-hippolyte-la-fontaine",
+   "predicate": "partner_of",
+   "targetId": "robert-baldwin",
+   "evidence": "Quel réformiste s’allie à Robert Baldwin pour obtenir le gouvernement responsable dans la province du Canada ?",
+   "questionId": "histoire-louis-hippolyte-la-fontaine",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "lord-durham",
+   "predicate": "event.date",
+   "year": 1839,
+   "evidence": "Quel lord rédige en 1839 un rapport proposant l’union des deux Canadas et l’assimilation des Canadiens français ?",
+   "questionId": "histoire-lord-durham",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-compagnie-de-la-baie-dhudson",
+   "predicate": "event.date",
+   "year": 1870,
+   "evidence": "Quelle compagnie cède ses droits sur la Terre de Rupert, transférée au Canada en 1870 ?",
+   "questionId": "histoire-la-compagnie-de-la-baie-dhudson",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-politique-nationale",
+   "predicate": "created_by",
+   "targetId": "john-a-macdonald",
+   "evidence": "Quel programme économique de Macdonald instaure des tarifs protectionnistes en 1879 ?",
+   "questionId": "histoire-la-politique-nationale",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-politique-nationale",
+   "predicate": "event.date",
+   "year": 1879,
+   "evidence": "Quel programme économique de Macdonald instaure des tarifs protectionnistes en 1879 ?",
+   "questionId": "histoire-la-politique-nationale",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "laffaire-personne",
+   "predicate": "event.date",
+   "year": 1929,
+   "evidence": "Quelle décision de 1929 reconnaît que les femmes sont des personnes admissibles à siéger au Sénat ?",
+   "questionId": "histoire-laffaire-personne",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-crete-de-vimy",
+   "predicate": "event.date",
+   "year": 1917,
+   "evidence": "Lors de quelle bataille d’avril 1917 les Canadiens avancent-ils derrière un barrage roulant d’artillerie ?",
+   "questionId": "histoire-la-crete-de-vimy",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-loi-du-service-militaire",
+   "predicate": "created_by",
+   "targetId": "robert-borden",
+   "evidence": "Quelle loi adoptée en 1917 sous Robert Borden impose la conscription ?",
+   "questionId": "histoire-la-loi-du-service-militaire",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-loi-du-service-militaire",
+   "predicate": "event.date",
+   "year": 1917,
+   "evidence": "Quelle loi adoptée en 1917 sous Robert Borden impose la conscription ?",
+   "questionId": "histoire-la-loi-du-service-militaire",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-statut-de-westminster",
+   "predicate": "event.date",
+   "year": 1931,
+   "evidence": "Quel texte de 1931 reconnaît l’autonomie législative du Canada, tout en laissant certaines modifications constitutionnelles à Londres ?",
+   "questionId": "histoire-le-statut-de-westminster",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-voie-maritime-du-saint-laurent",
+   "predicate": "related_to",
+   "targetId": "montreal",
+   "role": "relie",
+   "evidence": "Quelle voie navigable canado-américaine inaugurée en 1959 relie Montréal au lac Érié ?",
+   "questionId": "histoire-la-voie-maritime-du-saint-laurent",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-voie-maritime-du-saint-laurent",
+   "predicate": "inauguration",
+   "year": 1959,
+   "evidence": "Quelle voie navigable canado-américaine inaugurée en 1959 relie Montréal au lac Érié ?",
+   "questionId": "histoire-la-voie-maritime-du-saint-laurent",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "laffaire-king-byng",
+   "predicate": "event.date",
+   "year": 1926,
+   "evidence": "Quelle crise de 1926 découle du refus du gouverneur général de dissoudre le Parlement à la demande de Mackenzie King ?",
+   "questionId": "histoire-laffaire-king-byng",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "laccord-de-libre-echange-canadaetats-unis",
+   "predicate": "event.date",
+   "year": 1989,
+   "evidence": "Quel accord commercial entre le Canada et les États-Unis entre en vigueur en 1989 ?",
+   "questionId": "histoire-laccord-de-libre-echange-canadaetats",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-nunavut",
+   "predicate": "founded",
+   "year": 1999,
+   "evidence": "Quel territoire est créé en 1999 à la suite de l’accord sur les revendications territoriales des Inuit ?",
+   "questionId": "histoire-le-nunavut",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "woodrow-lloyd",
+   "predicate": "leader_of",
+   "targetId": "saskatchewan",
+   "role": "premier ministre",
+   "evidence": "Quel premier ministre de la Saskatchewan est en fonction lors de l’entrée en vigueur de l’assurance médicale universelle en 1962 ?",
+   "questionId": "histoire-woodrow-lloyd",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-commission-laurendeau-dunton",
+   "predicate": "founded",
+   "year": 1963,
+   "evidence": "Quelle commission royale créée en 1963 étudie le bilinguisme et le biculturalisme ?",
+   "questionId": "histoire-la-commission-laurendeau-dunton",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "drapeau-du-canada",
+   "predicate": "inauguration",
+   "year": 1965,
+   "evidence": "En quelle année le drapeau canadien à la feuille d’érable est-il inauguré ?",
+   "questionId": "histoire-1965",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "drapeau-du-canada",
+   "predicate": "symbol_of",
+   "targetId": "canada",
+   "role": "drapeau",
+   "evidence": "En quelle année le drapeau canadien à la feuille d’érable est-il inauguré ?",
+   "questionId": "histoire-1965",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "rene-levesque",
+   "predicate": "leader_of",
+   "targetId": "le-quebec",
+   "role": "premier ministre",
+   "evidence": "Quel premier ministre du Québec mène le camp du Oui lors du référendum de 1980 sur la souveraineté-association ?",
+   "questionId": "histoire-rene-levesque",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "rene-levesque",
+   "predicate": "related_to",
+   "targetId": "referendum-de-1980-sur-la-souverainete-association",
+   "role": "chef du camp du Oui",
+   "evidence": "Quel premier ministre du Québec mène le camp du Oui lors du référendum de 1980 sur la souveraineté-association ?",
+   "questionId": "histoire-rene-levesque",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "referendum-de-1980-sur-la-souverainete-association",
+   "predicate": "event.date",
+   "year": 1980,
+   "evidence": "Quel premier ministre du Québec mène le camp du Oui lors du référendum de 1980 sur la souveraineté-association ?",
+   "questionId": "histoire-rene-levesque",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-charte-canadienne-des-droits-et-libertes",
+   "predicate": "part_of",
+   "targetId": "loi-constitutionnelle-de-1982",
+   "evidence": "Quelle partie de la Loi constitutionnelle de 1982 garantit des droits et libertés fondamentaux au Canada ?",
+   "questionId": "histoire-la-charte-canadienne-des-droits-et",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "loi-constitutionnelle-de-1982",
+   "predicate": "event.date",
+   "year": 1982,
+   "evidence": "Quelle partie de la Loi constitutionnelle de 1982 garantit des droits et libertés fondamentaux au Canada ?",
+   "questionId": "histoire-la-charte-canadienne-des-droits-et",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "laccord-du-lac-meech",
+   "predicate": "event.date",
+   "year": 1987,
+   "evidence": "Quel accord constitutionnel de 1987 propose notamment de reconnaître le Québec comme société distincte ?",
+   "questionId": "histoire-laccord-du-lac-meech",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "kim-campbell",
+   "predicate": "took_office",
+   "year": 1993,
+   "evidence": "En 1993, Kim Campbell devient la première femme au Canada à occuper quelle fonction ?",
+   "questionId": "histoire-premiere-ministre",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "louis-riel",
+   "predicate": "leader_of",
+   "targetId": "comite-national-des-metis",
+   "role": "président",
+   "evidence": "Je préside le Comité national des Métis pour défendre les droits de mon peuple.",
+   "questionId": "histoire-louis-riel",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "louis-riel",
+   "predicate": "person.birth",
+   "year": 1844,
+   "evidence": "Né à Saint-Boniface en 1844, j’étudie au Petit Séminaire de Montréal.",
+   "questionId": "histoire-louis-riel",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "louis-riel",
+   "predicate": "born_in",
+   "targetId": "saint-boniface",
+   "evidence": "Né à Saint-Boniface en 1844, j’étudie au Petit Séminaire de Montréal.",
+   "questionId": "histoire-louis-riel",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "john-a-macdonald",
+   "predicate": "born_in",
+   "targetId": "glasgow",
+   "evidence": "Né à Glasgow, j’arrive au Haut-Canada avec ma famille en 1820 et deviens avocat à Kingston.",
+   "questionId": "histoire-john-a-macdonald",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "samuel-de-champlain",
+   "predicate": "born_in",
+   "targetId": "brouage",
+   "evidence": "Né à Brouage, je cartographie une partie du littoral atlantique nord-américain.",
+   "questionId": "histoire-samuel-de-champlain",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "wilfrid-laurier",
+   "predicate": "born_in",
+   "targetId": "saint-lin",
+   "evidence": "Né à Saint-Lin, je deviens chef du Parti libéral fédéral en 1887.",
+   "questionId": "histoire-wilfrid-laurier",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "william-lyon-mackenzie-king",
+   "predicate": "born_in",
+   "targetId": "kitchener",
+   "evidence": "Né à Berlin, aujourd’hui Kitchener, je dirige le Canada pendant la Seconde Guerre mondiale.",
+   "questionId": "histoire-william-lyon-mackenzie-king",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "lester-b-pearson",
+   "predicate": "leader_of",
+   "targetId": "assemblee-generale-des-nations-unies",
+   "role": "président (1952)",
+   "evidence": "Je préside l’Assemblée générale des Nations unies en 1952.",
+   "questionId": "histoire-lester-b-pearson",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "pierre-trudeau",
+   "predicate": "member_of",
+   "targetId": "cite-libre",
+   "role": "cofondateur",
+   "evidence": "Juriste montréalais, je participe à la fondation de la revue Cité libre.",
+   "questionId": "histoire-pierre-elliott-trudeau",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "terry-fox",
+   "predicate": "born_in",
+   "targetId": "winnipeg",
+   "evidence": "Né à Winnipeg, je grandis à Port Coquitlam ; un cancer entraîne l’amputation de ma jambe droite en 1977.",
+   "questionId": "histoire-terry-fox",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "elsie-macgill",
+   "predicate": "born_in",
+   "targetId": "vancouver",
+   "evidence": "Née à Vancouver en 1905, je deviens la première Canadienne diplômée en génie électrique.",
+   "questionId": "histoire-elsie-macgill",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "elsie-macgill",
+   "predicate": "person.birth",
+   "year": 1905,
+   "evidence": "Née à Vancouver en 1905, je deviens la première Canadienne diplômée en génie électrique.",
+   "questionId": "histoire-elsie-macgill",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "linsuline",
+   "predicate": "related_to",
+   "targetId": "frederick-banting",
+   "role": "travaux à Toronto",
+   "evidence": "L’équipe de Banting travaille à mon usage médical à Toronto.",
+   "questionId": "histoire-linsuline",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "linsuline",
+   "predicate": "related_to",
+   "targetId": "charles-best",
+   "role": "travaux à Toronto",
+   "evidence": "Quelle hormone les travaux de Banting, Best, Macleod et Collip à Toronto permettent-ils d’utiliser contre le diabète ?",
+   "questionId": "histoire-linsuline",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "linsuline",
+   "predicate": "related_to",
+   "targetId": "john-macleod",
+   "role": "travaux à Toronto",
+   "evidence": "Quelle hormone les travaux de Banting, Best, Macleod et Collip à Toronto permettent-ils d’utiliser contre le diabète ?",
+   "questionId": "histoire-linsuline",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "linsuline",
+   "predicate": "related_to",
+   "targetId": "james-collip",
+   "role": "travaux à Toronto",
+   "evidence": "Quelle hormone les travaux de Banting, Best, Macleod et Collip à Toronto permettent-ils d’utiliser contre le diabète ?",
+   "questionId": "histoire-linsuline",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "socrate",
+   "predicate": "mentor_of",
+   "targetId": "platon",
+   "role": "maître",
+   "evidence": "La condamnation de mon maître nourrit ma réflexion sur la justice et la cité idéale.",
+   "questionId": "histoire-platon",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "academie",
+   "predicate": "founded_by",
+   "targetId": "platon",
+   "evidence": "Je fonde à Athènes une école appelée l’Académie, vers 387 avant notre ère.",
+   "questionId": "histoire-platon",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "academie",
+   "predicate": "located_in",
+   "targetId": "athenes",
+   "evidence": "Je fonde à Athènes une école appelée l’Académie, vers 387 avant notre ère.",
+   "questionId": "histoire-platon",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "platon",
+   "predicate": "mentor_of",
+   "targetId": "aristote",
+   "evidence": "J’ai étudié dans l’Académie de Platon.",
+   "questionId": "histoire-aristote",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "lycee",
+   "predicate": "founded_by",
+   "targetId": "aristote",
+   "evidence": "Je fonde une école appelée le Lycée à Athènes.",
+   "questionId": "histoire-aristote",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "lycee",
+   "predicate": "located_in",
+   "targetId": "athenes",
+   "evidence": "Je fonde une école appelée le Lycée à Athènes.",
+   "questionId": "histoire-aristote",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "delphes",
+   "predicate": "located_in",
+   "targetId": "mont-parnasse",
+   "evidence": "Mon sanctuaire du mont Parnasse est associé à la maxime « Connais-toi toi-même ».",
+   "questionId": "histoire-delphes",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "philippe-ii",
+   "predicate": "parent_of",
+   "targetId": "alexandre-le-grand",
+   "evidence": "Je succède à mon père Philippe II après son assassinat lors de fêtes de mariage.",
+   "questionId": "histoire-alexandre-le-grand",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "acropole",
+   "predicate": "related_to",
+   "targetId": "pericles",
+   "role": "reconstruite au siècle de",
+   "evidence": "Mes sanctuaires, ravagés par les Perses en 480 avant notre ère, sont reconstruits au siècle de Périclès.",
+   "questionId": "histoire-lacropole-dathenes",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "acropole",
+   "predicate": "destruction",
+   "year": -480,
+   "evidence": "Mes sanctuaires, ravagés par les Perses en 480 avant notre ère, sont reconstruits au siècle de Périclès.",
+   "questionId": "histoire-lacropole-dathenes",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-colonne-trajane",
+   "predicate": "related_to",
+   "targetId": "daces",
+   "role": "commémore les campagnes contre",
+   "evidence": "Je commémore les campagnes romaines victorieuses contre les Daces.",
+   "questionId": "histoire-la-colonne-trajane",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "auguste",
+   "predicate": "successor_of",
+   "targetId": "buste-darles-presume-representer-jules-cesar",
+   "role": "héritier adoptif",
+   "evidence": "Je suis l’héritier adoptif de Jules César.",
+   "questionId": "histoire-auguste",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "crassus",
+   "predicate": "partner_of",
+   "targetId": "buste-darles-presume-representer-jules-cesar",
+   "evidence": "Je m’allie à César et à Pompée dans le premier triumvirat.",
+   "questionId": "histoire-crassus",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "buste-darles-presume-representer-jules-cesar",
+   "predicate": "partner_of",
+   "targetId": "pompee",
+   "evidence": "Je forme une alliance politique avec Pompée et Crassus.",
+   "questionId": "histoire-jules-cesar",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "buste-darles-presume-representer-jules-cesar",
+   "predicate": "partner_of",
+   "targetId": "crassus",
+   "evidence": "Je forme une alliance politique avec Pompée et Crassus.",
+   "questionId": "histoire-jules-cesar",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "antonin-le-pieux",
+   "predicate": "successor_of",
+   "targetId": "hadrien",
+   "role": "adopté par",
+   "evidence": "Hadrien m’adopte comme successeur, à condition que j’adopte à mon tour deux jeunes héritiers.",
+   "questionId": "histoire-antonin-le-pieux",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "caton-le-jeune",
+   "predicate": "enemy_of",
+   "targetId": "buste-darles-presume-representer-jules-cesar",
+   "evidence": "Je m’oppose à César au nom des institutions républicaines.",
+   "questionId": "histoire-caton-le-jeune",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "cleopatra",
+   "predicate": "related_to",
+   "targetId": "buste-darles-presume-representer-jules-cesar",
+   "evidence": "Je suis liée à Jules César puis à Marc Antoine.",
+   "questionId": "histoire-cleopatre",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "cleopatra",
+   "predicate": "related_to",
+   "targetId": "marc-antoine",
+   "evidence": "Je suis liée à Jules César puis à Marc Antoine.",
+   "questionId": "histoire-cleopatre",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "declaration-dindependance-des-etats-unis",
+   "predicate": "created_by",
+   "targetId": "thomas-jefferson",
+   "role": "principal rédacteur",
+   "evidence": "Qui fut le principal rédacteur de la Déclaration d’indépendance, puis le troisième président des États-Unis ?",
+   "questionId": "histoire-thomas-jefferson",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "declaration-dindependance-des-etats-unis",
+   "predicate": "event.date",
+   "year": 1776,
+   "evidence": "En quelle année la Déclaration d’indépendance est-elle adoptée ?",
+   "questionId": "histoire-1776",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "sacagawea",
+   "predicate": "member_of",
+   "targetId": "expedition-de-lewis-et-clark",
+   "evidence": "Qui participa à l’expédition de Lewis et Clark en facilitant notamment les échanges avec les Shoshones ?",
+   "questionId": "histoire-sacagawea",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "proclamation-demancipation",
+   "predicate": "related_to",
+   "targetId": "bataille-dantietam",
+   "evidence": "Après quelle bataille Lincoln annonça-t-il la proclamation préliminaire d’émancipation en septembre 1862 ?",
+   "questionId": "histoire-antietam",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "proclamation-demancipation",
+   "predicate": "created_by",
+   "targetId": "abraham-lincoln",
+   "evidence": "Après quelle bataille Lincoln annonça-t-il la proclamation préliminaire d’émancipation en septembre 1862 ?",
+   "questionId": "histoire-antietam",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "proclamation-demancipation",
+   "predicate": "event.date",
+   "year": 1862,
+   "evidence": "Après quelle bataille Lincoln annonça-t-il la proclamation préliminaire d’émancipation en septembre 1862 ?",
+   "questionId": "histoire-antietam",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "washington",
+   "predicate": "named_after",
+   "targetId": "george-washington",
+   "evidence": "Mon nom est celui de la capitale fédérale.",
+   "questionId": "histoire-george-washington",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "discours-de-gettysburg",
+   "predicate": "created_by",
+   "targetId": "abraham-lincoln",
+   "evidence": "Je prononce le discours de Gettysburg.",
+   "questionId": "histoire-abraham-lincoln",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "18e-amendement",
+   "predicate": "event.date",
+   "year": 1919,
+   "evidence": "Quelle interdiction le 18e amendement, ratifié en 1919, établissait-il aux États-Unis ?",
+   "questionId": "histoire-la-fabrication-et-la-vente-de-boissons",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-convention-de-seneca-falls",
+   "predicate": "located_in",
+   "targetId": "etat-de-new-york",
+   "evidence": "Quelle convention tenue dans l’État de New York en 1848 marqua une étape majeure du mouvement pour les droits des femmes ?",
+   "questionId": "histoire-la-convention-de-seneca-falls",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-convention-de-seneca-falls",
+   "predicate": "event.date",
+   "year": 1848,
+   "evidence": "Quelle convention tenue dans l’État de New York en 1848 marqua une étape majeure du mouvement pour les droits des femmes ?",
+   "questionId": "histoire-la-convention-de-seneca-falls",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-grande-depression",
+   "predicate": "event.date",
+   "year": 1929,
+   "evidence": "Quelle grande crise économique des années 1930 est associée au krach boursier de 1929 et à un chômage massif ?",
+   "questionId": "histoire-la-grande-depression",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "apollo-11",
+   "predicate": "related_to",
+   "targetId": "la-lune",
+   "role": "premier pas humain",
+   "evidence": "Quelle mission américaine permet le premier pas humain sur la Lune ?",
+   "questionId": "histoire-apollo-11",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "neil-armstrong",
+   "predicate": "leader_of",
+   "targetId": "apollo-11",
+   "role": "commandant",
+   "evidence": "Je commande Apollo 11.",
+   "questionId": "histoire-neil-armstrong",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "buzz-aldrin",
+   "predicate": "member_of",
+   "targetId": "apollo-11",
+   "evidence": "Buzz Aldrin et Michael Collins sont mes coéquipiers.",
+   "questionId": "histoire-neil-armstrong",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "michael-collins",
+   "predicate": "member_of",
+   "targetId": "apollo-11",
+   "evidence": "Buzz Aldrin et Michael Collins sont mes coéquipiers.",
+   "questionId": "histoire-neil-armstrong",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "john-f-kennedy",
+   "predicate": "related_to",
+   "targetId": "dallas",
+   "role": "assassiné à",
+   "evidence": "Quel président américain est assassiné à Dallas en 1963 ?",
+   "questionId": "histoire-john-f-kennedy-1",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "john-f-kennedy",
+   "predicate": "person.death",
+   "year": 1963,
+   "evidence": "Quel président américain est assassiné à Dallas en 1963 ?",
+   "questionId": "histoire-john-f-kennedy-1",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "martin-luther-king-jr",
+   "predicate": "speech",
+   "year": 1963,
+   "evidence": "Je prononce un discours à Washington en 1963.",
+   "questionId": "histoire-martin-luther-king-jr",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "rosa-parks",
+   "predicate": "related_to",
+   "targetId": "montgomery",
+   "role": "refuse de céder sa place dans un bus",
+   "evidence": "Mon geste a lieu à Montgomery, en Alabama.",
+   "questionId": "histoire-rosa-parks",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "carcassonne",
+   "predicate": "related_to",
+   "targetId": "croisade-des-albigeois",
+   "role": "assiégée en 1209",
+   "evidence": "Laquelle de ces villes a été assiégée en 1209 lors de la croisade contre les Albigeois ?",
+   "questionId": "histoire-carcassonne",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "carcassonne",
+   "predicate": "besieged",
+   "year": 1209,
+   "evidence": "Laquelle de ces villes a été assiégée en 1209 lors de la croisade contre les Albigeois ?",
+   "questionId": "histoire-carcassonne",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "notre-dame-de-paris-building-or-site",
+   "predicate": "construction.start",
+   "year": 1163,
+   "evidence": "Dans quel style architectural Notre-Dame de Paris, dont la construction commence en 1163, est-elle bâtie ?",
+   "questionId": "histoire-gothique",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "notre-dame-de-paris-building-or-site",
+   "predicate": "in_style",
+   "targetId": "gothique",
+   "evidence": "Dans quel style architectural Notre-Dame de Paris, dont la construction commence en 1163, est-elle bâtie ?",
+   "questionId": "histoire-gothique",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-sorbonne",
+   "predicate": "named_after",
+   "targetId": "robert-de-sorbon",
+   "evidence": "Quel collège de l’Université de Paris doit son nom à Robert de Sorbon ?",
+   "questionId": "histoire-la-sorbonne",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "orleans",
+   "predicate": "located_in",
+   "targetId": "la-loire",
+   "evidence": "Sur quel fleuve se trouve Orléans, dont Jeanne d’Arc contribua à lever le siège en 1429 ?",
+   "questionId": "histoire-la-loire",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "jeanne-darc",
+   "predicate": "related_to",
+   "targetId": "orleans",
+   "role": "lève le siège en 1429",
+   "evidence": "J’aide les forces françaises à Orléans.",
+   "questionId": "histoire-jeanne-darc",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "jeanne-darc",
+   "predicate": "born_in",
+   "targetId": "domremy",
+   "role": "originaire de",
+   "evidence": "Je viens de Domrémy.",
+   "questionId": "histoire-jeanne-darc",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-peste-noire",
+   "predicate": "event.date",
+   "year": 1348,
+   "evidence": "Quelle grande épidémie ravage la France au milieu du XIVe siècle, notamment en 1348 ?",
+   "questionId": "histoire-la-peste-noire",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "essais",
+   "predicate": "publication",
+   "year": 1580,
+   "evidence": "Quel écrivain publia la première édition de ses Essais en 1580 ?",
+   "questionId": "histoire-michel-de-montaigne",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "essais",
+   "predicate": "created_by",
+   "targetId": "michel-de-montaigne",
+   "evidence": "Quel écrivain publia la première édition de ses Essais en 1580 ?",
+   "questionId": "histoire-michel-de-montaigne",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "pierre-de-ronsard",
+   "predicate": "member_of",
+   "targetId": "la-pleiade",
+   "evidence": "Quel groupe de poètes réunit notamment Ronsard et Du Bellay ?",
+   "questionId": "histoire-la-pleiade",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "joachim-du-bellay",
+   "predicate": "member_of",
+   "targetId": "la-pleiade",
+   "evidence": "Quel groupe de poètes réunit notamment Ronsard et Du Bellay ?",
+   "questionId": "histoire-la-pleiade",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "francois-ier",
+   "predicate": "related_to",
+   "targetId": "leonard-de-vinci",
+   "role": "accueille au Clos Lucé",
+   "evidence": "Quel artiste italien François Ier accueillit-il au Clos Lucé, où il passa ses dernières années ?",
+   "questionId": "histoire-leonard-de-vinci",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "catherine-de-medicis",
+   "predicate": "spouse_of",
+   "targetId": "henri-ii",
+   "evidence": "Quelle reine, épouse d’Henri II, fut la mère de François II, Charles IX et Henri III ?",
+   "questionId": "histoire-catherine-de-medicis",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "catherine-de-medicis",
+   "predicate": "parent_of",
+   "targetId": "francois-ii",
+   "evidence": "Quelle reine, épouse d’Henri II, fut la mère de François II, Charles IX et Henri III ?",
+   "questionId": "histoire-catherine-de-medicis",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "catherine-de-medicis",
+   "predicate": "parent_of",
+   "targetId": "charles-ix",
+   "evidence": "Quelle reine, épouse d’Henri II, fut la mère de François II, Charles IX et Henri III ?",
+   "questionId": "histoire-catherine-de-medicis",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "catherine-de-medicis",
+   "predicate": "parent_of",
+   "targetId": "henri-iii",
+   "evidence": "Quelle reine, épouse d’Henri II, fut la mère de François II, Charles IX et Henri III ?",
+   "questionId": "histoire-catherine-de-medicis",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-louvre",
+   "predicate": "commissioned_by",
+   "targetId": "francois-ier",
+   "role": "transformation du palais",
+   "evidence": "Quel musée parisien occupe l’ancien palais que François Ier fit transformer dans le style Renaissance ?",
+   "questionId": "histoire-le-louvre",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-louvre",
+   "predicate": "in_style",
+   "targetId": "renaissance",
+   "evidence": "Quel musée parisien occupe l’ancien palais que François Ier fit transformer dans le style Renaissance ?",
+   "questionId": "histoire-le-louvre",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "bataille-de-marignan",
+   "predicate": "related_to",
+   "targetId": "francois-ier",
+   "role": "victoire",
+   "evidence": "Quelle bataille François Ier remporte-t-il en 1515 ?",
+   "questionId": "histoire-marignan",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "bataille-de-marignan",
+   "predicate": "event.date",
+   "year": 1515,
+   "evidence": "Quelle bataille François Ier remporte-t-il en 1515 ?",
+   "questionId": "histoire-marignan",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-congres-de-vienne",
+   "predicate": "event.date",
+   "year": 1814,
+   "yearEnd": 1815,
+   "evidence": "Quel congrès réorganisa l’Europe en 1814–1815 après les guerres napoléoniennes ?",
+   "questionId": "histoire-le-congres-de-vienne",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-canal-de-suez",
+   "predicate": "inauguration",
+   "year": 1869,
+   "evidence": "Quel canal, ouvert en 1869, relie la mer Méditerranée à la mer Rouge ?",
+   "questionId": "histoire-le-canal-de-suez",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "conference-de-berlin",
+   "predicate": "event.date",
+   "year": 1884,
+   "yearEnd": 1885,
+   "evidence": "Quel principe la conférence de Berlin (1884–1885) fixa-t-elle pour revendiquer un territoire en Afrique ?",
+   "questionId": "histoire-occuper-effectivement-le-territoire",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "hong-xiuquan",
+   "predicate": "leader_of",
+   "targetId": "la-revolte-des-taiping",
+   "evidence": "Quelle révolte chinoise fut menée par Hong Xiuquan, qui affirmait être le frère cadet de Jésus ?",
+   "questionId": "histoire-la-revolte-des-taiping",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "giuseppe-garibaldi",
+   "predicate": "leader_of",
+   "targetId": "expedition-des-mille",
+   "evidence": "Quel chef italien mena les « Chemises rouges » lors de l’expédition des Mille en 1860 ?",
+   "questionId": "histoire-giuseppe-garibaldi",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "expedition-des-mille",
+   "predicate": "event.date",
+   "year": 1860,
+   "evidence": "Quel chef italien mena les « Chemises rouges » lors de l’expédition des Mille en 1860 ?",
+   "questionId": "histoire-giuseppe-garibaldi",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-societe-des-nations",
+   "predicate": "founded",
+   "year": 1920,
+   "evidence": "Quelle organisation internationale commence ses activités en 1920 pour favoriser la paix après la Première Guerre mondiale ?",
+   "questionId": "histoire-la-societe-des-nations",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "lech-walesa",
+   "predicate": "leader_of",
+   "targetId": "solidarnosc",
+   "evidence": "Quel dirigeant du mouvement Solidarność devint président de la Pologne en 1990 ?",
+   "questionId": "histoire-lech-walesa",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "lech-walesa",
+   "predicate": "leader_of",
+   "targetId": "pologne",
+   "role": "président (1990)",
+   "evidence": "Quel dirigeant du mouvement Solidarność devint président de la Pologne en 1990 ?",
+   "questionId": "histoire-lech-walesa",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-bataille-de-verdun",
+   "predicate": "event.date",
+   "year": 1916,
+   "evidence": "Quelle bataille opposa les armées française et allemande de février à décembre 1916 ?",
+   "questionId": "histoire-la-bataille-de-verdun",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-plan-marshall",
+   "predicate": "founded",
+   "year": 1948,
+   "evidence": "Quel programme américain finança la reconstruction de l’Europe occidentale à partir de 1948 ?",
+   "questionId": "histoire-le-plan-marshall",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "iouri-gagarine",
+   "predicate": "first.spaceflight",
+   "year": 1961,
+   "evidence": "Qui fut le premier être humain à voyager dans l’espace et à effectuer une orbite terrestre, en 1961 ?",
+   "questionId": "histoire-iouri-gagarine",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-glasnost",
+   "predicate": "created_by",
+   "targetId": "mikhail-gorbatchev",
+   "evidence": "Quelle politique de Gorbatchev, dont le nom signifie « transparence » ou « ouverture », favorisa le débat public en URSS ?",
+   "questionId": "histoire-la-glasnost",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "pyramides-de-gizeh",
+   "predicate": "created_by",
+   "targetId": "legypte-antique",
+   "evidence": "Quelle civilisation a construit les pyramides de Gizeh ?",
+   "questionId": "histoire-legypte-antique",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "imprimerie-a-caracteres-mobiles",
+   "predicate": "created_by",
+   "targetId": "gutenberg",
+   "evidence": "Quel inventeur européen est célèbre pour l’imprimerie à caractères mobiles au XVe siècle ?",
+   "questionId": "histoire-gutenberg",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-revolution-francaise",
+   "predicate": "event.date",
+   "year": 1789,
+   "evidence": "Quel mouvement commence en France en 1789 ?",
+   "questionId": "histoire-la-revolution-francaise",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "christophe-colomb",
+   "predicate": "voyage",
+   "year": 1492,
+   "evidence": "Quel navigateur part d’Espagne et atteint les Caraïbes en 1492 ?",
+   "questionId": "histoire-christophe-colomb",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "christophe-colomb",
+   "predicate": "related_to",
+   "targetId": "espagne",
+   "role": "part d’Espagne",
+   "evidence": "Quel navigateur part d’Espagne et atteint les Caraïbes en 1492 ?",
+   "questionId": "histoire-christophe-colomb",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "vasco-de-gama",
+   "predicate": "voyage",
+   "year": 1498,
+   "evidence": "Quel navigateur portugais atteint l’Inde par mer en contournant l’Afrique en 1498 ?",
+   "questionId": "histoire-vasco-de-gama",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "vasco-de-gama",
+   "predicate": "related_to",
+   "targetId": "calicut",
+   "evidence": "Je débarque à Calicut en 1498.",
+   "questionId": "histoire-vasco-de-gama",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "jacques-cartier",
+   "predicate": "voyage",
+   "year": 1535,
+   "evidence": "Quel explorateur européen longe le Saint-Laurent en 1535 ?",
+   "questionId": "histoire-jacques-cartier",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "jacques-cartier",
+   "predicate": "related_to",
+   "targetId": "saint-malo",
+   "role": "navigateur de",
+   "evidence": "Je suis un navigateur de Saint-Malo.",
+   "questionId": "histoire-jacques-cartier",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "marco-polo",
+   "predicate": "related_to",
+   "targetId": "venice",
+   "role": "originaire de",
+   "evidence": "Je viens de Venise.",
+   "questionId": "histoire-marco-polo",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "marco-polo",
+   "predicate": "related_to",
+   "targetId": "kubilai-khan",
+   "role": "séjourne à sa cour",
+   "evidence": "Je séjourne dans l’empire de Kubilai Khan.",
+   "questionId": "histoire-marco-polo",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "roald-amundsen",
+   "predicate": "first.south.pole",
+   "year": 1911,
+   "evidence": "Qui atteint le pôle Sud en 1911 ?",
+   "questionId": "histoire-roald-amundsen",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "roald-amundsen",
+   "predicate": "rival_of",
+   "targetId": "robert-falcon-scott",
+   "evidence": "Mon équipe arrive avant celle de Scott.",
+   "questionId": "histoire-roald-amundsen",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "fernand-de-magellan",
+   "predicate": "related_to",
+   "targetId": "juan-sebastian-elcano",
+   "role": "expédition menée à terme par",
+   "evidence": "Je lance l’expédition qui accomplit le premier tour du monde et qui est menée à terme par Elcano en 1522. Qui suis-je ?",
+   "questionId": "histoire-fernand-de-magellan",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "fernand-de-magellan",
+   "predicate": "circumnavigation",
+   "year": 1522,
+   "evidence": "Je lance l’expédition qui accomplit le premier tour du monde et qui est menée à terme par Elcano en 1522. Qui suis-je ?",
+   "questionId": "histoire-fernand-de-magellan",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-bastille",
+   "predicate": "captured",
+   "year": 1789,
+   "evidence": "Quelle prison-forteresse est prise le 14 juillet 1789 ?",
+   "questionId": "histoire-la-bastille",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "napoleon",
+   "predicate": "born_in",
+   "targetId": "corse",
+   "evidence": "Je suis né en Corse.",
+   "questionId": "histoire-napoleon-bonaparte",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "napoleon",
+   "predicate": "coronation",
+   "year": 1804,
+   "evidence": "Je suis couronné empereur en 1804.",
+   "questionId": "histoire-napoleon-bonaparte",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "napoleon",
+   "predicate": "related_to",
+   "targetId": "waterloo",
+   "role": "vaincu à",
+   "evidence": "Quel empereur français est vaincu à Waterloo ?",
+   "questionId": "histoire-napoleon-bonaparte",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "marie-antoinette",
+   "predicate": "spouse_of",
+   "targetId": "louis-xvi",
+   "evidence": "Quelle reine est l’épouse de Louis XVI ?",
+   "questionId": "histoire-marie-antoinette",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "ledit-de-nantes",
+   "predicate": "event.date",
+   "year": 1598,
+   "evidence": "Quel édit de 1598 accorde une tolérance religieuse aux protestants ?",
+   "questionId": "histoire-ledit-de-nantes",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "charles-de-gaulle",
+   "predicate": "leader_of",
+   "targetId": "france-libre",
+   "role": "chef",
+   "evidence": "Je dirige la France libre pendant la guerre.",
+   "questionId": "histoire-charles-de-gaulle",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "charles-de-gaulle",
+   "predicate": "speech",
+   "year": 1940,
+   "evidence": "Quel chef de la France libre prononce l’appel du 18 juin 1940 ?",
+   "questionId": "histoire-charles-de-gaulle",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-mur-de-berlin",
+   "predicate": "fall",
+   "year": 1989,
+   "evidence": "Quel mur européen tombe en 1989 ?",
+   "questionId": "histoire-le-mur-de-berlin",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "lonu",
+   "predicate": "founded",
+   "year": 1945,
+   "evidence": "Quelle organisation internationale est fondée en 1945 pour favoriser la paix ?",
+   "questionId": "histoire-lonu",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "nelson-mandela",
+   "predicate": "leader_of",
+   "targetId": "afrique-du-sud",
+   "role": "président (1994)",
+   "evidence": "Je deviens président de l’Afrique du Sud en 1994.",
+   "questionId": "histoire-nelson-mandela",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "nelson-mandela",
+   "predicate": "release",
+   "year": 1990,
+   "evidence": "Quel dirigeant sud-africain reçoit la liberté en 1990 après un long emprisonnement ?",
+   "questionId": "histoire-nelson-mandela",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-marseillaise",
+   "predicate": "created_by",
+   "targetId": "rouget-de-lisle",
+   "evidence": "Quel chant composé par Rouget de Lisle en 1792 devient un hymne national en 1795 ?",
+   "questionId": "histoire-la-marseillaise",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-marseillaise",
+   "predicate": "publication",
+   "year": 1792,
+   "evidence": "Quel chant composé par Rouget de Lisle en 1792 devient un hymne national en 1795 ?",
+   "questionId": "histoire-la-marseillaise",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "la-marseillaise",
+   "predicate": "symbol_of",
+   "targetId": "la-france",
+   "role": "hymne national (1795)",
+   "evidence": "Quel chant composé par Rouget de Lisle en 1792 devient un hymne national en 1795 ?",
+   "questionId": "histoire-la-marseillaise",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "maximilien-de-robespierre",
+   "predicate": "member_of",
+   "targetId": "le-club-des-jacobins",
+   "evidence": "À quel célèbre club politique Robespierre appartient-il pendant la Révolution ?",
+   "questionId": "histoire-le-club-des-jacobins",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "charlotte-corday",
+   "predicate": "killed",
+   "targetId": "jean-paul-marat",
+   "evidence": "Qui assassina Jean-Paul Marat dans sa baignoire en 1793 ?",
+   "questionId": "histoire-charlotte-corday",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "jean-paul-marat",
+   "predicate": "person.death",
+   "year": 1793,
+   "evidence": "Qui assassina Jean-Paul Marat dans sa baignoire en 1793 ?",
+   "questionId": "histoire-charlotte-corday",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "le-comite-de-salut-public",
+   "predicate": "founded",
+   "year": 1793,
+   "evidence": "Quel comité créé en 1793 joua un rôle central dans le gouvernement révolutionnaire pendant la Terreur ?",
+   "questionId": "histoire-le-comite-de-salut-public",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "louis-xvi",
+   "predicate": "person.death",
+   "year": 1793,
+   "evidence": "Quel roi de France est exécuté en 1793 ?",
+   "questionId": "histoire-louis-xvi",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "justin-trudeau",
+   "predicate": "leader_of",
+   "targetId": "canada",
+   "role": "premier ministre (2015–2025)",
+   "evidence": "Premier ministre du Canada de 2015 à 2025.",
+   "questionId": "histoire-justin-trudeau",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "franklin-d-roosevelt",
+   "predicate": "leader_of",
+   "targetId": "etats-unis",
+   "role": "président",
+   "evidence": "Président des États-Unis pendant la Grande Dépression et la Seconde Guerre mondiale.",
+   "questionId": "histoire-franklin-d-roosevelt",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "winston-churchill",
+   "predicate": "leader_of",
+   "targetId": "royaume-uni",
+   "role": "premier ministre",
+   "evidence": "Premier ministre britannique pendant la majeure partie de la Seconde Guerre mondiale.",
+   "questionId": "histoire-winston-churchill",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "elizabeth-ii",
+   "predicate": "leader_of",
+   "targetId": "royaume-uni",
+   "role": "reine (1952–2022)",
+   "evidence": "Reine du Royaume-Uni et du Canada de 1952 à 2022.",
+   "questionId": "histoire-elisabeth-ii",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "elizabeth-ii",
+   "predicate": "leader_of",
+   "targetId": "canada",
+   "role": "reine (1952–2022)",
+   "evidence": "Reine du Royaume-Uni et du Canada de 1952 à 2022.",
+   "questionId": "histoire-elisabeth-ii",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "barack-obama",
+   "predicate": "leader_of",
+   "targetId": "etats-unis",
+   "role": "président (2009–2017)",
+   "evidence": "Président des États-Unis de 2009 à 2017.",
+   "questionId": "histoire-barack-obama",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "robert-borden",
+   "predicate": "leader_of",
+   "targetId": "canada",
+   "role": "premier ministre",
+   "evidence": "Robert Borden — Premier ministre du Canada.",
+   "questionId": "histoire-robert-borden",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "jean-chretien",
+   "predicate": "leader_of",
+   "targetId": "canada",
+   "role": "premier ministre",
+   "evidence": "Jean Chrétien — Premier ministre du Canada.",
+   "questionId": "histoire-jean-chretien",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "angela-merkel",
+   "predicate": "leader_of",
+   "targetId": "allemagne",
+   "role": "chancelière",
+   "evidence": "Angela Merkel — Chancelière allemande.",
+   "questionId": "histoire-angela-merkel",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "jawaharlal-nehru",
+   "predicate": "leader_of",
+   "targetId": "linde",
+   "role": "premier ministre",
+   "evidence": "Jawaharlal Nehru — Premier ministre indien.",
+   "questionId": "histoire-jawaharlal-nehru",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "golda-meir",
+   "predicate": "leader_of",
+   "targetId": "israel",
+   "role": "première ministre",
+   "evidence": "Golda Meir — Première ministre israélienne.",
+   "questionId": "histoire-golda-meir",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "ho-chi-minh",
+   "predicate": "leader_of",
+   "targetId": "viet-nam",
+   "role": "président",
+   "evidence": "Ho Chi Minh — Vietnamese revolutionary and president.\n\nNom français : Hô Chi Minh.",
+   "questionId": "histoire-ho-chi-minh",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "eva-peron",
+   "predicate": "leader_of",
+   "targetId": "argentine",
+   "role": "dirigeante politique",
+   "evidence": "Eva Perón — Argentine political leader.",
+   "questionId": "histoire-eva-peron",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "mustafa-kemal-ataturk",
+   "predicate": "leader_of",
+   "targetId": "turquie",
+   "role": "fondateur et premier président",
+   "evidence": "Mustafa Kemal Atatürk — Founder and first president of Turkey.",
+   "questionId": "histoire-mustafa-kemal-ataturk",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "deng-xiaoping",
+   "predicate": "leader_of",
+   "targetId": "la-chine",
+   "role": "dirigeant politique",
+   "evidence": "Deng Xiaoping — Chinese political leader.",
+   "questionId": "histoire-deng-xiaoping",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "fidel-castro",
+   "predicate": "leader_of",
+   "targetId": "cuba",
+   "role": "dirigeant politique",
+   "evidence": "Fidel Castro — Cuban political leader.",
+   "questionId": "histoire-fidel-castro",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "emmanuel-macron",
+   "predicate": "leader_of",
+   "targetId": "la-france",
+   "role": "président",
+   "evidence": "Emmanuel Macron — President of France.",
+   "questionId": "histoire-emmanuel-macron",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "volodymyr-zelenskyy",
+   "predicate": "leader_of",
+   "targetId": "ukraine",
+   "role": "président",
+   "evidence": "Volodymyr Zelenskyy — President of Ukraine.",
+   "questionId": "histoire-volodymyr-zelenskyy",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "benazir-bhutto",
+   "predicate": "leader_of",
+   "targetId": "pakistan",
+   "role": "première ministre",
+   "evidence": "Benazir Bhutto — Prime minister of Pakistan.",
+   "questionId": "histoire-benazir-bhutto",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "margaret-thatcher",
+   "predicate": "leader_of",
+   "targetId": "royaume-uni",
+   "role": "première ministre (1979–1990)",
+   "evidence": "Première ministre britannique de 1979 à 1990, Margaret Thatcher fut la première femme à occuper ce poste au Royaume-Uni.",
+   "questionId": "histoire-margaret-thatcher",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "indira-gandhi",
+   "predicate": "leader_of",
+   "targetId": "linde",
+   "role": "première ministre",
+   "evidence": "Indira Gandhi fut Première ministre de l’Inde de 1966 à 1977, puis de 1980 à 1984.",
+   "questionId": "histoire-indira-gandhi",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "mikhail-gorbatchev",
+   "predicate": "leader_of",
+   "targetId": "union-sovietique",
+   "role": "dernier dirigeant",
+   "evidence": "Dernier dirigeant de l’Union soviétique, Mikhaïl Gorbatchev a reçu le prix Nobel de la paix en 1990.",
+   "questionId": "histoire-mikhail-gorbatchev",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "john-f-kennedy",
+   "predicate": "leader_of",
+   "targetId": "etats-unis",
+   "role": "président (1961–1963)",
+   "evidence": "John F. Kennedy fut le 35e président des États-Unis, de 1961 à 1963. Le portrait est une peinture d’Aaron Shikler.",
+   "questionId": "histoire-john-f-kennedy-2",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "mao-zedong",
+   "predicate": "leader_of",
+   "targetId": "parti-communiste-chinois",
+   "role": "président",
+   "evidence": "Mao Zedong — Chairman of the Chinese Communist Party.",
+   "questionId": "histoire-mao-zedong",
+   "basis": "stated"
+  },
+  {
+   "subjectId": "the-death-of-marat",
+   "predicate": "depicts",
+   "targetId": "jean-paul-marat",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "arc-de-triomphe",
+   "predicate": "commissioned_by",
+   "targetId": "napoleon",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "lincoln-memorial",
+   "predicate": "related_to",
+   "targetId": "abraham-lincoln",
+   "role": "commémore",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "le-mont-rushmore",
+   "predicate": "depicts",
+   "targetId": "george-washington",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "le-mont-rushmore",
+   "predicate": "depicts",
+   "targetId": "thomas-jefferson",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "le-mont-rushmore",
+   "predicate": "depicts",
+   "targetId": "abraham-lincoln",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "le-mont-rushmore",
+   "predicate": "depicts",
+   "targetId": "theodore-roosevelt",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "pantheon-rome",
+   "predicate": "built_under",
+   "targetId": "hadrien",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "louis-xiv",
+   "predicate": "leader_of",
+   "targetId": "la-france",
+   "role": "roi",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "napoleon",
+   "predicate": "leader_of",
+   "targetId": "la-france",
+   "role": "empereur",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "louis-xvi",
+   "predicate": "leader_of",
+   "targetId": "la-france",
+   "role": "roi",
+   "basis": "knowledge"
+  },
+  {
+   "subjectId": "le-chateau-de-chambord",
+   "predicate": "located_in",
+   "targetId": "la-france",
+   "basis": "knowledge"
+  }
+ ],
+ "newEntities": [
+  {
+   "id": "le-lotus-bleu",
+   "type": "comic-album",
+   "label": "Le Lotus bleu",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false
+  },
+  {
+   "id": "les-sept-boules-de-cristal",
+   "type": "comic-album",
+   "label": "Les Sept Boules de cristal",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false,
+   "article": "les"
+  },
+  {
+   "id": "rene-goscinny",
+   "type": "person",
+   "label": "René Goscinny",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false
+  },
+  {
+   "id": "albert-uderzo",
+   "type": "person",
+   "label": "Albert Uderzo",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false
+  },
+  {
+   "id": "joe-dalton",
+   "type": "fictional-character",
+   "label": "Joe Dalton",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false
+  },
+  {
+   "id": "averell-dalton",
+   "type": "fictional-character",
+   "label": "Averell Dalton",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false
+  },
+  {
+   "id": "azrael",
+   "type": "fictional-character",
+   "label": "Azraël",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false
+  },
+  {
+   "id": "franquin",
+   "type": "person",
+   "label": "Franquin",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false
+  },
+  {
+   "id": "spip",
+   "type": "fictional-character",
+   "label": "Spip",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false
+  },
+  {
+   "id": "equipage-au-chapeau-de-paille",
+   "type": "fictional-group",
+   "label": "Équipage au chapeau de paille",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics",
+    "literature.manga"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "goten",
+   "type": "fictional-character",
+   "label": "Goten",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics",
+    "literature.manga"
+   ],
+   "verified": false
+  },
+  {
+   "id": "mr-satan",
+   "type": "fictional-character",
+   "label": "Mr Satan",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics",
+    "literature.manga"
+   ],
+   "verified": false
+  },
+  {
+   "id": "organisation-des-hommes-en-noir",
+   "type": "fictional-group",
+   "label": "Organisation des hommes en noir",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics",
+    "literature.manga",
+    "literature.manga.detective-conan"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "fbi",
+   "type": "organization",
+   "label": "FBI",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics",
+    "literature.manga",
+    "literature.manga.detective-conan"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "tokyo-jujutsu-high",
+   "type": "organization",
+   "label": "Tokyo Jujutsu High",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics",
+    "literature.manga",
+    "literature.manga.jujutsu-kaisen"
+   ],
+   "verified": false
+  },
+  {
+   "id": "kyoto-jujutsu-high",
+   "type": "organization",
+   "label": "Kyoto Jujutsu High",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics",
+    "literature.manga",
+    "literature.manga.jujutsu-kaisen"
+   ],
+   "verified": false
+  },
+  {
+   "id": "principal-yaga",
+   "type": "fictional-character",
+   "label": "Principal Yaga",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics",
+    "literature.manga",
+    "literature.manga.jujutsu-kaisen"
+   ],
+   "verified": false
+  },
+  {
+   "id": "osamu-tezuka",
+   "type": "person",
+   "label": "Osamu Tezuka",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics",
+    "literature.manga"
+   ],
+   "verified": false
+  },
+  {
+   "id": "job",
+   "type": "person",
+   "label": "Job",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false
+  },
+  {
+   "id": "derib",
+   "type": "person",
+   "label": "Derib",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false
+  },
+  {
+   "id": "jean-van-hamme",
+   "type": "person",
+   "label": "Jean Van Hamme",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false
+  },
+  {
+   "id": "grzegorz-rosinski",
+   "type": "person",
+   "label": "Grzegorz Rosiński",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false
+  },
+  {
+   "id": "turk",
+   "type": "person",
+   "label": "Turk",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false
+  },
+  {
+   "id": "bob-de-groot",
+   "type": "person",
+   "label": "Bob de Groot",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false
+  },
+  {
+   "id": "luna",
+   "type": "fictional-character",
+   "label": "Luna",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics",
+    "literature.manga"
+   ],
+   "verified": false
+  },
+  {
+   "id": "ryuk",
+   "type": "fictional-character",
+   "label": "Ryuk",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "literature.comics",
+    "literature.manga"
+   ],
+   "verified": false
+  },
+  {
+   "id": "sacha",
+   "type": "fictional-character",
+   "label": "Sacha",
+   "aliases": [],
+   "categoryIds": [
+    "gaming",
+    "literature",
+    "literature.manga"
+   ],
+   "verified": false
+  },
+  {
+   "id": "mei",
+   "type": "fictional-character",
+   "label": "Mei",
+   "aliases": [],
+   "categoryIds": [
+    "cinema",
+    "literature",
+    "literature.manga"
+   ],
+   "verified": false
+  },
+  {
+   "id": "satsuki",
+   "type": "fictional-character",
+   "label": "Satsuki",
+   "aliases": [],
+   "categoryIds": [
+    "cinema",
+    "literature",
+    "literature.manga"
+   ],
+   "verified": false
+  },
+  {
+   "id": "maison-de-lusignan",
+   "type": "organization",
+   "label": "Maison de Lusignan",
+   "aliases": [],
+   "categoryIds": [
+    "folklore",
+    "literature",
+    "literature.comics"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "exposition-universelle-de-1889",
+   "type": "event",
+   "label": "Exposition universelle de 1889",
+   "aliases": [],
+   "categoryIds": [],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "espagne",
+   "type": "country",
+   "label": "Espagne",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "palais-de-buckingham",
+   "type": "building-or-site",
+   "label": "Palais de Buckingham",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture",
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "marina-bay-sands",
+   "type": "building-or-site",
+   "label": "Marina Bay Sands",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture",
+    "geography"
+   ],
+   "verified": false,
+   "article": ""
+  },
+  {
+   "id": "chrysler-building",
+   "type": "building-or-site",
+   "label": "Chrysler Building",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "acropole",
+   "type": "building-or-site",
+   "label": "Acropole",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "borobudur",
+   "type": "building-or-site",
+   "label": "Borobudur",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "chateau-de-chenonceau",
+   "type": "building-or-site",
+   "label": "Château de Chenonceau",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "cathedrale-de-chartres",
+   "type": "building-or-site",
+   "label": "Cathédrale de Chartres",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture",
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "canada",
+   "type": "country",
+   "label": "Canada",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "centre-pompidou",
+   "type": "building-or-site",
+   "label": "Centre Pompidou",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "congres-national-du-bresil",
+   "type": "building-or-site",
+   "label": "Congrès national du Brésil",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "vespasien",
+   "type": "person",
+   "label": "Vespasien",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture",
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "titus",
+   "type": "person",
+   "label": "Titus",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture",
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "pericles",
+   "type": "person",
+   "label": "Périclès",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "suryavarman-ii",
+   "type": "person",
+   "label": "Suryavarman II",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "vishnou",
+   "type": "deity",
+   "label": "Vishnou",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "famille-kaufmann",
+   "type": "family",
+   "label": "Famille Kaufmann",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "pennsylvanie",
+   "type": "region",
+   "label": "Pennsylvanie",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "antoni-gaudi",
+   "type": "person",
+   "label": "Antoni Gaudí",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "louis-xiii",
+   "type": "person",
+   "label": "Louis XIII",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture",
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "andre-le-notre",
+   "type": "person",
+   "label": "André Le Nôtre",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture",
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "renaissance",
+   "type": "style",
+   "label": "Renaissance",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "dynastie-nasride",
+   "type": "dynasty",
+   "label": "Dynastie nasride",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "justinien",
+   "type": "person",
+   "label": "Justinien",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "architecture-byzantine",
+   "type": "style",
+   "label": "Architecture byzantine",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.architecture"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "taipei",
+   "type": "city",
+   "label": "Taipei",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "taiwan",
+   "type": "country",
+   "label": "Taïwan",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": ""
+  },
+  {
+   "id": "c-y-lee",
+   "type": "person",
+   "label": "C.Y. Lee",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "shanghai",
+   "type": "city",
+   "label": "Shanghai",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "renzo-piano",
+   "type": "person",
+   "label": "Renzo Piano",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "david-childs",
+   "type": "person",
+   "label": "David Childs",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "san-simeon",
+   "type": "city",
+   "label": "San Simeon",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "etats-unis",
+   "type": "country",
+   "label": "États-Unis",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "les"
+  },
+  {
+   "id": "julia-morgan",
+   "type": "person",
+   "label": "Julia Morgan",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "graz",
+   "type": "city",
+   "label": "Graz",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "autriche",
+   "type": "country",
+   "label": "Autriche",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "peter-cook",
+   "type": "person",
+   "label": "Peter Cook",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "john-a-roebling",
+   "type": "person",
+   "label": "John A. Roebling",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "norman-foster",
+   "type": "person",
+   "label": "Norman Foster",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "kuala-lumpur",
+   "type": "city",
+   "label": "Kuala Lumpur",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "malaisie",
+   "type": "country",
+   "label": "Malaisie",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "cesar-pelli",
+   "type": "person",
+   "label": "César Pelli",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "daniel-burnham",
+   "type": "person",
+   "label": "Daniel Burnham",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "anvers",
+   "type": "city",
+   "label": "Anvers",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "belgique",
+   "type": "country",
+   "label": "Belgique",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "zaha-hadid",
+   "type": "person",
+   "label": "Zaha Hadid",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "paul-abadie",
+   "type": "person",
+   "label": "Paul Abadie",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "milwaukee",
+   "type": "city",
+   "label": "Milwaukee",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "santiago-calatrava",
+   "type": "person",
+   "label": "Santiago Calatrava",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "tchequie",
+   "type": "country",
+   "label": "Tchéquie",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "frank-gehry",
+   "type": "person",
+   "label": "Frank Gehry",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "christopher-wren",
+   "type": "person",
+   "label": "Christopher Wren",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "milan",
+   "type": "city",
+   "label": "Milan",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "italie",
+   "type": "country",
+   "label": "Italie",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "utrecht",
+   "type": "city",
+   "label": "Utrecht",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "pays-bas",
+   "type": "country",
+   "label": "Pays-Bas",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "les"
+  },
+  {
+   "id": "gerrit-rietveld",
+   "type": "person",
+   "label": "Gerrit Rietveld",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "bilbao",
+   "type": "city",
+   "label": "Bilbao",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "berlin",
+   "type": "city",
+   "label": "Berlin",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "allemagne",
+   "type": "country",
+   "label": "Allemagne",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "hans-scharoun",
+   "type": "person",
+   "label": "Hans Scharoun",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "washington",
+   "type": "city",
+   "label": "Washington",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "henry-bacon",
+   "type": "person",
+   "label": "Henry Bacon",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "saint-louis",
+   "type": "city",
+   "label": "Saint-Louis",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "eero-saarinen",
+   "type": "person",
+   "label": "Eero Saarinen",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "djenne",
+   "type": "city",
+   "label": "Djenné",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "mali",
+   "type": "country",
+   "label": "Mali",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "lhassa",
+   "type": "city",
+   "label": "Lhassa",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "teotihuacan",
+   "type": "city",
+   "label": "Teotihuacan",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "mexique",
+   "type": "country",
+   "label": "Mexique",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "turquie",
+   "type": "country",
+   "label": "Turquie",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "sedefkar-mehmed-aga",
+   "type": "person",
+   "label": "Sedefkâr Mehmed Ağa",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "budapest",
+   "type": "city",
+   "label": "Budapest",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "hongrie",
+   "type": "country",
+   "label": "Hongrie",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "imre-steindl",
+   "type": "person",
+   "label": "Imre Steindl",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "norvege",
+   "type": "country",
+   "label": "Norvège",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "snohetta",
+   "type": "person",
+   "label": "Snøhetta",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "portugal",
+   "type": "country",
+   "label": "Portugal",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "francisco-de-arruda",
+   "type": "person",
+   "label": "Francisco de Arruda",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "shreve-lamb-harmon",
+   "type": "person",
+   "label": "Shreve, Lamb & Harmon",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "tom-wright",
+   "type": "person",
+   "label": "Tom Wright",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "jerusalem",
+   "type": "city",
+   "label": "Jérusalem",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "richard-rogers",
+   "type": "person",
+   "label": "Richard Rogers",
+   "aliases": [],
+   "categoryIds": [
+    "arts.architecture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "schwangau",
+   "type": "city",
+   "label": "Schwangau",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "charlottesville",
+   "type": "city",
+   "label": "Charlottesville",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "royaume-uni",
+   "type": "country",
+   "label": "Royaume-Uni",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "emirats-arabes-unis",
+   "type": "country",
+   "label": "Émirats arabes unis",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "les"
+  },
+  {
+   "id": "grece",
+   "type": "country",
+   "label": "Grèce",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "le-baiser",
+   "type": "sculpture",
+   "label": "Le Baiser (Rodin)",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "people"
+   ],
+   "verified": false
+  },
+  {
+   "id": "exposition-internationale-de-paris-1937",
+   "type": "event",
+   "label": "Exposition internationale de Paris 1937",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.painting"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "moma",
+   "type": "museum",
+   "label": "MoMA",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "surrealisme",
+   "type": "style",
+   "label": "Surréalisme",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.painting"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "le-bernin",
+   "type": "person",
+   "label": "Le Bernin",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false
+  },
+  {
+   "id": "guerre-de-cent-ans",
+   "type": "event",
+   "label": "Guerre de Cent Ans",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.sculpture"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "constantin-brancusi",
+   "type": "person",
+   "label": "Constantin Brancusi",
+   "aliases": [],
+   "categoryIds": [
+    "arts",
+    "arts.sculpture"
+   ],
+   "verified": false
+  },
+  {
+   "id": "musee-du-bargello",
+   "type": "museum",
+   "label": "Musée du Bargello",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "expressionnisme",
+   "type": "style",
+   "label": "Expressionnisme",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "musee-reina-sofia",
+   "type": "museum",
+   "label": "Musée Reina Sofía",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "cubisme",
+   "type": "style",
+   "label": "Cubisme",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "santa-maria-delle-grazie",
+   "type": "museum",
+   "label": "Santa Maria delle Grazie",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "labelFr": "Église Santa Maria delle Grazie",
+   "article": "l’"
+  },
+  {
+   "id": "post-impressionnisme",
+   "type": "style",
+   "label": "Post-impressionnisme",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "romantisme",
+   "type": "style",
+   "label": "Romantisme",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "galerie-des-offices",
+   "type": "museum",
+   "label": "Galerie des Offices",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "musee-dorsay",
+   "type": "museum",
+   "label": "Musée d’Orsay",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "academisme",
+   "type": "style",
+   "label": "Académisme",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "mauritshuis",
+   "type": "museum",
+   "label": "Mauritshuis",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "la-haye",
+   "type": "city",
+   "label": "La Haye",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "age-dor-neerlandais",
+   "type": "style",
+   "label": "Âge d’or néerlandais",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "national-gallery",
+   "type": "museum",
+   "label": "National Gallery",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "art-institute-of-chicago",
+   "type": "museum",
+   "label": "Art Institute of Chicago",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "chicago",
+   "type": "city",
+   "label": "Chicago",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "realisme-americain",
+   "type": "style",
+   "label": "Réalisme américain",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "belvedere",
+   "type": "museum",
+   "label": "Belvédère",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "vienne",
+   "type": "city",
+   "label": "Vienne",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "art-nouveau",
+   "type": "style",
+   "label": "Art nouveau",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "regionalisme-americain",
+   "type": "style",
+   "label": "Régionalisme américain",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "musee-marmottan-monet",
+   "type": "museum",
+   "label": "Musée Marmottan Monet",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "musee-du-prado",
+   "type": "museum",
+   "label": "Musée du Prado",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "baroque",
+   "type": "style",
+   "label": "Baroque",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "realisme",
+   "type": "style",
+   "label": "Réalisme",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "rijksmuseum",
+   "type": "museum",
+   "label": "Rijksmuseum",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "ukiyo-e",
+   "type": "style",
+   "label": "Ukiyo-e",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "musees-du-vatican",
+   "type": "museum",
+   "label": "Musées du Vatican",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "les"
+  },
+  {
+   "id": "cite-du-vatican",
+   "type": "city",
+   "label": "Cité du Vatican",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "metropolitan-museum-of-art",
+   "type": "museum",
+   "label": "Metropolitan Museum of Art",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "pointillisme",
+   "type": "style",
+   "label": "Pointillisme",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "j-paul-getty-museum",
+   "type": "museum",
+   "label": "J. Paul Getty Museum",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "labelFr": "Musée J. Paul Getty",
+   "article": "le"
+  },
+  {
+   "id": "neoclassicisme",
+   "type": "style",
+   "label": "Néoclassicisme",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "musee-czartoryski",
+   "type": "museum",
+   "label": "Musée Czartoryski",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "cracovie",
+   "type": "city",
+   "label": "Cracovie",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "wallace-collection",
+   "type": "museum",
+   "label": "Wallace Collection",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "rococo",
+   "type": "style",
+   "label": "Rococo",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "kunsthistorisches-museum",
+   "type": "museum",
+   "label": "Kunsthistorisches Museum",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "musees-royaux-des-beaux-arts-de-belgique",
+   "type": "museum",
+   "label": "Musées royaux des Beaux-Arts de Belgique",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false,
+   "article": "les"
+  },
+  {
+   "id": "bruxelles",
+   "type": "city",
+   "label": "Bruxelles",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "musee-rodin",
+   "type": "museum",
+   "label": "Musée Rodin",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "xian",
+   "type": "city",
+   "label": "Xi’an",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "copenhague",
+   "type": "city",
+   "label": "Copenhague",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "gateshead",
+   "type": "city",
+   "label": "Gateshead",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "volgograd",
+   "type": "city",
+   "label": "Volgograd",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "gujarat",
+   "type": "city",
+   "label": "Gujarat",
+   "aliases": [],
+   "categoryIds": [
+    "geography"
+   ],
+   "verified": false
+  },
+  {
+   "id": "jeff-koons",
+   "type": "person",
+   "label": "Jeff Koons",
+   "aliases": [],
+   "categoryIds": [
+    "arts"
+   ],
+   "verified": false
+  },
+  {
+   "id": "the-maple-leaf-forever",
+   "type": "song",
+   "label": "The Maple Leaf Forever",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "parlement-du-canada",
+   "type": "organization",
+   "label": "Parlement du Canada",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "confederation-canadienne",
+   "type": "event",
+   "label": "Confédération canadienne",
+   "aliases": [],
+   "categoryIds": [],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "ruee-vers-lor-du-klondike",
+   "type": "event",
+   "label": "Ruée vers l’or du Klondike",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "pierre-dugua-de-mons",
+   "type": "person",
+   "label": "Pierre Dugua de Mons",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "robert-baldwin",
+   "type": "person",
+   "label": "Robert Baldwin",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "drapeau-du-canada",
+   "type": "symbol",
+   "label": "Drapeau du Canada",
+   "aliases": [],
+   "categoryIds": [],
+   "verified": false
+  },
+  {
+   "id": "referendum-de-1980-sur-la-souverainete-association",
+   "type": "event",
+   "label": "Référendum de 1980 sur la souveraineté-association",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "loi-constitutionnelle-de-1982",
+   "type": "law",
+   "label": "Loi constitutionnelle de 1982",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "kim-campbell",
+   "type": "person",
+   "label": "Kim Campbell",
+   "aliases": [],
+   "categoryIds": [],
+   "verified": false
+  },
+  {
+   "id": "comite-national-des-metis",
+   "type": "organization",
+   "label": "Comité national des Métis",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "saint-boniface",
+   "type": "city",
+   "label": "Saint-Boniface",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "glasgow",
+   "type": "city",
+   "label": "Glasgow",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "brouage",
+   "type": "city",
+   "label": "Brouage",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "saint-lin",
+   "type": "city",
+   "label": "Saint-Lin",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "kitchener",
+   "type": "city",
+   "label": "Kitchener",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "assemblee-generale-des-nations-unies",
+   "type": "organization",
+   "label": "Assemblée générale des Nations unies",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "cite-libre",
+   "type": "publication",
+   "label": "Cité libre",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "winnipeg",
+   "type": "city",
+   "label": "Winnipeg",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "vancouver",
+   "type": "city",
+   "label": "Vancouver",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "frederick-banting",
+   "type": "person",
+   "label": "Frederick Banting",
+   "aliases": [],
+   "categoryIds": [
+    "history",
+    "science"
+   ],
+   "verified": false
+  },
+  {
+   "id": "charles-best",
+   "type": "person",
+   "label": "Charles Best",
+   "aliases": [],
+   "categoryIds": [
+    "history",
+    "science"
+   ],
+   "verified": false
+  },
+  {
+   "id": "john-macleod",
+   "type": "person",
+   "label": "John Macleod",
+   "aliases": [],
+   "categoryIds": [
+    "history",
+    "science"
+   ],
+   "verified": false
+  },
+  {
+   "id": "james-collip",
+   "type": "person",
+   "label": "James Collip",
+   "aliases": [],
+   "categoryIds": [
+    "history",
+    "science"
+   ],
+   "verified": false
+  },
+  {
+   "id": "academie",
+   "type": "school",
+   "label": "Académie",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "lycee",
+   "type": "school",
+   "label": "Lycée",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "mont-parnasse",
+   "type": "place",
+   "label": "Mont Parnasse",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": ""
+  },
+  {
+   "id": "philippe-ii",
+   "type": "person",
+   "label": "Philippe II",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "daces",
+   "type": "people-group",
+   "label": "Daces",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "pompee",
+   "type": "person",
+   "label": "Pompée",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "hadrien",
+   "type": "person",
+   "label": "Hadrien",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "marc-antoine",
+   "type": "person",
+   "label": "Marc Antoine",
+   "aliases": [],
+   "categoryIds": [
+    "cinema",
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "declaration-dindependance-des-etats-unis",
+   "type": "document",
+   "label": "Déclaration d’indépendance des États-Unis",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "expedition-de-lewis-et-clark",
+   "type": "event",
+   "label": "Expédition de Lewis et Clark",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "proclamation-demancipation",
+   "type": "document",
+   "label": "Proclamation d’émancipation",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "bataille-dantietam",
+   "type": "event",
+   "label": "Bataille d’Antietam",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "discours-de-gettysburg",
+   "type": "speech",
+   "label": "Discours de Gettysburg",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "labelFr": "Le discours de Gettysburg",
+   "article": ""
+  },
+  {
+   "id": "18e-amendement",
+   "type": "law",
+   "label": "18e amendement",
+   "aliases": [],
+   "categoryIds": [],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "etat-de-new-york",
+   "type": "region",
+   "label": "État de New York",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "buzz-aldrin",
+   "type": "person",
+   "label": "Buzz Aldrin",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "michael-collins",
+   "type": "person",
+   "label": "Michael Collins",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "dallas",
+   "type": "city",
+   "label": "Dallas",
+   "aliases": [],
+   "categoryIds": [
+    "history",
+    "people",
+    "people.politics"
+   ],
+   "verified": false
+  },
+  {
+   "id": "montgomery",
+   "type": "city",
+   "label": "Montgomery",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "croisade-des-albigeois",
+   "type": "event",
+   "label": "Croisade des Albigeois",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "robert-de-sorbon",
+   "type": "person",
+   "label": "Robert de Sorbon",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "orleans",
+   "type": "city",
+   "label": "Orléans",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "domremy",
+   "type": "city",
+   "label": "Domrémy",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "essais",
+   "type": "book",
+   "label": "Essais",
+   "aliases": [],
+   "categoryIds": [],
+   "verified": false
+  },
+  {
+   "id": "pierre-de-ronsard",
+   "type": "person",
+   "label": "Pierre de Ronsard",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "joachim-du-bellay",
+   "type": "person",
+   "label": "Joachim du Bellay",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "henri-ii",
+   "type": "person",
+   "label": "Henri II",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "francois-ii",
+   "type": "person",
+   "label": "François II",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "charles-ix",
+   "type": "person",
+   "label": "Charles IX",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "henri-iii",
+   "type": "person",
+   "label": "Henri III",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "bataille-de-marignan",
+   "type": "event",
+   "label": "Bataille de Marignan",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "conference-de-berlin",
+   "type": "event",
+   "label": "Conférence de Berlin",
+   "aliases": [],
+   "categoryIds": [],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "hong-xiuquan",
+   "type": "person",
+   "label": "Hong Xiuquan",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "expedition-des-mille",
+   "type": "event",
+   "label": "Expédition des Mille",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "solidarnosc",
+   "type": "organization",
+   "label": "Solidarność",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "pologne",
+   "type": "country",
+   "label": "Pologne",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "pyramides-de-gizeh",
+   "type": "place",
+   "label": "Pyramides de Gizeh",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "les"
+  },
+  {
+   "id": "imprimerie-a-caracteres-mobiles",
+   "type": "invention",
+   "label": "Imprimerie à caractères mobiles",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "calicut",
+   "type": "city",
+   "label": "Calicut",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "saint-malo",
+   "type": "city",
+   "label": "Saint-Malo",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "kubilai-khan",
+   "type": "person",
+   "label": "Kubilai Khan",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "robert-falcon-scott",
+   "type": "person",
+   "label": "Robert Falcon Scott",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "juan-sebastian-elcano",
+   "type": "person",
+   "label": "Juan Sebastián Elcano",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "corse",
+   "type": "region",
+   "label": "Corse",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "waterloo",
+   "type": "event",
+   "label": "Waterloo",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": ""
+  },
+  {
+   "id": "france-libre",
+   "type": "organization",
+   "label": "France libre",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "la"
+  },
+  {
+   "id": "afrique-du-sud",
+   "type": "country",
+   "label": "Afrique du Sud",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "rouget-de-lisle",
+   "type": "person",
+   "label": "Rouget de Lisle",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "maximilien-de-robespierre",
+   "type": "person",
+   "label": "Maximilien de Robespierre",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "jean-paul-marat",
+   "type": "person",
+   "label": "Jean-Paul Marat",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  },
+  {
+   "id": "israel",
+   "type": "country",
+   "label": "Israël",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": ""
+  },
+  {
+   "id": "viet-nam",
+   "type": "country",
+   "label": "Viêt Nam",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "argentine",
+   "type": "country",
+   "label": "Argentine",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "cuba",
+   "type": "country",
+   "label": "Cuba",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": ""
+  },
+  {
+   "id": "ukraine",
+   "type": "country",
+   "label": "Ukraine",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "pakistan",
+   "type": "country",
+   "label": "Pakistan",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "union-sovietique",
+   "type": "country",
+   "label": "Union soviétique",
+   "aliases": [],
+   "categoryIds": [
+    "history",
+    "people",
+    "people.politics"
+   ],
+   "verified": false,
+   "article": "l’"
+  },
+  {
+   "id": "parti-communiste-chinois",
+   "type": "organization",
+   "label": "Parti communiste chinois",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false,
+   "article": "le"
+  },
+  {
+   "id": "theodore-roosevelt",
+   "type": "person",
+   "label": "Theodore Roosevelt",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "verified": false
+  }
+ ],
+ "aliases": [
+  {
+   "entityId": "son-goku",
+   "alias": "Kakarot",
+   "evidence": "Quel héros de Dragon Ball est aussi appelé Kakarot ?",
+   "questionId": "bd-et-manga-son-goku"
+  },
+  {
+   "entityId": "sailor-moon",
+   "alias": "Usagi Tsukino",
+   "evidence": "Dans ma vie quotidienne, je suis Usagi Tsukino.",
+   "questionId": "bd-et-manga-sailor-moon"
+  }
+ ],
+ "entityTypeChanges": []
+}

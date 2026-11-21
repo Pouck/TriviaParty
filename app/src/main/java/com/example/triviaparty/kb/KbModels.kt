@@ -1,0 +1,81 @@
+package com.example.triviaparty.kb
+
+import kotlinx.serialization.Serializable
+
+/**
+ * Experimental knowledge base ("lab"). Independent of the classic question bank:
+ * nothing here is read by the classic game, and the classic files are never modified.
+ * Shapes mirror game-library/kb-seed (see HANDOFF.md there).
+ */
+
+@Serializable
+data class KbCategory(val id: String, val label: String, val parentId: String? = null)
+
+@Serializable
+data class KbEntity(
+    val id: String,
+    val type: String,
+    val label: String,
+    val labelFr: String? = null,
+    val article: String? = null,
+    val aliases: List<String> = emptyList(),
+    val categoryIds: List<String> = emptyList(),
+    val verified: Boolean = false,
+    val qualifier: String? = null,
+    val ambiguousTitle: Boolean = false
+) {
+    /** French display name; falls back to the stored label. */
+    val displayName: String get() = labelFr ?: label
+}
+
+/**
+ * One fact row: a relation (targetId), a value fact (value) or a dated fact (year).
+ * A fact is identified by subject + predicate + target/value, so it has no id of its own.
+ */
+@Serializable
+data class KbFact(
+    val subjectId: String,
+    val predicate: String,
+    val targetId: String? = null,
+    val role: String? = null,
+    val value: String? = null,
+    val year: Int? = null,
+    val yearEnd: Int? = null,
+    val approximate: Boolean = false,
+    val sourceUrl: String? = null
+) {
+    val isRelation: Boolean get() = targetId != null
+    val isDated: Boolean get() = year != null
+}
+
+@Serializable
+data class KbPresentation(
+    val kind: String,
+    val answerMode: String,
+    val prompt: String? = null,
+    val clues: List<String> = emptyList(),
+    val options: List<String> = emptyList(),
+    val correctOptionIndex: Int? = null,
+    val imageUrl: String? = null,
+    val imageRevealMode: String? = null,
+    val imageRevealSteps: Int? = null,
+    val acceptableAnswers: List<String> = emptyList(),
+    val allowFuzzyMatch: Boolean = false
+)
+
+@Serializable
+data class KbQuestion(
+    val id: String,
+    val topics: List<String> = emptyList(),
+    val subjectIds: List<String> = emptyList(),
+    val categoryIds: List<String> = emptyList(),
+    val prompt: String,
+    val answers: List<String> = emptyList(),
+    /** Pierre's own 0-5 rating; null = never rated. */
+    val difficulty: Int? = null,
+    val explanation: String? = null,
+    val presentations: List<KbPresentation> = emptyList()
+)
+
+@Serializable
+data class KbMedia(val path: String, val subjectId: String, val questionIds: List<String> = emptyList())

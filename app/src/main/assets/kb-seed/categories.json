@@ -1,0 +1,162 @@
+[
+ {
+  "id": "arts",
+  "label": "Arts",
+  "parentId": null
+ },
+ {
+  "id": "arts.architecture",
+  "label": "Architecture",
+  "parentId": "arts"
+ },
+ {
+  "id": "arts.painting",
+  "label": "Peinture",
+  "parentId": "arts"
+ },
+ {
+  "id": "arts.sculpture",
+  "label": "Sculpture",
+  "parentId": "arts"
+ },
+ {
+  "id": "cinema",
+  "label": "Cinéma",
+  "parentId": null
+ },
+ {
+  "id": "culture",
+  "label": "Culture populaire",
+  "parentId": null
+ },
+ {
+  "id": "culture.animation",
+  "label": "Animation",
+  "parentId": "culture"
+ },
+ {
+  "id": "culture.animation.disney",
+  "label": "Disney",
+  "parentId": "culture.animation"
+ },
+ {
+  "id": "culture.animation.pixar",
+  "label": "Pixar",
+  "parentId": "culture.animation"
+ },
+ {
+  "id": "culture.superheroes",
+  "label": "Super-héros",
+  "parentId": "culture"
+ },
+ {
+  "id": "culture.superheroes.dc",
+  "label": "Héros DC",
+  "parentId": "culture.superheroes"
+ },
+ {
+  "id": "culture.superheroes.marvel",
+  "label": "Héros Marvel",
+  "parentId": "culture.superheroes"
+ },
+ {
+  "id": "folklore",
+  "label": "Contes et légendes",
+  "parentId": null
+ },
+ {
+  "id": "food",
+  "label": "Cuisine",
+  "parentId": null
+ },
+ {
+  "id": "gaming",
+  "label": "Jeux vidéo",
+  "parentId": null
+ },
+ {
+  "id": "geography",
+  "label": "Géographie",
+  "parentId": null
+ },
+ {
+  "id": "history",
+  "label": "Histoire",
+  "parentId": null
+ },
+ {
+  "id": "language",
+  "label": "Langues",
+  "parentId": null
+ },
+ {
+  "id": "language.french",
+  "label": "Français",
+  "parentId": "language"
+ },
+ {
+  "id": "literature",
+  "label": "Littérature",
+  "parentId": null
+ },
+ {
+  "id": "literature.comics",
+  "label": "Bande dessinée",
+  "parentId": "literature"
+ },
+ {
+  "id": "literature.comics.lucky-luke",
+  "label": "Lucky Luke",
+  "parentId": "literature.comics"
+ },
+ {
+  "id": "literature.manga",
+  "label": "Manga",
+  "parentId": "literature"
+ },
+ {
+  "id": "literature.manga.detective-conan",
+  "label": "Détective Conan",
+  "parentId": "literature.manga"
+ },
+ {
+  "id": "literature.manga.jujutsu-kaisen",
+  "label": "Jujutsu Kaisen",
+  "parentId": "literature.manga"
+ },
+ {
+  "id": "music",
+  "label": "Musique",
+  "parentId": null
+ },
+ {
+  "id": "mythology",
+  "label": "Mythologie",
+  "parentId": null
+ },
+ {
+  "id": "nature",
+  "label": "Nature",
+  "parentId": null
+ },
+ {
+  "id": "people",
+  "label": "Personnes",
+  "parentId": null
+ },
+ {
+  "id": "people.politics",
+  "label": "Personnalités politiques",
+  "parentId": "people"
+ },
+ {
+  "id": "puzzles",
+  "label": "Logique et énigmes",
+  "parentId": null
+ },
+ {
+  "id": "science",
+  "label": "Sciences",
+  "parentId": null
+ }
+]
