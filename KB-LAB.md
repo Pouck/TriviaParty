@@ -24,3 +24,11 @@ Full background and rules: `game-library/kb-seed/HANDOFF.md` and `REPORT.md`.
 - Classic code at commit `0c8c106` on `main`; the full unit-test suite passed.
 - Classic bank at that commit: 1,441 questions, 1,531 subjects (schema 4).
 - Acceptance check: after any lab change, `./gradlew :app:testDebugUnitTest` still passes and no classic file under `game-library/bank/` or `app/src/main/java/.../data/` changed.
+
+## Phrasing (French question wording)
+- `kb/Phrasing.kt` is a Kotlin port of `game-library/kb-seed/tools/phrase.py`; rules live in `assets/kb-seed/phrasing.json`.
+- `PhraserGoldenTest` compares it with the Python output for every seed relation plus the proposed relations (1,059 cases, 1,865 questions; fixture `app/src/test/resources/kb/phrasing-golden.json`). The Python output itself reproduces `exemples_formulation.xlsx` (374/374 rows).
+- Pierre's corrections in that sheet (column "Correction proposée") are not filled in yet; when they are, they override the templates and the golden fixture must be regenerated.
+
+## Tests
+- Unit tests now run one JVM per test class (`forkEvery = 1` in `app/build.gradle.kts`): `QuestionBankRepository` is a global singleton and class order used to change results.

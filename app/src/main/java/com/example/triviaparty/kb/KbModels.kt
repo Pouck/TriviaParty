@@ -25,7 +25,7 @@ data class KbEntity(
     val ambiguousTitle: Boolean = false
 ) {
     /** French display name; falls back to the stored label. */
-    val displayName: String get() = labelFr ?: label
+    val displayName: String get() = labelFr?.takeIf { it.isNotEmpty() } ?: label
 }
 
 /**
