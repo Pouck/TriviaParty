@@ -45,6 +45,31 @@ class QuestionGeneratorTest {
     }
 
     @Test
+    fun disambiguationSuffixesNeverAppearInAnswersOrOptions() {
+        val all = generator.generateAll(Random(4))
+        val leaks = all.flatMap { q -> (q.options + q.answer).filter { Regex("""\([^)]*\)$""").containsMatchIn(it) && !it.contains("attribué") }.map { "${q.id}: $it" } }
+        assertTrue(leaks.take(5).toString(), leaks.isEmpty())
+        val venus = all.first { it.fact.subjectId == "the-birth-of-venus-by-sandro-botticelli" || it.fact.targetId == "the-birth-of-venus-by-sandro-botticelli" }
+        assertTrue(venus.acceptableAnswers.any { it == "La Naissance de Vénus" } || venus.answer != "La Naissance de Vénus (Botticelli)")
+    }
+
+    @Test
+    fun ambiguousTitleIsAskedOnlyWithTheImageShown() {
+        val all = generator.generateAll(Random(6))
+        val venusAsks = all.filter { it.fact.subjectId == "the-birth-of-venus-by-sandro-botticelli" && it.fact.predicate == "created_by" }
+        // No question puts the ambiguous title in the prompt...
+        assertTrue(venusAsks.none { it.direction == PhrasedQuestion.DIRECTION_TARGET })
+        // ...but the image variant exists, names no title, and carries the image to show.
+        val image = venusAsks.single { it.direction == PhrasedQuestion.DIRECTION_TARGET_IMAGE }
+        assertEquals("Qui a peint ce tableau ?", image.prompt)
+        assertNotNull(image.imagePath)
+        assertFalse(image.prompt.contains("Vénus"))
+        assertEquals("Sandro Botticelli", image.answer)
+        // Questions that show their title never carry an image requirement.
+        assertTrue(all.filter { it.direction != PhrasedQuestion.DIRECTION_TARGET_IMAGE }.all { it.imagePath == null })
+    }
+
+    @Test
     fun fallsBackToWrittenAnswerWhenTooFewCandidates() {
         val (base, gen) = small(
             listOf(KbEntity("a", "person", "Alice"), KbEntity("b", "person", "Bob"), KbEntity("w", "painting", "Work")),

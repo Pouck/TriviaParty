@@ -17,7 +17,9 @@ data class GeneratedQuestion(
     val direction: String,
     val fact: KbFact,
     val subjectIds: List<String>,
-    val categoryIds: List<String>
+    val categoryIds: List<String>,
+    /** Set when the question only makes sense with this image shown (the title is not in the prompt). */
+    val imagePath: String? = null
 ) {
     val isMultipleChoice: Boolean get() = options.isNotEmpty()
 }
@@ -70,16 +72,16 @@ class QuestionGenerator(
             addAll(kb.linkedEntityIds(answer.id)); addAll(kb.linkedEntityIds(anchor.id))
         }
         val taken = HashSet<String>().apply {
-            add(normalize(answer.displayName)); answer.aliases.forEach { add(normalize(it)) }
+            add(normalize(plainName(answer))); answer.aliases.forEach { add(normalize(it)) }
         }
         val pool = byType[phraser.effectiveType(answer)].orEmpty()
-            .filter { it.id !in forbidden && normalize(it.displayName) !in taken }
+            .filter { it.id !in forbidden && normalize(plainName(it)) !in taken }
             .shuffled(random)
             .sortedByDescending { closeness(answer, it, roleKey) }
         val picked = mutableListOf<KbEntity>()
         for (candidate in pool) {
             if (picked.size == choiceCount - 1) break
-            if (picked.none { normalize(it.displayName) == normalize(candidate.displayName) }) picked += candidate
+            if (picked.none { normalize(plainName(it)) == normalize(plainName(candidate)) }) picked += candidate
         }
         return picked
     }
@@ -89,30 +91,34 @@ class QuestionGenerator(
         val subject = kb.entitiesById[fact.subjectId] ?: return emptyList()
         val target = fact.targetId?.let { kb.entitiesById[it] } ?: return emptyList()
         if (isPlaceholderName(subject) || isPlaceholderName(target)) return emptyList()
-        return phraser.questions(fact).mapNotNull { phrased ->
+        val image = kb.media.firstOrNull { it.subjectId == subject.id }?.path
+        val imageVariant = if (subject.ambiguousTitle && image != null) phraser.imageQuestion(fact) else null
+        return (phraser.questions(fact) + listOfNotNull(imageVariant)).mapNotNull { phrased ->
             val (answerEntity, anchor) = when (phrased.direction) {
-                PhrasedQuestion.DIRECTION_TARGET -> target to subject
+                PhrasedQuestion.DIRECTION_TARGET, PhrasedQuestion.DIRECTION_TARGET_IMAGE -> target to subject
                 PhrasedQuestion.DIRECTION_SUBJECT -> subject to target
                 else -> return@mapNotNull null // dates and hand-written questions are not generated here
             }
-            val acceptable = (listOf(phrased.answer) + answerEntity.aliases).distinct()
+            val shown = plainName(answerEntity)
+            val acceptable = (listOf(shown, phrased.answer) + answerEntity.aliases).distinct()
             val wrong = distractors(answerEntity, anchor, random, roleKey(fact))
             val options: List<String>
             val index: Int?
             if (wrong.size == choiceCount - 1) {
-                val all = (wrong.map { it.displayName } + phrased.answer).shuffled(random)
+                val all = (wrong.map { plainName(it) } + shown).shuffled(random)
                 options = all
-                index = all.indexOf(phrased.answer)
+                index = all.indexOf(shown)
             } else {
                 options = emptyList()
                 index = null
             }
             GeneratedQuestion(
                 id = "gen:${fact.predicate}:${fact.subjectId}:${fact.targetId}:${fact.role.orEmpty()}:${phrased.direction}",
-                prompt = phrased.question, answer = phrased.answer, acceptableAnswers = acceptable,
+                prompt = phrased.question, answer = shown, acceptableAnswers = acceptable,
                 options = options, correctIndex = index, direction = phrased.direction, fact = fact,
                 subjectIds = listOf(subject.id, target.id).distinct(),
-                categoryIds = (subject.categoryIds + target.categoryIds).distinct()
+                categoryIds = (subject.categoryIds + target.categoryIds).distinct(),
+                imagePath = image.takeIf { phrased.direction == PhrasedQuestion.DIRECTION_TARGET_IMAGE }
             )
         }
     }
@@ -121,6 +127,16 @@ class QuestionGenerator(
     fun generateAll(random: Random = Random.Default): List<GeneratedQuestion> =
         kb.facts.filter { it.isRelation }.flatMap { generate(it, random) }
 
+    /**
+     * Name as shown in options and answers. A trailing disambiguation such as "(Botticelli)" on a
+     * work or site is dropped: it looks unlike the other options and can give the answer away.
+     * People keep theirs ("(attribué)" is information).
+     */
+    fun plainName(e: KbEntity): String {
+        val name = e.displayName
+        return if (phraser.effectiveType(e) in TITLED_TYPES) name.replace(SUFFIX, "").ifEmpty { name } else name
+    }
+
     /** Entities literally named "Unknown" are data gaps, not answers. */
     private fun isPlaceholderName(e: KbEntity) = normalize(e.displayName) in setOf("unknown", "inconnu", "?")
 
@@ -128,5 +144,7 @@ class QuestionGenerator(
 
     private companion object {
         const val PLACEHOLDER_TYPE = "question-anchor"
+        val TITLED_TYPES = setOf("painting", "sculpture", "building-or-site", "museum", "landscape")
+        val SUFFIX = Regex("""\s*\([^)]*\)\s*$""")
     }
 }

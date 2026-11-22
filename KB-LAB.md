@@ -40,3 +40,8 @@ Full background and rules: `game-library/kb-seed/HANDOFF.md` and `REPORT.md`.
 - Dated facts and hand-written (`related_to`) questions are not generated yet.
 - Known limit: the seed does not list every true relation, so a distractor can occasionally be a correct answer the data does not know about.
 - Tests: `QuestionGeneratorTest` (ids unique, no linked distractors, written fallback, franchise preference).
+
+### Suffixes and ambiguous titles
+- Answers and options use `plainName`: a trailing "(Botticelli)" is dropped for works and sites (it clashed with the other options and could give the answer away). People keep theirs. The plain title is an accepted written answer. Two works with the same plain title are never offered together.
+- A work flagged `ambiguousTitle` is not asked "who made it?" with its title in the prompt. If it has an image, an image variant is generated instead ("Qui a peint ce tableau ?", direction `→ cible (image)`) and `GeneratedQuestion.imagePath` says which image the game must show. Whether to play it that way is the game's decision; the generator only guarantees the prompt is not ambiguous.
+- Only the "who made it" wording is derived for the image variant; other templates are not (returns nothing rather than guessing).

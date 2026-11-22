@@ -40,6 +40,7 @@ data class PhrasedQuestion(val direction: String, val question: String, val answ
     companion object {
         const val DIRECTION_TARGET = "→ cible"   // asks for the target, given the subject
         const val DIRECTION_SUBJECT = "→ sujet"  // asks for the subject, given the target
+        const val DIRECTION_TARGET_IMAGE = "→ cible (image)" // title hidden, the image is shown instead
         const val DIRECTION_DATE = "année"
         const val DIRECTION_MANUAL = "—"          // needs a hand-written question
     }
@@ -72,6 +73,29 @@ class Phraser(private val rules: PhrasingRules, private val entity: (String) -> 
         out += PhrasedQuestion(PhrasedQuestion.DIRECTION_SUBJECT,
             capitalize(format(rule.subject.orEmpty(), subject, target, fact.role)), label(subject))
         return out
+    }
+
+    /**
+     * "Who made it?" for a work whose title is NOT shown (an image is revealed instead), so an
+     * ambiguous title is no obstacle: "Qui a peint ce tableau ?". Only for rules that ask with a
+     * plain {s}; null when the wording cannot be derived safely.
+     */
+    fun imageQuestion(fact: KbFact): PhrasedQuestion? {
+        val subject = entity(fact.subjectId) ?: return null
+        val target = fact.targetId?.let(entity) ?: return null
+        val rule = pick(rules.relations[fact.predicate] ?: return null, subject, target, fact.role,
+            fact.predicate in EFFECTIVE_TYPE_PREDICATES) ?: return null
+        val template = rule.target?.takeIf { !rule.needsHuman && it.contains("{s}") && !it.contains("{s_") } ?: return null
+        val demonstrative = when (effectiveType(subject)) {
+            "painting" -> "ce tableau"
+            "sculpture" -> "cette sculpture"
+            "building-or-site", "museum", "landscape", "place" -> "ce lieu"
+            else -> "cette œuvre"
+        }
+        val other = Regex("""\{(?!s\})\w+\}""").find(template)
+        if (other != null) return null
+        return PhrasedQuestion(PhrasedQuestion.DIRECTION_TARGET_IMAGE,
+            capitalize(template.replace("{s}", demonstrative)), label(target))
     }
 
     private fun dated(fact: KbFact, subject: KbEntity): List<PhrasedQuestion> {
