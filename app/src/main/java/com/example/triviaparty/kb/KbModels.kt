@@ -22,8 +22,18 @@ data class KbEntity(
     val categoryIds: List<String> = emptyList(),
     val verified: Boolean = false,
     val qualifier: String? = null,
-    val ambiguousTitle: Boolean = false
+    val ambiguousTitle: Boolean = false,
+    /** Title in the work's original language when that is not French (e.g. an English film). */
+    val originalTitle: String? = null,
+    val originalLanguage: String? = null
 ) {
+    /**
+     * Every title a player may type for this entity: French, original and the stored label.
+     * Aliases are separate (see [aliases]).
+     */
+    val acceptedTitles: List<String>
+        get() = listOfNotNull(displayName, originalTitle, label, labelFr).filter { it.isNotBlank() }.distinct()
+
     /** French display name; falls back to the stored label. */
     val displayName: String get() = labelFr?.takeIf { it.isNotEmpty() } ?: label
 }
@@ -32,6 +42,18 @@ data class KbEntity(
  * One fact row: a relation (targetId), a value fact (value) or a dated fact (year).
  * A fact is identified by subject + predicate + target/value, so it has no id of its own.
  */
+/**
+ * A reviewed name for an entity (assets/kb-seed/names.json, optional). Filled from the review
+ * sheet noms_a_completer.csv; blank fields leave the seed value unchanged.
+ */
+@Serializable
+data class KbNameOverride(
+    val id: String,
+    val labelFr: String? = null,
+    val originalTitle: String? = null,
+    val originalLanguage: String? = null
+)
+
 @Serializable
 data class KbFact(
     val subjectId: String,

@@ -126,6 +126,36 @@ class QuestionGeneratorTest {
     }
 
     @Test
+    fun foreignWorkIsFramedWithOriginalAndFrenchAndAcceptsEither() {
+        val entities = listOf(
+            KbEntity("w", "film", "Orig Film", labelFr = "Film Français", originalTitle = "Orig Film", originalLanguage = "en"),
+            KbEntity("p", "person", "Dir Ector"),
+            KbEntity("w2", "film", "Other Film"), KbEntity("w3", "film", "Third Film"),
+            KbEntity("w4", "film", "Fourth Film"), KbEntity("w5", "film", "Fifth Film"),
+            KbEntity("p2", "person", "Per Two"), KbEntity("p3", "person", "Per Three"), KbEntity("p4", "person", "Per Four")
+        )
+        val (base, gen) = small(entities, listOf(KbFact("w", "created_by", "p", role = "director")))
+        val qs = gen.generate(base.facts.first(), Random(1))
+        val asked = qs.single { it.direction == PhrasedQuestion.DIRECTION_TARGET }
+        assertTrue(asked.prompt, asked.prompt.contains("« Orig Film » (Film Français)"))
+        val reverse = qs.single { it.direction == PhrasedQuestion.DIRECTION_SUBJECT }
+        assertEquals("Orig Film (Film Français)", reverse.answer)
+        assertTrue(reverse.acceptableAnswers.containsAll(listOf("Orig Film", "Film Français", "Orig Film (Film Français)")))
+    }
+
+    @Test
+    fun namesOverlayFillsFrenchAndOriginalTitlesWithoutTouchingTheSeed() {
+        val real = kb.entitiesById.getValue("sunflowers")
+        val overlaid = KnowledgeBase.fromSeed { name ->
+            if (name == "names.json") """[{"id":"sunflowers","labelFr":"Les Tournesols","originalTitle":"Zonnebloemen","originalLanguage":"nl"}]"""
+            else File(assets, name).readText(Charsets.UTF_8)
+        }.entitiesById.getValue("sunflowers")
+        assertNull(real.labelFr)
+        assertEquals("Les Tournesols", overlaid.labelFr)
+        assertEquals("Zonnebloemen", overlaid.originalTitle)
+    }
+
+    @Test
     fun imageQuestionIsDroppedWhenItsAnswerWouldSpoilTheTitle() {
         val base = KnowledgeBase(
             emptyList(),

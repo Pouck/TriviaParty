@@ -178,6 +178,16 @@ class Phraser(private val rules: PhrasingRules, private val entity: (String) -> 
 
     private fun isWork(e: KbEntity) = effectiveType(e) in WORKS
 
+    /**
+     * A work named in a question: « Titre » in French, or « Original » (Titre français) when the
+     * work has an original title in another language that differs from the French one.
+     */
+    private fun workTitle(e: KbEntity): String {
+        val french = label(e)
+        val original = e.originalTitle?.takeIf { it.isNotBlank() && !it.equals(french, ignoreCase = true) }
+        return if (original == null) "« $french »" else "« $original » ($french)"
+    }
+
     private fun defaultArticle(e: KbEntity, name: String): String {
         val t = e.type
         if (t == "organization" || t == "fictional-group") return if (name[0] in "AEIOUÉ") "l’" else "le"
@@ -203,16 +213,16 @@ class Phraser(private val rules: PhrasingRules, private val entity: (String) -> 
         if (e.type == "style" && bare != "Renaissance") bare.substring(0, 1).lowercase() + bare.substring(1) else bare
 
     private fun nounPhrase(e: KbEntity): String {
-        if (isWork(e)) return "« ${label(e)} »"
+        if (isWork(e)) return workTitle(e)
         val (a, rawBare) = parts(e)
         val b = styleBare(e, rawBare)
         return if (a.isEmpty()) b else if (a == "l’") a + b else "$a $b"
     }
 
-    private fun bare(e: KbEntity): String = if (isWork(e)) "« ${label(e)} »" else parts(e).second
+    private fun bare(e: KbEntity): String = if (isWork(e)) workTitle(e) else parts(e).second
 
     private fun de(e: KbEntity): String {
-        if (isWork(e)) return "de « ${label(e)} »"
+        if (isWork(e)) return "de " + workTitle(e)
         val (a, rawBare) = parts(e)
         val b = styleBare(e, rawBare)
         return when (a) {

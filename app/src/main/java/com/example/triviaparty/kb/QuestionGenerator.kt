@@ -127,7 +127,7 @@ class QuestionGenerator(
                 else -> return@mapNotNull null // dates and hand-written questions are not generated here
             }
             val shown = plainName(answerEntity)
-            val acceptable = (listOf(shown, phrased.answer) + answerEntity.aliases).distinct()
+            val acceptable = acceptedAnswers(answerEntity, shown, phrased.answer)
             val wrong = distractors(answerEntity, anchor, random, fact)
             val options: List<String>
             val index: Int?
@@ -171,7 +171,7 @@ class QuestionGenerator(
         val all = if (wrong.size == choiceCount - 1) (wrong.map { plainName(it) } + shown).shuffled(random) else emptyList()
         return GeneratedQuestion(
             id = "gen:identify:${entity.id}", prompt = prompt, answer = shown,
-            acceptableAnswers = (listOf(shown, entity.displayName) + entity.aliases).distinct(),
+            acceptableAnswers = acceptedAnswers(entity, shown, entity.displayName),
             options = all, correctIndex = if (all.isEmpty()) null else all.indexOf(shown),
             direction = PhrasedQuestion.DIRECTION_IDENTIFY, fact = null, angle = "identify",
             subjectIds = listOf(entity.id), categoryIds = entity.categoryIds, imagePath = image,
@@ -196,12 +196,23 @@ class QuestionGenerator(
      */
     fun plainName(e: KbEntity): String {
         val name = e.displayName
-        return if (phraser.effectiveType(e) in TITLED_TYPES) name.replace(SUFFIX, "").ifEmpty { name } else name
+        val french = if (phraser.effectiveType(e) in TITLED_TYPES) name.replace(SUFFIX, "").ifEmpty { name } else name
+        // A work originally in another language is shown as "Original (Français)".
+        val original = e.originalTitle?.takeIf { it.isNotBlank() && !it.equals(french, ignoreCase = true) }
+        return if (original == null) french else "$original ($french)"
     }
+
+    /**
+     * What a player may type: the displayed form, the French title, the original title and the
+     * stored label, with any disambiguation suffix removed, plus aliases.
+     */
+    private fun acceptedAnswers(e: KbEntity, shown: String, phrased: String): List<String> =
+        (listOf(shown, phrased) + e.acceptedTitles + e.acceptedTitles.map { it.replace(SUFFIX, "").ifEmpty { it } } + e.aliases)
+            .map { it.trim() }.filter { it.isNotEmpty() }.distinct()
 
     /** Every way the work is named (display name, plain title, label, aliases), lower-cased. */
     private fun namesOf(e: KbEntity): Set<String> =
-        (listOf(e.displayName, plainName(e), e.label) + e.aliases).map { normalize(it) }.filter { it.length >= 3 }.toSet()
+        (e.acceptedTitles + plainName(e) + e.aliases).map { normalize(it) }.filter { it.length >= 3 }.toSet()
 
     private fun mentionsAny(text: String, names: Set<String>): Boolean {
         val t = normalize(text)

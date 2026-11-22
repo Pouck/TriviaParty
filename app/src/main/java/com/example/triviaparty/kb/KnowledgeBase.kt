@@ -65,13 +65,28 @@ class KnowledgeBase(
         private val json = Json { ignoreUnknownKeys = true }
 
         /** Parses the five seed files; [read] returns a file's text by name (e.g. from assets/kb-seed). */
-        fun fromSeed(read: (String) -> String): KnowledgeBase = KnowledgeBase(
+        fun fromSeed(read: (String) -> String): KnowledgeBase {
+            val names = nameOverrides(read)
+            return KnowledgeBase(
             categories = json.decodeFromString(ListSerializer(KbCategory.serializer()), read("categories.json")),
-            entities = json.decodeFromString(ListSerializer(KbEntity.serializer()), read("entities.json")),
+            entities = json.decodeFromString(ListSerializer(KbEntity.serializer()), read("entities.json")).map { e ->
+                // Reviewed names (names.json, optional) overlay the seed without editing it.
+                val n = names[e.id] ?: return@map e
+                e.copy(
+                    labelFr = n.labelFr?.takeIf { it.isNotBlank() } ?: e.labelFr,
+                    originalTitle = n.originalTitle?.takeIf { it.isNotBlank() } ?: e.originalTitle,
+                    originalLanguage = n.originalLanguage?.takeIf { it.isNotBlank() } ?: e.originalLanguage
+                )
+            },
             facts = json.decodeFromString(ListSerializer(KbFact.serializer()), read("facts.json")),
             questions = json.decodeFromString(ListSerializer(KbQuestion.serializer()), read("questions.json")),
             media = json.decodeFromString(ListSerializer(KbMedia.serializer()), read("media.json"))
-        )
+            )
+        }
+
+        private fun nameOverrides(read: (String) -> String): Map<String, KbNameOverride> =
+            runCatching { json.decodeFromString(ListSerializer(KbNameOverride.serializer()), read("names.json")) }
+                .getOrDefault(emptyList()).associateBy { it.id }
 
         /** Loads the seed bundled with the app. */
         fun fromAssets(context: android.content.Context): KnowledgeBase =
