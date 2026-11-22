@@ -33,9 +33,10 @@ class QuestionGeneratorTest {
     @Test
     fun noWrongOptionIsLinkedToTheAnswerOrTheAskedEntity() {
         val offenders = mutableListOf<String>()
-        generator.generateAll(Random(2)).filter { it.isMultipleChoice }.forEach { q ->
-            val asked = if (q.direction == PhrasedQuestion.DIRECTION_TARGET) q.fact.subjectId else q.fact.targetId!!
-            val answerId = if (q.direction == PhrasedQuestion.DIRECTION_TARGET) q.fact.targetId!! else q.fact.subjectId
+        generator.generateAll(Random(2)).filter { it.fact != null && it.isMultipleChoice }.forEach { q ->
+            val askingTarget = q.direction != PhrasedQuestion.DIRECTION_SUBJECT
+            val asked = if (askingTarget) q.fact!!.subjectId else q.fact!!.targetId!!
+            val answerId = if (askingTarget) q.fact!!.targetId!! else q.fact!!.subjectId
             val linked = kb.linkedEntityIds(asked) + kb.linkedEntityIds(answerId) + asked + answerId
             q.options.forEachIndexed { i, text ->
                 if (i != q.correctIndex && kb.entities.any { it.displayName == text && it.id in linked }) offenders += "${q.id}: $text"
@@ -49,14 +50,14 @@ class QuestionGeneratorTest {
         val all = generator.generateAll(Random(4))
         val leaks = all.flatMap { q -> (q.options + q.answer).filter { Regex("""\([^)]*\)$""").containsMatchIn(it) && !it.contains("attribué") }.map { "${q.id}: $it" } }
         assertTrue(leaks.take(5).toString(), leaks.isEmpty())
-        val venus = all.first { it.fact.subjectId == "the-birth-of-venus-by-sandro-botticelli" || it.fact.targetId == "the-birth-of-venus-by-sandro-botticelli" }
+        val venus = all.filter { it.fact != null }.first { it.fact!!.subjectId == "the-birth-of-venus-by-sandro-botticelli" || it.fact!!.targetId == "the-birth-of-venus-by-sandro-botticelli" }
         assertTrue(venus.acceptableAnswers.any { it == "La Naissance de Vénus" } || venus.answer != "La Naissance de Vénus (Botticelli)")
     }
 
     @Test
     fun ambiguousTitleIsAskedOnlyWithTheImageShown() {
         val all = generator.generateAll(Random(6))
-        val venusAsks = all.filter { it.fact.subjectId == "the-birth-of-venus-by-sandro-botticelli" && it.fact.predicate == "created_by" }
+        val venusAsks = all.filter { it.fact != null }.filter { it.fact!!.subjectId == "the-birth-of-venus-by-sandro-botticelli" && it.fact!!.predicate == "created_by" }
         // No question puts the ambiguous title in the prompt...
         assertTrue(venusAsks.none { it.direction == PhrasedQuestion.DIRECTION_TARGET })
         // ...but the image variant exists, names no title, and carries the image to show.
@@ -66,19 +67,45 @@ class QuestionGeneratorTest {
         assertFalse(image.prompt.contains("Vénus"))
         assertEquals("Sandro Botticelli", image.answer)
         // Questions that show their title never carry an image requirement.
-        assertTrue(all.filter { it.direction != PhrasedQuestion.DIRECTION_TARGET_IMAGE }.all { it.imagePath == null })
+        assertTrue(all.filter { it.direction == PhrasedQuestion.DIRECTION_TARGET || it.direction == PhrasedQuestion.DIRECTION_SUBJECT }.all { it.imagePath == null })
     }
 
     @Test
     fun imageQuestionsNeverNameTheWorkAndTitleQuestionsAreFlagged() {
         val all = generator.generateAll(Random(8))
-        val images = all.filter { it.imagePath != null }
+        val images = all.filter { it.direction == PhrasedQuestion.DIRECTION_TARGET_IMAGE }
         assertTrue(images.isNotEmpty())
         images.forEach { assertFalse(it.id, it.showsSubjectTitle) }
         // Asking with the title shown is flagged so the game never pairs it with that work's image.
-        val titled = all.filter { it.direction == PhrasedQuestion.DIRECTION_TARGET && it.fact.predicate == "created_by" }
+        val titled = all.filter { it.direction == PhrasedQuestion.DIRECTION_TARGET && it.fact!!.predicate == "created_by" }
         assertTrue(titled.isNotEmpty())
         titled.forEach { assertTrue(it.id, it.showsSubjectTitle) }
+    }
+
+    @Test
+    fun oneSubjectIsAvailableFromSeveralAngles() {
+        // The pool must keep every angle (title asked, image asked, "what is this?"); choosing among
+        // them is the sampler's job. Check a well-known painting that is not ambiguous.
+        val all = generator.generateAll(Random(10))
+        val bySubject = all.flatMap { q -> q.subjectIds.map { it to q } }.groupBy({ it.first }, { it.second })
+        val rich = bySubject.filter { (_, qs) ->
+            val d = qs.map { it.direction }.toSet()
+            PhrasedQuestion.DIRECTION_TARGET in d && PhrasedQuestion.DIRECTION_TARGET_IMAGE in d && PhrasedQuestion.DIRECTION_IDENTIFY in d
+        }
+        assertTrue("subjects with title + image + identify angles: ${rich.size}", rich.size >= 5)
+        rich.values.forEach { qs -> assertEquals(qs.map { it.id }.size, qs.map { it.id }.distinct().size) }
+    }
+
+    @Test
+    fun identificationQuestionsShowTheImageAndNeverNameTheWorkInThePrompt() {
+        val identify = generator.generateAll(Random(11)).filter { it.direction == PhrasedQuestion.DIRECTION_IDENTIFY }
+        assertTrue("identify questions: ${identify.size}", identify.size > 100)
+        identify.forEach { q ->
+            assertNotNull(q.id, q.imagePath)
+            val entity = kb.entitiesById.getValue(q.subjectIds.single())
+            assertFalse(q.id, q.prompt.lowercase().contains(entity.displayName.lowercase()))
+            if (q.isMultipleChoice) assertEquals(q.answer, q.options[q.correctIndex!!])
+        }
     }
 
     @Test

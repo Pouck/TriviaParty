@@ -15,7 +15,10 @@ data class GeneratedQuestion(
     val options: List<String>,
     val correctIndex: Int?,
     val direction: String,
-    val fact: KbFact,
+    /** The relation this question comes from; null for identification questions (one per image). */
+    val fact: KbFact?,
+    /** The angle on the subject, e.g. "created_by/peintre → cible (image)"; lets a sampler vary angles. */
+    val angle: String,
     val subjectIds: List<String>,
     val categoryIds: List<String>,
     /** Set when the question only makes sense with this image shown (the title is not in the prompt). */
@@ -98,7 +101,7 @@ class QuestionGenerator(
         val target = fact.targetId?.let { kb.entitiesById[it] } ?: return emptyList()
         if (isPlaceholderName(subject) || isPlaceholderName(target)) return emptyList()
         val image = kb.media.firstOrNull { it.subjectId == subject.id }?.path
-        val imageVariant = if (subject.ambiguousTitle && image != null) phraser.imageQuestion(fact) else null
+        val imageVariant = if (image != null) phraser.imageQuestion(fact) else null
         return (phraser.questions(fact) + listOfNotNull(imageVariant)).mapNotNull { phrased ->
             val (answerEntity, anchor) = when (phrased.direction) {
                 PhrasedQuestion.DIRECTION_TARGET, PhrasedQuestion.DIRECTION_TARGET_IMAGE -> target to subject
@@ -125,6 +128,7 @@ class QuestionGenerator(
             // An image question that would name the work in its prompt, options or answer is dropped.
             if (isImageQuestion && titleShown) return@mapNotNull null
             GeneratedQuestion(
+                angle = "${fact.predicate}${fact.role?.let { "/$it" }.orEmpty()} ${phrased.direction}",
                 id = "gen:${fact.predicate}:${fact.subjectId}:${fact.targetId}:${fact.role.orEmpty()}:${phrased.direction}",
                 prompt = phrased.question, answer = shown, acceptableAnswers = acceptable,
                 options = options, correctIndex = index, direction = phrased.direction, fact = fact,
@@ -136,9 +140,36 @@ class QuestionGenerator(
         }
     }
 
-    /** Questions for every relation fact in the knowledge base. */
+    /**
+     * "What is this?" with the entity's image shown and its name asked. The title is the answer
+     * (and among the options), so only the prompt must not give it away.
+     */
+    fun identify(entity: KbEntity, random: Random = Random.Default): GeneratedQuestion? {
+        val image = kb.media.firstOrNull { it.subjectId == entity.id }?.path ?: return null
+        val prompt = phraser.identifyQuestion(entity) ?: return null
+        if (isPlaceholderName(entity) || mentionsAny(prompt, namesOf(entity))) return null
+        val shown = plainName(entity)
+        val wrong = distractors(entity, entity, random)
+        val all = if (wrong.size == choiceCount - 1) (wrong.map { plainName(it) } + shown).shuffled(random) else emptyList()
+        return GeneratedQuestion(
+            id = "gen:identify:${entity.id}", prompt = prompt, answer = shown,
+            acceptableAnswers = (listOf(shown, entity.displayName) + entity.aliases).distinct(),
+            options = all, correctIndex = if (all.isEmpty()) null else all.indexOf(shown),
+            direction = PhrasedQuestion.DIRECTION_IDENTIFY, fact = null, angle = "identify",
+            subjectIds = listOf(entity.id), categoryIds = entity.categoryIds, imagePath = image,
+            showsSubjectTitle = true
+        )
+    }
+
+    /**
+     * The whole pool of valid questions: every angle on every subject (relation asked in both
+     * directions, each with the title shown and, where an image exists, with the image shown, plus
+     * identification). Choosing among them, and keeping one subject's angles from giving each other
+     * away, is the sampler's job, not the pool's.
+     */
     fun generateAll(random: Random = Random.Default): List<GeneratedQuestion> =
-        kb.facts.filter { it.isRelation }.flatMap { generate(it, random) }
+        kb.facts.filter { it.isRelation }.flatMap { generate(it, random) } +
+            kb.entities.mapNotNull { identify(it, random) }
 
     /**
      * Name as shown in options and answers. A trailing disambiguation such as "(Botticelli)" on a

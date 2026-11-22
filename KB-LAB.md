@@ -46,3 +46,10 @@ Full background and rules: `game-library/kb-seed/HANDOFF.md` and `REPORT.md`.
 - A work flagged `ambiguousTitle` is not asked "who made it?" with its title in the prompt. If it has an image, an image variant is generated instead ("Qui a peint ce tableau ?", direction `→ cible (image)`) and `GeneratedQuestion.imagePath` says which image the game must show. Whether to play it that way is the game's decision; the generator only guarantees the prompt is not ambiguous.
 - Only the "who made it" wording is derived for the image variant; other templates are not (returns nothing rather than guessing).
 - Spoiler rule: a question whose prompt, options or answer contains the work's name (display name, plain title, label or alias) has `showsSubjectTitle = true` and must never be played with that work's image revealed. Image questions are generated only when the title is absent everywhere; otherwise they are dropped. (Tests: `imageQuestionsNeverNameTheWorkAndTitleQuestionsAreFlagged`, `imageQuestionIsDroppedWhenItsAnswerWouldSpoilTheTitle`.)
+
+### The pool is every angle; sampling is separate
+- `generateAll` returns the full pool of valid questions. For one subject that can include: relation asked with the title shown, relation asked with the image shown ("Qui a peint ce tableau ?", "Quel est le style de cette sculpture ?"), the reverse direction, and identification ("Quel est le titre de ce tableau ?"). Each has an `angle` and unique id.
+- The image variant exists for every entity with an image (not only ambiguous titles). Ambiguous titles are the only ones whose title-shown "who made it" is suppressed.
+- Spoiler rule refined: an image question never names the work, except identification where the title is the answer (only its prompt must be clean).
+- Seed pool today: 1,475 questions (364 relation→target, 369 relation→subject, 277 relation→target with image, 465 identification).
+- Picking among angles, and keeping one subject's angles from giving each other away in the same game, is the sampler's job (not built yet). A style angle needs `in_style` facts, which exist only in the unmerged proposals.

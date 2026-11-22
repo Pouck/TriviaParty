@@ -41,6 +41,7 @@ data class PhrasedQuestion(val direction: String, val question: String, val answ
         const val DIRECTION_TARGET = "→ cible"   // asks for the target, given the subject
         const val DIRECTION_SUBJECT = "→ sujet"  // asks for the subject, given the target
         const val DIRECTION_TARGET_IMAGE = "→ cible (image)" // title hidden, the image is shown instead
+        const val DIRECTION_IDENTIFY = "identification (image)" // "what is this?", image shown, name asked
         const val DIRECTION_DATE = "année"
         const val DIRECTION_MANUAL = "—"          // needs a hand-written question
     }
@@ -75,27 +76,49 @@ class Phraser(private val rules: PhrasingRules, private val entity: (String) -> 
         return out
     }
 
+    /** "ce tableau", "cette sculpture"...: how a question refers to an entity whose image is shown. */
+    private fun demonstrative(e: KbEntity): Pair<String, String>? = when (effectiveType(e)) {
+        "painting" -> "ce" to "tableau"
+        "sculpture" -> "cette" to "sculpture"
+        "building-or-site", "museum", "landscape", "place" -> "ce" to "lieu"
+        "fictional-character" -> "ce" to "personnage"
+        "animal" -> "cet" to "animal"
+        "person", "political-figure" -> "cette" to "personne"
+        else -> null
+    }
+
     /**
-     * "Who made it?" for a work whose title is NOT shown (an image is revealed instead), so an
-     * ambiguous title is no obstacle: "Qui a peint ce tableau ?". Only for rules that ask with a
-     * plain {s}; null when the wording cannot be derived safely.
+     * The same relation question asked about an entity whose image is revealed instead of its
+     * name: "Qui a peint ce tableau ?", "Quel est le style de cette sculpture ?". Works for any
+     * rule that refers to the subject with {s} or {de_s} (and any noun before it, "le personnage
+     * {s}" becoming "ce personnage"); null when the wording cannot be derived safely.
      */
     fun imageQuestion(fact: KbFact): PhrasedQuestion? {
         val subject = entity(fact.subjectId) ?: return null
         val target = fact.targetId?.let(entity) ?: return null
         val rule = pick(rules.relations[fact.predicate] ?: return null, subject, target, fact.role,
             fact.predicate in EFFECTIVE_TYPE_PREDICATES) ?: return null
-        val template = rule.target?.takeIf { !rule.needsHuman && it.contains("{s}") && !it.contains("{s_") } ?: return null
-        val demonstrative = when (effectiveType(subject)) {
-            "painting" -> "ce tableau"
-            "sculpture" -> "cette sculpture"
-            "building-or-site", "museum", "landscape", "place" -> "ce lieu"
-            else -> "cette œuvre"
+        var template = rule.target?.takeIf { !rule.needsHuman } ?: return null
+        val (article, noun) = demonstrative(subject) ?: return null
+        template = NOUN_BEFORE_SUBJECT.replace(template) { m ->
+            val gender = if (m.groupValues[1] == "la") "cette" else "ce"
+            "$gender ${m.groupValues[2]}"
         }
-        val other = Regex("""\{(?!s\})\w+\}""").find(template)
-        if (other != null) return null
+        template = template.replace("{de_s}", "de $article $noun").replace("{s}", "$article $noun")
+        if (PLACEHOLDER.containsMatchIn(template.replace(Regex("""\{(t|de_t|loc_t|role|role_art|role_def)\}"""), ""))) return null
         return PhrasedQuestion(PhrasedQuestion.DIRECTION_TARGET_IMAGE,
-            capitalize(template.replace("{s}", demonstrative)), label(target))
+            capitalize(format(template, null, target, fact.role)), label(target))
+    }
+
+    /** "What is this work called?" for an entity shown by its image; null for types without wording. */
+    fun identifyQuestion(entity: KbEntity): String? = when (effectiveType(entity)) {
+        "painting" -> "Quel est le titre de ce tableau ?"
+        "sculpture" -> "Quel est le titre de cette sculpture ?"
+        "building-or-site", "museum", "landscape", "place" -> "Quel est ce lieu ?"
+        "fictional-character" -> "Quel est ce personnage ?"
+        "animal" -> "Quel est cet animal ?"
+        "person", "political-figure" -> "Qui est cette personne ?"
+        else -> null
     }
 
     private fun dated(fact: KbFact, subject: KbEntity): List<PhrasedQuestion> {
@@ -230,6 +253,7 @@ class Phraser(private val rules: PhrasingRules, private val entity: (String) -> 
         val WHITESPACE = Regex("""\s+""")
         val PARENTHESES = Regex("""\s*\(.*?\)""")
         val PLACEHOLDER = Regex("""\{(\w+)\}""")
+        val NOUN_BEFORE_SUBJECT = Regex("""\b(le|la)\s+(\p{L}+)\s+\{s\}""")
         const val VOWELS = "AEIOUÉÈÊÀÂÎÔÛHaeiouéèêàâîôû"
         val FEMININE_ROLES = setOf("chatte parlante", "navigatrice")
         val ROLE_ARTICLE = mapOf(
