@@ -79,8 +79,9 @@ class Phraser(private val rules: PhrasingRules, private val entity: (String) -> 
     /** "ce tableau", "cette sculpture"...: how a question refers to an entity whose image is shown. */
     private fun demonstrative(e: KbEntity): Pair<String, String>? = when (effectiveType(e)) {
         "painting" -> "ce" to "tableau"
-        "sculpture" -> "cette" to "sculpture"
-        "building-or-site", "museum", "landscape", "place" -> "ce" to "lieu"
+        "sculpture" -> "cette" to "œuvre"
+        "building-or-site", "museum" -> "cet" to "édifice"
+        "landscape", "place" -> "ce" to "lieu"
         "fictional-character" -> "ce" to "personnage"
         "animal" -> "cet" to "animal"
         "person", "political-figure" -> "cette" to "personne"

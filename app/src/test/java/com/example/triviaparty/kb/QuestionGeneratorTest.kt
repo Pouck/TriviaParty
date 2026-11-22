@@ -109,6 +109,23 @@ class QuestionGeneratorTest {
     }
 
     @Test
+    fun creatorOptionsForACharacterAreOtherCharacterCreatorsNotPainters() {
+        val phraser = Phraser(rules) { kb.entitiesById[it] }
+        val characterCreators = kb.facts.filter { f ->
+            f.predicate == "created_by" && f.targetId != null &&
+                kb.entitiesById[f.subjectId]?.let { phraser.effectiveType(it) } == "fictional-character"
+        }.mapNotNull { kb.entitiesById[it.targetId!!]?.displayName }.toSet()
+        val questions = generator.generateAll(Random(12)).filter { q ->
+            q.isMultipleChoice && q.direction != PhrasedQuestion.DIRECTION_IDENTIFY && q.fact!!.predicate == "created_by" &&
+                q.direction != PhrasedQuestion.DIRECTION_SUBJECT &&
+                kb.entitiesById[q.fact!!.subjectId]?.let { phraser.effectiveType(it) } == "fictional-character"
+        }
+        assertTrue(questions.size > 20)
+        val clean = questions.count { q -> q.options.all { it in characterCreators } }
+        assertTrue("$clean of ${questions.size} have only character creators", clean >= questions.size * 0.9)
+    }
+
+    @Test
     fun imageQuestionIsDroppedWhenItsAnswerWouldSpoilTheTitle() {
         val base = KnowledgeBase(
             emptyList(),

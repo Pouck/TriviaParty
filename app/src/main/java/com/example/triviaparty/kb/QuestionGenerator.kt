@@ -62,12 +62,30 @@ class QuestionGenerator(
     private fun roleKey(fact: KbFact): String? =
         fact.role?.takeIf { it.isNotBlank() }?.let { "${fact.predicate}/${it.lowercase()}" }
 
+    /**
+     * True when [other] stands in the same kind of relation as the answer: another creator of the
+     * same kind of thing (a comic author for a character question, not a painter), another
+     * franchise of the same kind of subject, and so on.
+     */
+    private fun playsSameRole(other: KbEntity, fact: KbFact, anchor: KbEntity, answerIsTarget: Boolean): Boolean {
+        val anchorType = phraser.effectiveType(anchor)
+        fun typeOf(id: String?) = id?.let { kb.entitiesById[it] }?.let(phraser::effectiveType)
+        return if (answerIsTarget) {
+            kb.relationsByTarget[other.id].orEmpty().any { it.predicate == fact.predicate && typeOf(it.subjectId) == anchorType }
+        } else {
+            kb.factsBySubject[other.id].orEmpty().any { it.predicate == fact.predicate && typeOf(it.targetId) == anchorType }
+        }
+    }
+
     private fun isRoot(categoryId: String) = kb.categoriesById[categoryId]?.parentId == null
 
     /** Higher is a better (harder) distractor. */
-    private fun closeness(answer: KbEntity, other: KbEntity, roleKey: String?): Int {
+    private fun closeness(answer: KbEntity, other: KbEntity, fact: KbFact?, anchor: KbEntity): Int {
         var score = 0
-        if (roleKey != null && roleKey in roleKeys(other.id)) score += 6
+        if (fact != null) {
+            if (playsSameRole(other, fact, anchor, answerIsTarget = fact.targetId == answer.id)) score += 6
+            roleKey(fact)?.let { if (it in roleKeys(other.id)) score += 2 }
+        }
         if (franchises(answer.id).intersect(franchises(other.id)).isNotEmpty()) score += 4
         val shared = answer.categoryIds.intersect(other.categoryIds.toSet())
         if (shared.any { !isRoot(it) }) score += 2 else if (shared.isNotEmpty()) score += 1
@@ -75,7 +93,7 @@ class QuestionGenerator(
     }
 
     /** Wrong answers for [answer] when asking about [anchor]; fewer than needed means fall back. */
-    fun distractors(answer: KbEntity, anchor: KbEntity, random: Random, roleKey: String? = null): List<KbEntity> {
+    fun distractors(answer: KbEntity, anchor: KbEntity, random: Random, fact: KbFact? = null): List<KbEntity> {
         val forbidden = HashSet<String>().apply {
             add(answer.id); add(anchor.id)
             addAll(kb.linkedEntityIds(answer.id)); addAll(kb.linkedEntityIds(anchor.id))
@@ -84,9 +102,9 @@ class QuestionGenerator(
             add(normalize(plainName(answer))); answer.aliases.forEach { add(normalize(it)) }
         }
         val pool = byType[phraser.effectiveType(answer)].orEmpty()
-            .filter { it.id !in forbidden && normalize(plainName(it)) !in taken }
+            .filter { it.id !in forbidden && normalize(plainName(it)) !in taken && !isPlaceholderName(it) }
             .shuffled(random)
-            .sortedByDescending { closeness(answer, it, roleKey) }
+            .sortedByDescending { closeness(answer, it, fact, anchor) }
         val picked = mutableListOf<KbEntity>()
         for (candidate in pool) {
             if (picked.size == choiceCount - 1) break
@@ -110,7 +128,7 @@ class QuestionGenerator(
             }
             val shown = plainName(answerEntity)
             val acceptable = (listOf(shown, phrased.answer) + answerEntity.aliases).distinct()
-            val wrong = distractors(answerEntity, anchor, random, roleKey(fact))
+            val wrong = distractors(answerEntity, anchor, random, fact)
             val options: List<String>
             val index: Int?
             if (wrong.size == choiceCount - 1) {
