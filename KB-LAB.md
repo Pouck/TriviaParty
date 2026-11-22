@@ -32,3 +32,11 @@ Full background and rules: `game-library/kb-seed/HANDOFF.md` and `REPORT.md`.
 
 ## Tests
 - Unit tests now run one JVM per test class (`forkEvery = 1` in `app/build.gradle.kts`): `QuestionBankRepository` is a global singleton and class order used to change results.
+
+## Question generator (`kb/QuestionGenerator.kt`)
+- Turns every relation fact into questions in both directions using `Phraser`; 733 questions from the seed, 724 multiple choice (4 options), the rest written-answer.
+- Distractors: same type as the answer; ranked by same fact role (e.g. other architects), same franchise, then shared category. Never an entity linked to the answer or to the asked-about entity by any relation, never a question placeholder or a duplicate of the answer's name or aliases. Fewer than 3 candidates: written-answer fallback.
+- Entities named "Unknown" are skipped (data gap in the seed).
+- Dated facts and hand-written (`related_to`) questions are not generated yet.
+- Known limit: the seed does not list every true relation, so a distractor can occasionally be a correct answer the data does not know about.
+- Tests: `QuestionGeneratorTest` (ids unique, no linked distractors, written fallback, franchise preference).

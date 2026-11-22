@@ -1,0 +1,132 @@
+package com.example.triviaparty.kb
+
+import kotlin.random.Random
+
+/**
+ * A question built from a relation. Either multiple choice ([options] has four entries and
+ * [correctIndex] points at [answer]) or, when too few safe wrong answers exist, a written answer
+ * ([options] empty). Nothing here touches the classic question bank.
+ */
+data class GeneratedQuestion(
+    val id: String,
+    val prompt: String,
+    val answer: String,
+    val acceptableAnswers: List<String>,
+    val options: List<String>,
+    val correctIndex: Int?,
+    val direction: String,
+    val fact: KbFact,
+    val subjectIds: List<String>,
+    val categoryIds: List<String>
+) {
+    val isMultipleChoice: Boolean get() = options.isNotEmpty()
+}
+
+/**
+ * Turns relation facts into French questions in both directions (via [Phraser]) and picks
+ * distractors under these rules (see HANDOFF.md):
+ *  - same type as the answer, preferring the same franchise ("series"), then the same specific
+ *    category, then the same root category;
+ *  - never an entity linked to the answer or to the entity being asked about by any relation,
+ *    so a wrong option can never also be right;
+ *  - never a question placeholder, never a duplicate or alias of the answer;
+ *  - fewer than [choiceCount] - 1 candidates: fall back to a written-answer question.
+ */
+class QuestionGenerator(
+    private val kb: KnowledgeBase,
+    private val phraser: Phraser,
+    private val choiceCount: Int = 4
+) {
+    private val byType: Map<String, List<KbEntity>> = kb.entities
+        .filter { phraser.effectiveType(it) != PLACEHOLDER_TYPE }
+        .groupBy { phraser.effectiveType(it) }
+
+    private fun franchises(id: String): Set<String> =
+        kb.factsBySubject[id].orEmpty().filter { it.predicate == "part_of_franchise" }.mapNotNull { it.targetId }.toSet()
+
+    /** "predicate/role" of every fact this entity takes part in, e.g. "created_by/architecte". */
+    private fun roleKeys(id: String): Set<String> =
+        (kb.factsBySubject[id].orEmpty() + kb.relationsByTarget[id].orEmpty()).mapNotNull { roleKey(it) }.toSet()
+
+    private fun roleKey(fact: KbFact): String? =
+        fact.role?.takeIf { it.isNotBlank() }?.let { "${fact.predicate}/${it.lowercase()}" }
+
+    private fun isRoot(categoryId: String) = kb.categoriesById[categoryId]?.parentId == null
+
+    /** Higher is a better (harder) distractor. */
+    private fun closeness(answer: KbEntity, other: KbEntity, roleKey: String?): Int {
+        var score = 0
+        if (roleKey != null && roleKey in roleKeys(other.id)) score += 6
+        if (franchises(answer.id).intersect(franchises(other.id)).isNotEmpty()) score += 4
+        val shared = answer.categoryIds.intersect(other.categoryIds.toSet())
+        if (shared.any { !isRoot(it) }) score += 2 else if (shared.isNotEmpty()) score += 1
+        return score
+    }
+
+    /** Wrong answers for [answer] when asking about [anchor]; fewer than needed means fall back. */
+    fun distractors(answer: KbEntity, anchor: KbEntity, random: Random, roleKey: String? = null): List<KbEntity> {
+        val forbidden = HashSet<String>().apply {
+            add(answer.id); add(anchor.id)
+            addAll(kb.linkedEntityIds(answer.id)); addAll(kb.linkedEntityIds(anchor.id))
+        }
+        val taken = HashSet<String>().apply {
+            add(normalize(answer.displayName)); answer.aliases.forEach { add(normalize(it)) }
+        }
+        val pool = byType[phraser.effectiveType(answer)].orEmpty()
+            .filter { it.id !in forbidden && normalize(it.displayName) !in taken }
+            .shuffled(random)
+            .sortedByDescending { closeness(answer, it, roleKey) }
+        val picked = mutableListOf<KbEntity>()
+        for (candidate in pool) {
+            if (picked.size == choiceCount - 1) break
+            if (picked.none { normalize(it.displayName) == normalize(candidate.displayName) }) picked += candidate
+        }
+        return picked
+    }
+
+    /** Every question one fact can give (one per direction), multiple choice where possible. */
+    fun generate(fact: KbFact, random: Random = Random.Default): List<GeneratedQuestion> {
+        val subject = kb.entitiesById[fact.subjectId] ?: return emptyList()
+        val target = fact.targetId?.let { kb.entitiesById[it] } ?: return emptyList()
+        if (isPlaceholderName(subject) || isPlaceholderName(target)) return emptyList()
+        return phraser.questions(fact).mapNotNull { phrased ->
+            val (answerEntity, anchor) = when (phrased.direction) {
+                PhrasedQuestion.DIRECTION_TARGET -> target to subject
+                PhrasedQuestion.DIRECTION_SUBJECT -> subject to target
+                else -> return@mapNotNull null // dates and hand-written questions are not generated here
+            }
+            val acceptable = (listOf(phrased.answer) + answerEntity.aliases).distinct()
+            val wrong = distractors(answerEntity, anchor, random, roleKey(fact))
+            val options: List<String>
+            val index: Int?
+            if (wrong.size == choiceCount - 1) {
+                val all = (wrong.map { it.displayName } + phrased.answer).shuffled(random)
+                options = all
+                index = all.indexOf(phrased.answer)
+            } else {
+                options = emptyList()
+                index = null
+            }
+            GeneratedQuestion(
+                id = "gen:${fact.predicate}:${fact.subjectId}:${fact.targetId}:${fact.role.orEmpty()}:${phrased.direction}",
+                prompt = phrased.question, answer = phrased.answer, acceptableAnswers = acceptable,
+                options = options, correctIndex = index, direction = phrased.direction, fact = fact,
+                subjectIds = listOf(subject.id, target.id).distinct(),
+                categoryIds = (subject.categoryIds + target.categoryIds).distinct()
+            )
+        }
+    }
+
+    /** Questions for every relation fact in the knowledge base. */
+    fun generateAll(random: Random = Random.Default): List<GeneratedQuestion> =
+        kb.facts.filter { it.isRelation }.flatMap { generate(it, random) }
+
+    /** Entities literally named "Unknown" are data gaps, not answers. */
+    private fun isPlaceholderName(e: KbEntity) = normalize(e.displayName) in setOf("unknown", "inconnu", "?")
+
+    private fun normalize(text: String) = text.trim().lowercase()
+
+    private companion object {
+        const val PLACEHOLDER_TYPE = "question-anchor"
+    }
+}

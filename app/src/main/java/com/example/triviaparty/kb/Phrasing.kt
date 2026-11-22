@@ -116,7 +116,8 @@ class Phraser(private val rules: PhrasingRules, private val entity: (String) -> 
 
     // ---- French noun-phrase helpers -------------------------------------------------------
 
-    private fun effectiveType(e: KbEntity): String {
+    /** Entity type, with generic question anchors resolved from their category. */
+    fun effectiveType(e: KbEntity): String {
         if (e.type != "question-anchor") return e.type
         val c = e.categoryIds.joinToString(" ")
         return when {
