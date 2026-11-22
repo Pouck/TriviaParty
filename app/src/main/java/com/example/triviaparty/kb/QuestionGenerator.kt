@@ -19,7 +19,13 @@ data class GeneratedQuestion(
     val subjectIds: List<String>,
     val categoryIds: List<String>,
     /** Set when the question only makes sense with this image shown (the title is not in the prompt). */
-    val imagePath: String? = null
+    val imagePath: String? = null,
+    /**
+     * True when the prompt, an option or the answer contains the name of the work the question is
+     * about. Such a question must never be played with that work's image revealed: it would be a
+     * spoiler. Image questions are generated only when this is false.
+     */
+    val showsSubjectTitle: Boolean = false
 ) {
     val isMultipleChoice: Boolean get() = options.isNotEmpty()
 }
@@ -112,13 +118,20 @@ class QuestionGenerator(
                 options = emptyList()
                 index = null
             }
+            val isImageQuestion = phrased.direction == PhrasedQuestion.DIRECTION_TARGET_IMAGE
+            val titleShown = namesOf(subject).let { names ->
+                (listOf(phrased.question, shown) + options).any { text -> mentionsAny(text, names) }
+            }
+            // An image question that would name the work in its prompt, options or answer is dropped.
+            if (isImageQuestion && titleShown) return@mapNotNull null
             GeneratedQuestion(
                 id = "gen:${fact.predicate}:${fact.subjectId}:${fact.targetId}:${fact.role.orEmpty()}:${phrased.direction}",
                 prompt = phrased.question, answer = shown, acceptableAnswers = acceptable,
                 options = options, correctIndex = index, direction = phrased.direction, fact = fact,
                 subjectIds = listOf(subject.id, target.id).distinct(),
                 categoryIds = (subject.categoryIds + target.categoryIds).distinct(),
-                imagePath = image.takeIf { phrased.direction == PhrasedQuestion.DIRECTION_TARGET_IMAGE }
+                imagePath = image.takeIf { isImageQuestion },
+                showsSubjectTitle = titleShown
             )
         }
     }
@@ -135,6 +148,15 @@ class QuestionGenerator(
     fun plainName(e: KbEntity): String {
         val name = e.displayName
         return if (phraser.effectiveType(e) in TITLED_TYPES) name.replace(SUFFIX, "").ifEmpty { name } else name
+    }
+
+    /** Every way the work is named (display name, plain title, label, aliases), lower-cased. */
+    private fun namesOf(e: KbEntity): Set<String> =
+        (listOf(e.displayName, plainName(e), e.label) + e.aliases).map { normalize(it) }.filter { it.length >= 3 }.toSet()
+
+    private fun mentionsAny(text: String, names: Set<String>): Boolean {
+        val t = normalize(text)
+        return names.any { it in t }
     }
 
     /** Entities literally named "Unknown" are data gaps, not answers. */

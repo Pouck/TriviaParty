@@ -70,6 +70,34 @@ class QuestionGeneratorTest {
     }
 
     @Test
+    fun imageQuestionsNeverNameTheWorkAndTitleQuestionsAreFlagged() {
+        val all = generator.generateAll(Random(8))
+        val images = all.filter { it.imagePath != null }
+        assertTrue(images.isNotEmpty())
+        images.forEach { assertFalse(it.id, it.showsSubjectTitle) }
+        // Asking with the title shown is flagged so the game never pairs it with that work's image.
+        val titled = all.filter { it.direction == PhrasedQuestion.DIRECTION_TARGET && it.fact.predicate == "created_by" }
+        assertTrue(titled.isNotEmpty())
+        titled.forEach { assertTrue(it.id, it.showsSubjectTitle) }
+    }
+
+    @Test
+    fun imageQuestionIsDroppedWhenItsAnswerWouldSpoilTheTitle() {
+        val base = KnowledgeBase(
+            emptyList(),
+            listOf(
+                KbEntity("work", "painting", "Rembrandt", ambiguousTitle = true),
+                KbEntity("painter", "person", "Rembrandt")
+            ),
+            listOf(KbFact("work", "created_by", "painter", role = "painter")),
+            emptyList(),
+            listOf(KbMedia("media/x.jpg", "work"))
+        )
+        val gen = QuestionGenerator(base, Phraser(rules) { base.entitiesById[it] })
+        assertTrue(gen.generate(base.facts.first(), Random(1)).none { it.imagePath != null })
+    }
+
+    @Test
     fun fallsBackToWrittenAnswerWhenTooFewCandidates() {
         val (base, gen) = small(
             listOf(KbEntity("a", "person", "Alice"), KbEntity("b", "person", "Bob"), KbEntity("w", "painting", "Work")),
