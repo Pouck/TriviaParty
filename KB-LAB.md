@@ -61,3 +61,8 @@ Full background and rules: `game-library/kb-seed/HANDOFF.md` and `REPORT.md`.
 - Data: entities gain optional `originalTitle` / `originalLanguage`. The seed does not say which works are foreign originals, and its `label` is not reliably the original (the Botticelli Venus label is an English description), so nothing is inferred.
 - Review sheet `game-library/kb-seed/review/noms_a_completer.csv`: the 576 real entities without a French name (197 high priority: works, animals, places, styles; 379 low: people, characters, franchises, mostly already French). Columns to fill: titre français, titre original, langue d'origine. Placeholder anchors are excluded.
 - Reviewed answers go in `assets/kb-seed/names.json` (optional overlay, `[{id, labelFr, originalTitle, originalLanguage}]`), applied on load; the seed files stay untouched.
+
+### Web-sourced name proposals
+- `game-library/kb-seed/review/noms_propositions.csv`: proposals for the 197 high-priority rows of `noms_a_completer.csv`, produced by `tools/lookup-names.mjs` (English Wikipedia title -> French language link and Wikidata French label; only entity names are sent). Columns added: source, confiance (Haute/Moyenne/Faible/Aucune), décision (blank, for Pierre).
+- These are proposals, not facts: nothing is merged into `names.json` until a row is marked accepted. Wikipedia/Wikidata often give the Latin name for animals (left blank), and search-based matches (Faible) are sometimes wrong.
+- Original titles are proposed only for books and films: Wikidata gives an English title for many paintings that are not English works, and visual art has no original language.
