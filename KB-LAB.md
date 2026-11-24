@@ -72,3 +72,10 @@ Full background and rules: `game-library/kb-seed/HANDOFF.md` and `REPORT.md`.
 (planet, mythology, painting...) instead of stopping at a disambiguation page, then tries French
 Wikipedia directly for labels that are already French. Wikipedia's own "(…)" suffix is stripped from
 the proposed name. 11 more rows filled; they are marked "deuxième passe" and rated Moyenne.
+
+### Dropped entities (`dropped.json`)
+Five placeholder answers that are sentences, not things ("Un clocher", "Spectacles et combats",
+"Un oculus circulaire", and two long explanations) are removed at load time. The seed is untouched;
+the original hand-written questions still exist. The remaining incomplete placeholders (Le Pérou,
+L'Égypte, Le bouddhisme...) are the targets of proposed relations (`machu-picchu located_in le-perou`
+etc.) and become whole once those proposals are merged.

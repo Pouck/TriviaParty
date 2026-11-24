@@ -1,6 +1,7 @@
 package com.example.triviaparty.kb
 
 import kotlinx.serialization.builtins.ListSerializer
+import kotlinx.serialization.builtins.serializer
 import kotlinx.serialization.json.Json
 
 /** In-memory view of the seed with the indexes a question generator needs. */
@@ -67,9 +68,10 @@ class KnowledgeBase(
         /** Parses the five seed files; [read] returns a file's text by name (e.g. from assets/kb-seed). */
         fun fromSeed(read: (String) -> String): KnowledgeBase {
             val names = nameOverrides(read)
+            val dropped = droppedIds(read)
             return KnowledgeBase(
             categories = json.decodeFromString(ListSerializer(KbCategory.serializer()), read("categories.json")),
-            entities = json.decodeFromString(ListSerializer(KbEntity.serializer()), read("entities.json")).map { e ->
+            entities = json.decodeFromString(ListSerializer(KbEntity.serializer()), read("entities.json")).filter { it.id !in dropped }.map { e ->
                 // Reviewed names (names.json, optional) overlay the seed without editing it.
                 val n = names[e.id] ?: return@map e
                 e.copy(
@@ -78,11 +80,19 @@ class KnowledgeBase(
                     originalLanguage = n.originalLanguage?.takeIf { it.isNotBlank() } ?: e.originalLanguage
                 )
             },
-            facts = json.decodeFromString(ListSerializer(KbFact.serializer()), read("facts.json")),
-            questions = json.decodeFromString(ListSerializer(KbQuestion.serializer()), read("questions.json")),
+            facts = json.decodeFromString(ListSerializer(KbFact.serializer()), read("facts.json"))
+                .filter { it.subjectId !in dropped && it.targetId !in dropped },
+            questions = json.decodeFromString(ListSerializer(KbQuestion.serializer()), read("questions.json"))
+                .map { q -> if (q.subjectIds.any { it in dropped }) q.copy(subjectIds = q.subjectIds.filter { it !in dropped }) else q },
             media = json.decodeFromString(ListSerializer(KbMedia.serializer()), read("media.json"))
+                .filter { it.subjectId !in dropped }
             )
         }
+
+        /** Entities removed from the lab (dropped.json, optional): answers that are sentences, not things. */
+        private fun droppedIds(read: (String) -> String): Set<String> =
+            runCatching { json.decodeFromString(ListSerializer(String.serializer()), read("dropped.json")) }
+                .getOrDefault(emptyList()).toSet()
 
         private fun nameOverrides(read: (String) -> String): Map<String, KbNameOverride> =
             runCatching { json.decodeFromString(ListSerializer(KbNameOverride.serializer()), read("names.json")) }

@@ -16,7 +16,7 @@ class KnowledgeBaseSeedTest {
     @Test
     fun seedHasTheDocumentedSizes() {
         assertEquals(32, kb.categories.size)
-        assertEquals(1508, kb.entities.size)
+        assertEquals(1508 - 5, kb.entities.size) // 5 sentence-like answers dropped via dropped.json
         assertEquals(1760, kb.facts.size)
         assertEquals(1430, kb.questions.size)
         assertEquals(660, kb.media.size)

@@ -156,6 +156,14 @@ class QuestionGeneratorTest {
     }
 
     @Test
+    fun droppedEntitiesLeaveTheLabAndTheSeedStaysConsistent() {
+        assertNull(kb.entitiesById["un-clocher"])
+        assertNull(kb.entitiesById["spectacles-et-combats"])
+        assertTrue(kb.validate().toString(), kb.validate().isEmpty())
+        assertTrue(generator.generateAll(Random(13)).none { "un-clocher" in it.subjectIds })
+    }
+
+    @Test
     fun imageQuestionIsDroppedWhenItsAnswerWouldSpoilTheTitle() {
         val base = KnowledgeBase(
             emptyList(),
