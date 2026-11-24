@@ -66,3 +66,9 @@ Full background and rules: `game-library/kb-seed/HANDOFF.md` and `REPORT.md`.
 - `game-library/kb-seed/review/noms_propositions.csv`: proposals for the 197 high-priority rows of `noms_a_completer.csv`, produced by `tools/lookup-names.mjs` (English Wikipedia title -> French language link and Wikidata French label; only entity names are sent). Columns added: source, confiance (Haute/Moyenne/Faible/Aucune), décision (blank, for Pierre).
 - These are proposals, not facts: nothing is merged into `names.json` until a row is marked accepted. Wikipedia/Wikidata often give the Latin name for animals (left blank), and search-based matches (Faible) are sometimes wrong.
 - Original titles are proposed only for books and films: Wikidata gives an English title for many paintings that are not English works, and visual art has no original language.
+
+### Second lookup pass (blank rows)
+`tools/retry-blank-names.mjs` retries rows left blank: it picks the article by entity type
+(planet, mythology, painting...) instead of stopping at a disambiguation page, then tries French
+Wikipedia directly for labels that are already French. Wikipedia's own "(…)" suffix is stripped from
+the proposed name. 11 more rows filled; they are marked "deuxième passe" and rated Moyenne.
