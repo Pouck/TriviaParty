@@ -19,7 +19,7 @@ class KnowledgeBaseSeedTest {
         assertEquals(1508 - 5, kb.entities.size) // 5 sentence-like answers dropped via dropped.json
         assertEquals(1760, kb.facts.size)
         assertEquals(1430, kb.questions.size)
-        assertEquals(660, kb.media.size)
+        assertEquals(660 - 2, kb.media.size) // 2 images belonged to dropped entities
     }
 
     @Test
