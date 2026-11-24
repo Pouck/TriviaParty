@@ -69,6 +69,7 @@ class KnowledgeBase(
         fun fromSeed(read: (String) -> String): KnowledgeBase {
             val names = nameOverrides(read)
             val dropped = droppedIds(read)
+            val mediaSubjects = mediaSubjects(read)
             return KnowledgeBase(
             categories = json.decodeFromString(ListSerializer(KbCategory.serializer()), read("categories.json")),
             entities = json.decodeFromString(ListSerializer(KbEntity.serializer()), read("entities.json")).filter { it.id !in dropped }.map { e ->
@@ -85,9 +86,18 @@ class KnowledgeBase(
             questions = json.decodeFromString(ListSerializer(KbQuestion.serializer()), read("questions.json"))
                 .map { q -> if (q.subjectIds.any { it in dropped }) q.copy(subjectIds = q.subjectIds.filter { it !in dropped }) else q },
             media = json.decodeFromString(ListSerializer(KbMedia.serializer()), read("media.json"))
+                .map { m -> mediaSubjects[m.path]?.let { m.copy(subjectId = it) } ?: m }
                 .filter { it.subjectId !in dropped }
             )
         }
+
+        /**
+         * Images that were attached to the answer of a question instead of the thing photographed
+         * (media_subjects.json, optional): path -> the entity the image actually shows.
+         */
+        private fun mediaSubjects(read: (String) -> String): Map<String, String> =
+            runCatching { json.decodeFromString(ListSerializer(KbMediaSubject.serializer()), read("media_subjects.json")) }
+                .getOrDefault(emptyList()).associate { it.path to it.subjectId }
 
         /** Entities removed from the lab (dropped.json, optional): answers that are sentences, not things. */
         private fun droppedIds(read: (String) -> String): Set<String> =

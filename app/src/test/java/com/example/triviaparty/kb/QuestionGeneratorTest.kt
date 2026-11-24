@@ -164,6 +164,20 @@ class QuestionGeneratorTest {
     }
 
     @Test
+    fun imagesBelongToTheThingPhotographedNotToTheAnswerOfAnotherQuestion() {
+        fun imagesOf(id: String) = kb.media.filter { it.subjectId == id }
+        assertTrue(imagesOf("machu-picchu").isNotEmpty())
+        assertTrue(imagesOf("le-perou").isEmpty())
+        assertTrue(imagesOf("moai").isNotEmpty())
+        assertTrue(imagesOf("colosseum-building-or-site").isNotEmpty()) // rescued from a dropped placeholder
+        // The Mona Lisa image is the painting's, not Leonardo's.
+        assertTrue(imagesOf("mona-lisa").isNotEmpty())
+        assertTrue(imagesOf("leonard-de-vinci").isEmpty())
+        // Every image still points at a real entity.
+        assertTrue(kb.validate().toString(), kb.validate().isEmpty())
+    }
+
+    @Test
     fun imageQuestionIsDroppedWhenItsAnswerWouldSpoilTheTitle() {
         val base = KnowledgeBase(
             emptyList(),

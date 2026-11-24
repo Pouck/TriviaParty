@@ -79,3 +79,12 @@ Five placeholder answers that are sentences, not things ("Un clocher", "Spectacl
 the original hand-written questions still exist. The remaining incomplete placeholders (Le Pérou,
 L'Égypte, Le bouddhisme...) are the targets of proposed relations (`machu-picchu located_in le-perou`
 etc.) and become whole once those proposals are merged.
+
+### Images re-pointed to what they show (`media_subjects.json`)
+31 images were attached to the *answer* of a question ("Le Pérou" for a photo of Machu Picchu)
+instead of the photographed thing. The same image also served a "Qui suis-je ?" question whose subject
+is the real one, so the rule is: an image belongs to the subject of its "Qui suis-je ?" question.
+The overlay lists path -> subject; the seed is untouched. One image (Sonic / hedgehog) has two
+candidate subjects and is left as is. Images of dropped placeholders (Colosseum, Pisa tower) are
+rescued this way. With the proposed `located_in` relations merged, "Dans quel pays se trouve ce site ?"
+becomes an image question on Machu Picchu.

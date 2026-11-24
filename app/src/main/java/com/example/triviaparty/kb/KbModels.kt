@@ -101,3 +101,7 @@ data class KbQuestion(
 
 @Serializable
 data class KbMedia(val path: String, val subjectId: String, val questionIds: List<String> = emptyList())
+
+/** Overlay row (media_subjects.json): the image at [path] actually shows [subjectId]. */
+@Serializable
+data class KbMediaSubject(val path: String, val subjectId: String)
