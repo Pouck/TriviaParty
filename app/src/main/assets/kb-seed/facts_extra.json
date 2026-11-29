@@ -1,0 +1,4 @@
+[
+ {"subjectId":"puppy","predicate":"created_by","targetId":"jeff-koons","role":"sculptor"},
+ {"subjectId":"puppy","predicate":"subject_creator","value":"Jeff Koons","role":"sculptor"}
+]

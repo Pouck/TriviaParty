@@ -116,3 +116,11 @@ La Chine is still unclear (painting or country?).
 General rules from the review are implemented in `AnswerMatcher` (accents and special letters, hyphens, apostrophes, leading article
 never matter). The engine's answer validation should use it; the generator's own `normalize` is unchanged.
 The raw export is kept as `game-library/kb-seed/review/revue_noms_decisions.csv`.
+
+## Second review round ("left unchanged" entries)
+
+Checked against the questions and images: Grenade (the Spanish city; the image is the Alhambra), Ming et Qing, L'Île-du-Prince-Édouard,
+Le Nunavut, La Chine (the country), Puppy and Salvator Mundi keep their names; the web proposals were the wrong part.
+Applied: "Le Sauveur du monde" alias for Salvator Mundi, "Autoportrait (1889)" as reveal name of the Van Gogh self-portrait,
+Alhambra and Forbidden City images re-pointed to their own entities (`media_subjects.json`), and Puppy created by Jeff Koons.
+Two new optional overlays: `entities_extra.json` and `facts_extra.json` add entities and facts on top of the seed (seed files untouched).

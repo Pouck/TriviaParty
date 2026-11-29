@@ -72,7 +72,7 @@ class KnowledgeBase(
             val mediaSubjects = mediaSubjects(read)
             return KnowledgeBase(
             categories = json.decodeFromString(ListSerializer(KbCategory.serializer()), read("categories.json")),
-            entities = json.decodeFromString(ListSerializer(KbEntity.serializer()), read("entities.json")).filter { it.id !in dropped }.map { e ->
+            entities = (json.decodeFromString(ListSerializer(KbEntity.serializer()), read("entities.json")) + extraEntities(read)).filter { it.id !in dropped }.map { e ->
                 // Reviewed names (names.json, optional) overlay the seed without editing it.
                 val n = names[e.id] ?: return@map e
                 e.copy(
@@ -84,6 +84,7 @@ class KnowledgeBase(
                 )
             },
             facts = json.decodeFromString(ListSerializer(KbFact.serializer()), read("facts.json"))
+                .let { (it + extraFacts(read)).distinct() }
                 .filter { it.subjectId !in dropped && it.targetId !in dropped },
             questions = json.decodeFromString(ListSerializer(KbQuestion.serializer()), read("questions.json"))
                 .map { q -> if (q.subjectIds.any { it in dropped }) q.copy(subjectIds = q.subjectIds.filter { it !in dropped }) else q },
@@ -100,6 +101,16 @@ class KnowledgeBase(
         private fun mediaSubjects(read: (String) -> String): Map<String, String> =
             runCatching { json.decodeFromString(ListSerializer(KbMediaSubject.serializer()), read("media_subjects.json")) }
                 .getOrDefault(emptyList()).associate { it.path to it.subjectId }
+
+        /** Entities added on top of the seed (entities_extra.json, optional), e.g. creators the facts refer to. */
+        private fun extraEntities(read: (String) -> String): List<KbEntity> =
+            runCatching { json.decodeFromString(ListSerializer(KbEntity.serializer()), read("entities_extra.json")) }
+                .getOrDefault(emptyList())
+
+        /** Facts added on top of the seed (facts_extra.json, optional); the seed file is never edited. */
+        private fun extraFacts(read: (String) -> String): List<KbFact> =
+            runCatching { json.decodeFromString(ListSerializer(KbFact.serializer()), read("facts_extra.json")) }
+                .getOrDefault(emptyList())
 
         /** Entities removed from the lab (dropped.json, optional): answers that are sentences, not things. */
         private fun droppedIds(read: (String) -> String): Set<String> =

@@ -16,8 +16,8 @@ class KnowledgeBaseSeedTest {
     @Test
     fun seedHasTheDocumentedSizes() {
         assertEquals(32, kb.categories.size)
-        assertEquals(1508 - 5, kb.entities.size) // 5 sentence-like answers dropped via dropped.json
-        assertEquals(1760, kb.facts.size)
+        assertEquals(1508 - 5 + 1, kb.entities.size) // 5 sentence-like answers dropped, jeff-koons added via entities_extra.json
+        assertEquals(1762, kb.facts.size) // +2 from facts_extra.json (Puppy by Jeff Koons)
         assertEquals(1430, kb.questions.size)
         assertEquals(660, kb.media.size)
     }
@@ -54,5 +54,16 @@ class KnowledgeBaseSeedTest {
     @Test
     fun experimentalModeIsOffByDefault() {
         assertFalse(KbFeature.DEFAULT_ENABLED)
+    }
+
+    @Test
+    fun reviewOverlaysAreApplied() {
+        assertTrue(kb.facts.any { it.subjectId == "puppy" && it.predicate == "created_by" && it.targetId == "jeff-koons" })
+        assertEquals("alhambra-building-or-site", kb.media.first { it.path == "media/08580910839f9dfced02bcdf.jpg" }.subjectId)
+        assertEquals("forbidden-city-building-or-site", kb.media.first { it.path == "media/4a4187890b0580c8b2ea862b.jpg" }.subjectId)
+        val portrait = kb.entities.first { it.id == "self-portrait" }
+        assertEquals("Autoportrait", portrait.displayName)
+        assertEquals("Autoportrait (1889)", portrait.revealName)
+        assertTrue("Le Sauveur du monde" in kb.entities.first { it.id == "salvator-mundi" }.aliases)
     }
 }

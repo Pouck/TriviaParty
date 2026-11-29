@@ -392,7 +392,8 @@
  },
  {
   "id": "self-portrait",
-  "labelFr": "Autoportrait"
+  "labelFr": "Autoportrait",
+  "revealName": "Autoportrait (1889)"
  },
  {
   "id": "sunflowers",
@@ -623,6 +624,12 @@
   "aliases": [
    "L'Esclave",
    "Le Titan"
+  ]
+ },
+ {
+  "id": "salvator-mundi",
+  "aliases": [
+   "Le Sauveur du monde"
   ]
  }
 ]
