@@ -124,3 +124,9 @@ Le Nunavut, La Chine (the country), Puppy and Salvator Mundi keep their names; t
 Applied: "Le Sauveur du monde" alias for Salvator Mundi, "Autoportrait (1889)" as reveal name of the Van Gogh self-portrait,
 Alhambra and Forbidden City images re-pointed to their own entities (`media_subjects.json`), and Puppy created by Jeff Koons.
 Two new optional overlays: `entities_extra.json` and `facts_extra.json` add entities and facts on top of the seed (seed files untouched).
+
+## Third review round ("à vérifier" rows)
+
+Cattle is named "Vache" (aliases Bétail, Bovin: the only question is Jack and the Beanstalk); Goat stays "Chèvre";
+Château de Chambord loses its article; the New York Guggenheim is "Musée Guggenheim de New York" (reveal "Musée Solomon R. Guggenheim");
+Campbell's Soup Cans accepts "Boîtes de soupe Campbell". Burj Al Arab, Le Cher, La France and Le Yukon keep their names; Beryl was settled earlier.

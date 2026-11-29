@@ -8,7 +8,11 @@
  },
  {
   "id": "cattle",
-  "labelFr": "Bétail"
+  "labelFr": "Vache",
+  "aliases": [
+   "Bétail",
+   "Bovin"
+  ]
  },
  {
   "id": "chameleon",
@@ -630,6 +634,27 @@
   "id": "salvator-mundi",
   "aliases": [
    "Le Sauveur du monde"
+  ]
+ },
+ {
+  "id": "le-chateau-de-chambord",
+  "labelFr": "Château de Chambord",
+  "aliases": [
+   "Chambord"
+  ]
+ },
+ {
+  "id": "solomon-r-guggenheim-museum",
+  "labelFr": "Musée Guggenheim de New York",
+  "revealName": "Musée Solomon R. Guggenheim",
+  "aliases": [
+   "Guggenheim de New York"
+  ]
+ },
+ {
+  "id": "campbells-soup-cans",
+  "aliases": [
+   "Boîtes de soupe Campbell"
   ]
  }
 ]
