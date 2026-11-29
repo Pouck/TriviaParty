@@ -145,7 +145,7 @@ class QuestionGeneratorTest {
 
     @Test
     fun namesOverlayFillsFrenchAndOriginalTitlesWithoutTouchingTheSeed() {
-        val real = kb.entitiesById.getValue("sunflowers")
+        val real = KnowledgeBase.fromSeed { if (it == "names.json") "[]" else File(assets, it).readText(Charsets.UTF_8) }.entitiesById.getValue("sunflowers")
         val overlaid = KnowledgeBase.fromSeed { name ->
             if (name == "names.json") """[{"id":"sunflowers","labelFr":"Les Tournesols","originalTitle":"Zonnebloemen","originalLanguage":"nl"}]"""
             else File(assets, name).readText(Charsets.UTF_8)

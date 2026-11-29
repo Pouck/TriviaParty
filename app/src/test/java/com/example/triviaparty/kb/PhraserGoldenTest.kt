@@ -25,7 +25,8 @@ class PhraserGoldenTest {
         json.decodeFromString(Golden.serializer(), File("src/test/resources/kb/phrasing-golden.json").readText(Charsets.UTF_8))
     }
     private val entities: Map<String, KbEntity> by lazy {
-        val kb = KnowledgeBase.fromSeed { File(assets, it).readText(Charsets.UTF_8) }
+        // The reference Python knows the raw seed only, so the reviewed-names overlay is left out here.
+        val kb = KnowledgeBase.fromSeed { if (it == "names.json") "[]" else File(assets, it).readText(Charsets.UTF_8) }
         kb.entitiesById + golden.extraEntities.associateBy { it.id }
     }
     private val phraser: Phraser by lazy {

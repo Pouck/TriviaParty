@@ -126,5 +126,352 @@
   "aliases": [
    "Serpentaire"
   ]
+ },
+ {
+  "id": "ant",
+  "labelFr": "Fourmi"
+ },
+ {
+  "id": "fennec-fox",
+  "labelFr": "Fennec"
+ },
+ {
+  "id": "giant-anteater",
+  "labelFr": "Tamanoir"
+ },
+ {
+  "id": "great-horned-owl",
+  "labelFr": "Grand-duc",
+  "revealName": "Grand-duc d'Amérique"
+ },
+ {
+  "id": "hedgehog",
+  "labelFr": "Hérisson"
+ },
+ {
+  "id": "komodo-dragon",
+  "labelFr": "Dragon de Komodo"
+ },
+ {
+  "id": "narwhal",
+  "labelFr": "Narval"
+ },
+ {
+  "id": "platypus",
+  "labelFr": "Ornithorynque"
+ },
+ {
+  "id": "ring-tailed-lemur",
+  "labelFr": "Lémur catta"
+ },
+ {
+  "id": "seahorse",
+  "labelFr": "Hippocampe"
+ },
+ {
+  "id": "shoebill",
+  "labelFr": "Bec-en-sabot",
+  "revealName": "Bec-en-sabot du Nil"
+ },
+ {
+  "id": "single-giraffe-in-mikumi-national-park",
+  "labelFr": "Girafe"
+ },
+ {
+  "id": "sow-on-grassland",
+  "labelFr": "Porc",
+  "aliases": [
+   "Cochon"
+  ]
+ },
+ {
+  "id": "three-toed-sloth",
+  "labelFr": "Paresseux",
+  "revealName": "Paresseux à trois doigts"
+ },
+ {
+  "id": "toco-toucan",
+  "labelFr": "Toucan",
+  "revealName": "Toucan toco"
+ },
+ {
+  "id": "western-honey-bee",
+  "labelFr": "Abeille"
+ },
+ {
+  "id": "whale-shark",
+  "labelFr": "Requin-baleine"
+ },
+ {
+  "id": "wolf",
+  "labelFr": "Loup"
+ },
+ {
+  "id": "fallingwater",
+  "labelFr": "Maison sur la cascade",
+  "aliases": [
+   "Fallingwater"
+  ]
+ },
+ {
+  "id": "golden-gate-bridge-building-or-site",
+  "labelFr": "Pont du Golden Gate",
+  "aliases": [
+   "Golden Gate Bridge",
+   "Golden Gate"
+  ]
+ },
+ {
+  "id": "leaning-tower-of-pisa",
+  "labelFr": "Tour de Pise",
+  "aliases": [
+   "Tour penchée de Pise"
+  ]
+ },
+ {
+  "id": "metropolis-building",
+  "labelFr": "Immeuble Metrópolis"
+ },
+ {
+  "id": "notre-dame-de-paris-building-or-site",
+  "labelFr": "Notre-Dame de Paris",
+  "revealName": "Cathédrale Notre-Dame de Paris"
+ },
+ {
+  "id": "oresund-bridge",
+  "labelFr": "Pont de l'Øresund"
+ },
+ {
+  "id": "sacre-coeur-basilica",
+  "labelFr": "Basilique du Sacré-Cœur",
+  "revealName": "Basilique du Sacré-Cœur de Montmartre",
+  "aliases": [
+   "Sacré-Cœur"
+  ]
+ },
+ {
+  "id": "shah-jahan",
+  "labelFr": "Shah Jahan",
+  "aliases": [
+   "Shâh Jahân"
+  ]
+ },
+ {
+  "id": "st-peters-basilica",
+  "labelFr": "Basilique Saint-Pierre",
+  "aliases": [
+   "Saint-Pierre de Rome"
+  ]
+ },
+ {
+  "id": "hong-kong-skyline-jpg",
+  "labelFr": "Hong Kong"
+ },
+ {
+  "id": "mexico-city",
+  "labelFr": "Mexico",
+  "aliases": [
+   "Mexico City",
+   "Ville de Mexico"
+  ]
+ },
+ {
+  "id": "mercury",
+  "labelFr": "Mercure"
+ },
+ {
+  "id": "alps",
+  "labelFr": "Alpes"
+ },
+ {
+  "id": "aurora",
+  "labelFr": "Aurore polaire",
+  "aliases": [
+   "Aurore boréale",
+   "Aurore"
+  ]
+ },
+ {
+  "id": "banff-national-park",
+  "labelFr": "Banff",
+  "revealName": "Parc national de Banff",
+  "aliases": [
+   "Parc national de Banff"
+  ]
+ },
+ {
+  "id": "forest",
+  "labelFr": "Forêt"
+ },
+ {
+  "id": "great-barrier-reef",
+  "labelFr": "Grande barrière de corail"
+ },
+ {
+  "id": "iguazu-falls",
+  "labelFr": "Chutes d'Iguazú",
+  "aliases": [
+   "Chutes d'Iguazu",
+   "Iguazú"
+  ]
+ },
+ {
+  "id": "mount-everest",
+  "labelFr": "Everest",
+  "revealName": "Mont Everest",
+  "aliases": [
+   "Mont Everest"
+  ]
+ },
+ {
+  "id": "mount-kilimanjaro",
+  "labelFr": "Kilimandjaro",
+  "aliases": [
+   "Kilimanjaro",
+   "Mont Kilimandjaro"
+  ]
+ },
+ {
+  "id": "niagara-falls",
+  "labelFr": "Chutes du Niagara",
+  "aliases": [
+   "Niagara"
+  ]
+ },
+ {
+  "id": "saint-lawrence-river",
+  "labelFr": "Saint-Laurent",
+  "revealName": "Fleuve Saint-Laurent",
+  "aliases": [
+   "Fleuve Saint-Laurent"
+  ]
+ },
+ {
+  "id": "victoria-falls",
+  "labelFr": "Chutes Victoria"
+ },
+ {
+  "id": "yellowstone-national-park",
+  "labelFr": "Yellowstone",
+  "revealName": "Parc national de Yellowstone",
+  "aliases": [
+   "Parc national de Yellowstone"
+  ]
+ },
+ {
+  "id": "yosemite-valley",
+  "labelFr": "Yosemite",
+  "revealName": "Vallée de Yosemite",
+  "aliases": [
+   "Vallée de Yosemite"
+  ]
+ },
+ {
+  "id": "le-louvre",
+  "labelFr": "Le Louvre",
+  "revealName": "Musée du Louvre"
+ },
+ {
+  "id": "annunciation",
+  "labelFr": "Annonciation"
+ },
+ {
+  "id": "irises",
+  "labelFr": "Les Iris"
+ },
+ {
+  "id": "medusa",
+  "labelFr": "Méduse"
+ },
+ {
+  "id": "primavera",
+  "labelFr": "Le Printemps",
+  "aliases": [
+   "Primavera",
+   "La Primavera"
+  ]
+ },
+ {
+  "id": "self-portrait",
+  "labelFr": "Autoportrait"
+ },
+ {
+  "id": "sunflowers",
+  "labelFr": "Les Tournesols"
+ },
+ {
+  "id": "mercury-planet",
+  "labelFr": "Mercure"
+ },
+ {
+  "id": "adams-memorial",
+  "labelFr": "Le Mémorial Adams"
+ },
+ {
+  "id": "barberini-faun",
+  "labelFr": "Faune Barberini"
+ },
+ {
+  "id": "borghese-gladiator",
+  "labelFr": "Gladiateur Borghèse"
+ },
+ {
+  "id": "discobolus",
+  "labelFr": "Discobole"
+ },
+ {
+  "id": "ecstasy-of-saint-teresa",
+  "labelFr": "L'Extase de sainte Thérèse"
+ },
+ {
+  "id": "great-buddha-of-thailand",
+  "labelFr": "Grand Bouddha de Thaïlande"
+ },
+ {
+  "id": "madonna-of-bruges",
+  "labelFr": "Madone de Bruges"
+ },
+ {
+  "id": "man-with-the-broken-nose",
+  "labelFr": "L'Homme au nez cassé"
+ },
+ {
+  "id": "moai",
+  "labelFr": "Moaï"
+ },
+ {
+  "id": "perseus-with-the-head-of-medusa",
+  "labelFr": "Persée tenant la tête de Méduse"
+ },
+ {
+  "id": "the-three-graces",
+  "labelFr": "Les Trois Grâces"
+ },
+ {
+  "id": "the-veiled-virgin",
+  "labelFr": "La Vierge voilée"
+ },
+ {
+  "id": "the-walking-man",
+  "labelFr": "L'Homme qui marche"
+ },
+ {
+  "id": "veiled-vestal",
+  "labelFr": "La Vestale voilée"
+ },
+ {
+  "id": "venus-of-willendorf",
+  "labelFr": "Vénus de Willendorf"
+ },
+ {
+  "id": "worker-and-kolkhoz-woman",
+  "labelFr": "L'Ouvrier et la Kolkhozienne"
+ },
+ {
+  "id": "lart-deco",
+  "labelFr": "Art déco",
+  "aliases": [
+   "L'Art déco"
+  ]
  }
 ]

@@ -95,3 +95,12 @@ player must give. `revealName` is the full form shown when the answer is reveale
 `aliases` are other accepted answers; a pattern such as `Tortue [verte] [de mer/marine]` expands to every
 combination (`NamePattern`). Generated questions carry `reveal` for the full form. First batch: 25 rows
 decided by hand in `review/update.csv`.
+
+### Review sheet revision (names)
+`noms_propositions.csv` now carries four extra columns: nom affiché (core), nom complet (reveal),
+autres réponses acceptées, statut. "homonymie" was a lookup-tool artifact (a Wikipedia disambiguation
+page); it is gone. A homonym remark now appears only when another entity in the base shares the name
+(Mars god/planet, Mercure god/planet; Le Cri / The Scream is a duplicate to merge). 68 more names are
+applied in `names.json` (93 in total, including the 25 you decided); 11 web proposals are marked
+rejected (wrong article); 8 are left "à vérifier". The phrasing golden test loads the raw seed without
+the names overlay, since the Python reference does not know it.
