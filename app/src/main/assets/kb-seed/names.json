@@ -122,9 +122,9 @@
  },
  {
   "id": "secretarybird",
-  "labelFr": "Messager sagittaire",
+  "labelFr": "Serpentaire",
   "aliases": [
-   "Serpentaire"
+   "Messager sagittaire"
   ]
  },
  {
@@ -217,8 +217,7 @@
   "id": "golden-gate-bridge-building-or-site",
   "labelFr": "Pont du Golden Gate",
   "aliases": [
-   "Golden Gate Bridge",
-   "Golden Gate"
+   "[Pont du/Pont] Golden Gate [Bridge]"
   ]
  },
  {
@@ -425,11 +424,19 @@
  },
  {
   "id": "great-buddha-of-thailand",
-  "labelFr": "Grand Bouddha de Thaïlande"
+  "labelFr": "Grand Bouddha de Thaïlande",
+  "aliases": [
+   "Grand Bouddha"
+  ]
  },
  {
   "id": "madonna-of-bruges",
-  "labelFr": "Madone de Bruges"
+  "labelFr": "Madone de Bruges",
+  "aliases": [
+   "Madone",
+   "Vierge à l'enfant",
+   "Vierge et l'enfant"
+  ]
  },
  {
   "id": "man-with-the-broken-nose",
@@ -472,6 +479,150 @@
   "labelFr": "Art déco",
   "aliases": [
    "L'Art déco"
+  ]
+ },
+ {
+  "id": "30-st-mary-axe",
+  "aliases": [
+   "The Gherkin",
+   "Le Cornichon"
+  ]
+ },
+ {
+  "id": "casa-batllo",
+  "aliases": [
+   "La Maison des os",
+   "Casa dels ossos"
+  ]
+ },
+ {
+  "id": "casa-mila",
+  "aliases": [
+   "La Carrière",
+   "La Pedrera"
+  ]
+ },
+ {
+  "id": "gateway-arch",
+  "aliases": [
+   "Porte de l'Ouest",
+   "Arche de Saint-Louis"
+  ]
+ },
+ {
+  "id": "la-sagrada-familia",
+  "aliases": [
+   "[La] Sainte Famille"
+  ]
+ },
+ {
+  "id": "milwaukee-art-museum",
+  "aliases": [
+   "[Le] Musée d'Art de Milwaukee"
+  ]
+ },
+ {
+  "id": "istanbul",
+  "aliases": [
+   "Istamboul"
+  ]
+ },
+ {
+  "id": "lake-louise",
+  "aliases": [
+   "[Le] Lac Louise"
+  ]
+ },
+ {
+  "id": "la-guitare",
+  "labelFr": "Guitare"
+ },
+ {
+  "id": "le-piano",
+  "labelFr": "Piano"
+ },
+ {
+  "id": "eclipse-lunaire-totale-a-san-jose",
+  "labelFr": "Éclipse lunaire",
+  "revealName": "Éclipse lunaire totale à San José",
+  "aliases": [
+   "Éclipse de [la] lune",
+   "Éclipse lunaire totale"
+  ]
+ },
+ {
+  "id": "eclipse-solaire-totale-du-8-avril-2024",
+  "labelFr": "Éclipse solaire",
+  "revealName": "Éclipse solaire totale du 8 avril 2024",
+  "aliases": [
+   "Éclipse",
+   "Éclipse du soleil",
+   "Éclipse solaire totale"
+  ]
+ },
+ {
+  "id": "eruption-du-geyser-old-faithful",
+  "labelFr": "Geyser",
+  "revealName": "Éruption du geyser Old Faithful",
+  "aliases": [
+   "Old Faithful",
+   "Geyser Old Faithful"
+  ]
+ },
+ {
+  "id": "eruption-du-kilauea",
+  "labelFr": "Éruption volcanique",
+  "revealName": "Éruption du Kīlauea",
+  "aliases": [
+   "Éruption",
+   "Éruption du Kilauea",
+   "Kilauea"
+  ]
+ },
+ {
+  "id": "feu-de-foret-dans-le-parc-national-olympic",
+  "labelFr": "Feu de forêt",
+  "revealName": "Feu de forêt dans le parc national Olympic",
+  "aliases": [
+   "Incendie de forêt"
+  ]
+ },
+ {
+  "id": "louragan-beryl-vu-depuis-la-station-spatiale-internationale",
+  "labelFr": "Ouragan",
+  "revealName": "Ouragan Beryl vu depuis la Station spatiale internationale",
+  "aliases": [
+   "Ouragan Beryl",
+   "Beryl"
+  ]
+ },
+ {
+  "id": "tornade-pres-de-cheyenne-wyoming",
+  "labelFr": "Tornade",
+  "revealName": "Tornade près de Cheyenne, Wyoming"
+ },
+ {
+  "id": "velage-du-glacier-columbia",
+  "labelFr": "Vêlage",
+  "revealName": "Vêlage du glacier Columbia",
+  "aliases": [
+   "Vêlage glaciaire",
+   "Vêlage d'un glacier"
+  ]
+ },
+ {
+  "id": "pieta",
+  "labelFr": "Pietà",
+  "aliases": [
+   "Vierge de pitié"
+  ]
+ },
+ {
+  "id": "the-shade",
+  "labelFr": "L'Ombre",
+  "aliases": [
+   "L'Esclave",
+   "Le Titan"
   ]
  }
 ]

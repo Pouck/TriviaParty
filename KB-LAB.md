@@ -104,3 +104,15 @@ page); it is gone. A homonym remark now appears only when another entity in the 
 applied in `names.json` (93 in total, including the 25 you decided); 11 web proposals are marked
 rejected (wrong article); 8 are left "à vérifier". The phrasing golden test loads the raw seed without
 the names overlay, since the Python reference does not know it.
+
+## Review of the name page (revue_noms_decisions.csv)
+
+The HTML review produced 37 comments and no drop-down decisions; they were applied to `names.json` (now 113 entries):
+core/full/alias splits for the event photos (Éclipse, Geyser, Ouragan, Tornade, Vêlage, Feu de forêt, Éruption volcanique),
+extra accepted answers (Gherkin, Casa Batlló, Pedrera, Porte de l'Ouest, Istamboul, Lac Louise, Vierge de pitié...),
+Serpentaire as the core name of the secretarybird, and "L'Ombre" for The Shade.
+Not changed: proposals the user called invalid (Grenade, Ming et Qing, L'Île-du-Prince-Édouard, Le Nunavut, Puppy, Salvator Mundi);
+La Chine is still unclear (painting or country?).
+General rules from the review are implemented in `AnswerMatcher` (accents and special letters, hyphens, apostrophes, leading article
+never matter). The engine's answer validation should use it; the generator's own `normalize` is unchanged.
+The raw export is kept as `game-library/kb-seed/review/revue_noms_decisions.csv`.
