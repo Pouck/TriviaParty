@@ -88,3 +88,10 @@ The overlay lists path -> subject; the seed is untouched. One image (Sonic / hed
 candidate subjects and is left as is. Images of dropped placeholders (Colosseum, Pisa tower) are
 rescued this way. With the proposed `located_in` relations merged, "Dans quel pays se trouve ce site ?"
 becomes an image question on Machu Picchu.
+
+### Core name, full name and accepted answers (`names.json`)
+A name has three roles. `labelFr` is the core name: shown in questions and options and the minimum a
+player must give. `revealName` is the full form shown when the answer is revealed ("Autruche d'Afrique").
+`aliases` are other accepted answers; a pattern such as `Tortue [verte] [de mer/marine]` expands to every
+combination (`NamePattern`). Generated questions carry `reveal` for the full form. First batch: 25 rows
+decided by hand in `review/update.csv`.

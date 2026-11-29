@@ -178,6 +178,27 @@ class QuestionGeneratorTest {
     }
 
     @Test
+    fun namePatternsExpandOptionalPartsAndAlternatives() {
+        assertEquals(listOf("Autruche"), NamePattern.expand("Autruche"))
+        assertEquals(setOf("Tortue", "Tortue verte", "Tortue de mer", "Tortue marine", "Tortue verte de mer", "Tortue verte marine"),
+            NamePattern.expand("Tortue [verte] [de mer/marine]").toSet())
+        assertTrue(NamePattern.expand("Tortue [de mer/marine] [verte]").contains("Tortue marine verte"))
+    }
+
+    @Test
+    fun answerShowsTheCoreNameAndRevealsTheFullOne() {
+        val q = generator.generateAll(Random(14)).first { it.direction == PhrasedQuestion.DIRECTION_IDENTIFY && it.subjectIds == listOf("ostrich-close-up") }
+        assertEquals("Autruche", q.answer)
+        assertEquals("Autruche d'Afrique", q.reveal)
+        assertTrue(q.acceptableAnswers.containsAll(listOf("Autruche", "Autruche d'Afrique")))
+        assertTrue(q.options.none { it.contains("d'Afrique") })
+        // Aliases from names.json are accepted; the sea turtle takes any combination of its terms.
+        val turtle = generator.generateAll(Random(15)).first { it.direction == PhrasedQuestion.DIRECTION_IDENTIFY && it.subjectIds == listOf("green-sea-turtle") }
+        assertTrue(turtle.acceptableAnswers.containsAll(listOf("Tortue marine", "Tortue de mer verte", "Tortue")))
+        assertTrue(kb.entitiesById.getValue("capybara").aliases.contains("Cabiaï"))
+    }
+
+    @Test
     fun imageQuestionIsDroppedWhenItsAnswerWouldSpoilTheTitle() {
         val base = KnowledgeBase(
             emptyList(),

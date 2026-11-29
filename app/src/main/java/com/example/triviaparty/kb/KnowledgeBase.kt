@@ -78,7 +78,9 @@ class KnowledgeBase(
                 e.copy(
                     labelFr = n.labelFr?.takeIf { it.isNotBlank() } ?: e.labelFr,
                     originalTitle = n.originalTitle?.takeIf { it.isNotBlank() } ?: e.originalTitle,
-                    originalLanguage = n.originalLanguage?.takeIf { it.isNotBlank() } ?: e.originalLanguage
+                    originalLanguage = n.originalLanguage?.takeIf { it.isNotBlank() } ?: e.originalLanguage,
+                    revealName = n.revealName?.takeIf { it.isNotBlank() } ?: e.revealName,
+                    aliases = (e.aliases + n.aliases.flatMap { NamePattern.expand(it) }).distinct()
                 )
             },
             facts = json.decodeFromString(ListSerializer(KbFact.serializer()), read("facts.json"))

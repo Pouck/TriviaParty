@@ -1,0 +1,130 @@
+[
+ {
+  "id": "capybara",
+  "labelFr": "Capybara",
+  "aliases": [
+   "Cabiaï"
+  ]
+ },
+ {
+  "id": "cattle",
+  "labelFr": "Bétail"
+ },
+ {
+  "id": "chameleon",
+  "labelFr": "Caméléon"
+ },
+ {
+  "id": "coccinella-septempunctata",
+  "labelFr": "Coccinelle"
+ },
+ {
+  "id": "common-bottlenose-dolphin",
+  "labelFr": "Dauphin",
+  "revealName": "Grand dauphin"
+ },
+ {
+  "id": "common-octopus",
+  "labelFr": "Pieuvre",
+  "revealName": "Pieuvre commune"
+ },
+ {
+  "id": "common-raven",
+  "labelFr": "Corbeau",
+  "revealName": "Grand corbeau"
+ },
+ {
+  "id": "domestic-cat-portrait",
+  "labelFr": "Chat"
+ },
+ {
+  "id": "donkey",
+  "labelFr": "Âne",
+  "revealName": "Âne commun"
+ },
+ {
+  "id": "fossa",
+  "labelFr": "Fossa"
+ },
+ {
+  "id": "goat-portrait",
+  "labelFr": "Chèvre"
+ },
+ {
+  "id": "green-sea-turtle",
+  "labelFr": "Tortue verte",
+  "aliases": [
+   "Tortue [verte] [de mer/marine]",
+   "Tortue [de mer/marine] [verte]"
+  ]
+ },
+ {
+  "id": "harbour-seal",
+  "labelFr": "Phoque",
+  "revealName": "Phoque commun"
+ },
+ {
+  "id": "horse-in-tall-grass",
+  "labelFr": "Cheval"
+ },
+ {
+  "id": "indian-peafowl",
+  "labelFr": "Paon",
+  "revealName": "Paon bleu"
+ },
+ {
+  "id": "lamb",
+  "labelFr": "Agneau"
+ },
+ {
+  "id": "malayan-tapir",
+  "labelFr": "Tapir",
+  "revealName": "Tapir de Malaisie"
+ },
+ {
+  "id": "mallard-drake",
+  "labelFr": "Canard colvert",
+  "aliases": [
+   "Colvert"
+  ]
+ },
+ {
+  "id": "monarch-butterfly",
+  "labelFr": "Monarque",
+  "revealName": "Monarque (papillon)",
+  "aliases": [
+   "Papillon",
+   "Papillon monarque"
+  ]
+ },
+ {
+  "id": "mute-swan",
+  "labelFr": "Cygne",
+  "revealName": "Cygne tuberculé"
+ },
+ {
+  "id": "north-american-beaver",
+  "labelFr": "Castor",
+  "revealName": "Castor du Canada"
+ },
+ {
+  "id": "ostrich-close-up",
+  "labelFr": "Autruche",
+  "revealName": "Autruche d'Afrique"
+ },
+ {
+  "id": "plains-zebra",
+  "labelFr": "Zèbre"
+ },
+ {
+  "id": "red-panda",
+  "labelFr": "Panda roux"
+ },
+ {
+  "id": "secretarybird",
+  "labelFr": "Messager sagittaire",
+  "aliases": [
+   "Serpentaire"
+  ]
+ }
+]

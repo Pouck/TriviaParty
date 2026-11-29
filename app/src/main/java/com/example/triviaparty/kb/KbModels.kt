@@ -25,14 +25,16 @@ data class KbEntity(
     val ambiguousTitle: Boolean = false,
     /** Title in the work's original language when that is not French (e.g. an English film). */
     val originalTitle: String? = null,
-    val originalLanguage: String? = null
+    val originalLanguage: String? = null,
+    /** Full name shown when the answer is revealed (e.g. "Autruche d'Afrique"); [displayName] is the core a player must give. */
+    val revealName: String? = null
 ) {
     /**
      * Every title a player may type for this entity: French, original and the stored label.
      * Aliases are separate (see [aliases]).
      */
     val acceptedTitles: List<String>
-        get() = listOfNotNull(displayName, originalTitle, label, labelFr).filter { it.isNotBlank() }.distinct()
+        get() = listOfNotNull(displayName, revealName, originalTitle, label, labelFr).filter { it.isNotBlank() }.distinct()
 
     /** French display name; falls back to the stored label. */
     val displayName: String get() = labelFr?.takeIf { it.isNotEmpty() } ?: label
@@ -51,7 +53,10 @@ data class KbNameOverride(
     val id: String,
     val labelFr: String? = null,
     val originalTitle: String? = null,
-    val originalLanguage: String? = null
+    val originalLanguage: String? = null,
+    /** Extra accepted answers; patterns like "Tortue [verte] [de mer/marine]" are expanded (see NamePattern). */
+    val aliases: List<String> = emptyList(),
+    val revealName: String? = null
 )
 
 @Serializable

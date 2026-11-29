@@ -28,7 +28,9 @@ data class GeneratedQuestion(
      * about. Such a question must never be played with that work's image revealed: it would be a
      * spoiler. Image questions are generated only when this is false.
      */
-    val showsSubjectTitle: Boolean = false
+    val showsSubjectTitle: Boolean = false,
+    /** Full form of the answer for the reveal (core name plus optional details); null when it is just [answer]. */
+    val reveal: String? = null
 ) {
     val isMultipleChoice: Boolean get() = options.isNotEmpty()
 }
@@ -153,7 +155,8 @@ class QuestionGenerator(
                 subjectIds = listOf(subject.id, target.id).distinct(),
                 categoryIds = (subject.categoryIds + target.categoryIds).distinct(),
                 imagePath = image.takeIf { isImageQuestion },
-                showsSubjectTitle = titleShown
+                showsSubjectTitle = titleShown,
+                reveal = answerEntity.revealName?.takeIf { !it.equals(shown, ignoreCase = true) }
             )
         }
     }
@@ -175,7 +178,8 @@ class QuestionGenerator(
             options = all, correctIndex = if (all.isEmpty()) null else all.indexOf(shown),
             direction = PhrasedQuestion.DIRECTION_IDENTIFY, fact = null, angle = "identify",
             subjectIds = listOf(entity.id), categoryIds = entity.categoryIds, imagePath = image,
-            showsSubjectTitle = true
+            showsSubjectTitle = true,
+            reveal = entity.revealName?.takeIf { !it.equals(shown, ignoreCase = true) }
         )
     }
 
