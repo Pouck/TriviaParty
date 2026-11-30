@@ -129,6 +129,8 @@ class QuestionGenerator(
                 else -> return@mapNotNull null // dates and hand-written questions are not generated here
             }
             val shown = plainName(answerEntity)
+            // A prompt that already contains the answer ("... la Pyramide du Soleil (Teotihuacan) ?") is dropped.
+            if (containsName(phrased.question, listOf(shown, answerEntity.displayName))) return@mapNotNull null
             val acceptable = acceptedAnswers(answerEntity, shown, phrased.answer)
             val wrong = distractors(answerEntity, anchor, random, fact)
             val options: List<String>
@@ -223,6 +225,13 @@ class QuestionGenerator(
         return names.any { it in t }
     }
 
+    /** True when one of [names] appears in [text] as whole words, ignoring accents, articles and hyphens. */
+    private fun containsName(text: String, names: List<String>): Boolean {
+        fun words(s: String) = " " + AnswerMatcher.key(s.replace(NOT_WORD, " ")) + " "
+        val haystack = words(text)
+        return names.any { words(it).let { w -> w.isNotBlank() && w in haystack } }
+    }
+
     /** Entities literally named "Unknown" are data gaps, not answers. */
     private fun isPlaceholderName(e: KbEntity) = normalize(e.displayName) in setOf("unknown", "inconnu", "?")
 
@@ -231,6 +240,7 @@ class QuestionGenerator(
     private companion object {
         const val PLACEHOLDER_TYPE = "question-anchor"
         val TITLED_TYPES = setOf("painting", "sculpture", "building-or-site", "museum", "landscape")
+        val NOT_WORD = Regex("""[^\p{L}\p{N}'’]+""")
         val SUFFIX = Regex("""\s*\([^)]*\)\s*$""")
     }
 }

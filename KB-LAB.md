@@ -130,3 +130,9 @@ Two new optional overlays: `entities_extra.json` and `facts_extra.json` add enti
 Cattle is named "Vache" (aliases Bétail, Bovin: the only question is Jack and the Beanstalk); Goat stays "Chèvre";
 Château de Chambord loses its article; the New York Guggenheim is "Musée Guggenheim de New York" (reveal "Musée Solomon R. Guggenheim");
 Campbell's Soup Cans accepts "Boîtes de soupe Campbell". Burj Al Arab, Le Cher, La France and Le Yukon keep their names; Beryl was settled earlier.
+
+## Coverage test and relation review comments
+
+`QuestionCoverageTest` measures how many original questions the generator can rebuild (report in `app/build/reports/kb-coverage/`).
+The answers to the relation review comments are in `game-library/kb-seed/review/analyse_commentaires.md`.
+The generator now drops questions whose prompt contains the answer. No relation proposal has been merged.
