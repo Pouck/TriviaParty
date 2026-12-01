@@ -30,7 +30,11 @@ data class GeneratedQuestion(
      */
     val showsSubjectTitle: Boolean = false,
     /** Full form of the answer for the reveal (core name plus optional details); null when it is just [answer]. */
-    val reveal: String? = null
+    val reveal: String? = null,
+    /** How many of [requiredAnswers] the player must give; 1 for an ordinary question. */
+    val answersNeeded: Int = 1,
+    /** For a question asking for several things: the accepted spellings of each one. */
+    val requiredAnswers: List<List<String>> = emptyList()
 ) {
     val isMultipleChoice: Boolean get() = options.isNotEmpty()
 }
@@ -91,6 +95,8 @@ class QuestionGenerator(
         if (franchises(answer.id).intersect(franchises(other.id)).isNotEmpty()) score += 4
         val shared = answer.categoryIds.intersect(other.categoryIds.toSet())
         if (shared.any { !isRoot(it) }) score += 2 else if (shared.isNotEmpty()) score += 1
+        // Asked for a fresco, other frescoes are the believable wrong answers.
+        if (!answer.kind.isNullOrBlank() && answer.kind == other.kind) score += 8
         return score
     }
 
@@ -102,6 +108,8 @@ class QuestionGenerator(
         }
         val taken = HashSet<String>().apply {
             add(normalize(plainName(answer))); answer.aliases.forEach { add(normalize(it)) }
+            // Nor a namesake of anything linked: "Tintin" the series and "Tintin" the hero read the same.
+            forbidden.mapNotNull { kb.entitiesById[it] }.forEach { add(normalize(plainName(it))) }
         }
         val pool = byType[phraser.effectiveType(answer)].orEmpty()
             .filter { it.id !in forbidden && normalize(plainName(it)) !in taken && !isPlaceholderName(it) }
@@ -192,8 +200,37 @@ class QuestionGenerator(
      * away, is the sampler's job, not the pool's.
      */
     fun generateAll(random: Random = Random.Default): List<GeneratedQuestion> =
-        kb.facts.filter { it.isRelation }.flatMap { generate(it, random) } +
+        acceptEveryRightAnswer(kb.facts.filter { it.isRelation }.flatMap { generate(it, random) }) +
             kb.entities.mapNotNull { identify(it, random) }
+
+    /**
+     * Questions that ask the same thing about the same entity share their right answers (two
+     * architects, many characters by one author): each accepts any of them. Where the answers are
+     * the two or three co-creators or countries of one thing, a harder question asking for all of
+     * them is added, and the easier form says that one is enough.
+     */
+    private fun acceptEveryRightAnswer(questions: List<GeneratedQuestion>): List<GeneratedQuestion> {
+        fun reverse(q: GeneratedQuestion) = q.direction == PhrasedQuestion.DIRECTION_SUBJECT
+        fun asked(q: GeneratedQuestion) = if (reverse(q)) q.fact!!.targetId!! else q.fact!!.subjectId
+        fun answerId(q: GeneratedQuestion) = if (reverse(q)) q.fact!!.subjectId else q.fact!!.targetId!!
+        return questions.groupBy { Triple(asked(it), it.prompt, it.imagePath) }.values.flatMap { group ->
+            val answers = group.distinctBy(::answerId)
+            if (answers.size < 2) return@flatMap group
+            val any = answers.flatMap { it.acceptableAnswers }.distinct()
+            val first = answers.first()
+            val together = !reverse(first) && answers.size <= 3 && first.fact!!.predicate in ASKED_TOGETHER &&
+                answers.map { phraser.effectiveType(kb.entitiesById.getValue(answerId(it))) }.distinct().size == 1
+            if (!together) return@flatMap group.map { it.copy(acceptableAnswers = any) }
+            group.map { it.copy(acceptableAnswers = any, prompt = "${it.prompt} (une réponse suffit)") } + first.copy(
+                id = "${first.id}:all", angle = "${first.angle} (toutes)",
+                prompt = "${first.prompt} (${answers.size} réponses)",
+                answer = answers.joinToString(" et ") { it.answer }, acceptableAnswers = emptyList(),
+                options = emptyList(), correctIndex = null, reveal = null,
+                subjectIds = answers.flatMap { it.subjectIds }.distinct(),
+                answersNeeded = answers.size, requiredAnswers = answers.map { it.acceptableAnswers }
+            )
+        }
+    }
 
     /**
      * Name as shown in options and answers. A trailing disambiguation such as "(Botticelli)" on a
@@ -239,6 +276,7 @@ class QuestionGenerator(
 
     private companion object {
         const val PLACEHOLDER_TYPE = "question-anchor"
+        val ASKED_TOGETHER = setOf("created_by", "located_in")
         val TITLED_TYPES = setOf("painting", "sculpture", "building-or-site", "museum", "landscape")
         val NOT_WORD = Regex("""[^\p{L}\p{N}'’]+""")
         val SUFFIX = Regex("""\s*\([^)]*\)\s*$""")

@@ -9,7 +9,7 @@ class QuestionGeneratorTest {
     private val assets = File("src/main/assets/kb-seed")
     private val rules by lazy { PhrasingRules.parse(File(assets, "phrasing.json").readText(Charsets.UTF_8)) }
     private val kb by lazy { KnowledgeBase.fromSeed { File(assets, it).readText(Charsets.UTF_8) } }
-    private val generator by lazy { QuestionGenerator(kb, Phraser(rules) { kb.entitiesById[it] }) }
+    private val generator by lazy { QuestionGenerator(kb, Phraser(rules, kb::sharesName) { kb.entitiesById[it] }) }
 
     private fun small(entities: List<KbEntity>, facts: List<KbFact>): Pair<KnowledgeBase, QuestionGenerator> {
         val base = KnowledgeBase(emptyList(), entities, facts, emptyList(), emptyList())

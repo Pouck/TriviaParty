@@ -27,7 +27,12 @@ data class KbEntity(
     val originalTitle: String? = null,
     val originalLanguage: String? = null,
     /** Full name shown when the answer is revealed (e.g. "Autruche d'Afrique"); [displayName] is the core a player must give. */
-    val revealName: String? = null
+    val revealName: String? = null,
+    /**
+     * What this thing is when the default word for its type is wrong, with its indefinite article
+     * ("une fresque", "une estampe"); empty for no word at all.
+     */
+    val kind: String? = null
 ) {
     /**
      * Every title a player may type for this entity: French, original and the stored label.
@@ -61,6 +66,8 @@ data class KbNameOverride(
     val type: String? = null,
     /** French article used in questions when the name is stored without it. */
     val article: String? = null,
+    /** See [KbEntity.kind]. */
+    val kind: String? = null,
     /** Seed aliases that accept a wrong answer, matched exactly. */
     val removeAliases: List<String> = emptyList()
 )

@@ -17,7 +17,7 @@ Full background and rules: `game-library/kb-seed/HANDOFF.md` and `REPORT.md`.
 ## Rules
 - Do not point the classic loader at the seed `questions.json`; it is not a drop-in replacement.
 - Do not modify the classic bank files **until the question generator is ready** (temporary). The goal after that is to trim the classic game, not to keep overlays on top of old data. The lab's images are in `game-library/bank/media/`, so they must be kept or moved. Removed questions live in `game-library/kb-seed/retired.json`.
-- Extracted relations (`extracted/extracted_relations.json`) are proposals. Merge only rows marked "Accepter"/"Corriger" in a reviewed `relations_a_valider.xlsx`. The copy received on 2026-11-21 has no decisions filled in.
+- Relation proposals are merged only after review; see "Review decisions applied" below.
 - A separate `.lab` application id was deliberately not used: Google Cast is registered against `com.example.triviaparty`.
 
 ## Baseline (before the lab)
@@ -151,3 +151,24 @@ The generator now drops questions whose prompt contains the answer. No relation 
 - `QuestionCoverageTest` leaves out proposal rows marked "rejeter".
 - Findings: `review/analyse_commentaires.md`, section 3.
 - Decision page: `tools/build-decisions-page.mjs review/revue_decisions.html` (paths under `game-library/kb-seed/`); its export is `revue_decisions_reponses.csv`.
+
+## Review decisions applied (2026-11-30)
+
+Source: `game-library/kb-seed/review/revue_decisions_reponses.csv`.
+
+- Merged into `entities_extra.json` / `facts_extra.json`: 641 reviewed relations, the replacements for the rejected rows,
+  the approved missing facts and the Gizeh chain. Not merged: row r646 (no decision) and the three unchecked value rows
+  (r288, r290, r293). Proposed aliases were not reviewed and are not merged. `extracted/extracted_relations.json` is now
+  history; `verify.mjs`, `verdicts.mjs` and `complete.mjs` load it on top of the lab and would double count.
+- New relation `on_river`.
+
+## Naming things in questions
+
+- A work always says what it is (`kinds` in `phrasing.json`: "le tableau « … »"). An entry whose type word is wrong
+  sets `kind` in `names.json` ("une fresque", "une estampe"; empty for none).
+- Other things say it only when something else has the same name (`sharedKinds`, `KnowledgeBase.sharesName`).
+- Wording can depend on the answer ("Dans quel musée" only for museums, otherwise "Où").
+- Several right answers: every such question accepts any of them. For two or three co-creators or countries there is also
+  a harder question that needs all of them (`GeneratedQuestion.answersNeeded` / `requiredAnswers`); the engine that
+  validates answers must honour those fields.
+- `QuestionWordingTest` fails when new data breaks these rules. Run it after each expansion.

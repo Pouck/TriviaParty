@@ -21,6 +21,15 @@ class KnowledgeBase(
     val relationsByTarget: Map<String, List<KbFact>> =
         facts.filter { it.isRelation }.groupBy { it.targetId!! }
 
+    private val nameCounts: Map<String, Int> = entities.filter { it.type != "question-anchor" }
+        .groupingBy { nameKey(it) }.eachCount()
+
+    /** True when another thing goes by the same name, so a question has to say which one it means. */
+    fun sharesName(e: KbEntity): Boolean = (nameCounts[nameKey(e)] ?: 0) > 1
+
+    /** Display name without a disambiguation suffix, compared the way answers are. */
+    fun nameKey(e: KbEntity): String = AnswerMatcher.key(e.displayName.replace(NAME_SUFFIX, ""))
+
     /** Every entity linked to [id] by any relation, in either direction. */
     fun linkedEntityIds(id: String): Set<String> =
         (factsBySubject[id].orEmpty().mapNotNull { it.targetId } +
@@ -64,6 +73,8 @@ class KnowledgeBase(
 
     companion object {
         private val json = Json { ignoreUnknownKeys = true }
+        /** A trailing "(Botticelli)" on a stored name. */
+        private val NAME_SUFFIX = Regex("""\s*\([^)]*\)\s*$""")
 
         /** Parses the five seed files; [read] returns a file's text by name (e.g. from assets/kb-seed). */
         fun fromSeed(read: (String) -> String): KnowledgeBase {
@@ -89,6 +100,7 @@ class KnowledgeBase(
                 e.copy(
                     type = n.type?.takeIf { it.isNotBlank() } ?: e.type,
                     article = n.article?.takeIf { it.isNotBlank() } ?: e.article,
+                    kind = n.kind ?: e.kind,
                     labelFr = n.labelFr?.takeIf { it.isNotBlank() } ?: e.labelFr,
                     originalTitle = n.originalTitle?.takeIf { it.isNotBlank() } ?: e.originalTitle,
                     originalLanguage = n.originalLanguage?.takeIf { it.isNotBlank() } ?: e.originalLanguage,

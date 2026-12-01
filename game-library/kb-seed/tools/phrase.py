@@ -24,16 +24,33 @@ def parts(e):
     art=e.get('article')
     if art is None: art=(m.group(1).strip().lower().replace("'",'’') if m else default_art(e,name))
     return art,bare
-def np(e):
-    if etype(e) in WORKS: return f"« {e.get('labelFr') or e['label']} »"
+def title(e): return f"« {e.get('labelFr') or e['label']} »"
+def kind_of(e):
+    if etype(e) not in WORKS: return None
+    k=e.get('kind') or P.get('kinds',{}).get(etype(e))
+    if not k: return None
+    noun=k.split(' ')[1]
+    return None if re.search(rf'(?<![^\W\d_]){re.escape(noun)}(?![^\W\d_])',e.get('labelFr') or e['label'],re.I) else k
+def kinded(k,name):
+    noun=k.split(' ',1)[1]
+    a='l’' if noun[0] in VOW else 'la' if k.startswith('une ') else 'le'
+    return a,f'{noun} {name}'
+def join(a,b): return a+b if a=='l’' else f'{a} {b}'
+def np(e,with_kind=True):
+    if etype(e) in WORKS:
+        k=kind_of(e) if with_kind else None
+        return join(*kinded(k,title(e))) if k else title(e)
     a,b=parts(e)
     if e['type']=='style' and b!='Renaissance': b=b[0].lower()+b[1:]
     return b if a=='' else (a+b if a=='l’' else f'{a} {b}')
 def bare(e): return parts(e)[1] if etype(e) not in WORKS else f"« {e.get('labelFr') or e['label']} »"
-def de(e):
-    if etype(e) in WORKS: return f"de « {e.get('labelFr') or e['label']} »"
-    a,b=parts(e)
-    if e['type']=='style' and b!='Renaissance': b=b[0].lower()+b[1:]
+def de(e,with_kind=True):
+    k=kind_of(e) if with_kind else None
+    if etype(e) in WORKS and not k: return 'de '+title(e)
+    if k: a,b=kinded(k,title(e))
+    else:
+        a,b=parts(e)
+        if e['type']=='style' and b!='Renaissance': b=b[0].lower()+b[1:]
     return {'le':f'du {b}','les':f'des {b}','la':f'de la {b}','l’':f'de l’{b}'}.get(a) or (f'd’{b}' if b[0] in VOW else f'de {b}')
 def loc(e):
     a,b=parts(e); t=e['type']
@@ -49,7 +66,23 @@ def fmt(tpl,s,t,role):
     r=clean_role(role) or 'dirigeant'
     rd=('l’' if r[0] in 'aeiouéèêh' else ('la ' if r in ('chatte parlante','navigatrice') else 'le '))+r
     ra=(ROLE_ART.get(r,'le')+(' ' if ROLE_ART.get(r,'le')!='l’' else ''))+r
-    return tpl.format(s=np(s) if s else '',t=np(t) if t else '',de_s=de(s) if s else '',de_t=de(t) if t else '',loc_s=loc(s) if s else '',loc_t=loc(t) if t else '',role=r,role_art=ra,role_def=rd,s_bare=bare(s) if s else '')
+    values=dict(loc_s=loc(s) if s else '',loc_t=loc(t) if t else '',role=r,role_art=ra,role_def=rd,s_bare=bare(s) if s else '')
+    def fill(m):
+        name=m.group(1)
+        wk=not re.search(r'(?<![^\W\d_])(?:le |la |l’)[^\W\d_]+ $',tpl[:m.start()])
+        if name in ('s','t'):
+            e=s if name=='s' else t
+            return np(e,wk) if e else ''
+        if name in ('de_s','de_t'):
+            e=s if name=='de_s' else t
+            return de(e) if e else ''
+        if name in ('a_s','a_t'):
+            e=s if name=='a_s' else t
+            if not e: return ''
+            a,b=parts(e)
+            return {'le':f'au {b}','les':f'aux {b}','la':f'à la {b}','l’':f'à l’{b}'}.get(a,f'à {b}')
+        return values[name]
+    return re.sub(r'\{(\w+)\}',fill,tpl)
 def cap(x): return x[0].upper()+x[1:]
 def pick(rule_list,s,t,role,eff=True):
     ET=etype if eff else (lambda e:e['type'])
@@ -58,6 +91,7 @@ def pick(rule_list,s,t,role,eff=True):
         if 'subjectType' in w and s['type'] not in w['subjectType']: continue
         if 'targetType' in w and (t is None or ET(t) not in w['targetType']): continue
         if 'role' in w and clean_role(role) not in w['role']: continue
+        if w.get('ownKind') and not s.get('kind'): continue
         return i,rule
 EFF_PRED={'created_by','located_in','housed_in','in_style','depicts','commissioned_by','built_for','made_for','built_under','inaugurated_by','residence_of'}
 def questions(r):

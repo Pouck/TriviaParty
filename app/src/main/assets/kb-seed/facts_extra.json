@@ -82,5 +82,4754 @@
   "subjectId": "beijing-national-stadium",
   "predicate": "located_in",
   "targetId": "pekin"
+ },
+ {
+  "subjectId": "milou",
+  "predicate": "companion_of",
+  "targetId": "tintin-fictional-character",
+  "role": "chien",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "capitaine-haddock",
+  "predicate": "friend_of",
+  "targetId": "tintin-fictional-character",
+  "role": "capitaine",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "general-alcazar",
+  "predicate": "friend_of",
+  "targetId": "tintin-fictional-character",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "tchang",
+  "predicate": "friend_of",
+  "targetId": "tintin-fictional-character",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "tchang",
+  "predicate": "appears_in",
+  "targetId": "le-lotus-bleu",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "rascar-capac",
+  "predicate": "appears_in",
+  "targetId": "les-sept-boules-de-cristal",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "roberto-rastapopoulos",
+  "predicate": "enemy_of",
+  "targetId": "tintin-fictional-character",
+  "role": "principal adversaire",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "obelix",
+  "predicate": "friend_of",
+  "targetId": "asterix-fictional-character",
+  "role": "ami inséparable",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "idefix",
+  "predicate": "companion_of",
+  "targetId": "obelix",
+  "role": "chien",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "asterix-fictional-character",
+  "predicate": "created_by",
+  "targetId": "rene-goscinny",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "asterix-fictional-character",
+  "predicate": "created_by",
+  "targetId": "albert-uderzo",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "jolly-jumper",
+  "predicate": "companion_of",
+  "targetId": "lucky-luke-fictional-character",
+  "role": "cheval",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "billy-the-kid",
+  "predicate": "enemy_of",
+  "targetId": "lucky-luke-fictional-character",
+  "role": "adversaire",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "les-dalton",
+  "predicate": "enemy_of",
+  "targetId": "lucky-luke-fictional-character",
+  "role": "affrontent souvent",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Les_Dalton_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d'animation)"
+ },
+ {
+  "subjectId": "les-dalton",
+  "predicate": "part_of_franchise",
+  "targetId": "lucky-luke-franchise",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Les_Dalton_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d'animation)"
+ },
+ {
+  "subjectId": "joe-dalton",
+  "predicate": "member_of",
+  "targetId": "les-dalton",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Les_Dalton_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d'animation)"
+ },
+ {
+  "subjectId": "averell-dalton",
+  "predicate": "member_of",
+  "targetId": "les-dalton",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Les_Dalton_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d'animation)"
+ },
+ {
+  "subjectId": "gargamel",
+  "predicate": "enemy_of",
+  "targetId": "les-schtroumpfs-franchise",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "azrael",
+  "predicate": "companion_of",
+  "targetId": "gargamel",
+  "role": "chat",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "le-grand-schtroumpf",
+  "predicate": "leader_of",
+  "targetId": "les-schtroumpfs-franchise",
+  "role": "chef du village",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "les-schtroumpfs-franchise",
+  "predicate": "created_by",
+  "targetId": "peyo",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "marsupilami-fictional-character",
+  "predicate": "created_by",
+  "targetId": "franquin",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "spip",
+  "predicate": "companion_of",
+  "targetId": "spirou",
+  "role": "écureuil",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "fantasio",
+  "predicate": "friend_of",
+  "targetId": "spirou",
+  "role": "grand ami",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "monkey-d-luffy",
+  "predicate": "member_of",
+  "targetId": "equipage-au-chapeau-de-paille",
+  "role": "capitaine",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "roronoa-zoro",
+  "predicate": "member_of",
+  "targetId": "equipage-au-chapeau-de-paille",
+  "role": "épéiste",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "nami",
+  "predicate": "member_of",
+  "targetId": "equipage-au-chapeau-de-paille",
+  "role": "navigatrice",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "usopp",
+  "predicate": "member_of",
+  "targetId": "equipage-au-chapeau-de-paille",
+  "role": "tireur d’élite",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "sanji",
+  "predicate": "member_of",
+  "targetId": "equipage-au-chapeau-de-paille",
+  "role": "cuisinier",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "tony-tony-chopper",
+  "predicate": "member_of",
+  "targetId": "equipage-au-chapeau-de-paille",
+  "role": "médecin",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "nico-robin",
+  "predicate": "member_of",
+  "targetId": "equipage-au-chapeau-de-paille",
+  "role": "archéologue",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "franky",
+  "predicate": "member_of",
+  "targetId": "equipage-au-chapeau-de-paille",
+  "role": "charpentier naval",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "brook",
+  "predicate": "member_of",
+  "targetId": "equipage-au-chapeau-de-paille",
+  "role": "musicien",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "jinbe",
+  "predicate": "member_of",
+  "targetId": "equipage-au-chapeau-de-paille",
+  "role": "timonier",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "dragon-ball",
+  "predicate": "created_by",
+  "targetId": "akira-toriyama",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "vegeta",
+  "predicate": "rival_of",
+  "targetId": "son-goku",
+  "role": "puis allié",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Vegeta"
+ },
+ {
+  "subjectId": "bulma",
+  "predicate": "friend_of",
+  "targetId": "son-goku",
+  "role": "amie de longue date",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Bulma"
+ },
+ {
+  "subjectId": "son-goku",
+  "predicate": "parent_of",
+  "targetId": "son-gohan",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "chichi",
+  "predicate": "parent_of",
+  "targetId": "son-gohan",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "piccolo",
+  "predicate": "mentor_of",
+  "targetId": "son-gohan",
+  "role": "d’abord ennemi",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "krilin",
+  "predicate": "friend_of",
+  "targetId": "son-goku",
+  "role": "compagnon d’entraînement",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Krilin"
+ },
+ {
+  "subjectId": "vegeta",
+  "predicate": "parent_of",
+  "targetId": "trunks",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "bulma",
+  "predicate": "parent_of",
+  "targetId": "trunks",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "yamcha",
+  "predicate": "friend_of",
+  "targetId": "son-goku",
+  "basis": "stated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Yamcha"
+ },
+ {
+  "subjectId": "chichi",
+  "predicate": "spouse_of",
+  "targetId": "son-goku",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "chichi",
+  "predicate": "parent_of",
+  "targetId": "goten",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "tortue-geniale",
+  "predicate": "mentor_of",
+  "targetId": "son-goku",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "tortue-geniale",
+  "predicate": "mentor_of",
+  "targetId": "krilin",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "videl",
+  "predicate": "spouse_of",
+  "targetId": "son-gohan",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "mr-satan",
+  "predicate": "parent_of",
+  "targetId": "videl",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "conan-edogawa",
+  "predicate": "same_person_as",
+  "targetId": "shinichi-kudo",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "ran-mouri",
+  "predicate": "friend_of",
+  "targetId": "shinichi-kudo",
+  "role": "amie d’enfance",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "ai-haibara",
+  "predicate": "member_of",
+  "targetId": "organisation-des-hommes-en-noir",
+  "role": "ancienne membre",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "hiroshi-agasa",
+  "predicate": "friend_of",
+  "targetId": "conan-edogawa",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Professeur_Agasa"
+ },
+ {
+  "subjectId": "heiji-hattori",
+  "predicate": "rival_of",
+  "targetId": "shinichi-kudo",
+  "role": "rival amical",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Heiji_Hattori"
+ },
+ {
+  "subjectId": "kazuha-toyama",
+  "predicate": "friend_of",
+  "targetId": "heiji-hattori",
+  "role": "amie d’enfance",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Heiji_Hattori"
+ },
+ {
+  "subjectId": "kaito-kid",
+  "predicate": "rival_of",
+  "targetId": "conan-edogawa",
+  "role": "rival récurrent",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Kid_Cat_Burglar"
+ },
+ {
+  "subjectId": "shuichi-akai",
+  "predicate": "member_of",
+  "targetId": "fbi",
+  "role": "agent",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "rei-furuya",
+  "predicate": "member_of",
+  "targetId": "organisation-des-hommes-en-noir",
+  "role": "infiltré",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "gin",
+  "predicate": "member_of",
+  "targetId": "organisation-des-hommes-en-noir",
+  "role": "membre influent",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "vodka",
+  "predicate": "partner_of",
+  "targetId": "gin",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Vodka_(D%C3%A9tective_Conan)"
+ },
+ {
+  "subjectId": "vodka",
+  "predicate": "member_of",
+  "targetId": "organisation-des-hommes-en-noir",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "vermouth",
+  "predicate": "member_of",
+  "targetId": "organisation-des-hommes-en-noir",
+  "role": "membre de haut rang",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "kir",
+  "predicate": "member_of",
+  "targetId": "organisation-des-hommes-en-noir",
+  "role": "espionne infiltrée",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "satoru-gojo",
+  "predicate": "member_of",
+  "targetId": "tokyo-jujutsu-high",
+  "role": "professeur",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "aoi-todo",
+  "predicate": "member_of",
+  "targetId": "kyoto-jujutsu-high",
+  "role": "élève",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "astro-boy",
+  "predicate": "created_by",
+  "targetId": "osamu-tezuka",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "yakari",
+  "predicate": "created_by",
+  "targetId": "job",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "yakari",
+  "predicate": "created_by",
+  "targetId": "derib",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Yakari_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d'animation%2C_2005)"
+ },
+ {
+  "subjectId": "thorgal",
+  "predicate": "created_by",
+  "targetId": "jean-van-hamme",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "thorgal",
+  "predicate": "created_by",
+  "targetId": "grzegorz-rosinski",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "leonard",
+  "predicate": "created_by",
+  "targetId": "turk",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "leonard",
+  "predicate": "created_by",
+  "targetId": "bob-de-groot",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "luna",
+  "predicate": "companion_of",
+  "targetId": "sailor-moon",
+  "role": "chatte parlante",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Sailor_Moon"
+ },
+ {
+  "subjectId": "ryuk",
+  "predicate": "companion_of",
+  "targetId": "light-yagami",
+  "role": "dieu de la mort",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "pikachu",
+  "predicate": "companion_of",
+  "targetId": "sacha",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "totoro",
+  "predicate": "friend_of",
+  "targetId": "mei",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "totoro",
+  "predicate": "friend_of",
+  "targetId": "satsuki",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "melusine-fictional-character",
+  "predicate": "related_to",
+  "targetId": "maison-de-lusignan",
+  "role": "associée à",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/M%C3%A9lusine_(f%C3%A9e)"
+ },
+ {
+  "subjectId": "exposition-universelle-de-1889",
+  "predicate": "event.date",
+  "year": 1889,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "eiffel-tower",
+  "predicate": "built_for",
+  "targetId": "exposition-universelle-de-1889",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Tour_Eiffel"
+ },
+ {
+  "subjectId": "le-mont-saint-michel",
+  "predicate": "located_in",
+  "targetId": "la-france",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "big-ben",
+  "predicate": "located_in",
+  "targetId": "london",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "palace-of-versailles",
+  "predicate": "residence_of",
+  "targetId": "louis-xiv",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "arc-de-triomphe",
+  "predicate": "located_in",
+  "targetId": "paris",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-sagrada-familia",
+  "predicate": "located_in",
+  "targetId": "barcelone",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "barcelone",
+  "predicate": "located_in",
+  "targetId": "espagne",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "burj-khalifa",
+  "predicate": "located_in",
+  "targetId": "dubai",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "palais-de-buckingham",
+  "predicate": "located_in",
+  "targetId": "london",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Palais_de_Buckingham"
+ },
+ {
+  "subjectId": "marina-bay-sands",
+  "predicate": "located_in",
+  "targetId": "singapour",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "habitat-67",
+  "predicate": "located_in",
+  "targetId": "montreal",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "habitat-67",
+  "predicate": "built_for",
+  "targetId": "expo-67",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "chrysler-building",
+  "predicate": "in_style",
+  "targetId": "lart-deco",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "chrysler-building",
+  "predicate": "located_in",
+  "targetId": "new-york-city",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "machu-picchu",
+  "predicate": "located_in",
+  "targetId": "le-perou",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-grande-pyramide-de-kheops",
+  "predicate": "located_in",
+  "targetId": "legypte",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "great-wall-of-china",
+  "predicate": "located_in",
+  "targetId": "la-chine",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-statue-de-la-liberte",
+  "predicate": "given_by",
+  "targetId": "la-france",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "moai",
+  "predicate": "located_in",
+  "targetId": "lile-de-paques",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "acropole",
+  "predicate": "located_in",
+  "targetId": "athenes",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "parthenon",
+  "predicate": "located_in",
+  "targetId": "athenes",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "petra",
+  "predicate": "capital_of",
+  "targetId": "les-nabateens",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/P%C3%A9tra"
+ },
+ {
+  "subjectId": "borobudur",
+  "predicate": "related_to",
+  "targetId": "le-bouddhisme",
+  "role": "tradition religieuse",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "borobudur",
+  "predicate": "located_in",
+  "targetId": "java",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "chateau-de-chenonceau",
+  "predicate": "related_to",
+  "targetId": "le-cher",
+  "role": "sa galerie enjambe la rivière",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "cathedrale-de-chartres",
+  "predicate": "in_style",
+  "targetId": "gothique",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Chartres"
+ },
+ {
+  "subjectId": "cn-tower",
+  "predicate": "located_in",
+  "targetId": "toronto",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "toronto",
+  "predicate": "located_in",
+  "targetId": "canada",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "centre-pompidou",
+  "predicate": "located_in",
+  "targetId": "paris",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "congres-national-du-bresil",
+  "predicate": "created_by",
+  "targetId": "oscar-niemeyer",
+  "role": "architecte",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Congr%C3%A8s_national_du_Br%C3%A9sil"
+ },
+ {
+  "subjectId": "congres-national-du-bresil",
+  "predicate": "located_in",
+  "targetId": "brasilia",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "colosseum-building-or-site",
+  "predicate": "inauguration",
+  "year": 80,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Colis%C3%A9e"
+ },
+ {
+  "subjectId": "colosseum-building-or-site",
+  "predicate": "built_under",
+  "targetId": "vespasien",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "colosseum-building-or-site",
+  "predicate": "inaugurated_by",
+  "targetId": "titus",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Colis%C3%A9e"
+ },
+ {
+  "subjectId": "parthenon",
+  "predicate": "built_under",
+  "targetId": "pericles",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Parth%C3%A9non"
+ },
+ {
+  "subjectId": "parthenon",
+  "predicate": "related_to",
+  "targetId": "athena",
+  "role": "consacré à",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "angkor-wat",
+  "predicate": "built_under",
+  "targetId": "suryavarman-ii",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "angkor-wat",
+  "predicate": "related_to",
+  "targetId": "vishnou",
+  "role": "consacré à",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "sydney-opera-house-building-or-site",
+  "predicate": "design.competition",
+  "year": 1957,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_de_Sydney"
+ },
+ {
+  "subjectId": "fallingwater",
+  "predicate": "commissioned_by",
+  "targetId": "famille-kaufmann",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Maison_sur_la_cascade"
+ },
+ {
+  "subjectId": "fallingwater",
+  "predicate": "located_in",
+  "targetId": "pennsylvanie",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "notre-dame-de-paris-building-or-site",
+  "predicate": "related_to",
+  "targetId": "victor-hugo",
+  "role": "rendue célèbre par",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-sagrada-familia",
+  "predicate": "construction.start",
+  "year": 1882,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-sagrada-familia",
+  "predicate": "created_by",
+  "targetId": "antoni-gaudi",
+  "role": "architecte (reprend en 1883)",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "palace-of-versailles",
+  "predicate": "commissioned_by",
+  "targetId": "louis-xiii",
+  "role": "pavillon de chasse",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "palace-of-versailles",
+  "predicate": "created_by",
+  "targetId": "andre-le-notre",
+  "role": "jardins",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "le-chateau-de-chambord",
+  "predicate": "construction.start",
+  "year": 1519,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "le-chateau-de-chambord",
+  "predicate": "commissioned_by",
+  "targetId": "francois-ier",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "le-chateau-de-chambord",
+  "predicate": "in_style",
+  "targetId": "renaissance",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord"
+ },
+ {
+  "subjectId": "alhambra-building-or-site",
+  "predicate": "related_to",
+  "targetId": "dynastie-nasride",
+  "role": "héritage de",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "taj-mahal",
+  "predicate": "commissioned_by",
+  "targetId": "shah-jahan",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "hagia-sophia",
+  "predicate": "commissioned_by",
+  "targetId": "justinien",
+  "role": "reconstruite au VIe siècle",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "hagia-sophia",
+  "predicate": "in_style",
+  "targetId": "architecture-byzantine",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "taipei-101",
+  "predicate": "located_in",
+  "targetId": "taipei",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "taipei",
+  "predicate": "located_in",
+  "targetId": "taiwan",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "taipei-101",
+  "predicate": "created_by",
+  "targetId": "c-y-lee",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "taipei-101",
+  "predicate": "building.completed",
+  "year": 2004,
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Taipei_101"
+ },
+ {
+  "subjectId": "oriental-pearl-tower",
+  "predicate": "located_in",
+  "targetId": "shanghai",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "shanghai",
+  "predicate": "located_in",
+  "targetId": "la-chine",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "oriental-pearl-tower",
+  "predicate": "building.completed",
+  "year": 1994,
+  "basis": "knowledge",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Oriental_Pearl_Tower"
+ },
+ {
+  "subjectId": "the-shard",
+  "predicate": "located_in",
+  "targetId": "london",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-shard",
+  "predicate": "created_by",
+  "targetId": "renzo-piano",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-shard",
+  "predicate": "building.completed",
+  "year": 2012,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "one-world-trade-center",
+  "predicate": "located_in",
+  "targetId": "new-york-city",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "one-world-trade-center",
+  "predicate": "created_by",
+  "targetId": "david-childs",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "one-world-trade-center",
+  "predicate": "building.completed",
+  "year": 2014,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "hearst-castle",
+  "predicate": "located_in",
+  "targetId": "san-simeon",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "san-simeon",
+  "predicate": "located_in",
+  "targetId": "etats-unis",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "hearst-castle",
+  "predicate": "created_by",
+  "targetId": "julia-morgan",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "kunsthaus-graz",
+  "predicate": "located_in",
+  "targetId": "graz",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "graz",
+  "predicate": "located_in",
+  "targetId": "autriche",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "kunsthaus-graz",
+  "predicate": "created_by",
+  "targetId": "peter-cook",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "kunsthaus-graz",
+  "predicate": "building.completed",
+  "year": 2003,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "brooklyn-bridge",
+  "predicate": "located_in",
+  "targetId": "new-york-city",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "brooklyn-bridge",
+  "predicate": "created_by",
+  "targetId": "john-a-roebling",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "brooklyn-bridge",
+  "predicate": "building.completed",
+  "year": 1883,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "30-st-mary-axe",
+  "predicate": "located_in",
+  "targetId": "london",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/30_St_Mary_Axe"
+ },
+ {
+  "subjectId": "30-st-mary-axe",
+  "predicate": "created_by",
+  "targetId": "norman-foster",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "30-st-mary-axe",
+  "predicate": "building.completed",
+  "year": 2004,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "casa-mila",
+  "predicate": "located_in",
+  "targetId": "barcelone",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "casa-mila",
+  "predicate": "created_by",
+  "targetId": "antoni-gaudi",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "casa-mila",
+  "predicate": "building.completed",
+  "year": 1912,
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Casa_Mil%C3%A0"
+ },
+ {
+  "subjectId": "petronas-towers",
+  "predicate": "located_in",
+  "targetId": "kuala-lumpur",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "kuala-lumpur",
+  "predicate": "located_in",
+  "targetId": "malaisie",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "petronas-towers",
+  "predicate": "created_by",
+  "targetId": "cesar-pelli",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "petronas-towers",
+  "predicate": "building.completed",
+  "year": 1998,
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Tours_Petronas"
+ },
+ {
+  "subjectId": "flatiron-building",
+  "predicate": "located_in",
+  "targetId": "new-york-city",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "flatiron-building",
+  "predicate": "created_by",
+  "targetId": "daniel-burnham",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "flatiron-building",
+  "predicate": "building.completed",
+  "year": 1902,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "antwerp-port-house",
+  "predicate": "located_in",
+  "targetId": "anvers",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "anvers",
+  "predicate": "located_in",
+  "targetId": "belgique",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "antwerp-port-house",
+  "predicate": "created_by",
+  "targetId": "zaha-hadid",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "antwerp-port-house",
+  "predicate": "building.completed",
+  "year": 2016,
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Capitainerie_du_port_d'Anvers"
+ },
+ {
+  "subjectId": "forbidden-city-building-or-site",
+  "predicate": "located_in",
+  "targetId": "la-chine",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "beijing-national-stadium",
+  "predicate": "building.completed",
+  "year": 2008,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "sacre-coeur-basilica",
+  "predicate": "located_in",
+  "targetId": "paris",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "sacre-coeur-basilica",
+  "predicate": "created_by",
+  "targetId": "paul-abadie",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "milwaukee-art-museum",
+  "predicate": "located_in",
+  "targetId": "milwaukee",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "milwaukee",
+  "predicate": "located_in",
+  "targetId": "etats-unis",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "milwaukee-art-museum",
+  "predicate": "created_by",
+  "targetId": "santiago-calatrava",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "milwaukee-art-museum",
+  "predicate": "building.completed",
+  "year": 2001,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "dancing-house",
+  "predicate": "located_in",
+  "targetId": "prague",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "prague",
+  "predicate": "located_in",
+  "targetId": "tchequie",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "dancing-house",
+  "predicate": "created_by",
+  "targetId": "frank-gehry",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "dancing-house",
+  "predicate": "building.completed",
+  "year": 1996,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "st-pauls-cathedral",
+  "predicate": "located_in",
+  "targetId": "london",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "st-pauls-cathedral",
+  "predicate": "created_by",
+  "targetId": "christopher-wren",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "st-pauls-cathedral",
+  "predicate": "building.completed",
+  "year": 1710,
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Paul_de_Londres"
+ },
+ {
+  "subjectId": "palace-of-westminster",
+  "predicate": "located_in",
+  "targetId": "london",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Palais_de_Westminster"
+ },
+ {
+  "subjectId": "saint-basils-cathedral",
+  "predicate": "located_in",
+  "targetId": "moscow",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "moscow",
+  "predicate": "located_in",
+  "targetId": "la-russie",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "saint-basils-cathedral",
+  "predicate": "building.completed",
+  "year": 1561,
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Basile-le-Bienheureux_de_Moscou"
+ },
+ {
+  "subjectId": "milan-cathedral",
+  "predicate": "located_in",
+  "targetId": "milan",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "milan",
+  "predicate": "located_in",
+  "targetId": "italie",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "casa-batllo",
+  "predicate": "located_in",
+  "targetId": "barcelone",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "casa-batllo",
+  "predicate": "created_by",
+  "targetId": "antoni-gaudi",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "casa-batllo",
+  "predicate": "building.completed",
+  "year": 1906,
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Casa_Batll%C3%B3"
+ },
+ {
+  "subjectId": "rietveld-schroder-house",
+  "predicate": "located_in",
+  "targetId": "utrecht",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "utrecht",
+  "predicate": "located_in",
+  "targetId": "pays-bas",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "rietveld-schroder-house",
+  "predicate": "created_by",
+  "targetId": "gerrit-rietveld",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "rietveld-schroder-house",
+  "predicate": "building.completed",
+  "year": 1924,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "guggenheim-museum-bilbao",
+  "predicate": "located_in",
+  "targetId": "bilbao",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "bilbao",
+  "predicate": "located_in",
+  "targetId": "espagne",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "guggenheim-museum-bilbao",
+  "predicate": "created_by",
+  "targetId": "frank-gehry",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "guggenheim-museum-bilbao",
+  "predicate": "building.completed",
+  "year": 1997,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "berlin-philharmonie",
+  "predicate": "located_in",
+  "targetId": "berlin",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "berlin",
+  "predicate": "located_in",
+  "targetId": "allemagne",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "berlin-philharmonie",
+  "predicate": "created_by",
+  "targetId": "hans-scharoun",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "berlin-philharmonie",
+  "predicate": "building.completed",
+  "year": 1963,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "tokyo-skytree",
+  "predicate": "located_in",
+  "targetId": "tokyo",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "tokyo",
+  "predicate": "located_in",
+  "targetId": "le-japon",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "tokyo-skytree",
+  "predicate": "building.completed",
+  "year": 2012,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "cn-tower",
+  "predicate": "building.completed",
+  "year": 1976,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "lincoln-memorial",
+  "predicate": "located_in",
+  "targetId": "washington",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "washington",
+  "predicate": "located_in",
+  "targetId": "etats-unis",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "lincoln-memorial",
+  "predicate": "created_by",
+  "targetId": "henry-bacon",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "lincoln-memorial",
+  "predicate": "building.completed",
+  "year": 1922,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "gateway-arch",
+  "predicate": "located_in",
+  "targetId": "saint-louis",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "saint-louis",
+  "predicate": "located_in",
+  "targetId": "etats-unis",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "gateway-arch",
+  "predicate": "created_by",
+  "targetId": "eero-saarinen",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "gateway-arch",
+  "predicate": "building.completed",
+  "year": 1965,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "great-mosque-of-djenne",
+  "predicate": "located_in",
+  "targetId": "djenne",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "djenne",
+  "predicate": "located_in",
+  "targetId": "mali",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "potala-palace",
+  "predicate": "located_in",
+  "targetId": "lhassa",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "lhassa",
+  "predicate": "located_in",
+  "targetId": "la-chine",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "pyramid-of-the-sun-teotihuacan",
+  "predicate": "located_in",
+  "targetId": "teotihuacan",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "teotihuacan",
+  "predicate": "located_in",
+  "targetId": "mexique",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "sultan-ahmed-mosque",
+  "predicate": "located_in",
+  "targetId": "istanbul",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "istanbul",
+  "predicate": "located_in",
+  "targetId": "turquie",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "sultan-ahmed-mosque",
+  "predicate": "created_by",
+  "targetId": "sedefkar-mehmed-aga",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "sultan-ahmed-mosque",
+  "predicate": "building.completed",
+  "year": 1616,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "hungarian-parliament-building",
+  "predicate": "located_in",
+  "targetId": "budapest",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "budapest",
+  "predicate": "located_in",
+  "targetId": "hongrie",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "hungarian-parliament-building",
+  "predicate": "created_by",
+  "targetId": "imre-steindl",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "hungarian-parliament-building",
+  "predicate": "building.completed",
+  "year": 1904,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "oslo-opera-house",
+  "predicate": "located_in",
+  "targetId": "oslo",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "oslo",
+  "predicate": "located_in",
+  "targetId": "norvege",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "oslo-opera-house",
+  "predicate": "created_by",
+  "targetId": "snohetta",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "oslo-opera-house",
+  "predicate": "building.completed",
+  "year": 2008,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "belem-tower",
+  "predicate": "located_in",
+  "targetId": "lisbonne",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "lisbonne",
+  "predicate": "located_in",
+  "targetId": "portugal",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "belem-tower",
+  "predicate": "created_by",
+  "targetId": "francisco-de-arruda",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "belem-tower",
+  "predicate": "building.completed",
+  "year": 1519,
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Tour_de_Bel%C3%A9m"
+ },
+ {
+  "subjectId": "empire-state-building",
+  "predicate": "located_in",
+  "targetId": "new-york-city",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "empire-state-building",
+  "predicate": "created_by",
+  "targetId": "shreve-lamb-harmon",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "empire-state-building",
+  "predicate": "building.completed",
+  "year": 1931,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "burj-al-arab",
+  "predicate": "located_in",
+  "targetId": "dubai",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "burj-al-arab",
+  "predicate": "created_by",
+  "targetId": "tom-wright",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "burj-al-arab",
+  "predicate": "building.completed",
+  "year": 1999,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "church-of-the-holy-sepulchre",
+  "predicate": "located_in",
+  "targetId": "jerusalem",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "lloyds-building",
+  "predicate": "located_in",
+  "targetId": "london",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Lloyd%E2%80%99s_Building"
+ },
+ {
+  "subjectId": "lloyds-building",
+  "predicate": "created_by",
+  "targetId": "richard-rogers",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "lloyds-building",
+  "predicate": "building.completed",
+  "year": 1986,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "colosseum-building-or-site",
+  "predicate": "located_in",
+  "targetId": "italie",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "neuschwanstein-castle",
+  "predicate": "located_in",
+  "targetId": "schwangau",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "schwangau",
+  "predicate": "located_in",
+  "targetId": "allemagne",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "monticello",
+  "predicate": "located_in",
+  "targetId": "charlottesville",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Monticello_(Virginie)"
+ },
+ {
+  "subjectId": "charlottesville",
+  "predicate": "located_in",
+  "targetId": "etats-unis",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "monticello",
+  "predicate": "created_by",
+  "targetId": "thomas-jefferson",
+  "role": "architecte",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "london",
+  "predicate": "located_in",
+  "targetId": "royaume-uni",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "new-york-city",
+  "predicate": "located_in",
+  "targetId": "etats-unis",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "paris",
+  "predicate": "located_in",
+  "targetId": "la-france",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "dubai",
+  "predicate": "located_in",
+  "targetId": "emirats-arabes-unis",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "montreal",
+  "predicate": "located_in",
+  "targetId": "canada",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "athenes",
+  "predicate": "located_in",
+  "targetId": "grece",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "le-baiser",
+  "predicate": "created_by",
+  "targetId": "auguste-rodin",
+  "role": "sculpteur",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "david",
+  "predicate": "located_in",
+  "targetId": "florence",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "florence",
+  "predicate": "located_in",
+  "targetId": "italie",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "impression-sunrise",
+  "predicate": "depicts",
+  "targetId": "le-havre",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "le-havre",
+  "predicate": "located_in",
+  "targetId": "la-france",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "the-great-wave-off-kanagawa",
+  "predicate": "depicts",
+  "targetId": "mount-fuji",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "mount-fuji",
+  "predicate": "located_in",
+  "targetId": "le-japon",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-statue-de-la-liberte",
+  "predicate": "created_by",
+  "targetId": "frederic-auguste-bartholdi",
+  "role": "sculpteur",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "guernica",
+  "predicate": "made_for",
+  "targetId": "exposition-internationale-de-paris-1937",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "las-meninas",
+  "predicate": "depicts",
+  "targetId": "marguerite-therese",
+  "role": "l’infante au centre",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "les-nympheas-de-monet",
+  "predicate": "housed_in",
+  "targetId": "le-musee-de-lorangerie",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "le-musee-de-lorangerie",
+  "predicate": "located_in",
+  "targetId": "paris",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "impression-sunrise",
+  "predicate": "in_style",
+  "targetId": "limpressionnisme",
+  "role": "lui a donné son nom",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "the-starry-night",
+  "predicate": "housed_in",
+  "targetId": "moma",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "moma",
+  "predicate": "located_in",
+  "targetId": "new-york-city",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-persistance-de-la-memoire",
+  "predicate": "in_style",
+  "targetId": "surrealisme",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "venus-de-milo",
+  "predicate": "housed_in",
+  "targetId": "le-louvre",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "winged-victory-of-samothrace",
+  "predicate": "depicts",
+  "targetId": "nike",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "apollo-and-daphne",
+  "predicate": "created_by",
+  "targetId": "le-bernin",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-statue-de-la-liberte",
+  "predicate": "inauguration",
+  "year": 1886,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "the-burghers-of-calais",
+  "predicate": "related_to",
+  "targetId": "guerre-de-cent-ans",
+  "role": "évoque un siège pendant",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Les_Bourgeois_de_Calais"
+ },
+ {
+  "subjectId": "bird-in-space",
+  "predicate": "created_by",
+  "targetId": "constantin-brancusi",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "le-david-en-bronze-de-donatello",
+  "predicate": "housed_in",
+  "targetId": "musee-du-bargello",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "le-david-en-bronze-de-donatello",
+  "predicate": "in_style",
+  "targetId": "renaissance",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "the-scream",
+  "predicate": "in_style",
+  "targetId": "expressionnisme",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "guernica",
+  "predicate": "housed_in",
+  "targetId": "musee-reina-sofia",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "musee-reina-sofia",
+  "predicate": "located_in",
+  "targetId": "madrid",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "guernica",
+  "predicate": "in_style",
+  "targetId": "cubisme",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-last-supper",
+  "predicate": "housed_in",
+  "targetId": "santa-maria-delle-grazie",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "santa-maria-delle-grazie",
+  "predicate": "located_in",
+  "targetId": "milan",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-last-supper",
+  "predicate": "in_style",
+  "targetId": "renaissance",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-last-supper",
+  "predicate": "artwork.creation",
+  "year": 1498,
+  "approximate": true,
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/La_C%C3%A8ne_(L%C3%A9onard_de_Vinci)"
+ },
+ {
+  "subjectId": "sunflowers",
+  "predicate": "in_style",
+  "targetId": "post-impressionnisme",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "sunflowers",
+  "predicate": "artwork.creation",
+  "year": 1888,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "liberty-leading-the-people",
+  "predicate": "housed_in",
+  "targetId": "le-louvre",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "le-louvre",
+  "predicate": "located_in",
+  "targetId": "paris",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "liberty-leading-the-people",
+  "predicate": "in_style",
+  "targetId": "romantisme",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-birth-of-venus-by-sandro-botticelli",
+  "predicate": "housed_in",
+  "targetId": "galerie-des-offices",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/La_Naissance_de_V%C3%A9nus_(Botticelli)"
+ },
+ {
+  "subjectId": "galerie-des-offices",
+  "predicate": "located_in",
+  "targetId": "florence",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-birth-of-venus-by-sandro-botticelli",
+  "predicate": "in_style",
+  "targetId": "renaissance",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/La_Naissance_de_V%C3%A9nus_(Botticelli)"
+ },
+ {
+  "subjectId": "the-birth-of-venus-by-alexandre-cabanel",
+  "predicate": "housed_in",
+  "targetId": "musee-dorsay",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "musee-dorsay",
+  "predicate": "located_in",
+  "targetId": "paris",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-birth-of-venus-by-alexandre-cabanel",
+  "predicate": "in_style",
+  "targetId": "academisme",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-birth-of-venus-by-william-adolphe-bouguereau",
+  "predicate": "housed_in",
+  "targetId": "musee-dorsay",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-birth-of-venus-by-william-adolphe-bouguereau",
+  "predicate": "in_style",
+  "targetId": "academisme",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "girl-with-a-pearl-earring",
+  "predicate": "housed_in",
+  "targetId": "mauritshuis",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "mauritshuis",
+  "predicate": "located_in",
+  "targetId": "la-haye",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "girl-with-a-pearl-earring",
+  "predicate": "in_style",
+  "targetId": "age-dor-neerlandais",
+  "basis": "knowledge",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+ },
+ {
+  "subjectId": "la-persistance-de-la-memoire",
+  "predicate": "housed_in",
+  "targetId": "moma",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "arnolfini-portrait",
+  "predicate": "housed_in",
+  "targetId": "national-gallery",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "national-gallery",
+  "predicate": "located_in",
+  "targetId": "london",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/National_Gallery"
+ },
+ {
+  "subjectId": "nighthawks",
+  "predicate": "housed_in",
+  "targetId": "art-institute-of-chicago",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "art-institute-of-chicago",
+  "predicate": "located_in",
+  "targetId": "chicago",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "nighthawks",
+  "predicate": "in_style",
+  "targetId": "realisme-americain",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-kiss",
+  "predicate": "housed_in",
+  "targetId": "belvedere",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Le_Baiser_(Klimt)"
+ },
+ {
+  "subjectId": "belvedere",
+  "predicate": "located_in",
+  "targetId": "vienne",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Vienne_(Autriche)"
+ },
+ {
+  "subjectId": "the-kiss",
+  "predicate": "in_style",
+  "targetId": "art-nouveau",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "bal-du-moulin-de-la-galette",
+  "predicate": "housed_in",
+  "targetId": "musee-dorsay",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "bal-du-moulin-de-la-galette",
+  "predicate": "in_style",
+  "targetId": "limpressionnisme",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Bal_du_moulin_de_la_Galette_(Renoir)"
+ },
+ {
+  "subjectId": "american-gothic",
+  "predicate": "housed_in",
+  "targetId": "art-institute-of-chicago",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "american-gothic",
+  "predicate": "in_style",
+  "targetId": "regionalisme-americain",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "impression-sunrise",
+  "predicate": "housed_in",
+  "targetId": "musee-marmottan-monet",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "musee-marmottan-monet",
+  "predicate": "located_in",
+  "targetId": "paris",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "mona-lisa",
+  "predicate": "housed_in",
+  "targetId": "le-louvre",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "mona-lisa",
+  "predicate": "in_style",
+  "targetId": "renaissance",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/La_Joconde"
+ },
+ {
+  "subjectId": "mona-lisa",
+  "predicate": "artwork.creation",
+  "year": 1503,
+  "approximate": true,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "las-meninas",
+  "predicate": "housed_in",
+  "targetId": "musee-du-prado",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "musee-du-prado",
+  "predicate": "located_in",
+  "targetId": "madrid",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "las-meninas",
+  "predicate": "in_style",
+  "targetId": "baroque",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-starry-night",
+  "predicate": "in_style",
+  "targetId": "post-impressionnisme",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "olympia",
+  "predicate": "housed_in",
+  "targetId": "musee-dorsay",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "olympia",
+  "predicate": "in_style",
+  "targetId": "realisme",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-raft-of-the-medusa",
+  "predicate": "housed_in",
+  "targetId": "le-louvre",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-raft-of-the-medusa",
+  "predicate": "in_style",
+  "targetId": "romantisme",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-night-watch",
+  "predicate": "housed_in",
+  "targetId": "rijksmuseum",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "rijksmuseum",
+  "predicate": "located_in",
+  "targetId": "amsterdam",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-night-watch",
+  "predicate": "in_style",
+  "targetId": "age-dor-neerlandais",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/La_Ronde_de_nuit"
+ },
+ {
+  "subjectId": "the-great-wave-off-kanagawa",
+  "predicate": "in_style",
+  "targetId": "ukiyo-e",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-great-wave-off-kanagawa",
+  "predicate": "artwork.creation",
+  "year": 1831,
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/La_Grande_Vague_de_Kanagawa"
+ },
+ {
+  "subjectId": "the-school-of-athens",
+  "predicate": "housed_in",
+  "targetId": "musees-du-vatican",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "musees-du-vatican",
+  "predicate": "located_in",
+  "targetId": "cite-du-vatican",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-school-of-athens",
+  "predicate": "in_style",
+  "targetId": "renaissance",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/L'%C3%89cole_d'Ath%C3%A8nes"
+ },
+ {
+  "subjectId": "the-school-of-athens",
+  "predicate": "artwork.creation",
+  "year": 1511,
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/L'%C3%89cole_d'Ath%C3%A8nes"
+ },
+ {
+  "subjectId": "the-creation-of-adam",
+  "predicate": "in_style",
+  "targetId": "renaissance",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/La_Cr%C3%A9ation_d'Adam_(Michel-Ange)"
+ },
+ {
+  "subjectId": "the-creation-of-adam",
+  "predicate": "artwork.creation",
+  "year": 1512,
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/La_Cr%C3%A9ation_d'Adam_(Michel-Ange)"
+ },
+ {
+  "subjectId": "saturn-devouring-his-son",
+  "predicate": "housed_in",
+  "targetId": "musee-du-prado",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "saturn-devouring-his-son",
+  "predicate": "in_style",
+  "targetId": "romantisme",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-garden-of-earthly-delights",
+  "predicate": "housed_in",
+  "targetId": "musee-du-prado",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "water-lilies",
+  "predicate": "in_style",
+  "targetId": "limpressionnisme",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-last-judgment",
+  "predicate": "in_style",
+  "targetId": "renaissance",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Le_Jugement_dernier_(Michel-Ange)"
+ },
+ {
+  "subjectId": "the-last-judgment",
+  "predicate": "artwork.creation",
+  "year": 1541,
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Le_Jugement_dernier_(Michel-Ange)"
+ },
+ {
+  "subjectId": "madame-x",
+  "predicate": "housed_in",
+  "targetId": "metropolitan-museum-of-art",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "metropolitan-museum-of-art",
+  "predicate": "located_in",
+  "targetId": "new-york-city",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "madame-x",
+  "predicate": "artwork.creation",
+  "year": 1884,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-ambassadors",
+  "predicate": "housed_in",
+  "targetId": "national-gallery",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-ambassadors",
+  "predicate": "in_style",
+  "targetId": "renaissance",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Les_Ambassadeurs"
+ },
+ {
+  "subjectId": "the-ambassadors",
+  "predicate": "artwork.creation",
+  "year": 1533,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "a-sunday-afternoon-on-the-island-of-la-grande-jatte",
+  "predicate": "housed_in",
+  "targetId": "art-institute-of-chicago",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "a-sunday-afternoon-on-the-island-of-la-grande-jatte",
+  "predicate": "in_style",
+  "targetId": "pointillisme",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "a-sunday-afternoon-on-the-island-of-la-grande-jatte",
+  "predicate": "artwork.creation",
+  "year": 1886,
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Un_dimanche_apr%C3%A8s-midi_%C3%A0_l'%C3%AEle_de_la_Grande_Jatte"
+ },
+ {
+  "subjectId": "primavera",
+  "predicate": "housed_in",
+  "targetId": "galerie-des-offices",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "primavera",
+  "predicate": "in_style",
+  "targetId": "renaissance",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Le_Printemps_(Botticelli)"
+ },
+ {
+  "subjectId": "irises",
+  "predicate": "housed_in",
+  "targetId": "j-paul-getty-museum",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "j-paul-getty-museum",
+  "predicate": "located_in",
+  "targetId": "los-angeles",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "irises",
+  "predicate": "in_style",
+  "targetId": "post-impressionnisme",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "irises",
+  "predicate": "artwork.creation",
+  "year": 1889,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-oath-of-the-horatii",
+  "predicate": "housed_in",
+  "targetId": "le-louvre",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-oath-of-the-horatii",
+  "predicate": "in_style",
+  "targetId": "neoclassicisme",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Le_Serment_des_Horaces"
+ },
+ {
+  "subjectId": "the-oath-of-the-horatii",
+  "predicate": "artwork.creation",
+  "year": 1784,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-death-of-socrates",
+  "predicate": "housed_in",
+  "targetId": "metropolitan-museum-of-art",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-death-of-socrates",
+  "predicate": "in_style",
+  "targetId": "neoclassicisme",
+  "basis": "knowledge",
+  "sourceUrl": "https://en.wikipedia.org/wiki/The_Death_of_Socrates"
+ },
+ {
+  "subjectId": "the-death-of-socrates",
+  "predicate": "artwork.creation",
+  "year": 1787,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "lady-with-an-ermine",
+  "predicate": "housed_in",
+  "targetId": "musee-czartoryski",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "musee-czartoryski",
+  "predicate": "located_in",
+  "targetId": "cracovie",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "lady-with-an-ermine",
+  "predicate": "in_style",
+  "targetId": "renaissance",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/La_Dame_%C3%A0_l'hermine"
+ },
+ {
+  "subjectId": "the-third-of-may-1808",
+  "predicate": "housed_in",
+  "targetId": "musee-du-prado",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-third-of-may-1808",
+  "predicate": "in_style",
+  "targetId": "romantisme",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-third-of-may-1808",
+  "predicate": "artwork.creation",
+  "year": 1814,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-swing",
+  "predicate": "housed_in",
+  "targetId": "wallace-collection",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "wallace-collection",
+  "predicate": "located_in",
+  "targetId": "london",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-swing",
+  "predicate": "in_style",
+  "targetId": "rococo",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-swing",
+  "predicate": "artwork.creation",
+  "year": 1767,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "washington-crossing-the-delaware",
+  "predicate": "housed_in",
+  "targetId": "metropolitan-museum-of-art",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "washington-crossing-the-delaware",
+  "predicate": "artwork.creation",
+  "year": 1851,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-virgin-and-child-with-saint-anne",
+  "predicate": "housed_in",
+  "targetId": "le-louvre",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-virgin-and-child-with-saint-anne",
+  "predicate": "in_style",
+  "targetId": "renaissance",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Sainte_Anne%2C_la_Vierge_et_l'Enfant_J%C3%A9sus_jouant_avec_un_agneau"
+ },
+ {
+  "subjectId": "the-tower-of-babel",
+  "predicate": "housed_in",
+  "targetId": "kunsthistorisches-museum",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "kunsthistorisches-museum",
+  "predicate": "located_in",
+  "targetId": "vienne",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-tower-of-babel",
+  "predicate": "in_style",
+  "targetId": "renaissance",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-tower-of-babel",
+  "predicate": "artwork.creation",
+  "year": 1563,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "luncheon-on-the-grass",
+  "predicate": "housed_in",
+  "targetId": "musee-dorsay",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "luncheon-on-the-grass",
+  "predicate": "artwork.creation",
+  "year": 1863,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-death-of-marat",
+  "predicate": "housed_in",
+  "targetId": "musees-royaux-des-beaux-arts-de-belgique",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "musees-royaux-des-beaux-arts-de-belgique",
+  "predicate": "located_in",
+  "targetId": "bruxelles",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-death-of-marat",
+  "predicate": "in_style",
+  "targetId": "neoclassicisme",
+  "basis": "knowledge",
+  "sourceUrl": "https://en.wikipedia.org/wiki/The_Death_of_Marat"
+ },
+ {
+  "subjectId": "the-death-of-marat",
+  "predicate": "artwork.creation",
+  "year": 1793,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "whistlers-mother",
+  "predicate": "housed_in",
+  "targetId": "musee-dorsay",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "whistlers-mother",
+  "predicate": "artwork.creation",
+  "year": 1871,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "musee-rodin",
+  "predicate": "located_in",
+  "targetId": "paris",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "musee-du-bargello",
+  "predicate": "located_in",
+  "targetId": "florence",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "laocoon-and-his-sons",
+  "predicate": "housed_in",
+  "targetId": "musees-du-vatican",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9es_du_Vatican"
+ },
+ {
+  "subjectId": "the-thinker",
+  "predicate": "housed_in",
+  "targetId": "musee-rodin",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-gates-of-hell",
+  "predicate": "housed_in",
+  "targetId": "musee-rodin",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "christ-the-redeemer",
+  "predicate": "located_in",
+  "targetId": "rio-de-janeiro",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "christ-the-redeemer",
+  "predicate": "artwork.creation",
+  "year": 1931,
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Statue_du_Christ_R%C3%A9dempteur"
+ },
+ {
+  "subjectId": "terracotta-army",
+  "predicate": "located_in",
+  "targetId": "xian",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "manneken-pis",
+  "predicate": "located_in",
+  "targetId": "bruxelles",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-little-mermaid",
+  "predicate": "located_in",
+  "targetId": "copenhague",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "the-little-mermaid",
+  "predicate": "artwork.creation",
+  "year": 1913,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "great-sphinx-of-giza",
+  "predicate": "located_in",
+  "targetId": "giza-pyramid-complex",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "angel-of-the-north",
+  "predicate": "located_in",
+  "targetId": "gateshead",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Ange_du_Nord"
+ },
+ {
+  "subjectId": "angel-of-the-north",
+  "predicate": "artwork.creation",
+  "year": 1998,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "mamayev-kurgan",
+  "predicate": "located_in",
+  "targetId": "volgograd",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "mamayev-kurgan",
+  "predicate": "artwork.creation",
+  "year": 1967,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "statue-of-unity",
+  "predicate": "located_in",
+  "targetId": "gujarat",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "statue-of-unity",
+  "predicate": "artwork.creation",
+  "year": 2018,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "puppy",
+  "predicate": "housed_in",
+  "targetId": "guggenheim-museum-bilbao",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "la-statue-de-la-liberte",
+  "predicate": "located_in",
+  "targetId": "new-york-city",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "le-canadien-pacifique",
+  "predicate": "completed",
+  "year": 1885,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Canadien_Pacifique"
+ },
+ {
+  "subjectId": "le-quebec",
+  "predicate": "located_in",
+  "targetId": "canada",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "the-maple-leaf-forever",
+  "predicate": "created_by",
+  "targetId": "alexander-muir",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "the-maple-leaf-forever",
+  "predicate": "publication",
+  "year": 1867,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-guerre-de-1812",
+  "predicate": "event.date",
+  "year": 1812,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-forteresse-de-louisbourg",
+  "predicate": "captured",
+  "year": 1745,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Forteresse_de_Louisbourg"
+ },
+ {
+  "subjectId": "le-senat-du-canada",
+  "predicate": "part_of",
+  "targetId": "parlement-du-canada",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-reine-victoria",
+  "predicate": "leader_of",
+  "targetId": "canada",
+  "role": "souveraine lors de la Confédération (1867)",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "confederation-canadienne",
+  "predicate": "event.date",
+  "year": 1867,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "ruee-vers-lor-du-klondike",
+  "predicate": "located_in",
+  "targetId": "le-yukon",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "ruee-vers-lor-du-klondike",
+  "predicate": "event.date",
+  "year": 1896,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "o-canada",
+  "predicate": "symbol_of",
+  "targetId": "canada",
+  "role": "hymne national",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "jean-cabot",
+  "predicate": "voyage",
+  "year": 1497,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Jean_Cabot"
+ },
+ {
+  "subjectId": "terre-neuve-aujourdhui-terre-neuve-et-labrador",
+  "predicate": "joined.confederation",
+  "year": 1949,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "lile-du-prince-edouard",
+  "predicate": "joined.confederation",
+  "year": 1873,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/%C3%8Ele-du-Prince-%C3%89douard"
+ },
+ {
+  "subjectId": "expo-67",
+  "predicate": "located_in",
+  "targetId": "montreal",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "expo-67",
+  "predicate": "event.date",
+  "year": 1967,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "titanic",
+  "predicate": "related_to",
+  "targetId": "terre-neuve",
+  "role": "coule au large de",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Titanic"
+ },
+ {
+  "subjectId": "titanic",
+  "predicate": "event.date",
+  "year": 1912,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Titanic"
+ },
+ {
+  "subjectId": "port-royal",
+  "predicate": "founded_by",
+  "targetId": "pierre-dugua-de-mons",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Pierre_Dugua_de_Mons"
+ },
+ {
+  "subjectId": "port-royal",
+  "predicate": "founded",
+  "year": 1605,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "lacte-de-quebec",
+  "predicate": "event.date",
+  "year": 1774,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "louis-hippolyte-la-fontaine",
+  "predicate": "partner_of",
+  "targetId": "robert-baldwin",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Louis-Hippolyte_La_Fontaine"
+ },
+ {
+  "subjectId": "lord-durham",
+  "predicate": "event.date",
+  "year": 1839,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/John_George_Lambton"
+ },
+ {
+  "subjectId": "la-politique-nationale",
+  "predicate": "created_by",
+  "targetId": "john-a-macdonald",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-politique-nationale",
+  "predicate": "event.date",
+  "year": 1879,
+  "basis": "stated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/National_Policy"
+ },
+ {
+  "subjectId": "laffaire-personne",
+  "predicate": "event.date",
+  "year": 1929,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Edwards_c._Canada_(P.g.)"
+ },
+ {
+  "subjectId": "la-crete-de-vimy",
+  "predicate": "event.date",
+  "year": 1917,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Cr%C3%AAte_de_Vimy"
+ },
+ {
+  "subjectId": "la-loi-du-service-militaire",
+  "predicate": "created_by",
+  "targetId": "robert-borden",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-loi-du-service-militaire",
+  "predicate": "event.date",
+  "year": 1917,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "le-statut-de-westminster",
+  "predicate": "event.date",
+  "year": 1931,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-voie-maritime-du-saint-laurent",
+  "predicate": "related_to",
+  "targetId": "montreal",
+  "role": "relie",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-voie-maritime-du-saint-laurent",
+  "predicate": "inauguration",
+  "year": 1959,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "laffaire-king-byng",
+  "predicate": "event.date",
+  "year": 1926,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "laccord-de-libre-echange-canadaetats-unis",
+  "predicate": "event.date",
+  "year": 1989,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "le-nunavut",
+  "predicate": "founded",
+  "year": 1999,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "woodrow-lloyd",
+  "predicate": "leader_of",
+  "targetId": "saskatchewan",
+  "role": "premier ministre",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Woodrow_Stanley_Lloyd"
+ },
+ {
+  "subjectId": "la-commission-laurendeau-dunton",
+  "predicate": "founded",
+  "year": 1963,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "drapeau-du-canada",
+  "predicate": "inauguration",
+  "year": 1965,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "drapeau-du-canada",
+  "predicate": "symbol_of",
+  "targetId": "canada",
+  "role": "drapeau",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "rene-levesque",
+  "predicate": "leader_of",
+  "targetId": "le-quebec",
+  "role": "premier ministre",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "rene-levesque",
+  "predicate": "related_to",
+  "targetId": "referendum-de-1980-sur-la-souverainete-association",
+  "role": "chef du camp du Oui",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "referendum-de-1980-sur-la-souverainete-association",
+  "predicate": "event.date",
+  "year": 1980,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-charte-canadienne-des-droits-et-libertes",
+  "predicate": "part_of",
+  "targetId": "loi-constitutionnelle-de-1982",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "loi-constitutionnelle-de-1982",
+  "predicate": "event.date",
+  "year": 1982,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "laccord-du-lac-meech",
+  "predicate": "event.date",
+  "year": 1987,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Accord_du_lac_Meech"
+ },
+ {
+  "subjectId": "kim-campbell",
+  "predicate": "took_office",
+  "year": 1993,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Kim_Campbell"
+ },
+ {
+  "subjectId": "louis-riel",
+  "predicate": "person.birth",
+  "year": 1844,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "louis-riel",
+  "predicate": "born_in",
+  "targetId": "saint-boniface",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "john-a-macdonald",
+  "predicate": "born_in",
+  "targetId": "glasgow",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "samuel-de-champlain",
+  "predicate": "born_in",
+  "targetId": "brouage",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "wilfrid-laurier",
+  "predicate": "born_in",
+  "targetId": "saint-lin",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "william-lyon-mackenzie-king",
+  "predicate": "born_in",
+  "targetId": "kitchener",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "lester-b-pearson",
+  "predicate": "leader_of",
+  "targetId": "assemblee-generale-des-nations-unies",
+  "role": "président (1952)",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Lester_B._Pearson"
+ },
+ {
+  "subjectId": "pierre-trudeau",
+  "predicate": "member_of",
+  "targetId": "cite-libre",
+  "role": "cofondateur",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "terry-fox",
+  "predicate": "born_in",
+  "targetId": "winnipeg",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "elsie-macgill",
+  "predicate": "born_in",
+  "targetId": "vancouver",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "elsie-macgill",
+  "predicate": "person.birth",
+  "year": 1905,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "linsuline",
+  "predicate": "related_to",
+  "targetId": "frederick-banting",
+  "role": "travaux à Toronto",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Insuline"
+ },
+ {
+  "subjectId": "linsuline",
+  "predicate": "related_to",
+  "targetId": "charles-best",
+  "role": "travaux à Toronto",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Insuline"
+ },
+ {
+  "subjectId": "linsuline",
+  "predicate": "related_to",
+  "targetId": "john-macleod",
+  "role": "travaux à Toronto",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Insuline"
+ },
+ {
+  "subjectId": "linsuline",
+  "predicate": "related_to",
+  "targetId": "james-collip",
+  "role": "travaux à Toronto",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Insuline"
+ },
+ {
+  "subjectId": "socrate",
+  "predicate": "mentor_of",
+  "targetId": "platon",
+  "role": "maître",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "academie",
+  "predicate": "founded_by",
+  "targetId": "platon",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie"
+ },
+ {
+  "subjectId": "academie",
+  "predicate": "located_in",
+  "targetId": "athenes",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie"
+ },
+ {
+  "subjectId": "platon",
+  "predicate": "mentor_of",
+  "targetId": "aristote",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "lycee",
+  "predicate": "founded_by",
+  "targetId": "aristote",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "lycee",
+  "predicate": "located_in",
+  "targetId": "athenes",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "delphes",
+  "predicate": "located_in",
+  "targetId": "mont-parnasse",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Delphes"
+ },
+ {
+  "subjectId": "philippe-ii",
+  "predicate": "parent_of",
+  "targetId": "alexandre-le-grand",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Philippe_II_(roi_d'Espagne)"
+ },
+ {
+  "subjectId": "acropole",
+  "predicate": "related_to",
+  "targetId": "pericles",
+  "role": "reconstruite au siècle de",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Acropole_d'Ath%C3%A8nes"
+ },
+ {
+  "subjectId": "acropole",
+  "predicate": "destruction",
+  "year": -480,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Acropole_d'Ath%C3%A8nes"
+ },
+ {
+  "subjectId": "la-colonne-trajane",
+  "predicate": "related_to",
+  "targetId": "daces",
+  "role": "commémore les campagnes contre",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Colonne_Trajane"
+ },
+ {
+  "subjectId": "auguste",
+  "predicate": "successor_of",
+  "targetId": "buste-darles-presume-representer-jules-cesar",
+  "role": "héritier adoptif",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "crassus",
+  "predicate": "partner_of",
+  "targetId": "buste-darles-presume-representer-jules-cesar",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Crassus"
+ },
+ {
+  "subjectId": "buste-darles-presume-representer-jules-cesar",
+  "predicate": "partner_of",
+  "targetId": "pompee",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "buste-darles-presume-representer-jules-cesar",
+  "predicate": "partner_of",
+  "targetId": "crassus",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Jules_C%C3%A9sar"
+ },
+ {
+  "subjectId": "antonin-le-pieux",
+  "predicate": "successor_of",
+  "targetId": "hadrien",
+  "role": "adopté par",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "caton-le-jeune",
+  "predicate": "enemy_of",
+  "targetId": "buste-darles-presume-representer-jules-cesar",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "cleopatra",
+  "predicate": "related_to",
+  "targetId": "buste-darles-presume-representer-jules-cesar",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "cleopatra",
+  "predicate": "related_to",
+  "targetId": "marc-antoine",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "declaration-dindependance-des-etats-unis",
+  "predicate": "created_by",
+  "targetId": "thomas-jefferson",
+  "role": "principal rédacteur",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "declaration-dindependance-des-etats-unis",
+  "predicate": "event.date",
+  "year": 1776,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "sacagawea",
+  "predicate": "member_of",
+  "targetId": "expedition-de-lewis-et-clark",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Sacagawea"
+ },
+ {
+  "subjectId": "proclamation-demancipation",
+  "predicate": "related_to",
+  "targetId": "bataille-dantietam",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Proclamation_d'%C3%A9mancipation"
+ },
+ {
+  "subjectId": "proclamation-demancipation",
+  "predicate": "created_by",
+  "targetId": "abraham-lincoln",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "proclamation-demancipation",
+  "predicate": "event.date",
+  "year": 1862,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "washington",
+  "predicate": "named_after",
+  "targetId": "george-washington",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "discours-de-gettysburg",
+  "predicate": "created_by",
+  "targetId": "abraham-lincoln",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "18e-amendement",
+  "predicate": "event.date",
+  "year": 1919,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-convention-de-seneca-falls",
+  "predicate": "located_in",
+  "targetId": "etat-de-new-york",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-convention-de-seneca-falls",
+  "predicate": "event.date",
+  "year": 1848,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-grande-depression",
+  "predicate": "event.date",
+  "year": 1929,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "apollo-11",
+  "predicate": "related_to",
+  "targetId": "la-lune",
+  "role": "premier pas humain",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Apollo_11"
+ },
+ {
+  "subjectId": "neil-armstrong",
+  "predicate": "leader_of",
+  "targetId": "apollo-11",
+  "role": "commandant",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "buzz-aldrin",
+  "predicate": "member_of",
+  "targetId": "apollo-11",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "michael-collins",
+  "predicate": "member_of",
+  "targetId": "apollo-11",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "john-f-kennedy",
+  "predicate": "related_to",
+  "targetId": "dallas",
+  "role": "assassiné à",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/John_Fitzgerald_Kennedy"
+ },
+ {
+  "subjectId": "john-f-kennedy",
+  "predicate": "person.death",
+  "year": 1963,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "martin-luther-king-jr",
+  "predicate": "speech",
+  "year": 1963,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Martin_Luther_King"
+ },
+ {
+  "subjectId": "rosa-parks",
+  "predicate": "related_to",
+  "targetId": "montgomery",
+  "role": "refuse de céder sa place dans un bus",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Rosa_Parks"
+ },
+ {
+  "subjectId": "carcassonne",
+  "predicate": "related_to",
+  "targetId": "croisade-des-albigeois",
+  "role": "assiégée en 1209",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Carcassonne"
+ },
+ {
+  "subjectId": "carcassonne",
+  "predicate": "besieged",
+  "year": 1209,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Carcassonne"
+ },
+ {
+  "subjectId": "notre-dame-de-paris-building-or-site",
+  "predicate": "construction.start",
+  "year": 1163,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "notre-dame-de-paris-building-or-site",
+  "predicate": "in_style",
+  "targetId": "gothique",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris_(roman)"
+ },
+ {
+  "subjectId": "la-sorbonne",
+  "predicate": "named_after",
+  "targetId": "robert-de-sorbon",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "jeanne-darc",
+  "predicate": "related_to",
+  "targetId": "orleans",
+  "role": "lève le siège en 1429",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Jeanne_d'Arc"
+ },
+ {
+  "subjectId": "jeanne-darc",
+  "predicate": "born_in",
+  "targetId": "domremy",
+  "role": "originaire de",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-peste-noire",
+  "predicate": "event.date",
+  "year": 1348,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Peste_noire"
+ },
+ {
+  "subjectId": "essais",
+  "predicate": "publication",
+  "year": 1580,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Essais_(Montaigne)"
+ },
+ {
+  "subjectId": "essais",
+  "predicate": "created_by",
+  "targetId": "michel-de-montaigne",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "pierre-de-ronsard",
+  "predicate": "member_of",
+  "targetId": "la-pleiade",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "joachim-du-bellay",
+  "predicate": "member_of",
+  "targetId": "la-pleiade",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "francois-ier",
+  "predicate": "related_to",
+  "targetId": "leonard-de-vinci",
+  "role": "accueille au Clos Lucé",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "catherine-de-medicis",
+  "predicate": "spouse_of",
+  "targetId": "henri-ii",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "catherine-de-medicis",
+  "predicate": "parent_of",
+  "targetId": "francois-ii",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "catherine-de-medicis",
+  "predicate": "parent_of",
+  "targetId": "charles-ix",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "catherine-de-medicis",
+  "predicate": "parent_of",
+  "targetId": "henri-iii",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "le-louvre",
+  "predicate": "commissioned_by",
+  "targetId": "francois-ier",
+  "role": "transformation du palais",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Louvre"
+ },
+ {
+  "subjectId": "le-louvre",
+  "predicate": "in_style",
+  "targetId": "renaissance",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Louvre"
+ },
+ {
+  "subjectId": "bataille-de-marignan",
+  "predicate": "related_to",
+  "targetId": "francois-ier",
+  "role": "victoire",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "bataille-de-marignan",
+  "predicate": "event.date",
+  "year": 1515,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "le-congres-de-vienne",
+  "predicate": "event.date",
+  "year": 1814,
+  "yearEnd": 1815,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "le-canal-de-suez",
+  "predicate": "inauguration",
+  "year": 1869,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "conference-de-berlin",
+  "predicate": "event.date",
+  "year": 1884,
+  "yearEnd": 1885,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "hong-xiuquan",
+  "predicate": "leader_of",
+  "targetId": "la-revolte-des-taiping",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Hong_Xiuquan"
+ },
+ {
+  "subjectId": "giuseppe-garibaldi",
+  "predicate": "leader_of",
+  "targetId": "expedition-des-mille",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "expedition-des-mille",
+  "predicate": "event.date",
+  "year": 1860,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-societe-des-nations",
+  "predicate": "founded",
+  "year": 1920,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_des_Nations"
+ },
+ {
+  "subjectId": "lech-walesa",
+  "predicate": "leader_of",
+  "targetId": "solidarnosc",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "lech-walesa",
+  "predicate": "leader_of",
+  "targetId": "pologne",
+  "role": "président (1990)",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-bataille-de-verdun",
+  "predicate": "event.date",
+  "year": 1916,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "le-plan-marshall",
+  "predicate": "founded",
+  "year": 1948,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Plan_Marshall"
+ },
+ {
+  "subjectId": "iouri-gagarine",
+  "predicate": "first.spaceflight",
+  "year": 1961,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Youri_Gagarine"
+ },
+ {
+  "subjectId": "la-glasnost",
+  "predicate": "created_by",
+  "targetId": "mikhail-gorbatchev",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Glasnost"
+ },
+ {
+  "subjectId": "pyramides-de-gizeh",
+  "predicate": "created_by",
+  "targetId": "legypte-antique",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "imprimerie-a-caracteres-mobiles",
+  "predicate": "created_by",
+  "targetId": "gutenberg",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-revolution-francaise",
+  "predicate": "event.date",
+  "year": 1789,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "christophe-colomb",
+  "predicate": "voyage",
+  "year": 1492,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Christophe_Colomb_(film%2C_1949)"
+ },
+ {
+  "subjectId": "christophe-colomb",
+  "predicate": "related_to",
+  "targetId": "espagne",
+  "role": "part d’Espagne",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "vasco-de-gama",
+  "predicate": "voyage",
+  "year": 1498,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Vasco_de_Gama"
+ },
+ {
+  "subjectId": "vasco-de-gama",
+  "predicate": "related_to",
+  "targetId": "calicut",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Vasco_de_Gama"
+ },
+ {
+  "subjectId": "jacques-cartier",
+  "predicate": "voyage",
+  "year": 1535,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Jacques_Cartier"
+ },
+ {
+  "subjectId": "jacques-cartier",
+  "predicate": "related_to",
+  "targetId": "saint-malo",
+  "role": "navigateur de",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "marco-polo",
+  "predicate": "related_to",
+  "targetId": "venice",
+  "role": "originaire de",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "marco-polo",
+  "predicate": "related_to",
+  "targetId": "kubilai-khan",
+  "role": "séjourne à sa cour",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Marco_Polo"
+ },
+ {
+  "subjectId": "roald-amundsen",
+  "predicate": "first.south.pole",
+  "year": 1911,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Roald_Amundsen"
+ },
+ {
+  "subjectId": "roald-amundsen",
+  "predicate": "rival_of",
+  "targetId": "robert-falcon-scott",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Roald_Amundsen"
+ },
+ {
+  "subjectId": "fernand-de-magellan",
+  "predicate": "related_to",
+  "targetId": "juan-sebastian-elcano",
+  "role": "expédition menée à terme par",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Fernand_de_Magellan"
+ },
+ {
+  "subjectId": "fernand-de-magellan",
+  "predicate": "circumnavigation",
+  "year": 1522,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Fernand_de_Magellan"
+ },
+ {
+  "subjectId": "la-bastille",
+  "predicate": "captured",
+  "year": 1789,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Bastille"
+ },
+ {
+  "subjectId": "napoleon",
+  "predicate": "born_in",
+  "targetId": "corse",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "napoleon",
+  "predicate": "coronation",
+  "year": 1804,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier"
+ },
+ {
+  "subjectId": "napoleon",
+  "predicate": "related_to",
+  "targetId": "waterloo",
+  "role": "vaincu à",
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier"
+ },
+ {
+  "subjectId": "marie-antoinette",
+  "predicate": "spouse_of",
+  "targetId": "louis-xvi",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "ledit-de-nantes",
+  "predicate": "event.date",
+  "year": 1598,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "charles-de-gaulle",
+  "predicate": "leader_of",
+  "targetId": "france-libre",
+  "role": "chef",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "charles-de-gaulle",
+  "predicate": "speech",
+  "year": 1940,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle"
+ },
+ {
+  "subjectId": "le-mur-de-berlin",
+  "predicate": "fall",
+  "year": 1989,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Mur_de_Berlin"
+ },
+ {
+  "subjectId": "lonu",
+  "predicate": "founded",
+  "year": 1945,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "nelson-mandela",
+  "predicate": "leader_of",
+  "targetId": "afrique-du-sud",
+  "role": "président (1994)",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "nelson-mandela",
+  "predicate": "release",
+  "year": 1990,
+  "basis": "stated",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Nelson_Mandela"
+ },
+ {
+  "subjectId": "la-marseillaise",
+  "predicate": "created_by",
+  "targetId": "rouget-de-lisle",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-marseillaise",
+  "predicate": "publication",
+  "year": 1792,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "la-marseillaise",
+  "predicate": "symbol_of",
+  "targetId": "la-france",
+  "role": "hymne national (1795)",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "maximilien-de-robespierre",
+  "predicate": "member_of",
+  "targetId": "le-club-des-jacobins",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "charlotte-corday",
+  "predicate": "killed",
+  "targetId": "jean-paul-marat",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "jean-paul-marat",
+  "predicate": "person.death",
+  "year": 1793,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "le-comite-de-salut-public",
+  "predicate": "founded",
+  "year": 1793,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "louis-xvi",
+  "predicate": "person.death",
+  "year": 1793,
+  "basis": "stated"
+ },
+ {
+  "subjectId": "justin-trudeau",
+  "predicate": "leader_of",
+  "targetId": "canada",
+  "role": "premier ministre (2015–2025)",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "franklin-d-roosevelt",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "winston-churchill",
+  "predicate": "leader_of",
+  "targetId": "royaume-uni",
+  "role": "premier ministre",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "elizabeth-ii",
+  "predicate": "leader_of",
+  "targetId": "royaume-uni",
+  "role": "reine (1952–2022)",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "elizabeth-ii",
+  "predicate": "leader_of",
+  "targetId": "canada",
+  "role": "reine (1952–2022)",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "barack-obama",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président (2009–2017)",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "robert-borden",
+  "predicate": "leader_of",
+  "targetId": "canada",
+  "role": "premier ministre",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "jean-chretien",
+  "predicate": "leader_of",
+  "targetId": "canada",
+  "role": "premier ministre",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "angela-merkel",
+  "predicate": "leader_of",
+  "targetId": "allemagne",
+  "role": "chancelière",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "jawaharlal-nehru",
+  "predicate": "leader_of",
+  "targetId": "linde",
+  "role": "premier ministre",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "golda-meir",
+  "predicate": "leader_of",
+  "targetId": "israel",
+  "role": "première ministre",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "ho-chi-minh",
+  "predicate": "leader_of",
+  "targetId": "viet-nam",
+  "role": "président",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "eva-peron",
+  "predicate": "leader_of",
+  "targetId": "argentine",
+  "role": "dirigeante politique",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "mustafa-kemal-ataturk",
+  "predicate": "leader_of",
+  "targetId": "turquie",
+  "role": "fondateur et premier président",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "deng-xiaoping",
+  "predicate": "leader_of",
+  "targetId": "la-chine",
+  "role": "dirigeant politique",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "fidel-castro",
+  "predicate": "leader_of",
+  "targetId": "cuba",
+  "role": "dirigeant politique",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "emmanuel-macron",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "président",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "volodymyr-zelenskyy",
+  "predicate": "leader_of",
+  "targetId": "ukraine",
+  "role": "président",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "benazir-bhutto",
+  "predicate": "leader_of",
+  "targetId": "pakistan",
+  "role": "première ministre",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "margaret-thatcher",
+  "predicate": "leader_of",
+  "targetId": "royaume-uni",
+  "role": "première ministre (1979–1990)",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "indira-gandhi",
+  "predicate": "leader_of",
+  "targetId": "linde",
+  "role": "première ministre",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "mikhail-gorbatchev",
+  "predicate": "leader_of",
+  "targetId": "union-sovietique",
+  "role": "dernier dirigeant",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "john-f-kennedy",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président (1961–1963)",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "mao-zedong",
+  "predicate": "leader_of",
+  "targetId": "parti-communiste-chinois",
+  "role": "président",
+  "basis": "stated"
+ },
+ {
+  "subjectId": "the-death-of-marat",
+  "predicate": "depicts",
+  "targetId": "jean-paul-marat",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "arc-de-triomphe",
+  "predicate": "commissioned_by",
+  "targetId": "napoleon",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "lincoln-memorial",
+  "predicate": "related_to",
+  "targetId": "abraham-lincoln",
+  "role": "commémore",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "le-mont-rushmore",
+  "predicate": "depicts",
+  "targetId": "george-washington",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Mont_Rushmore"
+ },
+ {
+  "subjectId": "le-mont-rushmore",
+  "predicate": "depicts",
+  "targetId": "thomas-jefferson",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Mont_Rushmore"
+ },
+ {
+  "subjectId": "le-mont-rushmore",
+  "predicate": "depicts",
+  "targetId": "abraham-lincoln",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Mont_Rushmore"
+ },
+ {
+  "subjectId": "le-mont-rushmore",
+  "predicate": "depicts",
+  "targetId": "theodore-roosevelt",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Mont_Rushmore"
+ },
+ {
+  "subjectId": "louis-xiv",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "roi",
+  "basis": "knowledge",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Louis_XIV"
+ },
+ {
+  "subjectId": "napoleon",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "empereur",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "louis-xvi",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "roi",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "le-chateau-de-chambord",
+  "predicate": "located_in",
+  "targetId": "la-france",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "panda",
+  "predicate": "created_by",
+  "targetId": "gege-akutami",
+  "role": "auteur"
+ },
+ {
+  "subjectId": "la-compagnie-de-la-baie-dhudson",
+  "predicate": "founded",
+  "year": 1670
+ },
+ {
+  "subjectId": "louis-riel",
+  "predicate": "leader_of",
+  "targetId": "gouvernement-provisoire-riviere-rouge",
+  "role": "président"
+ },
+ {
+  "subjectId": "orleans",
+  "predicate": "on_river",
+  "targetId": "la-loire"
+ },
+ {
+  "subjectId": "borghese-gladiator",
+  "predicate": "created_by",
+  "targetId": "agasias-ephese",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q185392"
+ },
+ {
+  "subjectId": "adams-memorial",
+  "predicate": "created_by",
+  "targetId": "augustus-saint-gaudens",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q351935"
+ },
+ {
+  "subjectId": "arc-de-triomphe",
+  "predicate": "created_by",
+  "targetId": "jean-chalgrin",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q64436"
+ },
+ {
+  "subjectId": "madonna-of-bruges",
+  "predicate": "created_by",
+  "targetId": "michelangelo",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q567833"
+ },
+ {
+  "subjectId": "the-walking-man",
+  "predicate": "created_by",
+  "targetId": "auguste-rodin",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q100137284"
+ },
+ {
+  "subjectId": "man-with-the-broken-nose",
+  "predicate": "created_by",
+  "targetId": "auguste-rodin",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q24555700"
+ },
+ {
+  "subjectId": "the-burghers-of-calais",
+  "predicate": "created_by",
+  "targetId": "auguste-rodin",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q978987"
+ },
+ {
+  "subjectId": "the-shade",
+  "predicate": "created_by",
+  "targetId": "auguste-rodin",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q24531358"
+ },
+ {
+  "subjectId": "saint-basils-cathedral",
+  "predicate": "created_by",
+  "targetId": "postnik-yakovlev",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q129846"
+ },
+ {
+  "subjectId": "the-veiled-virgin",
+  "predicate": "created_by",
+  "targetId": "giovanni-strazza",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q7772129"
+ },
+ {
+  "subjectId": "veiled-vestal",
+  "predicate": "created_by",
+  "targetId": "raffaelle-monti",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q104882857"
+ },
+ {
+  "subjectId": "discobolus",
+  "predicate": "created_by",
+  "targetId": "myron",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q133732"
+ },
+ {
+  "subjectId": "perseus-with-the-head-of-medusa",
+  "predicate": "created_by",
+  "targetId": "benvenuto-cellini",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q599034"
+ },
+ {
+  "subjectId": "the-three-graces",
+  "predicate": "created_by",
+  "targetId": "antonio-canova",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q1058055"
+ },
+ {
+  "subjectId": "worker-and-kolkhoz-woman",
+  "predicate": "created_by",
+  "targetId": "vera-moukhina",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q627114"
+ },
+ {
+  "subjectId": "manneken-pis",
+  "predicate": "created_by",
+  "targetId": "jerome-duquesnoy",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q152072"
+ },
+ {
+  "subjectId": "ecstasy-of-saint-teresa",
+  "predicate": "created_by",
+  "targetId": "le-bernin",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q1333433"
+ },
+ {
+  "subjectId": "solomon-r-guggenheim-museum",
+  "predicate": "created_by",
+  "targetId": "frank-lloyd-wright",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q201469"
+ },
+ {
+  "subjectId": "chrysler-building",
+  "predicate": "created_by",
+  "targetId": "william-van-alen",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q11274"
+ },
+ {
+  "subjectId": "marina-bay-sands",
+  "predicate": "created_by",
+  "targetId": "moshe-safdie",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q548679"
+ },
+ {
+  "subjectId": "golden-gate-bridge-building-or-site",
+  "predicate": "created_by",
+  "targetId": "joseph-strauss",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q44440"
+ },
+ {
+  "subjectId": "parthenon",
+  "predicate": "created_by",
+  "targetId": "ictinos",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q10288"
+ },
+ {
+  "subjectId": "parthenon",
+  "predicate": "created_by",
+  "targetId": "callicrates",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q10288"
+ },
+ {
+  "subjectId": "hagia-sophia",
+  "predicate": "created_by",
+  "targetId": "anthemius-de-tralles",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q12506"
+ },
+ {
+  "subjectId": "hagia-sophia",
+  "predicate": "created_by",
+  "targetId": "isidore-de-milet",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q12506"
+ },
+ {
+  "subjectId": "palace-of-westminster",
+  "predicate": "created_by",
+  "targetId": "charles-barry",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q62408"
+ },
+ {
+  "subjectId": "palace-of-westminster",
+  "predicate": "created_by",
+  "targetId": "augustus-welby-pugin",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q62408"
+ },
+ {
+  "subjectId": "taj-mahal",
+  "predicate": "created_by",
+  "targetId": "ahmad-lahauri",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q9141"
+ },
+ {
+  "subjectId": "campbells-soup-cans",
+  "predicate": "housed_in",
+  "targetId": "moma",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q2697937"
+ },
+ {
+  "subjectId": "borghese-gladiator",
+  "predicate": "housed_in",
+  "targetId": "le-louvre",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q185392"
+ },
+ {
+  "subjectId": "the-milkmaid",
+  "predicate": "housed_in",
+  "targetId": "rijksmuseum",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q167605"
+ },
+ {
+  "subjectId": "medusa",
+  "predicate": "housed_in",
+  "targetId": "galerie-des-offices",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q2293905"
+ },
+ {
+  "subjectId": "the-surrender-of-breda",
+  "predicate": "housed_in",
+  "targetId": "musee-du-prado",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q1133420"
+ },
+ {
+  "subjectId": "the-blue-boy",
+  "predicate": "housed_in",
+  "targetId": "bibliotheque-huntington",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q604761"
+ },
+ {
+  "subjectId": "the-lady-of-shalott",
+  "predicate": "housed_in",
+  "targetId": "tate-britain",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q2445726"
+ },
+ {
+  "subjectId": "carnation-lily-lily-rose",
+  "predicate": "housed_in",
+  "targetId": "tate-britain",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q1560719"
+ },
+ {
+  "subjectId": "madonna-of-bruges",
+  "predicate": "housed_in",
+  "targetId": "eglise-notre-dame-de-bruges",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q567833"
+ },
+ {
+  "subjectId": "the-fallen-angel",
+  "predicate": "housed_in",
+  "targetId": "musee-fabre",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q107486133"
+ },
+ {
+  "subjectId": "grande-odalisque",
+  "predicate": "housed_in",
+  "targetId": "le-louvre",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q1978815"
+ },
+ {
+  "subjectId": "the-coronation-of-napoleon",
+  "predicate": "housed_in",
+  "targetId": "le-louvre",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q1231009"
+ },
+ {
+  "subjectId": "the-massacre-at-chios",
+  "predicate": "housed_in",
+  "targetId": "le-louvre",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q2290433"
+ },
+ {
+  "subjectId": "saint-john-the-baptist",
+  "predicate": "housed_in",
+  "targetId": "le-louvre",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q783215"
+ },
+ {
+  "subjectId": "winged-victory-of-samothrace",
+  "predicate": "housed_in",
+  "targetId": "le-louvre",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q216402"
+ },
+ {
+  "subjectId": "the-angelus",
+  "predicate": "housed_in",
+  "targetId": "musee-dorsay",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q2571560"
+ },
+ {
+  "subjectId": "starry-night-over-the-rhone",
+  "predicate": "housed_in",
+  "targetId": "musee-dorsay",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q1464531"
+ },
+ {
+  "subjectId": "the-potato-eaters",
+  "predicate": "housed_in",
+  "targetId": "musee-van-gogh",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q154469"
+ },
+ {
+  "subjectId": "wheatfield-with-crows",
+  "predicate": "housed_in",
+  "targetId": "musee-van-gogh",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q634122"
+ },
+ {
+  "subjectId": "annunciation",
+  "predicate": "housed_in",
+  "targetId": "galerie-des-offices",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q1217213"
+ },
+ {
+  "subjectId": "venus-of-urbino",
+  "predicate": "housed_in",
+  "targetId": "galerie-des-offices",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q727875"
+ },
+ {
+  "subjectId": "portrait-of-adele-bloch-bauer-i",
+  "predicate": "housed_in",
+  "targetId": "neue-galerie",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q354396"
+ },
+ {
+  "subjectId": "return-of-the-prodigal-son",
+  "predicate": "housed_in",
+  "targetId": "musee-de-lermitage",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q512755"
+ },
+ {
+  "subjectId": "ecstasy-of-saint-teresa",
+  "predicate": "housed_in",
+  "targetId": "santa-maria-della-vittoria",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q1333433"
+ },
+ {
+  "subjectId": "the-dog",
+  "predicate": "housed_in",
+  "targetId": "musee-du-prado",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q500936"
+ },
+ {
+  "subjectId": "the-goldfinch",
+  "predicate": "housed_in",
+  "targetId": "mauritshuis",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q13726073"
+ },
+ {
+  "subjectId": "the-scream",
+  "predicate": "housed_in",
+  "targetId": "musee-national-de-norvege",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q18891156"
+ },
+ {
+  "subjectId": "ghent-altarpiece",
+  "predicate": "housed_in",
+  "targetId": "cathedrale-saint-bavon",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q734834"
+ },
+ {
+  "subjectId": "the-hay-wain",
+  "predicate": "housed_in",
+  "targetId": "national-gallery",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q2366825"
+ },
+ {
+  "subjectId": "the-fighting-temeraire",
+  "predicate": "housed_in",
+  "targetId": "national-gallery",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q257580"
+ },
+ {
+  "subjectId": "apollo-and-daphne",
+  "predicate": "housed_in",
+  "targetId": "galerie-borghese",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q945850"
+ },
+ {
+  "subjectId": "barberini-faun",
+  "predicate": "housed_in",
+  "targetId": "glyptotheque-de-munich",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q681431"
+ },
+ {
+  "subjectId": "transfiguration",
+  "predicate": "housed_in",
+  "targetId": "pinacotheque-vaticane",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q2344437"
+ },
+ {
+  "subjectId": "venus-of-willendorf",
+  "predicate": "housed_in",
+  "targetId": "museum-histoire-naturelle-de-vienne",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q131397"
+ },
+ {
+  "subjectId": "the-nightmare",
+  "predicate": "housed_in",
+  "targetId": "detroit-institute-of-arts",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q2317837"
+ },
+ {
+  "subjectId": "pieta",
+  "predicate": "housed_in",
+  "targetId": "st-peters-basilica",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q235242"
+ },
+ {
+  "subjectId": "cafe-terrace-at-night",
+  "predicate": "housed_in",
+  "targetId": "musee-kroller-muller",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q1025704"
+ },
+ {
+  "subjectId": "where-do-we-come-from-what-are-we-where-are-we-going",
+  "predicate": "housed_in",
+  "targetId": "musee-des-beaux-arts-de-boston",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q890678"
+ },
+ {
+  "subjectId": "ivan-the-terrible-and-his-son-ivan-on-november-16-1581",
+  "predicate": "housed_in",
+  "targetId": "galerie-tretiakov",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q4195595"
+ },
+ {
+  "subjectId": "perseus-with-the-head-of-medusa",
+  "predicate": "housed_in",
+  "targetId": "loggia-dei-lanzi",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q599034"
+ },
+ {
+  "subjectId": "adams-memorial",
+  "predicate": "housed_in",
+  "targetId": "cimetiere-de-rock-creek",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q351935"
+ },
+ {
+  "subjectId": "great-buddha-of-thailand",
+  "predicate": "housed_in",
+  "targetId": "wat-muang",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q2083114"
+ },
+ {
+  "subjectId": "the-veiled-virgin",
+  "predicate": "housed_in",
+  "targetId": "couvent-de-la-presentation",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q7772129"
+ },
+ {
+  "subjectId": "le-baiser",
+  "predicate": "housed_in",
+  "targetId": "musee-rodin",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q2418237"
+ },
+ {
+  "subjectId": "taj-mahal",
+  "predicate": "located_in",
+  "targetId": "agra",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q9141"
+ },
+ {
+  "subjectId": "notre-dame-de-paris-building-or-site",
+  "predicate": "located_in",
+  "targetId": "paris",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q2981"
+ },
+ {
+  "subjectId": "solomon-r-guggenheim-museum",
+  "predicate": "located_in",
+  "targetId": "new-york-city",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q201469"
+ },
+ {
+  "subjectId": "leaning-tower-of-pisa",
+  "predicate": "located_in",
+  "targetId": "pise",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q39054"
+ },
+ {
+  "subjectId": "hagia-sophia",
+  "predicate": "located_in",
+  "targetId": "istanbul",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q12506"
+ },
+ {
+  "subjectId": "palace-of-versailles",
+  "predicate": "located_in",
+  "targetId": "versailles",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q2946"
+ },
+ {
+  "subjectId": "st-peters-basilica",
+  "predicate": "located_in",
+  "targetId": "cite-du-vatican",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q12512"
+ },
+ {
+  "subjectId": "cathedrale-de-chartres",
+  "predicate": "located_in",
+  "targetId": "chartres",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q180274"
+ },
+ {
+  "subjectId": "chateau-de-chenonceau",
+  "predicate": "located_in",
+  "targetId": "chenonceaux",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q193215"
+ },
+ {
+  "subjectId": "angkor-wat",
+  "predicate": "located_in",
+  "targetId": "cambodge",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q43473"
+ },
+ {
+  "subjectId": "oresund-bridge",
+  "predicate": "located_in",
+  "targetId": "danemark",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q297871"
+ },
+ {
+  "subjectId": "oresund-bridge",
+  "predicate": "located_in",
+  "targetId": "suede",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q297871"
+ },
+ {
+  "subjectId": "the-milkmaid",
+  "predicate": "artwork.creation",
+  "year": 1660
+ },
+ {
+  "subjectId": "the-blue-boy",
+  "predicate": "artwork.creation",
+  "year": 1770
+ },
+ {
+  "subjectId": "the-lady-of-shalott",
+  "predicate": "artwork.creation",
+  "year": 1888
+ },
+ {
+  "subjectId": "the-concert",
+  "predicate": "artwork.creation",
+  "year": 1663
+ },
+ {
+  "subjectId": "the-fallen-angel",
+  "predicate": "artwork.creation",
+  "year": 1847
+ },
+ {
+  "subjectId": "grande-odalisque",
+  "predicate": "artwork.creation",
+  "year": 1814
+ },
+ {
+  "subjectId": "the-angelus",
+  "predicate": "artwork.creation",
+  "year": 1858
+ },
+ {
+  "subjectId": "the-potato-eaters",
+  "predicate": "artwork.creation",
+  "year": 1885
+ },
+ {
+  "subjectId": "venus-of-urbino",
+  "predicate": "artwork.creation",
+  "year": 1538
+ },
+ {
+  "subjectId": "the-veiled-virgin",
+  "predicate": "artwork.creation",
+  "year": 1860
+ },
+ {
+  "subjectId": "the-coronation-of-napoleon",
+  "predicate": "artwork.creation",
+  "year": 1807
+ },
+ {
+  "subjectId": "the-massacre-at-chios",
+  "predicate": "artwork.creation",
+  "year": 1824
+ },
+ {
+  "subjectId": "return-of-the-prodigal-son",
+  "predicate": "artwork.creation",
+  "year": 1668
+ },
+ {
+  "subjectId": "ecstasy-of-saint-teresa",
+  "predicate": "artwork.creation",
+  "year": 1647
+ },
+ {
+  "subjectId": "the-goldfinch",
+  "predicate": "artwork.creation",
+  "year": 1654
+ },
+ {
+  "subjectId": "ghent-altarpiece",
+  "predicate": "artwork.creation",
+  "year": 1432
+ },
+ {
+  "subjectId": "wheatfield-with-crows",
+  "predicate": "artwork.creation",
+  "year": 1890
+ },
+ {
+  "subjectId": "the-fighting-temeraire",
+  "predicate": "artwork.creation",
+  "year": 1839
+ },
+ {
+  "subjectId": "maman",
+  "predicate": "artwork.creation",
+  "year": 1999
+ },
+ {
+  "subjectId": "lady-with-an-ermine",
+  "predicate": "artwork.creation",
+  "year": 1490
+ },
+ {
+  "subjectId": "the-nightmare",
+  "predicate": "artwork.creation",
+  "year": 1781
+ },
+ {
+  "subjectId": "pieta",
+  "predicate": "artwork.creation",
+  "year": 1499
+ },
+ {
+  "subjectId": "starry-night-over-the-rhone",
+  "predicate": "artwork.creation",
+  "year": 1888
+ },
+ {
+  "subjectId": "cafe-terrace-at-night",
+  "predicate": "artwork.creation",
+  "year": 1888
+ },
+ {
+  "subjectId": "ivan-the-terrible-and-his-son-ivan-on-november-16-1581",
+  "predicate": "artwork.creation",
+  "year": 1883
+ },
+ {
+  "subjectId": "portrait-of-adele-bloch-bauer-i",
+  "predicate": "artwork.creation",
+  "year": 1907
+ },
+ {
+  "subjectId": "manneken-pis",
+  "predicate": "artwork.creation",
+  "year": 1619
+ },
+ {
+  "subjectId": "annunciation",
+  "predicate": "artwork.creation",
+  "year": 1472
+ },
+ {
+  "subjectId": "puppy",
+  "predicate": "artwork.creation",
+  "year": 1992
+ },
+ {
+  "subjectId": "la-grande-pyramide-de-kheops",
+  "predicate": "part_of",
+  "targetId": "pyramides-de-gizeh"
+ },
+ {
+  "subjectId": "pyramides-de-gizeh",
+  "predicate": "located_in",
+  "targetId": "giza-pyramid-complex"
+ },
+ {
+  "subjectId": "giza-pyramid-complex",
+  "predicate": "located_in",
+  "targetId": "legypte"
  }
 ]

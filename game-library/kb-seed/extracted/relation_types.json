@@ -245,5 +245,12 @@
   "speech": "année du discours",
   "joined.confederation": "entrée dans la Confédération",
   "design.competition": "année du concours"
+ },
+ "on_river": {
+  "symmetric": false,
+  "label": "sur le fleuve",
+  "inverse": "river_city",
+  "ask_subject": "Quelle ville se trouve sur {t} ?",
+  "ask_target": "Sur quel fleuve se trouve {s} ?"
  }
 }

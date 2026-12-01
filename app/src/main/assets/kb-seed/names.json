@@ -260,7 +260,8 @@
   "labelFr": "Shah Jahan",
   "aliases": [
    "Shâh Jahân"
-  ]
+  ],
+  "type": "political-figure"
  },
  {
   "id": "st-peters-basilica",
@@ -378,7 +379,10 @@
  {
   "id": "le-louvre",
   "labelFr": "Le Louvre",
-  "revealName": "Musée du Louvre"
+  "revealName": "Musée du Louvre",
+  "aliases": [
+   "Musée du Louvre"
+  ]
  },
  {
   "id": "annunciation",
@@ -410,7 +414,8 @@
  },
  {
   "id": "sunflowers",
-  "labelFr": "Les Tournesols"
+  "labelFr": "Les Tournesols",
+  "kind": "une série de tableaux"
  },
  {
   "id": "mercury-planet",
@@ -421,7 +426,8 @@
  },
  {
   "id": "adams-memorial",
-  "labelFr": "Le Mémorial Adams"
+  "labelFr": "Le Mémorial Adams",
+  "kind": "un monument"
  },
  {
   "id": "barberini-faun",
@@ -429,7 +435,8 @@
  },
  {
   "id": "borghese-gladiator",
-  "labelFr": "Gladiateur Borghèse"
+  "labelFr": "Gladiateur Borghèse",
+  "kind": "une statue"
  },
  {
   "id": "discobolus",
@@ -444,7 +451,8 @@
   "labelFr": "Grand Bouddha de Thaïlande",
   "aliases": [
    "Grand Bouddha"
-  ]
+  ],
+  "kind": "une statue"
  },
  {
   "id": "madonna-of-bruges",
@@ -461,7 +469,8 @@
  },
  {
   "id": "moai",
-  "labelFr": "Moaï"
+  "labelFr": "Moaï",
+  "kind": "un ensemble de statues"
  },
  {
   "id": "perseus-with-the-head-of-medusa",
@@ -485,7 +494,8 @@
  },
  {
   "id": "venus-of-willendorf",
-  "labelFr": "Vénus de Willendorf"
+  "labelFr": "Vénus de Willendorf",
+  "kind": "une statuette"
  },
  {
   "id": "worker-and-kolkhoz-woman",
@@ -529,8 +539,12 @@
  {
   "id": "la-sagrada-familia",
   "aliases": [
-   "[La] Sainte Famille"
-  ]
+   "[La] Sainte Famille",
+   "La Sagrada Família"
+  ],
+  "type": "building-or-site",
+  "article": "la",
+  "labelFr": "Sagrada Família"
  },
  {
   "id": "milwaukee-art-museum",
@@ -659,7 +673,8 @@
   "labelFr": "Château de Chambord",
   "aliases": [
    "Chambord"
-  ]
+  ],
+  "type": "building-or-site"
  },
  {
   "id": "solomon-r-guggenheim-museum",
@@ -673,7 +688,8 @@
   "id": "campbells-soup-cans",
   "aliases": [
    "Boîtes de soupe Campbell"
-  ]
+  ],
+  "kind": "une série de tableaux"
  },
  {
   "id": "aaricia",
@@ -722,7 +738,8 @@
   "id": "christ-the-redeemer",
   "removeAliases": [
    "statue"
-  ]
+  ],
+  "kind": "une statue"
  },
  {
   "id": "colosseum-building-or-site",
@@ -740,7 +757,8 @@
   "id": "david",
   "removeAliases": [
    "Michelangelo"
-  ]
+  ],
+  "kind": "une statue"
  },
  {
   "id": "fantasio",
@@ -912,13 +930,15 @@
   "id": "the-last-supper",
   "removeAliases": [
    "Leonardo"
-  ]
+  ],
+  "kind": "une peinture murale"
  },
  {
   "id": "the-little-mermaid",
   "removeAliases": [
    "statue"
-  ]
+  ],
+  "kind": "une statue"
  },
  {
   "id": "valerian",
@@ -1200,5 +1220,561 @@
    "Holbein le Jeune",
    "Holbein"
   ]
+ },
+ {
+  "id": "la-grande-pyramide-de-kheops",
+  "type": "building-or-site",
+  "labelFr": "Grande pyramide de Khéops",
+  "article": "la"
+ },
+ {
+  "id": "pyramides-de-gizeh",
+  "type": "building-or-site",
+  "labelFr": "Pyramides de Gizeh",
+  "article": "les"
+ },
+ {
+  "id": "santa-maria-delle-grazie",
+  "type": "building-or-site",
+  "article": "l’"
+ },
+ {
+  "id": "agra",
+  "type": "city",
+  "labelFr": "Agra"
+ },
+ {
+  "id": "cambodge",
+  "type": "country",
+  "labelFr": "Cambodge",
+  "article": "le"
+ },
+ {
+  "id": "augustus-welby-pugin",
+  "aliases": [
+   "Augustus Pugin",
+   "Pugin"
+  ]
+ },
+ {
+  "id": "charles-barry",
+  "aliases": [
+   "Barry"
+  ]
+ },
+ {
+  "id": "18e-amendement",
+  "aliases": [
+   "18e amendement"
+  ],
+  "labelFr": "18e amendement de la Constitution des États-Unis",
+  "article": "le"
+ },
+ {
+  "id": "loi-constitutionnelle-de-1982",
+  "aliases": [
+   "Loi constitutionnelle de 1982"
+  ],
+  "labelFr": "Loi constitutionnelle canadienne de 1982",
+  "article": "la"
+ },
+ {
+  "id": "conference-de-berlin",
+  "aliases": [
+   "Conférence de Berlin"
+  ],
+  "labelFr": "Conférence de Berlin de 1884-1885",
+  "article": "la"
+ },
+ {
+  "id": "la-loi-du-service-militaire",
+  "aliases": [
+   "La Loi du service militaire"
+  ],
+  "labelFr": "Loi canadienne du service militaire",
+  "article": "la",
+  "type": "law"
+ },
+ {
+  "id": "the-creation-of-adam",
+  "kind": "une fresque"
+ },
+ {
+  "id": "the-last-judgment",
+  "kind": "une fresque"
+ },
+ {
+  "id": "the-school-of-athens",
+  "kind": "une fresque"
+ },
+ {
+  "id": "the-great-wave-off-kanagawa",
+  "kind": "une estampe"
+ },
+ {
+  "id": "ghent-altarpiece",
+  "kind": "un retable"
+ },
+ {
+  "id": "water-lilies",
+  "kind": "une série de tableaux"
+ },
+ {
+  "id": "the-card-players",
+  "kind": "une série de tableaux"
+ },
+ {
+  "id": "statue-of-unity",
+  "kind": "une statue"
+ },
+ {
+  "id": "manneken-pis",
+  "kind": "une statue"
+ },
+ {
+  "id": "great-sphinx-of-giza",
+  "kind": "une statue"
+ },
+ {
+  "id": "terracotta-army",
+  "kind": "un ensemble de statues"
+ },
+ {
+  "id": "mamayev-kurgan",
+  "kind": "un monument"
+ },
+ {
+  "id": "totoro",
+  "type": "fictional-character"
+ },
+ {
+  "id": "meduse",
+  "type": "fictional-character"
+ },
+ {
+  "id": "gargamel",
+  "type": "fictional-character"
+ },
+ {
+  "id": "astro-boy",
+  "type": "fictional-character"
+ },
+ {
+  "id": "sailor-moon",
+  "type": "fictional-character"
+ },
+ {
+  "id": "light-yagami",
+  "type": "fictional-character"
+ },
+ {
+  "id": "pikachu",
+  "type": "fictional-character"
+ },
+ {
+  "id": "louis-xiv",
+  "type": "political-figure"
+ },
+ {
+  "id": "francois-ier",
+  "type": "political-figure"
+ },
+ {
+  "id": "thomas-jefferson",
+  "type": "political-figure"
+ },
+ {
+  "id": "louis-hippolyte-la-fontaine",
+  "type": "political-figure"
+ },
+ {
+  "id": "woodrow-lloyd",
+  "type": "political-figure"
+ },
+ {
+  "id": "alexandre-le-grand",
+  "type": "political-figure"
+ },
+ {
+  "id": "auguste",
+  "type": "political-figure"
+ },
+ {
+  "id": "crassus",
+  "type": "political-figure"
+ },
+ {
+  "id": "antonin-le-pieux",
+  "type": "political-figure"
+ },
+ {
+  "id": "caton-le-jeune",
+  "type": "political-figure"
+ },
+ {
+  "id": "catherine-de-medicis",
+  "type": "political-figure"
+ },
+ {
+  "id": "giuseppe-garibaldi",
+  "type": "political-figure"
+ },
+ {
+  "id": "lech-walesa",
+  "type": "political-figure"
+ },
+ {
+  "id": "marie-antoinette",
+  "type": "political-figure"
+ },
+ {
+  "id": "louis-xvi",
+  "type": "political-figure"
+ },
+ {
+  "id": "oscar-niemeyer",
+  "type": "person"
+ },
+ {
+  "id": "victor-hugo",
+  "type": "person"
+ },
+ {
+  "id": "frederic-auguste-bartholdi",
+  "type": "person"
+ },
+ {
+  "id": "marguerite-therese",
+  "type": "person"
+ },
+ {
+  "id": "alexander-muir",
+  "type": "person"
+ },
+ {
+  "id": "samuel-de-champlain",
+  "type": "person"
+ },
+ {
+  "id": "terry-fox",
+  "type": "person"
+ },
+ {
+  "id": "elsie-macgill",
+  "type": "person"
+ },
+ {
+  "id": "socrate",
+  "type": "person"
+ },
+ {
+  "id": "platon",
+  "type": "person"
+ },
+ {
+  "id": "aristote",
+  "type": "person"
+ },
+ {
+  "id": "sacagawea",
+  "type": "person"
+ },
+ {
+  "id": "neil-armstrong",
+  "type": "person"
+ },
+ {
+  "id": "jeanne-darc",
+  "type": "person"
+ },
+ {
+  "id": "michel-de-montaigne",
+  "type": "person"
+ },
+ {
+  "id": "gutenberg",
+  "type": "person"
+ },
+ {
+  "id": "christophe-colomb",
+  "type": "person"
+ },
+ {
+  "id": "vasco-de-gama",
+  "type": "person"
+ },
+ {
+  "id": "jacques-cartier",
+  "type": "person"
+ },
+ {
+  "id": "marco-polo",
+  "type": "person"
+ },
+ {
+  "id": "roald-amundsen",
+  "type": "person"
+ },
+ {
+  "id": "fernand-de-magellan",
+  "type": "person"
+ },
+ {
+  "id": "charlotte-corday",
+  "type": "person"
+ },
+ {
+  "id": "athena",
+  "type": "deity"
+ },
+ {
+  "id": "nike",
+  "type": "deity"
+ },
+ {
+  "id": "delphes",
+  "type": "city"
+ },
+ {
+  "id": "carcassonne",
+  "type": "city"
+ },
+ {
+  "id": "terre-neuve",
+  "type": "region"
+ },
+ {
+  "id": "port-royal",
+  "type": "place"
+ },
+ {
+  "id": "le-mont-saint-michel",
+  "type": "building-or-site",
+  "article": "le",
+  "labelFr": "Mont-Saint-Michel",
+  "aliases": [
+   "Le Mont-Saint-Michel"
+  ]
+ },
+ {
+  "id": "expo-67",
+  "type": "event",
+  "article": "l’"
+ },
+ {
+  "id": "la-statue-de-la-liberte",
+  "type": "sculpture",
+  "kind": "une statue"
+ },
+ {
+  "id": "petra",
+  "type": "building-or-site"
+ },
+ {
+  "id": "le-bouddhisme",
+  "type": "religion",
+  "article": "le",
+  "labelFr": "bouddhisme",
+  "aliases": [
+   "Le bouddhisme"
+  ]
+ },
+ {
+  "id": "le-cher",
+  "type": "river",
+  "article": "le",
+  "labelFr": "Cher",
+  "aliases": [
+   "Le Cher"
+  ]
+ },
+ {
+  "id": "le-havre",
+  "type": "city"
+ },
+ {
+  "id": "le-musee-de-lorangerie",
+  "type": "museum",
+  "article": "le",
+  "labelFr": "Musée de l’Orangerie",
+  "aliases": [
+   "Le musée de l’Orangerie"
+  ]
+ },
+ {
+  "id": "le-david-en-bronze-de-donatello",
+  "type": "sculpture",
+  "kind": "une statue"
+ },
+ {
+  "id": "le-senat-du-canada",
+  "type": "organization",
+  "article": "le",
+  "labelFr": "Sénat du Canada",
+  "aliases": [
+   "Le Sénat du Canada"
+  ]
+ },
+ {
+  "id": "la-reine-victoria",
+  "type": "political-figure",
+  "article": "la",
+  "labelFr": "reine Victoria",
+  "aliases": [
+   "La reine Victoria"
+  ]
+ },
+ {
+  "id": "o-canada",
+  "type": "song"
+ },
+ {
+  "id": "la-politique-nationale",
+  "type": "policy",
+  "article": "la",
+  "labelFr": "Politique nationale",
+  "aliases": [
+   "La Politique nationale"
+  ]
+ },
+ {
+  "id": "la-voie-maritime-du-saint-laurent",
+  "type": "building-or-site",
+  "article": "la",
+  "labelFr": "Voie maritime du Saint-Laurent",
+  "aliases": [
+   "La Voie maritime du Saint-Laurent"
+  ]
+ },
+ {
+  "id": "la-charte-canadienne-des-droits-et-libertes",
+  "type": "law",
+  "article": "la",
+  "labelFr": "Charte canadienne des droits et libertés",
+  "aliases": [
+   "La Charte canadienne des droits et libertés"
+  ]
+ },
+ {
+  "id": "linsuline",
+  "type": "invention",
+  "article": "l’",
+  "labelFr": "insuline",
+  "aliases": [
+   "L’insuline"
+  ]
+ },
+ {
+  "id": "la-colonne-trajane",
+  "type": "building-or-site",
+  "article": "la",
+  "labelFr": "Colonne Trajane",
+  "aliases": [
+   "La colonne Trajane"
+  ]
+ },
+ {
+  "id": "la-convention-de-seneca-falls",
+  "type": "event",
+  "article": "la",
+  "labelFr": "convention de Seneca Falls",
+  "aliases": [
+   "La convention de Seneca Falls"
+  ]
+ },
+ {
+  "id": "apollo-11",
+  "type": "event"
+ },
+ {
+  "id": "la-lune",
+  "type": "celestial-body",
+  "article": "la",
+  "labelFr": "Lune",
+  "aliases": [
+   "La Lune"
+  ]
+ },
+ {
+  "id": "la-sorbonne",
+  "type": "school",
+  "article": "la",
+  "labelFr": "Sorbonne",
+  "aliases": [
+   "La Sorbonne"
+  ]
+ },
+ {
+  "id": "la-pleiade",
+  "type": "people-group",
+  "article": "la",
+  "labelFr": "Pléiade",
+  "aliases": [
+   "La Pléiade"
+  ]
+ },
+ {
+  "id": "la-revolte-des-taiping",
+  "type": "event",
+  "article": "la",
+  "labelFr": "révolte des Taiping",
+  "aliases": [
+   "La révolte des Taiping"
+  ]
+ },
+ {
+  "id": "la-glasnost",
+  "type": "policy",
+  "article": "la",
+  "labelFr": "glasnost",
+  "aliases": [
+   "La glasnost"
+  ]
+ },
+ {
+  "id": "legypte-antique",
+  "type": "civilization",
+  "article": "l’",
+  "labelFr": "Égypte antique",
+  "aliases": [
+   "L’Égypte antique"
+  ]
+ },
+ {
+  "id": "la-marseillaise",
+  "type": "song"
+ },
+ {
+  "id": "le-club-des-jacobins",
+  "type": "organization",
+  "article": "le",
+  "labelFr": "club des Jacobins",
+  "aliases": [
+   "Le club des Jacobins"
+  ]
+ },
+ {
+  "id": "le-mont-rushmore",
+  "type": "landscape",
+  "article": "le",
+  "labelFr": "mont Rushmore",
+  "aliases": [
+   "Le mont Rushmore"
+  ]
+ },
+ {
+  "id": "napoleon",
+  "labelFr": "Napoléon",
+  "aliases": [
+   "Napoleon"
+  ]
+ },
+ {
+  "id": "hongrie",
+  "article": "la"
+ },
+ {
+  "id": "confederation-canadienne",
+  "article": "la"
  }
 ]

@@ -9,7 +9,9 @@ import kotlinx.serialization.json.Json
 data class PhrasingWhen(
     val subjectType: List<String>? = null,
     val targetType: List<String>? = null,
-    val role: List<String>? = null
+    val role: List<String>? = null,
+    /** True: only for a subject with its own [KbEntity.kind] (a fresco, a print). */
+    val ownKind: Boolean? = null
 )
 
 @Serializable
@@ -27,7 +29,11 @@ data class PhrasingRule(
 @Serializable
 data class PhrasingRules(
     val relations: Map<String, List<PhrasingRule>> = emptyMap(),
-    val dated: Map<String, String> = emptyMap()
+    val dated: Map<String, String> = emptyMap(),
+    /** Entity type -> the word every question puts before a work's title ("un tableau"). */
+    val kinds: Map<String, String> = emptyMap(),
+    /** Entity type -> the word used only when something else has the same name ("une planète"). */
+    val sharedKinds: Map<String, String> = emptyMap()
 ) {
     companion object {
         private val json = Json { ignoreUnknownKeys = true }
@@ -52,7 +58,12 @@ data class PhrasedQuestion(val direction: String, val question: String, val answ
  * reference: the golden test compares every generated question with the Python output.
  * Gender is avoided where it is unknown; the first rule whose conditions match wins.
  */
-class Phraser(private val rules: PhrasingRules, private val entity: (String) -> KbEntity?) {
+class Phraser(
+    private val rules: PhrasingRules,
+    /** [KnowledgeBase.sharesName]; without it, only works say what they are. */
+    private val sharesName: (KbEntity) -> Boolean = { false },
+    private val entity: (String) -> KbEntity?
+) {
 
     fun questions(fact: KbFact): List<PhrasedQuestion> {
         val subject = entity(fact.subjectId) ?: return emptyList()
@@ -76,8 +87,34 @@ class Phraser(private val rules: PhrasingRules, private val entity: (String) -> 
         return out
     }
 
+    /** How a question names [e]: its kind where needed, then its title or name. */
+    fun named(e: KbEntity): String = nounPhrase(e, withKind = true)
+
+    /** The kind word a question puts before the name of [e], e.g. "une fresque"; null for none. */
+    private fun kindOf(e: KbEntity): String? {
+        val kind = when {
+            isWork(e) -> e.kind ?: rules.kinds[effectiveType(e)]
+            sharesName(e) -> e.kind ?: rules.sharedKinds[effectiveType(e)]
+            else -> null
+        }?.takeIf { it.isNotBlank() } ?: return null
+        // "La Statue de la Liberté" already says it is a statue.
+        val noun = kind.substringAfter(' ').substringBefore(' ')
+        val titled = Regex("""(?<!\p{L})${Regex.escape(noun)}(?!\p{L})""", RegexOption.IGNORE_CASE)
+        return kind.takeUnless { titled.containsMatchIn(label(e)) }
+    }
+
+    /** "la fresque « La Cène »", "l’estampe « … »", "la ville de Paris": (article, noun and name). */
+    private fun withKindWord(kind: String, name: String): Pair<String, String> {
+        val noun = kind.substringAfter(' ')
+        val article = if (noun[0] in VOWELS) "l’" else if (kind.startsWith("une ")) "la" else "le"
+        val joined = if (noun.endsWith(" de") && name[0] in VOWELS) noun.dropLast(1) + "’" + name else "$noun $name"
+        return article to joined
+    }
+
+    private fun join(article: String, rest: String) = if (article == "l’") article + rest else "$article $rest"
+
     /** "ce tableau", "cette sculpture"...: how a question refers to an entity whose image is shown. */
-    private fun demonstrative(e: KbEntity): Pair<String, String>? = when (effectiveType(e)) {
+    private fun demonstrative(e: KbEntity): Pair<String, String>? = ownDemonstrative(e) ?: when (effectiveType(e)) {
         "painting" -> "ce" to "tableau"
         "sculpture" -> "cette" to "œuvre"
         "building-or-site", "museum" -> "cet" to "édifice"
@@ -86,6 +123,12 @@ class Phraser(private val rules: PhrasingRules, private val entity: (String) -> 
         "animal" -> "cet" to "animal"
         "person", "political-figure" -> "cette" to "personne"
         else -> null
+    }
+
+    private fun ownDemonstrative(e: KbEntity): Pair<String, String>? {
+        val kind = e.kind?.takeIf { it.isNotBlank() && isWork(e) } ?: return null
+        val noun = kind.substringAfter(' ')
+        return (if (kind.startsWith("une ")) "cette" else if (noun[0] in VOWELS) "cet" else "ce") to noun
     }
 
     /**
@@ -112,7 +155,8 @@ class Phraser(private val rules: PhrasingRules, private val entity: (String) -> 
     }
 
     /** "What is this work called?" for an entity shown by its image; null for types without wording. */
-    fun identifyQuestion(entity: KbEntity): String? = when (effectiveType(entity)) {
+    fun identifyQuestion(entity: KbEntity): String? =
+        ownDemonstrative(entity)?.let { (article, noun) -> "Quel est le titre de $article $noun ?" } ?: when (effectiveType(entity)) {
         "painting" -> "Quel est le titre de ce tableau ?"
         "sculpture" -> "Quel est le titre de cette sculpture ?"
         "building-or-site", "museum", "landscape", "place" -> "Quel est ce lieu ?"
@@ -140,6 +184,7 @@ class Phraser(private val rules: PhrasingRules, private val entity: (String) -> 
                 if (targetType !in w.targetType) continue
             }
             if (w.role != null && cleanRole(role) !in w.role) continue
+            if (w.ownKind == true && s.kind.isNullOrBlank()) continue
             return rule
         }
         return null
@@ -152,14 +197,26 @@ class Phraser(private val rules: PhrasingRules, private val entity: (String) -> 
         val roleDef = (if (r[0] in "aeiouéèêh") "l’" else if (r in FEMININE_ROLES) "la " else "le ") + r
         val art = ROLE_ARTICLE[r] ?: "le"
         val roleArt = art + (if (art != "l’") " " else "") + r
+        val quel = s?.kind?.takeIf { it.isNotBlank() }
+            ?.let { (if (it.startsWith("une ")) "Quelle " else "Quel ") + it.substringAfter(' ') }
         val values = mapOf(
-            "s" to (s?.let(::nounPhrase) ?: ""), "t" to (t?.let(::nounPhrase) ?: ""),
-            "de_s" to (s?.let(::de) ?: ""), "de_t" to (t?.let(::de) ?: ""),
             "loc_s" to (s?.let(::loc) ?: ""), "loc_t" to (t?.let(::loc) ?: ""),
             "role" to r, "role_art" to roleArt, "role_def" to roleDef,
-            "s_bare" to (s?.let(::bare) ?: "")
+            "s_bare" to (s?.let(::bare) ?: ""), "quel_s" to quel.orEmpty()
         )
-        return PLACEHOLDER.replace(template) { values[it.groupValues[1]] ?: it.value }
+        return PLACEHOLDER.replace(template) { m ->
+            // "le personnage {s}" already says what it is ("l’auteur {de_s}" does not).
+            val withKind = !NOUN_JUST_BEFORE.containsMatchIn(template.substring(0, m.range.first))
+            when (val name = m.groupValues[1]) {
+                "s" -> s?.let { nounPhrase(it, withKind) }.orEmpty()
+                "t" -> t?.let { nounPhrase(it, withKind) }.orEmpty()
+                "de_s" -> s?.let { de(it, withKind = true) }.orEmpty()
+                "de_t" -> t?.let { de(it, withKind = true) }.orEmpty()
+                "a_s" -> s?.let(::to).orEmpty()
+                "a_t" -> t?.let(::to).orEmpty()
+                else -> values[name] ?: m.value
+            }
+        }
     }
 
     // ---- French noun-phrase helpers -------------------------------------------------------
@@ -212,19 +269,25 @@ class Phraser(private val rules: PhrasingRules, private val entity: (String) -> 
     private fun styleBare(e: KbEntity, bare: String): String =
         if (e.type == "style" && bare != "Renaissance") bare.substring(0, 1).lowercase() + bare.substring(1) else bare
 
-    private fun nounPhrase(e: KbEntity): String {
+    private fun nounPhrase(e: KbEntity, withKind: Boolean): String {
+        val kind = if (withKind) kindOf(e) else null
+        if (kind != null) {
+            val (a, rest) = withKindWord(kind, if (isWork(e)) workTitle(e) else label(e))
+            return join(a, rest)
+        }
         if (isWork(e)) return workTitle(e)
         val (a, rawBare) = parts(e)
         val b = styleBare(e, rawBare)
-        return if (a.isEmpty()) b else if (a == "l’") a + b else "$a $b"
+        return if (a.isEmpty()) b else join(a, b)
     }
 
     private fun bare(e: KbEntity): String = if (isWork(e)) workTitle(e) else parts(e).second
 
-    private fun de(e: KbEntity): String {
-        if (isWork(e)) return "de " + workTitle(e)
-        val (a, rawBare) = parts(e)
-        val b = styleBare(e, rawBare)
+    private fun de(e: KbEntity, withKind: Boolean): String {
+        val kind = if (withKind) kindOf(e) else null
+        if (kind == null && isWork(e)) return "de " + workTitle(e)
+        val (a, b) = if (kind != null) withKindWord(kind, if (isWork(e)) workTitle(e) else label(e))
+        else parts(e).let { (article, rawBare) -> article to styleBare(e, rawBare) }
         return when (a) {
             "le" -> "du $b"
             "les" -> "des $b"
@@ -232,6 +295,12 @@ class Phraser(private val rules: PhrasingRules, private val entity: (String) -> 
             "l’" -> "de l’$b"
             else -> if (b[0] in VOWELS) "d’$b" else "de $b"
         }
+    }
+
+    /** "à" before a name, contracted: "au Bernin", "à la Sorbonne", "à Washington". */
+    private fun to(e: KbEntity): String {
+        val (a, b) = parts(e)
+        return when (a) { "le" -> "au $b"; "les" -> "aux $b"; "la" -> "à la $b"; "l’" -> "à l’$b"; else -> "à $b" }
     }
 
     private fun loc(e: KbEntity): String {
@@ -265,6 +334,7 @@ class Phraser(private val rules: PhrasingRules, private val entity: (String) -> 
         val PARENTHESES = Regex("""\s*\(.*?\)""")
         val PLACEHOLDER = Regex("""\{(\w+)\}""")
         val NOUN_BEFORE_SUBJECT = Regex("""\b(le|la)\s+(\p{L}+)\s+\{s\}""")
+        val NOUN_JUST_BEFORE = Regex("""(?<!\p{L})(?:le |la |l’)\p{L}+ $""")
         const val VOWELS = "AEIOUÉÈÊÀÂÎÔÛHaeiouéèêàâîôû"
         val FEMININE_ROLES = setOf("chatte parlante", "navigatrice")
         val ROLE_ARTICLE = mapOf(

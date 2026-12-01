@@ -1,11 +1,6 @@
 package com.example.triviaparty.kb
 
-import kotlinx.serialization.json.Json
-import kotlinx.serialization.json.JsonArray
-import kotlinx.serialization.json.JsonObject
-import kotlinx.serialization.json.jsonArray
-import kotlinx.serialization.json.jsonObject
-import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.io.File
 import kotlin.random.Random
@@ -13,7 +8,7 @@ import kotlin.random.Random
 /**
  * How many of the original (hand-written) questions can the generator rebuild from relations?
  * A report, not a pass/fail gate: it writes build/reports/kb-coverage/ (summary and one row per
- * question). The unmerged relation proposals are added in memory only, to measure what they bring.
+ * question).
  *
  * Levels, best first:
  *  - image: the same picture gives an identification question with the same answer;
@@ -25,37 +20,14 @@ import kotlin.random.Random
  */
 class QuestionCoverageTest {
     private val seedDir = File("src/main/assets/kb-seed")
-    private val proposals = File("../game-library/kb-seed/extracted/extracted_relations.json")
-    private val verdicts = File("../game-library/kb-seed/review/relations_verification.csv")
     private val out = File("build/reports/kb-coverage")
 
-    /** Positions (in the proposals file) of the relations the verification rejected. */
-    private fun rejected(): Set<Int> = verdicts.readLines(Charsets.UTF_8)
-        .filter { "\";\"rejeter\";\"" in it }
-        .map { it.substringBefore(';').trim('"', '﻿').removePrefix("r").toInt() }.toSet()
-
-    private fun load(withProposals: Boolean): KnowledgeBase {
-        val extra: JsonObject? = if (withProposals) Json.parseToJsonElement(proposals.readText()).jsonObject else null
-        return KnowledgeBase.fromSeed { name ->
-            val file = File(seedDir, name)
-            val base = file.readText(Charsets.UTF_8)
-            val key = when (name) { "entities_extra.json" -> "newEntities"; "facts_extra.json" -> "relations"; else -> null }
-            if (extra == null || key == null) base else {
-                val have = Json.parseToJsonElement(base).jsonArray
-                val ids = have.map { it.jsonObject["id"]?.toString() }.toSet()
-                val skip = rejected()
-                val added = extra.getValue(key).jsonArray.filterIndexed { index, row ->
-                    if (key == "newEntities") row.jsonObject["id"]?.toString() !in ids else index !in skip
-                }
-                JsonArray(have + added).toString()
-            }
-        }
-    }
+    private fun load() = KnowledgeBase.fromSeed { File(seedDir, it).readText(Charsets.UTF_8) }
 
     private fun words(text: String) = " " + AnswerMatcher.key(text.replace(Regex("""[^\p{L}\p{N}'’]+"""), " ")) + " "
 
     private fun measure(label: String, kb: KnowledgeBase): String {
-        val phraser = Phraser(PhrasingRules.parse(File(seedDir, "phrasing.json").readText()), kb.entitiesById::get)
+        val phraser = Phraser(PhrasingRules.parse(File(seedDir, "phrasing.json").readText()), kb::sharesName, kb.entitiesById::get)
         val pool = QuestionGenerator(kb, phraser).generateAll(Random(1))
         val byAnswer = HashMap<String, MutableList<GeneratedQuestion>>()
         pool.forEach { g -> g.acceptableAnswers.map(AnswerMatcher::key).distinct().forEach { byAnswer.getOrPut(it) { mutableListOf() }.add(g) } }
@@ -94,7 +66,9 @@ class QuestionCoverageTest {
 
         val relationQuestions = pool.filter { it.fact != null }
         val leaks = relationQuestions.filter { g -> words(g.answer).let { it.isNotBlank() && it in words(g.prompt) } }
-        val ambiguous = relationQuestions.groupBy { it.prompt }.filterValues { list -> list.map { it.answer }.distinct().size > 1 }
+        // Same words, different right answers, and no picture or "any of them" to settle it.
+        val ambiguous = relationQuestions.filter { it.imagePath == null && it.answersNeeded == 1 }.groupBy { it.prompt }
+            .filterValues { list -> list.any { q -> list.any { other -> other.answer !in q.acceptableAnswers } } }
         val silent = kb.facts.filter { it.isRelation || it.year != null }.groupBy { it.predicate }
             .filterValues { list -> list.none { f -> relationQuestions.any { it.fact == f } } }
             .mapValues { it.value.size }
@@ -110,10 +84,10 @@ class QuestionCoverageTest {
     @Test
     fun reportCoverageOfTheOriginalQuestions() {
         out.mkdirs()
-        val report = measure("seed", load(false)) + measure("seed-and-proposals", load(true))
+        val report = measure("coverage", load())
         File(out, "summary.txt").writeText(report, Charsets.UTF_8)
-        assertEquals(2, report.lines().count { it.startsWith("==") })
+        assertTrue(report.startsWith("== "))
         // A question must never contain its own answer.
-        assertEquals(2, report.lines().count { it.startsWith("generated prompts containing their own answer: 0 ") })
+        assertTrue(report, report.lines().any { it.startsWith("generated prompts containing their own answer: 0 ") })
     }
 }

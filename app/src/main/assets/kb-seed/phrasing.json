@@ -34,7 +34,7 @@
      ]
     },
     "target": "Qui a inventé {s} ?",
-    "subject": "Quelle invention est due à {t} ?"
+    "subject": "Quelle invention est due {a_t} ?"
    },
    {
     "when": {
@@ -48,12 +48,23 @@
    {
     "when": {
      "subjectType": [
+      "painting",
+      "sculpture"
+     ],
+     "ownKind": true
+    },
+    "target": "Qui est l’auteur {de_s} ?",
+    "subject": "{quel_s} est l’œuvre {de_t} ?"
+   },
+   {
+    "when": {
+     "subjectType": [
       "painting"
      ]
     },
     "target": "Qui a peint {s} ?",
     "subject": "Quel tableau a été peint par {t} ?",
-    "choice": "Lequel de ces tableaux est de {t} ?"
+    "choice": "Lequel de ces tableaux est {de_t} ?"
    },
    {
     "when": {
@@ -62,8 +73,8 @@
      ]
     },
     "target": "Qui a sculpté {s} ?",
-    "subject": "Quelle sculpture est l’œuvre de {t} ?",
-    "choice": "Laquelle de ces sculptures est de {t} ?"
+    "subject": "Quelle sculpture est l’œuvre {de_t} ?",
+    "choice": "Laquelle de ces sculptures est {de_t} ?"
    },
    {
     "when": {
@@ -138,8 +149,8 @@
    },
    {
     "when": {},
-    "target": "Qui est l’auteur de {s} ?",
-    "subject": "Quelle œuvre est de {t} ?"
+    "target": "Qui est l’auteur {de_s} ?",
+    "subject": "Quelle œuvre est {de_t} ?"
    }
   ],
   "located_in": [
@@ -426,25 +437,16 @@
   "housed_in": [
    {
     "when": {
-     "subjectType": [
-      "painting"
+     "targetType": [
+      "museum"
      ]
     },
-    "target": "Dans quel musée peut-on voir le tableau {s} ?",
-    "subject": "Quelle œuvre peut-on voir {loc_t} ?"
-   },
-   {
-    "when": {
-     "subjectType": [
-      "sculpture"
-     ]
-    },
-    "target": "Dans quel musée peut-on voir la sculpture {s} ?",
+    "target": "Dans quel musée peut-on voir {s} ?",
     "subject": "Quelle œuvre peut-on voir {loc_t} ?"
    },
    {
     "when": {},
-    "target": "Dans quel musée peut-on voir {s} ?",
+    "target": "Où peut-on voir {s} ?",
     "subject": "Quelle œuvre peut-on voir {loc_t} ?"
    }
   ],
@@ -460,24 +462,6 @@
     },
     "target": "Quel style architectural caractérise {s} ?",
     "subject": "Quel édifice relève {de_t} ?"
-   },
-   {
-    "when": {
-     "subjectType": [
-      "painting"
-     ]
-    },
-    "target": "À quel mouvement artistique se rattache le tableau {s} ?",
-    "subject": "Quelle œuvre relève {de_t} ?"
-   },
-   {
-    "when": {
-     "subjectType": [
-      "sculpture"
-     ]
-    },
-    "target": "À quel mouvement artistique se rattache la sculpture {s} ?",
-    "subject": "Quelle œuvre relève {de_t} ?"
    },
    {
     "when": {},
@@ -604,8 +588,8 @@
   "same_person_as": [
    {
     "when": {},
-    "target": "Quelle est l’autre identité de {s} ?",
-    "subject": "Quelle est l’autre identité de {t} ?"
+    "target": "Quelle est l’autre identité {de_s} ?",
+    "subject": "Quelle est l’autre identité {de_t} ?"
    }
   ],
   "appears_in": [
@@ -632,7 +616,7 @@
   "named_after": [
    {
     "when": {},
-    "target": "Quelle personnalité a donné son nom à {s} ?",
+    "target": "Quelle personnalité a donné son nom {a_s} ?",
     "subject": "Quel lieu porte le nom {de_t} ?"
    }
   ],
@@ -702,8 +686,8 @@
   "successor_of": [
    {
     "when": {},
-    "target": "Qui était le prédécesseur de {s} ?",
-    "subject": "Qui a succédé à {t} ?"
+    "target": "Qui était le prédécesseur {de_s} ?",
+    "subject": "Qui a succédé {a_t} ?"
    }
   ],
   "symbol_of": [
@@ -723,7 +707,7 @@
   "born_in": [
    {
     "when": {},
-    "target": "Quel est le lieu de naissance de {s} ?",
+    "target": "Quel est le lieu de naissance {de_s} ?",
     "subject": "Quelle personnalité est née {loc_t} ?"
    }
   ],
@@ -733,6 +717,13 @@
     "target": null,
     "subject": null,
     "needsHuman": true
+   }
+  ],
+  "on_river": [
+   {
+    "when": {},
+    "target": "Sur quel fleuve se trouve {s} ?",
+    "subject": "Quelle ville se trouve sur {t} ?"
    }
   ]
  },
@@ -752,8 +743,8 @@
   "founded": "Quand a-t-on fondé {s} ?",
   "inauguration": "Quand a-t-on inauguré {s} ?",
   "construction.start": "En quelle année a débuté la construction {de_s} ?",
-  "person.birth": "Quelle est l’année de naissance de {s} ?",
-  "person.death": "Quelle est l’année de décès de {s} ?",
+  "person.birth": "Quelle est l’année de naissance {de_s} ?",
+  "person.death": "Quelle est l’année de décès {de_s} ?",
   "publication": "En quelle année a paru {s} ?",
   "voyage": "De quand date le voyage {de_s} ?",
   "took_office": "En quelle année a débuté le mandat {de_s} ?",
@@ -761,5 +752,25 @@
   "joined.confederation": "En quelle année {s} a-t-elle rejoint la Confédération ?",
   "design.competition": "De quand date le concours remporté pour {s} ?"
  },
- "conditions": "first rule whose conditions match wins: subjectType, targetType, role (list of accepted values; empty = always)"
+ "conditions": "first rule whose conditions match wins: subjectType, targetType, role (list of accepted values; empty = always)",
+ "kinds": {
+  "painting": "un tableau",
+  "sculpture": "une sculpture",
+  "book": "un livre",
+  "song": "une chanson",
+  "document": "un texte",
+  "speech": "un discours",
+  "comic-album": "un album",
+  "film": "un film"
+ },
+ "sharedKinds": {
+  "franchise": "une série",
+  "fictional-character": "un personnage",
+  "fictional-character-pair": "un duo",
+  "fictional-group": "un groupe",
+  "deity": "un dieu",
+  "planet": "une planète",
+  "animal": "un animal",
+  "city": "une ville de"
+ }
 }
