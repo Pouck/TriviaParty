@@ -86191,12 +86191,10 @@
     {
       "id": "image-qsj-heros-marvel-captain-marvel-marvel-comics",
       "legacyIds": [
-        "image-qsj-heros-marvel-captain-marvel-marvel-comics",
-        "image-qsj-heros-dc-shazam-character"
+        "image-qsj-heros-marvel-captain-marvel-marvel-comics"
       ],
       "topics": [
-        "Héros Marvel",
-        "Héros DC"
+        "Héros Marvel"
       ],
       "prompt": "Qui suis-je ?",
       "answers": [
@@ -86223,7 +86221,49 @@
             "basePoints": 30,
             "penaltyPoints": 0
           }
-        },
+        }
+      ],
+      "legacyReviews": [],
+      "imageFacts": {
+        "subjectType": "fictional_character",
+        "subjectTitle": "Captain Marvel — official Marvel character image",
+        "facts": [
+          {
+            "kind": "subject_title",
+            "value": "Captain Marvel — official Marvel character image",
+            "sourceUrl": "https://www.marvel.com/characters/captain-marvel-carol-danvers"
+          },
+          {
+            "kind": "media_creator",
+            "role": "image credit; not necessarily subject creator",
+            "value": "Marvel Studios / Marvel Comics; individual artist or photographer not identified on source page",
+            "sourceUrl": "https://www.marvel.com/characters/captain-marvel-carol-danvers"
+          }
+        ],
+        "sources": [
+          "https://www.marvel.com/characters/captain-marvel-carol-danvers"
+        ],
+        "franchise": "Marvel"
+      },
+      "subjectIds": [
+        "subject-758ecab9a6d6e2ae"
+      ]
+    },
+    {
+      "id": "image-qsj-heros-dc-shazam-character",
+      "legacyIds": [
+        "image-qsj-heros-dc-shazam-character"
+      ],
+      "topics": [
+        "Héros DC"
+      ],
+      "prompt": "Qui suis-je ?",
+      "answers": [
+        "Shazam",
+        "Captain Marvel"
+      ],
+      "content": {},
+      "presentations": [
         {
           "id": "image-qsj-heros-dc-shazam-character",
           "label": "Qui suis-je ? — image",
@@ -86263,10 +86303,10 @@
         "sources": [
           "https://www.dc.com/characters/shazam"
         ],
-        "franchise": "Marvel"
+        "franchise": "DC"
       },
       "subjectIds": [
-        "subject-758ecab9a6d6e2ae"
+        "subject-9ae6378910a3120e"
       ]
     },
     {
@@ -110018,6 +110058,16 @@
       "addedPresentationsToExistingQuestions": 0,
       "presentationIds": [
         "image-qsj-politician-rene-levesque"
+      ]
+    },
+    {
+      "id": "2026-11-30-split-captain-marvel",
+      "note": "Split the merged Captain Marvel entry: Carol Danvers (Marvel) and Shazam (DC) are separate questions and subjects again, each with its own answers and image facts.",
+      "createdQuestions": 1,
+      "addedPresentationsToExistingQuestions": 0,
+      "presentationIds": [
+        "image-qsj-heros-marvel-captain-marvel-marvel-comics",
+        "image-qsj-heros-dc-shazam-character"
       ]
     }
   ],
@@ -142481,23 +142531,64 @@
     {
       "id": "subject-758ecab9a6d6e2ae",
       "type": "fictional-character",
-      "label": "Shazam — official DC comic illustration",
+      "label": "Captain Marvel",
       "aliases": [
         "Captain Marvel",
         "Carol Danvers",
-        "Captain Marvel (Marvel Comics)",
-        "Shazam — official DC comic illustration"
+        "Captain Marvel (Marvel Comics)"
       ],
       "tagIds": [
         "culture",
         "culture.superheroes",
-        "culture.superheroes.marvel",
-        "culture.superheroes.dc"
+        "culture.superheroes.marvel"
       ],
       "relations": [
         {
           "type": "part_of_franchise",
           "targetId": "franchise-38868dc905f4d6d6"
+        }
+      ],
+      "facts": [
+        {
+          "kind": "subject_title",
+          "value": "Captain Marvel — official Marvel character image",
+          "sourceUrl": "https://www.marvel.com/characters/captain-marvel-carol-danvers"
+        },
+        {
+          "kind": "media_creator",
+          "role": "image credit; not necessarily subject creator",
+          "value": "Marvel Studios / Marvel Comics; individual artist or photographer not identified on source page",
+          "sourceUrl": "https://www.marvel.com/characters/captain-marvel-carol-danvers"
+        }
+      ],
+      "chronologyEvidence": [],
+      "sourceQuestionIds": [
+        "image-qsj-heros-marvel-captain-marvel-marvel-comics"
+      ],
+      "identityStatus": "verified",
+      "sources": [
+        "https://www.marvel.com/characters/captain-marvel-carol-danvers"
+      ],
+      "candidateSubjectIds": []
+    },
+    {
+      "id": "subject-9ae6378910a3120e",
+      "type": "fictional-character",
+      "label": "Shazam — official DC comic illustration",
+      "aliases": [
+        "Shazam",
+        "Captain Marvel",
+        "Shazam — official DC comic illustration"
+      ],
+      "tagIds": [
+        "culture",
+        "culture.superheroes",
+        "culture.superheroes.dc"
+      ],
+      "relations": [
+        {
+          "type": "part_of_franchise",
+          "targetId": "franchise-abecdf3503635c0b"
         }
       ],
       "facts": [
@@ -142515,7 +142606,7 @@
       ],
       "chronologyEvidence": [],
       "sourceQuestionIds": [
-        "image-qsj-heros-marvel-captain-marvel-marvel-comics"
+        "image-qsj-heros-dc-shazam-character"
       ],
       "identityStatus": "verified",
       "sources": [
