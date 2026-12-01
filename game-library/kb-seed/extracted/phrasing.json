@@ -425,6 +425,24 @@
   ],
   "housed_in": [
    {
+    "when": {
+     "subjectType": [
+      "painting"
+     ]
+    },
+    "target": "Dans quel musée peut-on voir le tableau {s} ?",
+    "subject": "Quelle œuvre peut-on voir {loc_t} ?"
+   },
+   {
+    "when": {
+     "subjectType": [
+      "sculpture"
+     ]
+    },
+    "target": "Dans quel musée peut-on voir la sculpture {s} ?",
+    "subject": "Quelle œuvre peut-on voir {loc_t} ?"
+   },
+   {
     "when": {},
     "target": "Dans quel musée peut-on voir {s} ?",
     "subject": "Quelle œuvre peut-on voir {loc_t} ?"
@@ -442,6 +460,24 @@
     },
     "target": "Quel style architectural caractérise {s} ?",
     "subject": "Quel édifice relève {de_t} ?"
+   },
+   {
+    "when": {
+     "subjectType": [
+      "painting"
+     ]
+    },
+    "target": "À quel mouvement artistique se rattache le tableau {s} ?",
+    "subject": "Quelle œuvre relève {de_t} ?"
+   },
+   {
+    "when": {
+     "subjectType": [
+      "sculpture"
+     ]
+    },
+    "target": "À quel mouvement artistique se rattache la sculpture {s} ?",
+    "subject": "Quelle œuvre relève {de_t} ?"
    },
    {
     "when": {},

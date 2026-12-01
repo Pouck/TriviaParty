@@ -222,6 +222,9 @@
   "labelFr": "Pont du Golden Gate",
   "aliases": [
    "[Pont du/Pont] Golden Gate [Bridge]"
+  ],
+  "removeAliases": [
+   "San Francisco"
   ]
  },
  {
@@ -280,7 +283,10 @@
  },
  {
   "id": "mercury",
-  "labelFr": "Mercure"
+  "labelFr": "Mercure",
+  "removeAliases": [
+   "Roman god"
+  ]
  },
  {
   "id": "alps",
@@ -397,7 +403,10 @@
  {
   "id": "self-portrait",
   "labelFr": "Autoportrait",
-  "revealName": "Autoportrait (1889)"
+  "revealName": "Autoportrait (1889)",
+  "removeAliases": [
+   "1889"
+  ]
  },
  {
   "id": "sunflowers",
@@ -405,7 +414,10 @@
  },
  {
   "id": "mercury-planet",
-  "labelFr": "Mercure"
+  "labelFr": "Mercure",
+  "removeAliases": [
+   "planet"
+  ]
  },
  {
   "id": "adams-memorial",
@@ -536,6 +548,9 @@
   "id": "lake-louise",
   "aliases": [
    "[Le] Lac Louise"
+  ],
+  "removeAliases": [
+   "Alberta"
   ]
  },
  {
@@ -620,6 +635,9 @@
   "labelFr": "Pietà",
   "aliases": [
    "Vierge de pitié"
+  ],
+  "removeAliases": [
+   "Michelangelo"
   ]
  },
  {
@@ -655,6 +673,532 @@
   "id": "campbells-soup-cans",
   "aliases": [
    "Boîtes de soupe Campbell"
+  ]
+ },
+ {
+  "id": "aaricia",
+  "removeAliases": [
+   "Thorgal"
+  ]
+ },
+ {
+  "id": "alhambra-building-or-site",
+  "removeAliases": [
+   "Grenade, en Andalousie",
+   "Granada"
+  ]
+ },
+ {
+  "id": "arc-en-ciel-fictional-character",
+  "removeAliases": [
+   "Yakari"
+  ]
+ },
+ {
+  "id": "basile",
+  "removeAliases": [
+   "Léonard"
+  ]
+ },
+ {
+  "id": "bill",
+  "removeAliases": [
+   "Boule et Bill"
+  ]
+ },
+ {
+  "id": "boule",
+  "removeAliases": [
+   "Boule et Bill"
+  ]
+ },
+ {
+  "id": "calvin",
+  "removeAliases": [
+   "Calvin et Hobbes"
+  ]
+ },
+ {
+  "id": "christ-the-redeemer",
+  "removeAliases": [
+   "statue"
+  ]
+ },
+ {
+  "id": "colosseum-building-or-site",
+  "removeAliases": [
+   "Rome"
+  ]
+ },
+ {
+  "id": "conan-edogawa",
+  "removeAliases": [
+   "Detective Conan"
+  ]
+ },
+ {
+  "id": "david",
+  "removeAliases": [
+   "Michelangelo"
+  ]
+ },
+ {
+  "id": "fantasio",
+  "removeAliases": [
+   "Spirou et Fantasio"
+  ]
+ },
+ {
+  "id": "forbidden-city-building-or-site",
+  "removeAliases": [
+   "Pékin",
+   "Beijing"
+  ]
+ },
+ {
+  "id": "hobbes",
+  "removeAliases": [
+   "Calvin et Hobbes"
+  ]
+ },
+ {
+  "id": "johan",
+  "removeAliases": [
+   "Johan et Pirlouit"
+  ]
+ },
+ {
+  "id": "kriss-de-valnor",
+  "removeAliases": [
+   "Thorgal"
+  ]
+ },
+ {
+  "id": "la-schtroumpfette",
+  "removeAliases": [
+   "Les Schtroumpfs"
+  ]
+ },
+ {
+  "id": "laraignee",
+  "labelFr": "Araignée",
+  "article": "l’",
+  "type": "animal"
+ },
+ {
+  "id": "laureline",
+  "removeAliases": [
+   "Valérian et Laureline"
+  ]
+ },
+ {
+  "id": "le-grand-schtroumpf",
+  "removeAliases": [
+   "Les Schtroumpfs"
+  ]
+ },
+ {
+  "id": "lelephant",
+  "labelFr": "Éléphant",
+  "article": "l’",
+  "type": "animal"
+ },
+ {
+  "id": "leonardo-da-vinci",
+  "labelFr": "Léonard de Vinci"
+ },
+ {
+  "id": "locean-pacifique",
+  "labelFr": "océan Pacifique",
+  "article": "l’",
+  "type": "landscape",
+  "aliases": [
+   "[l’][océan ]Pacifique"
+  ]
+ },
+ {
+  "id": "maman",
+  "removeAliases": [
+   "sculpture"
+  ]
+ },
+ {
+  "id": "mars",
+  "removeAliases": [
+   "Roman god"
+  ]
+ },
+ {
+  "id": "mars-planet",
+  "removeAliases": [
+   "planet"
+  ]
+ },
+ {
+  "id": "mathurine",
+  "removeAliases": [
+   "Léonard"
+  ]
+ },
+ {
+  "id": "michelangelo",
+  "labelFr": "Michel-Ange"
+ },
+ {
+  "id": "montagnes-rocheuses",
+  "labelFr": "montagnes Rocheuses",
+  "article": "les",
+  "type": "landscape",
+  "aliases": [
+   "[les] [montagnes] Rocheuses"
+  ]
+ },
+ {
+  "id": "olympia",
+  "removeAliases": [
+   "Manet"
+  ]
+ },
+ {
+  "id": "petit-tonnerre",
+  "removeAliases": [
+   "Yakari"
+  ]
+ },
+ {
+  "id": "pirlouit",
+  "removeAliases": [
+   "Johan et Pirlouit"
+  ]
+ },
+ {
+  "id": "puppy",
+  "removeAliases": [
+   "sculpture"
+  ]
+ },
+ {
+  "id": "shazam",
+  "removeAliases": [
+   "Carol Danvers",
+   "Captain Marvel (Marvel Comics)"
+  ]
+ },
+ {
+  "id": "spirou",
+  "removeAliases": [
+   "Spirou et Fantasio"
+  ]
+ },
+ {
+  "id": "sydney-opera-house-building-or-site",
+  "removeAliases": [
+   "Sydney"
+  ]
+ },
+ {
+  "id": "sylvain",
+  "removeAliases": [
+   "Sylvain et Sylvette"
+  ]
+ },
+ {
+  "id": "sylvette",
+  "removeAliases": [
+   "Sylvain et Sylvette"
+  ]
+ },
+ {
+  "id": "the-last-supper",
+  "removeAliases": [
+   "Leonardo"
+  ]
+ },
+ {
+  "id": "the-little-mermaid",
+  "removeAliases": [
+   "statue"
+  ]
+ },
+ {
+  "id": "valerian",
+  "removeAliases": [
+   "Valérian et Laureline"
+  ]
+ },
+ {
+  "id": "jan-van-eyck",
+  "removeAliases": []
+ },
+ {
+  "id": "philippe-ii",
+  "labelFr": "Philippe II de Macédoine",
+  "aliases": [
+   "Philippe II"
+  ]
+ },
+ {
+  "id": "caravaggio",
+  "labelFr": "Le Caravage",
+  "aliases": [
+   "Caravage",
+   "Caravaggio"
+  ]
+ },
+ {
+  "id": "barcelone",
+  "type": "city",
+  "labelFr": "Barcelone",
+  "aliases": []
+ },
+ {
+  "id": "athenes",
+  "type": "city",
+  "labelFr": "Athènes",
+  "aliases": []
+ },
+ {
+  "id": "brasilia",
+  "type": "city",
+  "labelFr": "Brasília",
+  "aliases": []
+ },
+ {
+  "id": "oslo",
+  "type": "city",
+  "labelFr": "Oslo",
+  "aliases": []
+ },
+ {
+  "id": "florence",
+  "type": "city",
+  "labelFr": "Florence",
+  "aliases": []
+ },
+ {
+  "id": "madrid",
+  "type": "city",
+  "labelFr": "Madrid",
+  "aliases": []
+ },
+ {
+  "id": "amsterdam",
+  "type": "city",
+  "labelFr": "Amsterdam",
+  "aliases": []
+ },
+ {
+  "id": "le-perou",
+  "type": "country",
+  "labelFr": "Pérou",
+  "article": "le",
+  "aliases": [
+   "Le Pérou"
+  ]
+ },
+ {
+  "id": "legypte",
+  "type": "country",
+  "labelFr": "Égypte",
+  "article": "l’",
+  "aliases": [
+   "l’Égypte"
+  ]
+ },
+ {
+  "id": "la-chine",
+  "type": "country",
+  "labelFr": "Chine",
+  "article": "la",
+  "aliases": [
+   "La Chine"
+  ]
+ },
+ {
+  "id": "la-russie",
+  "type": "country",
+  "labelFr": "Russie",
+  "article": "la",
+  "aliases": [
+   "La Russie"
+  ]
+ },
+ {
+  "id": "le-japon",
+  "type": "country",
+  "labelFr": "Japon",
+  "article": "le",
+  "aliases": [
+   "Le Japon"
+  ]
+ },
+ {
+  "id": "linde",
+  "type": "country",
+  "labelFr": "Inde",
+  "article": "l’",
+  "aliases": [
+   "l’Inde"
+  ]
+ },
+ {
+  "id": "la-france",
+  "type": "country",
+  "labelFr": "France",
+  "article": "la",
+  "aliases": [
+   "La France"
+  ]
+ },
+ {
+  "id": "le-yukon",
+  "type": "region",
+  "labelFr": "Yukon",
+  "article": "le",
+  "aliases": [
+   "Le Yukon"
+  ]
+ },
+ {
+  "id": "le-quebec",
+  "type": "region",
+  "labelFr": "Québec",
+  "article": "le",
+  "aliases": [
+   "Le Québec"
+  ]
+ },
+ {
+  "id": "lile-de-paques",
+  "type": "landscape",
+  "labelFr": "île de Pâques",
+  "article": "l’",
+  "aliases": [
+   "l’île de Pâques"
+  ]
+ },
+ {
+  "id": "java",
+  "type": "landscape",
+  "labelFr": "Java",
+  "aliases": []
+ },
+ {
+  "id": "la-loire",
+  "type": "river",
+  "labelFr": "Loire",
+  "article": "la",
+  "aliases": [
+   "La Loire"
+  ]
+ },
+ {
+  "id": "les-nabateens",
+  "type": "civilization",
+  "labelFr": "Nabatéens",
+  "article": "les",
+  "aliases": [
+   "Les Nabatéens"
+  ]
+ },
+ {
+  "id": "grenade",
+  "type": "city",
+  "labelFr": "Grenade",
+  "aliases": [
+   "Granada"
+  ]
+ },
+ {
+  "id": "moma",
+  "aliases": [
+   "Musée d’Art moderne de New York",
+   "Museum of Modern Art"
+  ]
+ },
+ {
+  "id": "mauritshuis",
+  "aliases": [
+   "Musée Mauritshuis"
+  ]
+ },
+ {
+  "id": "national-gallery",
+  "aliases": [
+   "Galerie nationale de Londres",
+   "National Gallery de Londres"
+  ]
+ },
+ {
+  "id": "art-institute-of-chicago",
+  "aliases": [
+   "Institut d’art de Chicago"
+  ]
+ },
+ {
+  "id": "belvedere",
+  "aliases": [
+   "Musée du Belvédère",
+   "Palais du Belvédère"
+  ]
+ },
+ {
+  "id": "rijksmuseum",
+  "aliases": [
+   "Musée national d’Amsterdam",
+   "Musée Rijksmuseum"
+  ]
+ },
+ {
+  "id": "metropolitan-museum-of-art",
+  "aliases": [
+   "Metropolitan Museum",
+   "Met",
+   "Metropolitan Museum de New York"
+  ]
+ },
+ {
+  "id": "wallace-collection",
+  "aliases": [
+   "Collection Wallace",
+   "Musée Wallace"
+  ]
+ },
+ {
+  "id": "kunsthistorisches-museum",
+  "aliases": [
+   "Musée d’Histoire de l’art de Vienne"
+  ]
+ },
+ {
+  "id": "galerie-des-offices",
+  "aliases": [
+   "Musée des Offices"
+  ]
+ },
+ {
+  "id": "fbi",
+  "aliases": [
+   "Federal Bureau of Investigation",
+   "Bureau fédéral d’enquête"
+  ]
+ },
+ {
+  "id": "pieter-brueghel-the-elder",
+  "labelFr": "Pieter Bruegel l’Ancien",
+  "aliases": [
+   "Pieter Brueghel l’Ancien",
+   "Bruegel l’Ancien",
+   "Bruegel",
+   "Brueghel"
+  ]
+ },
+ {
+  "id": "hans-holbein-the-younger",
+  "labelFr": "Hans Holbein le Jeune",
+  "aliases": [
+   "Holbein le Jeune",
+   "Holbein"
   ]
  }
 ]

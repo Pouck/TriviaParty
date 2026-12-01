@@ -30,9 +30,14 @@ RULES={
   {'when':{'subjectType':['franchise']},'target':"Qui a créé la série {s} ?",'subject':"Quelle série a été créée par {t} ?"},
   {'when':{},'target':"Qui est l’auteur de {s} ?",'subject':"Quelle œuvre est de {t} ?"}],
  'located_in':_loc(),
- 'housed_in':[{'when':{},'target':"Dans quel musée peut-on voir {s} ?",'subject':"Quelle œuvre peut-on voir {loc_t} ?"}],
+ 'housed_in':[
+  {'when':{'subjectType':['painting']},'target':"Dans quel musée peut-on voir le tableau {s} ?",'subject':"Quelle œuvre peut-on voir {loc_t} ?"},
+  {'when':{'subjectType':['sculpture']},'target':"Dans quel musée peut-on voir la sculpture {s} ?",'subject':"Quelle œuvre peut-on voir {loc_t} ?"},
+  {'when':{},'target':"Dans quel musée peut-on voir {s} ?",'subject':"Quelle œuvre peut-on voir {loc_t} ?"}],
  'in_style':[
   {'when':{'subjectType':BUILD},'target':"Quel style architectural caractérise {s} ?",'subject':"Quel édifice relève {de_t} ?"},
+  {'when':{'subjectType':['painting']},'target':"À quel mouvement artistique se rattache le tableau {s} ?",'subject':"Quelle œuvre relève {de_t} ?"},
+  {'when':{'subjectType':['sculpture']},'target':"À quel mouvement artistique se rattache la sculpture {s} ?",'subject':"Quelle œuvre relève {de_t} ?"},
   {'when':{},'target':"À quel mouvement artistique se rattache {s} ?",'subject':"Quelle œuvre relève {de_t} ?"}],
  'depicts':[{'when':{},'target':"Que représente {s} ?",'subject':"Quelle œuvre représente {t} ?"}],
  'friend_of':[{'when':{},'target':"Quel personnage est un proche {de_s} ?",'subject':"Quel personnage est un proche {de_t} ?"}],

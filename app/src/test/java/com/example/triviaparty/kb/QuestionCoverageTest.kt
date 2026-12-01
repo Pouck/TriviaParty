@@ -26,7 +26,13 @@ import kotlin.random.Random
 class QuestionCoverageTest {
     private val seedDir = File("src/main/assets/kb-seed")
     private val proposals = File("../game-library/kb-seed/extracted/extracted_relations.json")
+    private val verdicts = File("../game-library/kb-seed/review/relations_verification.csv")
     private val out = File("build/reports/kb-coverage")
+
+    /** Positions (in the proposals file) of the relations the verification rejected. */
+    private fun rejected(): Set<Int> = verdicts.readLines(Charsets.UTF_8)
+        .filter { "\";\"rejeter\";\"" in it }
+        .map { it.substringBefore(';').trim('"', '﻿').removePrefix("r").toInt() }.toSet()
 
     private fun load(withProposals: Boolean): KnowledgeBase {
         val extra: JsonObject? = if (withProposals) Json.parseToJsonElement(proposals.readText()).jsonObject else null
@@ -37,7 +43,10 @@ class QuestionCoverageTest {
             if (extra == null || key == null) base else {
                 val have = Json.parseToJsonElement(base).jsonArray
                 val ids = have.map { it.jsonObject["id"]?.toString() }.toSet()
-                val added = extra.getValue(key).jsonArray.filter { key != "newEntities" || it.jsonObject["id"]?.toString() !in ids }
+                val skip = rejected()
+                val added = extra.getValue(key).jsonArray.filterIndexed { index, row ->
+                    if (key == "newEntities") row.jsonObject["id"]?.toString() !in ids else index !in skip
+                }
                 JsonArray(have + added).toString()
             }
         }

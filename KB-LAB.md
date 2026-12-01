@@ -16,7 +16,7 @@ Full background and rules: `game-library/kb-seed/HANDOFF.md` and `REPORT.md`.
 
 ## Rules
 - Do not point the classic loader at the seed `questions.json`; it is not a drop-in replacement.
-- Never modify the classic bank files. Removed questions live in `game-library/kb-seed/retired.json`.
+- Do not modify the classic bank files **until the question generator is ready** (temporary). The goal after that is to trim the classic game, not to keep overlays on top of old data. The lab's images are in `game-library/bank/media/`, so they must be kept or moved. Removed questions live in `game-library/kb-seed/retired.json`.
 - Extracted relations (`extracted/extracted_relations.json`) are proposals. Merge only rows marked "Accepter"/"Corriger" in a reviewed `relations_a_valider.xlsx`. The copy received on 2026-11-21 has no decisions filled in.
 - A separate `.lab` application id was deliberately not used: Google Cast is registered against `com.example.triviaparty`.
 
@@ -136,3 +136,18 @@ Campbell's Soup Cans accepts "Boîtes de soupe Campbell". Burj Al Arab, Le Cher,
 `QuestionCoverageTest` measures how many original questions the generator can rebuild (report in `app/build/reports/kb-coverage/`).
 The answers to the relation review comments are in `game-library/kb-seed/review/analyse_commentaires.md`.
 The generator now drops questions whose prompt contains the answer. No relation proposal has been merged.
+
+
+## Verification pass (duplicates, facts, aliases)
+
+- New overlays: `merged.json` (`[{from, into}]`: names, categories and facts move to `into`) and `facts_removed.json`
+  (facts matched on subject, predicate, target, value, year). `names.json` rows may also set `type`, `article` and
+  `removeAliases`. One row is kept per relation triple, preferring the one with a role.
+- Scripts in `game-library/kb-seed/tools/`: `lib-seed.mjs` (seed plus overlays, mirrors `fromSeed`), `wiki.mjs` (batched,
+  cached Wikidata/Wikipedia client; only entity names and public ids are sent; `KB_CACHE` names the cache folder),
+  `verify.mjs` -> `review/verification.json`, `verdicts.mjs` -> `review/relations_verification.csv`,
+  `complete.mjs` -> `review/completion.json`, `completion-proposals.mjs` -> `review/completion_proposals.csv`.
+- The hand judgments live in `verdicts.mjs` and `completion-proposals.mjs`. Neither CSV is merged into the lab.
+- `QuestionCoverageTest` leaves out proposal rows marked "rejeter".
+- Findings: `review/analyse_commentaires.md`, section 3.
+- Decision page: `tools/build-decisions-page.mjs review/revue_decisions.html` (paths under `game-library/kb-seed/`); its export is `revue_decisions_reponses.csv`.

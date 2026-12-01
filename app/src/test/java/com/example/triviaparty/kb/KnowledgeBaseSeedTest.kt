@@ -16,8 +16,8 @@ class KnowledgeBaseSeedTest {
     @Test
     fun seedHasTheDocumentedSizes() {
         assertEquals(32, kb.categories.size)
-        assertEquals(1508 - 5 + 1, kb.entities.size) // 5 sentence-like answers dropped, jeff-koons added via entities_extra.json
-        assertEquals(1762, kb.facts.size) // +2 from facts_extra.json (Puppy by Jeff Koons)
+        assertEquals(1508 - 9 - 13 + 8, kb.entities.size) // dropped.json, merged.json, entities_extra.json
+        assertEquals(1748, kb.facts.size) // seed facts after the removal, merge and extra overlays
         assertEquals(1430, kb.questions.size)
         assertEquals(660, kb.media.size)
     }
@@ -58,6 +58,12 @@ class KnowledgeBaseSeedTest {
 
     @Test
     fun reviewOverlaysAreApplied() {
+        assertFalse(kb.entities.any { it.id == "leonard-de-vinci" })
+        assertEquals("Léonard de Vinci", kb.entitiesById.getValue("leonardo-da-vinci").displayName)
+        assertTrue(kb.facts.any { it.subjectId == "the-calling-of-saint-matthew" && it.targetId == "caravaggio" })
+        assertFalse(kb.facts.any { it.targetId == "gleb-simonov" })
+        assertFalse("Michelangelo" in kb.entitiesById.getValue("david").aliases)
+        assertEquals("captain-marvel-carol-danvers", kb.media.first { it.path == "media/30509d5e975f19a09a5c2b87.webp" }.subjectId)
         assertTrue(kb.facts.any { it.subjectId == "puppy" && it.predicate == "created_by" && it.targetId == "jeff-koons" })
         assertEquals("alhambra-building-or-site", kb.media.first { it.path == "media/08580910839f9dfced02bcdf.jpg" }.subjectId)
         assertEquals("forbidden-city-building-or-site", kb.media.first { it.path == "media/4a4187890b0580c8b2ea862b.jpg" }.subjectId)

@@ -1,0 +1,47 @@
+[
+ {
+  "subjectId": "notre-dame-de-paris-building-or-site",
+  "predicate": "named_after",
+  "targetId": "notre-dame-de-paris-building-or-site"
+ },
+ {
+  "subjectId": "notre-dame-de-paris-building-or-site",
+  "predicate": "namesake_of",
+  "targetId": "notre-dame-de-paris-building-or-site"
+ },
+ {
+  "subjectId": "meduse",
+  "predicate": "depicted_in",
+  "targetId": "medusa"
+ },
+ {
+  "subjectId": "paris",
+  "predicate": "contains",
+  "targetId": "eiffel-tower"
+ },
+ {
+  "subjectId": "shazam",
+  "predicate": "part_of_franchise",
+  "targetId": "marvel"
+ },
+ {
+  "subjectId": "spirou",
+  "predicate": "subject_creator",
+  "value": "Rob-Vel; André Franquin and later series artists"
+ },
+ {
+  "subjectId": "fantasio",
+  "predicate": "subject_creator",
+  "value": "Yoann"
+ },
+ {
+  "subjectId": "the-calling-of-saint-matthew",
+  "predicate": "subject_creator",
+  "value": "Gleb Simonov"
+ },
+ {
+  "subjectId": "lou",
+  "predicate": "comics.first_appearance",
+  "year": 2003
+ }
+]

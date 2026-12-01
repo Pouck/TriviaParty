@@ -1,0 +1,58 @@
+[
+ {
+  "from": "le-cri",
+  "into": "the-scream"
+ },
+ {
+  "from": "leonard-de-vinci",
+  "into": "leonardo-da-vinci"
+ },
+ {
+  "from": "rembrandt-van-rijn",
+  "into": "rembrandt"
+ },
+ {
+  "from": "franquin",
+  "into": "andre-franquin"
+ },
+ {
+  "from": "auguste-renoir",
+  "into": "pierre-auguste-renoir"
+ },
+ {
+  "from": "la-tour-cn",
+  "into": "cn-tower"
+ },
+ {
+  "from": "les-nympheas-de-monet",
+  "into": "water-lilies"
+ },
+ {
+  "from": "les-schtroumpfs-question-anchor",
+  "into": "les-schtroumpfs-franchise"
+ },
+ {
+  "from": "frodon-sacquet",
+  "into": "frodon"
+ },
+ {
+  "from": "les-rocheuses",
+  "into": "montagnes-rocheuses"
+ },
+ {
+  "from": "le-pacifique",
+  "into": "locean-pacifique"
+ },
+ {
+  "from": "un-elephant",
+  "into": "lelephant"
+ },
+ {
+  "from": "une-araignee",
+  "into": "laraignee"
+ },
+ {
+  "from": "jan-van-eyck-presumably-hubert-van-eyck",
+  "into": "jan-van-eyck"
+ }
+]

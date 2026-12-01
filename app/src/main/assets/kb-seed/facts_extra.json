@@ -1,4 +1,86 @@
 [
- {"subjectId":"puppy","predicate":"created_by","targetId":"jeff-koons","role":"sculptor"},
- {"subjectId":"puppy","predicate":"subject_creator","value":"Jeff Koons","role":"sculptor"}
+ {
+  "subjectId": "puppy",
+  "predicate": "created_by",
+  "targetId": "jeff-koons",
+  "role": "sculptor"
+ },
+ {
+  "subjectId": "puppy",
+  "predicate": "subject_creator",
+  "value": "Jeff Koons",
+  "role": "sculptor"
+ },
+ {
+  "subjectId": "captain-marvel-carol-danvers",
+  "predicate": "part_of_franchise",
+  "targetId": "marvel"
+ },
+ {
+  "subjectId": "shazam",
+  "predicate": "part_of_franchise",
+  "targetId": "dc"
+ },
+ {
+  "subjectId": "fantasio",
+  "predicate": "created_by",
+  "targetId": "jean-doisy",
+  "role": "créateur du personnage",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Fantasio"
+ },
+ {
+  "subjectId": "spirou",
+  "predicate": "created_by",
+  "targetId": "rob-vel",
+  "role": "créateur du personnage",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Spirou_(personnage)"
+ },
+ {
+  "subjectId": "the-calling-of-saint-matthew",
+  "predicate": "created_by",
+  "targetId": "caravaggio",
+  "role": "painter",
+  "sourceUrl": "https://fr.wikipedia.org/wiki/La_Vocation_de_saint_Matthieu_(Le_Caravage)"
+ },
+ {
+  "subjectId": "lou",
+  "predicate": "comics.first_appearance",
+  "year": 2004,
+  "sourceUrl": "https://fr.wikipedia.org/wiki/Lou_!"
+ },
+ {
+  "subjectId": "golden-gate-bridge-building-or-site",
+  "predicate": "located_in",
+  "targetId": "san-francisco"
+ },
+ {
+  "subjectId": "sydney-opera-house-building-or-site",
+  "predicate": "located_in",
+  "targetId": "sydney"
+ },
+ {
+  "subjectId": "colosseum-building-or-site",
+  "predicate": "located_in",
+  "targetId": "rome"
+ },
+ {
+  "subjectId": "pantheon-rome",
+  "predicate": "located_in",
+  "targetId": "rome"
+ },
+ {
+  "subjectId": "alhambra-building-or-site",
+  "predicate": "located_in",
+  "targetId": "grenade"
+ },
+ {
+  "subjectId": "forbidden-city-building-or-site",
+  "predicate": "located_in",
+  "targetId": "pekin"
+ },
+ {
+  "subjectId": "beijing-national-stadium",
+  "predicate": "located_in",
+  "targetId": "pekin"
+ }
 ]

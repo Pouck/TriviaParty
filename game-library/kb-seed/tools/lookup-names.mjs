@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 
 const [, , input, output, limitArg] = process.argv;
-const UA = 'TriviaPartyNameLookup/1.0';
+const UA = 'KnowledgeAudit/1.0';
 const WORK_TYPES = new Set(['painting', 'sculpture', 'building-or-site', 'film', 'book', 'museum']);
 
 function parseCsv(text) {

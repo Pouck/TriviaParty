@@ -70,29 +70,63 @@ class KnowledgeBase(
             val names = nameOverrides(read)
             val dropped = droppedIds(read)
             val mediaSubjects = mediaSubjects(read)
-            return KnowledgeBase(
-            categories = json.decodeFromString(ListSerializer(KbCategory.serializer()), read("categories.json")),
-            entities = (json.decodeFromString(ListSerializer(KbEntity.serializer()), read("entities.json")) + extraEntities(read)).filter { it.id !in dropped }.map { e ->
+            val merged = merges(read)
+            val removed = removedFacts(read).map(::factKey).toSet()
+            fun target(id: String) = merged[id] ?: id
+
+            val all = (json.decodeFromString(ListSerializer(KbEntity.serializer()), read("entities.json")) + extraEntities(read))
+                .filter { it.id !in dropped }
+            val duplicates = all.filter { it.id in merged }.groupBy { target(it.id) }
+            val entities = all.filter { it.id !in merged }.map { entity ->
+                // A merged duplicate hands its names and categories to the entity that stays.
+                val same = duplicates[entity.id].orEmpty()
+                val e = if (same.isEmpty()) entity else entity.copy(
+                    aliases = (entity.aliases + same.flatMap { it.acceptedTitles + it.aliases }).distinct(),
+                    categoryIds = (entity.categoryIds + same.flatMap { it.categoryIds }).distinct()
+                )
                 // Reviewed names (names.json, optional) overlay the seed without editing it.
                 val n = names[e.id] ?: return@map e
                 e.copy(
+                    type = n.type?.takeIf { it.isNotBlank() } ?: e.type,
+                    article = n.article?.takeIf { it.isNotBlank() } ?: e.article,
                     labelFr = n.labelFr?.takeIf { it.isNotBlank() } ?: e.labelFr,
                     originalTitle = n.originalTitle?.takeIf { it.isNotBlank() } ?: e.originalTitle,
                     originalLanguage = n.originalLanguage?.takeIf { it.isNotBlank() } ?: e.originalLanguage,
                     revealName = n.revealName?.takeIf { it.isNotBlank() } ?: e.revealName,
-                    aliases = (e.aliases + n.aliases.flatMap { NamePattern.expand(it) }).distinct()
+                    aliases = (e.aliases.filter { it !in n.removeAliases } + n.aliases.flatMap { NamePattern.expand(it) }).distinct()
                 )
-            },
-            facts = json.decodeFromString(ListSerializer(KbFact.serializer()), read("facts.json"))
-                .let { (it + extraFacts(read)).distinct() }
-                .filter { it.subjectId !in dropped && it.targetId !in dropped },
-            questions = json.decodeFromString(ListSerializer(KbQuestion.serializer()), read("questions.json"))
-                .map { q -> if (q.subjectIds.any { it in dropped }) q.copy(subjectIds = q.subjectIds.filter { it !in dropped }) else q },
-            media = json.decodeFromString(ListSerializer(KbMedia.serializer()), read("media.json"))
-                .map { m -> mediaSubjects[m.path]?.let { m.copy(subjectId = it) } ?: m }
-                .filter { it.subjectId !in dropped }
+            }
+            val facts = (json.decodeFromString(ListSerializer(KbFact.serializer()), read("facts.json")) + extraFacts(read))
+                .filter { factKey(it) !in removed && it.subjectId !in dropped && it.targetId !in dropped }
+                .map { it.copy(subjectId = target(it.subjectId), targetId = it.targetId?.let(::target)) }
+                // One row per statement; when two rows say the same thing, the one naming a role wins.
+                .groupBy { if (it.isRelation) factKey(it) else it }
+                .values.map { same -> same.firstOrNull { !it.role.isNullOrBlank() } ?: same.first() }
+
+            return KnowledgeBase(
+                categories = json.decodeFromString(ListSerializer(KbCategory.serializer()), read("categories.json")),
+                entities = entities,
+                facts = facts,
+                questions = json.decodeFromString(ListSerializer(KbQuestion.serializer()), read("questions.json"))
+                    .map { q -> q.copy(subjectIds = q.subjectIds.filter { it !in dropped }.map(::target).distinct()) },
+                media = json.decodeFromString(ListSerializer(KbMedia.serializer()), read("media.json"))
+                    .map { m -> m.copy(subjectId = target(mediaSubjects[m.path] ?: m.subjectId)) }
+                    .filter { it.subjectId !in dropped }
             )
         }
+
+        /** What makes two fact rows the same statement (role and source aside). */
+        private fun factKey(f: KbFact) = listOf(f.subjectId, f.predicate, f.targetId, f.value, f.year)
+
+        /** Duplicate entities (merged.json, optional): id that disappears -> id that stays. */
+        private fun merges(read: (String) -> String): Map<String, String> =
+            runCatching { json.decodeFromString(ListSerializer(KbMerge.serializer()), read("merged.json")) }
+                .getOrDefault(emptyList()).associate { it.from to it.into }
+
+        /** Wrong seed facts (facts_removed.json, optional); the seed file is never edited. */
+        private fun removedFacts(read: (String) -> String): List<KbFact> =
+            runCatching { json.decodeFromString(ListSerializer(KbFact.serializer()), read("facts_removed.json")) }
+                .getOrDefault(emptyList())
 
         /**
          * Images that were attached to the answer of a question instead of the thing photographed

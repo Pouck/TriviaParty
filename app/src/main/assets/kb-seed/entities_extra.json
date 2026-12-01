@@ -1,3 +1,103 @@
 [
- {"id":"jeff-koons","type":"person","label":"Jeff Koons","aliases":["Koons"],"categoryIds":["people","arts"],"verified":false}
+ {
+  "id": "jeff-koons",
+  "type": "person",
+  "label": "Jeff Koons",
+  "aliases": [
+   "Koons"
+  ],
+  "categoryIds": [
+   "people",
+   "arts"
+  ],
+  "verified": false
+ },
+ {
+  "id": "captain-marvel-carol-danvers",
+  "type": "fictional-character",
+  "label": "Captain Marvel",
+  "aliases": [
+   "Carol Danvers",
+   "Captain Marvel (Marvel Comics)"
+  ],
+  "categoryIds": [
+   "culture",
+   "culture.superheroes",
+   "culture.superheroes.marvel"
+  ],
+  "verified": false
+ },
+ {
+  "id": "jean-doisy",
+  "type": "person",
+  "label": "Jean Doisy",
+  "aliases": [
+   "Doisy"
+  ],
+  "categoryIds": [
+   "people",
+   "literature",
+   "literature.comics"
+  ],
+  "verified": false
+ },
+ {
+  "id": "rob-vel",
+  "type": "person",
+  "label": "Rob-Vel",
+  "aliases": [
+   "Robert Velter"
+  ],
+  "categoryIds": [
+   "people",
+   "literature",
+   "literature.comics"
+  ],
+  "verified": false
+ },
+ {
+  "id": "rome",
+  "type": "city",
+  "label": "Rome",
+  "aliases": [
+   "Roma"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ },
+ {
+  "id": "sydney",
+  "type": "city",
+  "label": "Sydney",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ },
+ {
+  "id": "san-francisco",
+  "type": "city",
+  "label": "San Francisco",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ },
+ {
+  "id": "pekin",
+  "type": "city",
+  "label": "Pékin",
+  "aliases": [
+   "Beijing",
+   "Peking"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ }
 ]

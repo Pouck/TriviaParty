@@ -56,8 +56,18 @@ data class KbNameOverride(
     val originalLanguage: String? = null,
     /** Extra accepted answers; patterns like "Tortue [verte] [de mer/marine]" are expanded (see NamePattern). */
     val aliases: List<String> = emptyList(),
-    val revealName: String? = null
+    val revealName: String? = null,
+    /** Corrected type, for an answer stored as a placeholder (e.g. "country"). */
+    val type: String? = null,
+    /** French article used in questions when the name is stored without it. */
+    val article: String? = null,
+    /** Seed aliases that accept a wrong answer, matched exactly. */
+    val removeAliases: List<String> = emptyList()
 )
+
+/** Overlay row (merged.json): [from] is the same thing as [into]; everything about it moves there. */
+@Serializable
+data class KbMerge(val from: String, val into: String)
 
 @Serializable
 data class KbFact(

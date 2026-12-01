@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 
 const [, , input, output] = process.argv;
-const UA = 'TriviaPartyNameLookup/1.0';
+const UA = 'KnowledgeAudit/1.0';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 function parseCsv(text) {
