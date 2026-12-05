@@ -5,7 +5,7 @@ BUILD=['building-or-site','museum','landscape','place']
 def _loc():
     nouns=[(['city'],'Quelle ville se trouve {loc_t} ?'),(['museum'],'Quel musée se trouve {loc_t} ?'),(BUILD,'Quel site se trouve {loc_t} ?'),(['school','organization'],'Quelle institution se trouve {loc_t} ?'),(['event'],'Quel événement a eu lieu {loc_t} ?')]
     tg=[(['country'],'Dans quel pays se trouve {s} ?'),(['city'],'Dans quelle ville se trouve {s} ?'),(['province','region'],'Dans quelle région se trouve {s} ?')]
-    out=[]
+    out=[{"when": {"subjectType": ["city"], "targetType": ["island"]}, "target": "Sur quelle île se trouve {s} ?", "subject": "Quelle ville se trouve sur {t} ?"},{"when": {"targetType": ["island"]}, "target": "Sur quelle île se trouve {s} ?", "subject": "Quel lieu se trouve sur {t} ?"},{"when": {"subjectType": ["country"], "targetType": ["continent"]}, "target": "Sur quel continent situe-t-on {s} ?", "subject": "Quel pays se trouve {loc_t} ?"},{"when": {"targetType": ["continent"]}, "target": "Sur quel continent situe-t-on {s} ?", "subject": "Quel lieu se trouve {loc_t} ?"},{"when": {"subjectType": ["landscape"], "targetType": ["mountain-range"]}, "target": "Dans quelle chaîne de montagnes se trouve {s} ?", "subject": "Quel sommet se trouve dans {t} ?"},{"when": {"subjectType": ["mountain-range"], "targetType": ["country"]}, "target": "Dans quel pays situe-t-on {s} ?", "subject": "Quelle chaîne de montagnes situe-t-on {loc_t} ?"},{"when": {"subjectType": ["mountain-range"]}, "target": "Où situe-t-on {s} ?", "subject": "Quelle chaîne de montagnes situe-t-on {loc_t} ?"},{"when": {"subjectType": ["river"], "targetType": ["region", "province"]}, "target": "Dans quelle région coule {s} ?", "subject": "Quel cours d’eau coule {loc_t} ?"}]
     for st,sq in nouns:
         for tt,tq in tg: out.append({'when':{'subjectType':st,'targetType':tt},'target':tq,'subject':sq})
         out.append({'when':{'subjectType':st},'target':"Où se trouve {s} ?",'subject':sq})
@@ -13,6 +13,8 @@ def _loc():
     out.append({'when':{},'target':"Où se trouve {s} ?",'subject':"Quel lieu se trouve {loc_t} ?"})
     return out
 
+# Lab extension (not in the reference phrase.py): rules may carry oddSubject / oddTarget, the "which of these is not ..."
+# wording used when a thing has three or more known answers. They are added to phrasing.json by the lab, see KB-LAB.md.
 RULES={
  'created_by':[
   {'when':{'role':['jardins']},'target':"Qui a dessiné les jardins {de_s} ?",'subject':"Quel château a des jardins dessinés par {t} ?"},
@@ -37,6 +39,8 @@ RULES={
  'in_style':[
   {'when':{'subjectType':BUILD},'target':"Quel style architectural caractérise {s} ?",'subject':"Quel édifice relève {de_t} ?"},
   {'when':{},'target':"À quel mouvement artistique se rattache {s} ?",'subject':"Quelle œuvre relève {de_t} ?"}],
+ 'near':[{"when": {}, "target": "Près de quelle ville se trouve {s} ?", "subject": "Quel lieu se trouve près {de_t} ?"}],
+ 'borders':[{"when": {"subjectType": ["sea"], "targetType": ["continent"]}, "target": "{s} borde quel continent ?", "subject": "Quelle mer ou quel océan borde {t} ?", "oddSubject": "Lequel de ces océans ou mers ne borde pas {t} ?", "oddTarget": "Lequel de ces continents n’est pas bordé par {s} ?"}, {"when": {"subjectType": ["sea"], "targetType": ["country"]}, "target": "{s} borde quel pays ?", "subject": "Quelle mer ou quel océan borde {t} ?", "oddSubject": "Lequel de ces océans ou mers ne borde pas {t} ?", "oddTarget": "Lequel de ces pays n’est pas bordé par {s} ?"}, {"when": {"subjectType": ["sea"]}, "target": "{s} borde quel lieu ?", "subject": "Quelle mer ou quel océan borde {t} ?", "oddSubject": "Lequel de ces océans ou mers ne borde pas {t} ?", "oddTarget": "Lequel de ces lieux n’est pas bordé par {s} ?"}],
  'on_river':[{'when':{},'target':"Sur quel fleuve se trouve {s} ?",'subject':"Quelle ville se trouve sur {t} ?"}],
  'depicts':[{'when':{},'target':"Que représente {s} ?",'subject':"Quelle œuvre représente {t} ?"}],
  'friend_of':[{'when':{},'target':"Quel personnage est un proche {de_s} ?",'subject':"Quel personnage est un proche {de_t} ?"}],
@@ -57,7 +61,7 @@ RULES={
  'same_person_as':[{'when':{},'target':"Quelle est l’autre identité {de_s} ?",'subject':"Quelle est l’autre identité {de_t} ?"}],
  'appears_in':[{'when':{},'target':"Dans quelle œuvre apparaît {s} ?",'subject':"Quel personnage apparaît dans {t} ?"}],
  'part_of_franchise':[{'when':{},'target':"De quelle série fait partie {s} ?",'subject':"Quel personnage fait partie de l’univers {de_t} ?"}],
- 'capital_of':[{'when':{},'target':"De quel pays ou peuple {s} est-elle la capitale ?",'subject':"Quelle est la capitale {de_t} ?"}],
+ 'capital_of':[{"when": {"targetType": ["region", "province"]}, "target": "De quelle province ou de quel territoire {s} est-elle la capitale ?", "subject": "Quelle est la capitale {de_t} ?"},{'when':{},'target':"De quel pays ou peuple {s} est-elle la capitale ?",'subject':"Quelle est la capitale {de_t} ?"}],
  'named_after':[{'when':{},'target':"Quelle personnalité a donné son nom {a_s} ?",'subject':"Quel lieu porte le nom {de_t} ?"}],
  'founded_by':[{'when':{},'target':"Qui a fondé {s} ?",'subject':"Qu’a fondé {t} ?"}],
  'commissioned_by':[{'when':{},'target':"Qui a commandé {s} ?",'subject':"Quel édifice a été commandé par {t} ?"}],
@@ -79,5 +83,5 @@ DATED={'completed':"De quand date l’achèvement {de_s} ?",'captured':"En quell
  'first.spaceflight':"En quelle année {s} a-t-il... ?" }
 DATED.pop('first.spaceflight')
 json.dump({'placeholders':{'{s} {t}':'subject / target as a noun phrase: « Title » for works, article + name for places and buildings, bare name for people','{de_s} {de_t}':'de / du / des / de la / de l’ / d’ + name','{loc_s} {loc_t}':'à / au / aux / en + name (cities, countries, museums)','{role}':'the relation role, lower-cased, without parentheses','{role_art}':'le / la / l’ + role','{s_bare}':'name without article'},
- 'relations':RULES,'dated':DATED,'kinds':{'painting': 'un tableau', 'sculpture': 'une sculpture', 'book': 'un livre', 'song': 'une chanson', 'document': 'un texte', 'speech': 'un discours', 'comic-album': 'un album', 'film': 'un film'},'sharedKinds':{'franchise': 'une série', 'fictional-character': 'un personnage', 'fictional-character-pair': 'un duo', 'fictional-group': 'un groupe', 'deity': 'un dieu', 'planet': 'une planète', 'animal': 'un animal', 'city': 'une ville de'},'conditions':'first rule whose conditions match wins: subjectType, targetType, role (list of accepted values; empty = always)'},open('/home/claude/seed_clean/extracted/phrasing.json','w'),ensure_ascii=False,indent=1)
+ 'relations':RULES,'dated':DATED,'kinds':{'painting': 'un tableau', 'sculpture': 'une sculpture', 'book': 'un livre', 'song': 'une chanson', 'document': 'un texte', 'speech': 'un discours', 'comic-album': 'un album', 'film': 'un film', 'musical-work': 'une œuvre', 'musical': 'une comédie musicale', 'video-game': 'un jeu vidéo'},'sharedKinds':{'franchise': 'une série', 'fictional-character': 'un personnage', 'fictional-character-pair': 'un duo', 'fictional-group': 'un groupe', 'deity': 'un dieu', 'planet': 'une planète', 'animal': 'un animal', 'city': 'une ville de'},'conditions':'first rule whose conditions match wins: subjectType, targetType, role (list of accepted values; empty = always)'},open('/home/claude/seed_clean/extracted/phrasing.json','w'),ensure_ascii=False,indent=1)
 print(len(RULES),"relation rule sets,",sum(len(v) for v in RULES.values()),"rules,",len(DATED),"dated templates")

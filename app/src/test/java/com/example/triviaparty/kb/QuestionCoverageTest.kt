@@ -51,6 +51,8 @@ class QuestionCoverageTest {
             val entities = keys.flatMap { entityByName[it].orEmpty() }.distinct()
             val level = when {
                 image != null -> "1 image"
+                sameAnswer.any { it.direction == PhrasedQuestion.DIRECTION_DEFINITION && it.prompt == q.prompt } -> "2 written clue"
+                sameAnswer.any { g -> g.direction == PhrasedQuestion.DIRECTION_RIDDLE && q.presentations.any { it.clues == g.clues } } -> "2 written clue"
                 clue != null -> "2 same clue"
                 sameAnswer.isNotEmpty() -> "3 same answer, other clue"
                 q.answers.any { a -> a.trim().matches(Regex("""(en )?-?\d[\d  .,]*( av\. J\.-C\.)?""")) } -> "4 none: answer is a date or number"

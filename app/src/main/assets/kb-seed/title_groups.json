@@ -1,0 +1,104 @@
+[
+ {
+  "id": "titre-animal",
+  "prompt": "Dans lequel de ces titres d’œuvres ne trouve-t-on aucun animal ?",
+  "members": [
+   "le-lac-des-cygnes",
+   "les-trois-ours",
+   "le-chat-botte",
+   "le-roi-lion",
+   "the-goldfinch",
+   "lady-with-an-ermine",
+   "the-dog",
+   "lord-of-the-flies",
+   "bird-in-space"
+  ],
+  "intruders": [
+   "starry-night-over-the-rhone",
+   "la-moldau",
+   "le-beau-danube-bleu",
+   "washington-crossing-the-delaware",
+   "guernica",
+   "the-surrender-of-breda",
+   "the-burghers-of-calais",
+   "winged-victory-of-samothrace",
+   "venus-de-milo",
+   "venus-of-urbino",
+   "madonna-of-bruges",
+   "concertos-brandebourgeois",
+   "le-barbier-de-seville",
+   "the-canterbury-tales",
+   "a-sunday-afternoon-on-the-island-of-la-grande-jatte",
+   "kamouraska",
+   "abbey-road"
+  ]
+ },
+ {
+  "id": "titre-lieu",
+  "prompt": "Dans lequel de ces titres d’œuvres ne trouve-t-on aucun nom de lieu ?",
+  "members": [
+   "starry-night-over-the-rhone",
+   "la-moldau",
+   "le-beau-danube-bleu",
+   "washington-crossing-the-delaware",
+   "guernica",
+   "the-surrender-of-breda",
+   "the-burghers-of-calais",
+   "winged-victory-of-samothrace",
+   "venus-de-milo",
+   "venus-of-urbino",
+   "madonna-of-bruges",
+   "concertos-brandebourgeois",
+   "le-barbier-de-seville",
+   "the-canterbury-tales",
+   "a-sunday-afternoon-on-the-island-of-la-grande-jatte",
+   "kamouraska",
+   "abbey-road"
+  ],
+  "intruders": [
+   "le-lac-des-cygnes",
+   "les-trois-ours",
+   "le-chat-botte",
+   "le-roi-lion",
+   "the-goldfinch",
+   "lady-with-an-ermine",
+   "the-dog",
+   "lord-of-the-flies",
+   "bird-in-space"
+  ]
+ },
+ {
+  "id": "titre-cours-deau",
+  "prompt": "Dans lequel de ces titres d’œuvres ne trouve-t-on aucun nom de cours d’eau ?",
+  "members": [
+   "starry-night-over-the-rhone",
+   "la-moldau",
+   "le-beau-danube-bleu",
+   "washington-crossing-the-delaware"
+  ],
+  "intruders": [
+   "guernica",
+   "the-surrender-of-breda",
+   "the-burghers-of-calais",
+   "winged-victory-of-samothrace",
+   "venus-de-milo",
+   "venus-of-urbino",
+   "madonna-of-bruges",
+   "concertos-brandebourgeois",
+   "le-barbier-de-seville",
+   "the-canterbury-tales",
+   "a-sunday-afternoon-on-the-island-of-la-grande-jatte",
+   "kamouraska",
+   "abbey-road",
+   "le-lac-des-cygnes",
+   "les-trois-ours",
+   "le-chat-botte",
+   "le-roi-lion",
+   "the-goldfinch",
+   "lady-with-an-ermine",
+   "the-dog",
+   "lord-of-the-flies",
+   "bird-in-space"
+  ]
+ }
+]

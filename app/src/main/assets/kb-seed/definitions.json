@@ -1,0 +1,1428 @@
+[
+ {
+  "id": "la-paella",
+  "clues": [
+   "Quel plat espagnol au riz cuit souvent dans une large poêle ?"
+  ],
+  "group": "plat"
+ },
+ {
+  "id": "le-couscous",
+  "clues": [
+   "Quel plat maghrébin est associé à la semoule et à un bouillon ?"
+  ],
+  "group": "plat"
+ },
+ {
+  "id": "la-poutine",
+  "clues": [
+   "Quel plat québécois combine frites, fromage en grains et sauce ?"
+  ],
+  "group": "plat"
+ },
+ {
+  "id": "une-pizza",
+  "clues": [
+   "Quel plat italien est une pâte garnie cuite au four, souvent avec tomate et mozzarella ?"
+  ],
+  "group": "plat"
+ },
+ {
+  "id": "le-sushi",
+  "clues": [
+   "Quel plat japonais est associé au riz vinaigré ?"
+  ],
+  "group": "plat"
+ },
+ {
+  "id": "un-taco",
+  "clues": [
+   "Quel plat mexicain se sert dans une tortilla garnie ?"
+  ],
+  "group": "plat"
+ },
+ {
+  "id": "le-risotto",
+  "clues": [
+   "Quel plat italien fait cuire le riz en ajoutant le bouillon petit à petit ?"
+  ],
+  "group": "plat"
+ },
+ {
+  "id": "la-choucroute",
+  "clues": [
+   "Quel plat alsacien repose sur du chou fermenté ?"
+  ],
+  "group": "plat"
+ },
+ {
+  "id": "le-tiramisu",
+  "clues": [
+   "Quel dessert italien porte un nom signifiant « tire-moi vers le haut » ?"
+  ],
+  "group": "dessert"
+ },
+ {
+  "id": "le-macaron",
+  "clues": [
+   "Quel petit gâteau français assemble deux coques avec une garniture ?"
+  ],
+  "group": "dessert"
+ },
+ {
+  "id": "le-mochi",
+  "clues": [
+   "Quel dessert japonais est à base de riz gluant pilé ?"
+  ],
+  "group": "dessert"
+ },
+ {
+  "id": "une-crepe",
+  "clues": [
+   "Quel dessert français se garnit souvent de sucre, de confiture ou de chocolat avant d’être roulé ?"
+  ],
+  "group": "dessert"
+ },
+ {
+  "id": "le-baklava",
+  "clues": [
+   "Quelle pâtisserie feuilletée aux noix est imbibée de sirop ou de miel ?"
+  ],
+  "group": "dessert"
+ },
+ {
+  "id": "la-creme-brulee",
+  "clues": [
+   "Quel dessert est une crème recouverte d’une croûte de sucre caramélisé ?"
+  ],
+  "group": "dessert"
+ },
+ {
+  "id": "une-baguette",
+  "clues": [
+   "Quel pain français long et fin, à la croûte croustillante, s’achète à la boulangerie ?"
+  ],
+  "group": "boulangerie"
+ },
+ {
+  "id": "un-croissant",
+  "clues": [
+   "Quelle viennoiserie française se caractérise par sa pâte levée feuilletée au beurre ?"
+  ],
+  "group": "boulangerie"
+ },
+ {
+  "id": "le-bretzel",
+  "clues": [
+   "Quel pain noué, couvert de gros sel, est typique de l’Allemagne et de l’Alsace ?"
+  ],
+  "group": "boulangerie"
+ },
+ {
+  "id": "le-naan",
+  "clues": [
+   "Quel pain plat indien est cuit contre la paroi d’un four tandoor ?"
+  ],
+  "group": "boulangerie"
+ },
+ {
+  "id": "le-sirop-derable",
+  "clues": [
+   "Quel produit sucré est tiré de la sève des érables ?"
+  ],
+  "group": "sucre"
+ },
+ {
+  "id": "le-miel",
+  "clues": [
+   "Quel aliment sucré les abeilles fabriquent-elles à partir du nectar ?"
+  ],
+  "group": "sucre"
+ },
+ {
+  "id": "la-feve-de-cacao",
+  "clues": [
+   "Quelle fève sert à fabriquer le chocolat ?"
+  ],
+  "group": "graine"
+ },
+ {
+  "id": "le-pois-chiche",
+  "clues": [
+   "Quel ingrédient est la base traditionnelle du houmous ?"
+  ],
+  "group": "graine"
+ },
+ {
+  "id": "lamande",
+  "clues": [
+   "Quel fruit sec forme la base habituelle de la pâte de massepain ?"
+  ],
+  "group": "fruit"
+ },
+ {
+  "id": "lavocat",
+  "clues": [
+   "Quel ingrédient forme la base du guacamole ?"
+  ],
+  "group": "fruit"
+ },
+ {
+  "id": "le-safran",
+  "clues": [
+   "Quelle épice est tirée d’une fleur de crocus ?"
+  ],
+  "group": "epice"
+ },
+ {
+  "id": "la-cannelle",
+  "clues": [
+   "Quelle épice est tirée de l’écorce d’un arbre et se vend en bâtons ?"
+  ],
+  "group": "epice"
+ },
+ {
+  "id": "la-vanille",
+  "clues": [
+   "Quelle épice provient des gousses d’une orchidée ?"
+  ],
+  "group": "epice"
+ },
+ {
+  "id": "lorque",
+  "clues": [
+   "Quel grand cétacé prédateur est reconnaissable à son dos noir et à son ventre blanc ?"
+  ],
+  "group": "mer",
+  "exclude": [
+   "la-baleine-bleue"
+  ]
+ },
+ {
+  "id": "le-requin",
+  "clues": [
+   "Quel poisson cartilagineux est connu pour son aileron dorsal ?"
+  ],
+  "group": "mer"
+ },
+ {
+  "id": "le-corail",
+  "clues": [
+   "Quel animal marin forme un polype et peut bâtir des récifs ?"
+  ],
+  "group": "mer"
+ },
+ {
+  "id": "la-baleine-bleue",
+  "clues": [
+   "Quel est le plus grand animal vivant ?"
+  ],
+  "group": "mer"
+ },
+ {
+  "id": "un-grand-marlin",
+  "clues": [
+   "Quel poisson Santiago combat-il dans The Old Man and the Sea d’Hemingway ?"
+  ],
+  "group": "mer"
+ },
+ {
+  "id": "un-poisson-clown",
+  "clues": [
+   "Quel type de poisson est Nemo ?"
+  ],
+  "group": "mer"
+ },
+ {
+  "id": "une-baleine",
+  "clues": [
+   "Quel animal Ahab poursuit-il dans Moby-Dick ?"
+  ],
+  "group": "mer",
+  "exclude": [
+   "la-baleine-bleue",
+   "cachalot",
+   "lorque"
+  ]
+ },
+ {
+  "id": "la-cigale",
+  "clues": [
+   "Quel insecte est célèbre pour son chant en été ?"
+  ],
+  "group": "insecte",
+  "exclude": [
+   "le-grillon",
+   "la-cigale",
+   "la-sauterelle"
+  ]
+ },
+ {
+  "id": "la-luciole",
+  "clues": [
+   "Quel insecte produit de la lumière, comme une petite lanterne ?"
+  ],
+  "group": "insecte"
+ },
+ {
+  "id": "le-phasme",
+  "clues": [
+   "Quel insecte ressemble à une brindille ?"
+  ],
+  "group": "insecte"
+ },
+ {
+  "id": "la-chenille",
+  "clues": [
+   "Quelle est la larve du papillon ?"
+  ],
+  "group": "insecte"
+ },
+ {
+  "id": "le-grillon",
+  "clues": [
+   "Quel insecte noir ou brun « chante » le soir en frottant ses ailes et se cache souvent dans un terrier ?"
+  ],
+  "group": "insecte",
+  "exclude": [
+   "le-grillon",
+   "la-cigale",
+   "la-sauterelle"
+  ]
+ },
+ {
+  "id": "la-sauterelle",
+  "clues": [
+   "Quel insecte vert bondit dans les herbes et porte de très longues antennes ?"
+  ],
+  "group": "insecte",
+  "exclude": [
+   "le-grillon",
+   "la-cigale",
+   "la-sauterelle"
+  ]
+ },
+ {
+  "id": "le-colibri",
+  "clues": [
+   "Quel oiseau peut voler sur place devant une fleur ?"
+  ],
+  "group": "oiseau"
+ },
+ {
+  "id": "le-manchot",
+  "clues": [
+   "Quel oiseau ne vole pas mais nage très bien en Antarctique ?"
+  ],
+  "group": "oiseau"
+ },
+ {
+  "id": "le-pic",
+  "clues": [
+   "Quel oiseau martèle les troncs avec son bec ?"
+  ],
+  "group": "oiseau"
+ },
+ {
+  "id": "la-poule",
+  "clues": [
+   "Quel oiseau domestique pond les œufs les plus courants en cuisine ?"
+  ],
+  "group": "oiseau"
+ },
+ {
+  "id": "le-plongeon-huard",
+  "clues": [
+   "Quel oiseau figure sur la pièce canadienne d’un dollar ?"
+  ],
+  "group": "oiseau"
+ },
+ {
+  "id": "lours-polaire",
+  "clues": [
+   "Quel animal arctique est aussi appelé ours blanc ?"
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "le-kangourou",
+  "clues": [
+   "Quel mammifère porte généralement son petit dans une poche ?"
+  ],
+  "group": "mammifere",
+  "exclude": [
+   "le-koala"
+  ]
+ },
+ {
+  "id": "le-renard",
+  "clues": [
+   "Quel animal demande au Petit Prince de l’apprivoiser ?"
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "le-rat-musque",
+  "clues": [
+   "Dans un récit de création oneida, quel animal plonge au fond de l’eau et en rapporte un peu de terre ?"
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "la-chauve-souris",
+  "clues": [
+   "Quel animal inspire l’identité de Batman ?"
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "une-souris",
+  "clues": [
+   "Dans Le Chat botté, en quel animal l’ogre se change-t-il avant d’être mangé ?"
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "une-louve",
+  "clues": [
+   "Quel animal nourrit Romulus et Rémus dans la légende ?"
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "des-cochons",
+  "clues": [
+   "Dans Le Voyage de Chihiro, les parents deviennent quels animaux ?"
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "le-koala",
+  "clues": [
+   "Quel marsupial australien se nourrit surtout de feuilles d’eucalyptus ?"
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "un-laurier",
+  "clues": [
+   "Dans le groupe Apollon et Daphné du Bernin, en quel végétal Daphné se transforme-t-elle ?"
+  ]
+ },
+ {
+  "id": "une-rose",
+  "clues": [
+   "Dans La Belle et la Bête, quel objet perd ses pétales ?"
+  ]
+ },
+ {
+  "id": "le-bambou",
+  "clues": [
+   "Quelle nourriture est particulièrement associée au panda géant ?"
+  ]
+ },
+ {
+  "id": "la-feuille-derable",
+  "clues": [
+   "Quelle feuille figure sur le drapeau canadien ?"
+  ]
+ },
+ {
+  "id": "le-chene",
+  "clues": [
+   "Quel grand arbre produit des glands ?"
+  ]
+ },
+ {
+  "id": "le-tournesol",
+  "clues": [
+   "Quelle grande fleur jaune se tourne vers le soleil pendant sa croissance ?"
+  ]
+ },
+ {
+  "id": "des-montres",
+  "clues": [
+   "Dans La Persistance de la mémoire de Dalí, quels objets semblent fondre ?"
+  ]
+ },
+ {
+  "id": "une-coquille",
+  "clues": [
+   "Dans La Naissance de Vénus, la déesse se tient sur quel objet ?"
+  ]
+ },
+ {
+  "id": "une-toupie",
+  "clues": [
+   "Quel objet Cobb fait-il tourner dans la dernière scène d’Inception ?"
+  ]
+ },
+ {
+  "id": "un-tapis",
+  "clues": [
+   "Quel objet volant aide Aladdin ?"
+  ]
+ },
+ {
+  "id": "des-livres",
+  "clues": [
+   "Dans Fahrenheit 451, que brûlent les pompiers ?"
+  ]
+ },
+ {
+  "id": "les-bottes-de-sept-lieues",
+  "clues": [
+   "Chez Perrault, quel objet permet au Petit Poucet de voyager vite ?"
+  ]
+ },
+ {
+  "id": "un-sabre-laser",
+  "clues": [
+   "Quelle arme lumineuse les Jedi utilisent-ils dans Star Wars ?"
+  ]
+ },
+ {
+  "id": "la-guillotine",
+  "clues": [
+   "Quel instrument d’exécution devient un symbole de la Révolution française ?"
+  ]
+ },
+ {
+  "id": "un-violon",
+  "clues": [
+   "Quel instrument à quatre cordes se joue avec un archet, calé sous le menton ?"
+  ],
+  "group": "cordes"
+ },
+ {
+  "id": "une-harpe",
+  "clues": [
+   "Quel grand instrument à cordes pincées se dresse devant le musicien ?"
+  ],
+  "group": "cordes"
+ },
+ {
+  "id": "un-accordeon",
+  "clues": [
+   "Quel instrument portatif combine un soufflet et des touches ou des boutons ?"
+  ],
+  "group": "vent"
+ },
+ {
+  "id": "le-trombone",
+  "clues": [
+   "Quel instrument utilise une coulisse pour modifier la hauteur des notes ?"
+  ],
+  "group": "vent"
+ },
+ {
+  "id": "la-flute-traversiere",
+  "clues": [
+   "Quel instrument appartient à la famille des bois malgré son corps généralement métallique ?"
+  ],
+  "group": "vent"
+ },
+ {
+  "id": "la-trompette",
+  "clues": [
+   "Quel instrument joue Louis Armstrong ?"
+  ],
+  "group": "vent"
+ },
+ {
+  "id": "un-saxophone",
+  "clues": [
+   "Quel instrument à anche simple Charlie Parker a-t-il rendu célèbre dans le bebop ?"
+  ],
+  "group": "vent"
+ },
+ {
+  "id": "un-harmonica",
+  "clues": [
+   "Quel petit instrument se joue en soufflant dans plusieurs trous côte à côte ?"
+  ],
+  "group": "vent"
+ },
+ {
+  "id": "une-batterie",
+  "clues": [
+   "Quel ensemble de percussions comprend souvent grosse caisse et cymbales ?"
+  ],
+  "group": "percussion"
+ },
+ {
+  "id": "un-archet",
+  "clues": [
+   "Comment appelle-t-on la baguette courbe qui frotte les cordes d’un violon ?"
+  ],
+  "group": "cordes"
+ },
+ {
+  "id": "le-jazz",
+  "clues": [
+   "Quel genre accorde une grande place à l’improvisation ?"
+  ]
+ },
+ {
+  "id": "le-reggae",
+  "clues": [
+   "Quel style musical est associé à Bob Marley ?"
+  ]
+ },
+ {
+  "id": "le-scat",
+  "clues": [
+   "Comment appelle-t-on le chant de jazz utilisant des syllabes improvisées ?"
+  ]
+ },
+ {
+  "id": "le-blues",
+  "clues": [
+   "Quel genre né chez les Afro-Américains du sud des États-Unis a donné la « note bleue » ?"
+  ]
+ },
+ {
+  "id": "le-flamenco",
+  "clues": [
+   "Quel art andalou réunit chant, guitare et danse aux talons frappés ?"
+  ]
+ },
+ {
+  "id": "le-tango",
+  "clues": [
+   "Quelle musique et danse de couple est née autour de Buenos Aires ?"
+  ]
+ },
+ {
+  "id": "le-chant-choral",
+  "clues": [
+   "Dans Les Choristes, quelle activité musicale Clément Mathieu fait-il pratiquer aux élèves ?"
+  ]
+ },
+ {
+  "id": "le-basketball",
+  "clues": [
+   "Quel sport James Naismith invente-t-il à Springfield, au Massachusetts, en 1891, avec deux paniers à pêches ?"
+  ]
+ },
+ {
+  "id": "les-quilles-a-cinq",
+  "clues": [
+   "Quel jeu de quilles Thomas F. Ryan crée-t-il à Toronto vers 1909, avec une petite boule et moins de quilles que la version américaine ?"
+  ]
+ },
+ {
+  "id": "le-hockey-sur-glace",
+  "clues": [
+   "Quel est le sport national d’hiver du Canada ?"
+  ],
+  "exclude": [
+   "la-ringuette"
+  ]
+ },
+ {
+  "id": "la-crosse",
+  "clues": [
+   "Quel sport d’origine autochtone se joue avec un bâton muni d’un filet ?"
+  ]
+ },
+ {
+  "id": "le-curling",
+  "clues": [
+   "Dans quel sport fait-on glisser des pierres sur la glace en balayant devant elles ?"
+  ]
+ },
+ {
+  "id": "la-ringuette",
+  "clues": [
+   "Quel sport sur glace, inventé en Ontario, se joue avec un anneau et un bâton droit ?"
+  ]
+ },
+ {
+  "id": "trivial-pursuit",
+  "clues": [
+   "Quel jeu de culture générale Chris Haney et Scott Abbott conçoivent-ils à Montréal en 1979 ?"
+  ]
+ },
+ {
+  "id": "le-monopoly",
+  "clues": [
+   "Dans quel jeu de société achète-t-on des rues et construit-on des hôtels ?"
+  ]
+ },
+ {
+  "id": "le-scrabble",
+  "clues": [
+   "Quel jeu consiste à former des mots croisés avec des lettres tirées au hasard ?"
+  ]
+ },
+ {
+  "id": "le-pictionary",
+  "clues": [
+   "Dans quel jeu doit-on faire deviner un mot en le dessinant ?"
+  ]
+ },
+ {
+  "id": "le-jeu-dechecs",
+  "clues": [
+   "Dans quel jeu cherche-t-on à mettre le roi adverse « mat » ?"
+  ]
+ },
+ {
+  "id": "pac-man",
+  "clues": [
+   "Quel jeu d’arcade suit un personnage jaune dans un labyrinthe ?"
+  ]
+ },
+ {
+  "id": "le-stimulateur-cardiaque",
+  "clues": [
+   "Quel appareil cardiaque externe John Hopps contribue-t-il à développer en 1950 avec une équipe canadienne étudiant l’hypothermie ?"
+  ]
+ },
+ {
+  "id": "le-vaccin-bcg",
+  "clues": [
+   "Pour traiter certaines tumeurs superficielles de la vessie, quel produit Álvaro Morales et ses collègues administrent-ils dans la vessie dans une étude publiée en 1976 ?"
+  ]
+ },
+ {
+  "id": "la-souffleuse-a-neige",
+  "clues": [
+   "Quelle machine de déneigement Arthur Sicard met-il au point à Montréal dans les années 1920, en s’inspirant de machines agricoles ?"
+  ]
+ },
+ {
+  "id": "lautoneige-b7",
+  "clues": [
+   "Quel véhicule à plusieurs passagers Joseph-Armand Bombardier commercialise-t-il dans les années 1930 pour circuler sur la neige ?"
+  ]
+ },
+ {
+  "id": "une-lampe-a-incandescence",
+  "clues": [
+   "Quel dispositif Henry Woodward et Mathew Evans font-ils breveter à Toronto en 1874, avant qu’Edison acquière des droits sur leur invention ?"
+  ]
+ },
+ {
+  "id": "le-blackberry",
+  "clues": [
+   "Quel appareil de Research In Motion lancé en 1999 permet notamment d’échanger des courriels sans fil ?"
+  ]
+ },
+ {
+  "id": "le-fauteuil-roulant-electrique",
+  "clues": [
+   "Quel appareil George Klein et son équipe perfectionnent-ils au CNRC dans les années 1950 pour améliorer l’autonomie des personnes handicapées ?"
+  ]
+ },
+ {
+  "id": "le-chasse-neige-rotatif",
+  "clues": [
+   "Quel équipement ferroviaire John William Elliot imagine-t-il et fait-il breveter en 1869 pour dégager la neige ?"
+  ]
+ },
+ {
+  "id": "le-microscope",
+  "clues": [
+   "Quel appareil agrandit l’image de très petits objets ?"
+  ]
+ },
+ {
+  "id": "le-canadarm",
+  "clues": [
+   "Quel est le nom du bras robotisé canadien de la navette spatiale ?"
+  ]
+ },
+ {
+  "id": "imax",
+  "clues": [
+   "Quel système de cinéma sur écran géant Ferguson, Kroitor, Kerr et Shaw développent-ils au Canada, avec une première présentation à Osaka en 1970 ?"
+  ]
+ },
+ {
+  "id": "le-telescope",
+  "clues": [
+   "Quel instrument permet d’observer des astres très éloignés ?"
+  ]
+ },
+ {
+  "id": "le-stethoscope",
+  "clues": [
+   "Quel instrument le médecin utilise-t-il pour écouter le cœur et les poumons ?"
+  ]
+ },
+ {
+  "id": "la-solidification",
+  "clues": [
+   "Comment appelle-t-on le passage de l’eau liquide à la glace ?"
+  ],
+  "group": "etat"
+ },
+ {
+  "id": "levaporation",
+  "clues": [
+   "Comment appelle-t-on le passage de l’eau liquide en vapeur ?"
+  ],
+  "group": "etat"
+ },
+ {
+  "id": "la-condensation",
+  "clues": [
+   "Comment appelle-t-on le passage de la vapeur d’eau à l’état liquide ?"
+  ],
+  "group": "etat"
+ },
+ {
+  "id": "la-fusion",
+  "clues": [
+   "Comment appelle-t-on le passage d’un solide à l’état liquide ?"
+  ],
+  "group": "etat"
+ },
+ {
+  "id": "la-gravite",
+  "clues": [
+   "Quel phénomène attire les objets vers la Terre ?"
+  ],
+  "group": "force"
+ },
+ {
+  "id": "le-magnetisme",
+  "clues": [
+   "Quel phénomène explique qu’un aimant attire certains métaux ?"
+  ],
+  "group": "force"
+ },
+ {
+  "id": "la-migration",
+  "clues": [
+   "Comment nomme-t-on le déplacement saisonnier de nombreux oiseaux ?"
+  ],
+  "group": "vivant"
+ },
+ {
+  "id": "lhibernation",
+  "clues": [
+   "Comment nomme-t-on le long sommeil ralenti de certains animaux en hiver ?"
+  ],
+  "group": "vivant"
+ },
+ {
+  "id": "la-photosynthese",
+  "clues": [
+   "Par quel processus les plantes fabriquent-elles leur nourriture grâce à la lumière ?"
+  ],
+  "group": "vivant"
+ },
+ {
+  "id": "la-metamorphose",
+  "clues": [
+   "Comment appelle-t-on la transformation d’un têtard en grenouille ?"
+  ],
+  "group": "vivant"
+ },
+ {
+  "id": "le-degre-celsius",
+  "clues": [
+   "Quelle unité sert à mesurer la température en usage courant au Québec ?"
+  ]
+ },
+ {
+  "id": "le-kelvin",
+  "clues": [
+   "Quelle unité de température du Système international part du zéro absolu ?"
+  ]
+ },
+ {
+  "id": "le-metre",
+  "clues": [
+   "Quelle est l’unité de longueur du Système international ?"
+  ]
+ },
+ {
+  "id": "le-kilogramme",
+  "clues": [
+   "Quelle est l’unité de masse du Système international ?"
+  ]
+ },
+ {
+  "id": "loxygene",
+  "clues": [
+   "Quel gaz de l’air est indispensable à notre respiration ?"
+  ]
+ },
+ {
+  "id": "le-fer",
+  "clues": [
+   "Quel métal un aimant attire-t-il facilement : le fer ou l’or ?"
+  ]
+ },
+ {
+  "id": "le-cuivre",
+  "clues": [
+   "Quel métal forme l’enveloppe extérieure de la statue de la Liberté ?"
+  ]
+ },
+ {
+  "id": "lhelium",
+  "clues": [
+   "Quel gaz très léger et ininflammable gonfle des ballons qui s’envolent ?"
+  ]
+ },
+ {
+  "id": "le-carbone",
+  "clues": [
+   "De quel élément le diamant et le graphite sont-ils composés ?"
+  ]
+ },
+ {
+  "id": "au",
+  "clues": [
+   "Quel est le symbole chimique de l’or ?"
+  ]
+ },
+ {
+  "id": "symbole-ag",
+  "clues": [
+   "Quel est le symbole chimique de l’argent ?"
+  ]
+ },
+ {
+  "id": "symbole-fe",
+  "clues": [
+   "Quel est le symbole chimique du fer ?"
+  ]
+ },
+ {
+  "id": "symbole-cu",
+  "clues": [
+   "Quel est le symbole chimique du cuivre ?"
+  ]
+ },
+ {
+  "id": "symbole-pb",
+  "clues": [
+   "Quel est le symbole chimique du plomb ?"
+  ]
+ },
+ {
+  "id": "les-branchies",
+  "clues": [
+   "Quel organe permet à la plupart des poissons de respirer dans l’eau ?"
+  ]
+ },
+ {
+  "id": "les-poumons",
+  "clues": [
+   "Quels organes permettent aux mammifères de respirer dans l’air ?"
+  ]
+ },
+ {
+  "id": "les-nageoires",
+  "clues": [
+   "Quels membres plats un poisson utilise-t-il pour avancer et se diriger ?"
+  ]
+ },
+ {
+  "id": "les-antennes",
+  "clues": [
+   "Avec quels organes fins portés sur la tête les insectes captent-ils les odeurs ?"
+  ]
+ },
+ {
+  "id": "le-bec",
+  "clues": [
+   "Quelle partie du corps des oiseaux remplace les dents pour saisir la nourriture ?"
+  ]
+ },
+ {
+  "id": "aux-mammiferes",
+  "clues": [
+   "À quel groupe appartient le dauphin ?"
+  ]
+ },
+ {
+  "id": "classe-poissons",
+  "clues": [
+   "À quel groupe appartient le requin ?"
+  ]
+ },
+ {
+  "id": "classe-reptiles",
+  "clues": [
+   "À quel groupe appartient le crocodile ?"
+  ]
+ },
+ {
+  "id": "classe-amphibiens",
+  "clues": [
+   "À quel groupe appartient la grenouille ?"
+  ]
+ },
+ {
+  "id": "classe-oiseaux",
+  "clues": [
+   "À quel groupe appartient le manchot ?"
+  ]
+ },
+ {
+  "id": "le-soleil",
+  "clues": [
+   "Quel astre est au centre du Système solaire ?"
+  ]
+ },
+ {
+  "id": "la-lune",
+  "clues": [
+   "Quel est le satellite naturel de la Terre ?"
+  ]
+ },
+ {
+  "id": "letoile-polaire",
+  "clues": [
+   "Quelle étoile indique à peu près la direction du nord ?"
+  ]
+ },
+ {
+  "id": "la-comete-de-halley",
+  "clues": [
+   "Quel astre célèbre revient près de la Terre environ tous les 76 ans ?"
+  ]
+ },
+ {
+  "id": "apple",
+  "clues": [
+   "Quelle entreprise a créé l’iPhone ?"
+  ]
+ },
+ {
+  "id": "microsoft",
+  "clues": [
+   "Quelle entreprise développe le système Windows ?"
+  ]
+ },
+ {
+  "id": "nintendo-entreprise",
+  "clues": [
+   "Quelle entreprise japonaise a créé la console Switch ?"
+  ]
+ },
+ {
+  "id": "samsung",
+  "clues": [
+   "Quelle entreprise sud-coréenne fabrique les téléphones Galaxy ?"
+  ]
+ },
+ {
+  "id": "sony",
+  "clues": [
+   "Quelle entreprise japonaise a créé la PlayStation ?"
+  ]
+ },
+ {
+  "id": "desert-des-mojaves",
+  "clues": [
+   "Dans quel désert se trouve Las Vegas, au Nevada ?"
+  ]
+ },
+ {
+  "id": "desert-datacama",
+  "clues": [
+   "Quel désert côtier du nord du Chili est réputé être le désert non polaire le plus aride du monde ?"
+  ]
+ },
+ {
+  "id": "desert-de-gobi",
+  "clues": [
+   "Quel désert s’étend dans le sud de la Mongolie et le nord de la Chine, le long d’anciennes routes commerciales de la soie ?"
+  ]
+ },
+ {
+  "id": "desert-darabie",
+  "clues": [
+   "Quel désert de la péninsule Arabique comprend le Rub al-Khali, surnommé le « Quart Vide » ?"
+  ]
+ },
+ {
+  "id": "le-sahara",
+  "clues": [
+   "Quel est le plus grand désert chaud ?"
+  ]
+ },
+ {
+  "id": "mer-caspienne",
+  "clues": [
+   "Quelle vaste étendue d’eau salée, sans débouché sur l’océan, est bordée notamment par la Russie, l’Iran et le Kazakhstan ?"
+  ]
+ },
+ {
+  "id": "la-baie-dhudson",
+  "clues": [
+   "Quelle immense baie intérieure reçoit les eaux de nombreux cours d’eau du centre du Canada et gèle en grande partie en hiver ?"
+  ]
+ },
+ {
+  "id": "lac-michigan",
+  "clues": [
+   "Sur la rive sud-ouest de quel Grand Lac se trouve Chicago, dans l’Illinois ?"
+  ]
+ },
+ {
+  "id": "lac-superieur",
+  "clues": [
+   "Quel est le plus grand des Grands Lacs par sa superficie ?"
+  ]
+ },
+ {
+  "id": "lac-ontario",
+  "clues": [
+   "Au bord de quel Grand Lac la ville de Toronto est-elle située ?"
+  ]
+ },
+ {
+  "id": "lac-erie",
+  "clues": [
+   "Dans quel Grand Lac la rivière Niagara prend-elle sa source ?"
+  ]
+ },
+ {
+  "id": "lac-huron",
+  "clues": [
+   "Sur quel Grand Lac se trouve l’île Manitoulin ?"
+  ]
+ },
+ {
+  "id": "andes",
+  "clues": [
+   "Quelle cordillère longe l’ouest de l’Amérique du Sud et traverse notamment le Pérou et la Colombie ?"
+  ]
+ },
+ {
+  "id": "lantarctique",
+  "clues": [
+   "Quel continent entoure le pôle Sud ?"
+  ]
+ },
+ {
+  "id": "le-mont-logan",
+  "clues": [
+   "Quel est le plus haut sommet du Canada, avec une altitude de 5 959 mètres ?"
+  ],
+  "group": "montagne"
+ },
+ {
+  "id": "mount-everest",
+  "clues": [
+   "Quel est le plus haut sommet du monde au-dessus du niveau de la mer ?"
+  ],
+  "group": "montagne"
+ },
+ {
+  "id": "mont-blanc",
+  "clues": [
+   "Quel est le plus haut sommet des Alpes ?"
+  ],
+  "group": "montagne"
+ },
+ {
+  "id": "mount-kilimanjaro",
+  "clues": [
+   "Quel est le plus haut sommet d’Afrique ?"
+  ],
+  "group": "montagne"
+ },
+ {
+  "id": "denali",
+  "clues": [
+   "Quel est le plus haut sommet d’Amérique du Nord ?"
+  ],
+  "group": "montagne"
+ },
+ {
+  "id": "la-vallee-de-lokanagan",
+  "clues": [
+   "Quelle vallée de l’intérieur de la Colombie-Britannique est connue pour son climat semi-aride, lié notamment à l’ombre pluviométrique des montagnes ?"
+  ]
+ },
+ {
+  "id": "vallee-de-la-mort",
+  "clues": [
+   "Quelle dépression de Californie est l’un des endroits les plus chauds de la planète ?"
+  ]
+ },
+ {
+  "id": "vallee-des-rois",
+  "clues": [
+   "Dans quelle vallée égyptienne se trouve la tombe de Toutânkhamon ?"
+  ]
+ },
+ {
+  "id": "vallee-de-la-loire",
+  "clues": [
+   "Quelle vallée française est célèbre pour ses châteaux royaux ?"
+  ]
+ },
+ {
+  "id": "le-palais-garnier",
+  "clues": [
+   "Dans quel lieu parisien se déroule principalement Le Fantôme de l’Opéra de Gaston Leroux ?"
+  ]
+ },
+ {
+  "id": "le-palais-de-la-cite",
+  "clues": [
+   "Quel palais de l’île de la Cité fut une résidence des rois de France au Moyen Âge ?"
+  ]
+ },
+ {
+  "id": "la-forteresse-de-louisbourg",
+  "clues": [
+   "Quelle forteresse française du Cap-Breton est prise par les Britanniques en 1745 puis en 1758 ?"
+  ]
+ },
+ {
+  "id": "le-canal-de-suez",
+  "clues": [
+   "Quel canal, ouvert en 1869, relie la mer Méditerranée à la mer Rouge ?"
+  ]
+ },
+ {
+  "id": "le-mur-de-berlin",
+  "clues": [
+   "Quel mur européen tombe en 1989 ?"
+  ]
+ },
+ {
+  "id": "la-guerre-de-1812",
+  "clues": [
+   "Pendant quelle guerre des troupes britanniques incendient-elles la Maison-Blanche en 1814 ?"
+  ],
+  "group": "guerre"
+ },
+ {
+  "id": "les-guerres-de-lopium",
+  "clues": [
+   "Quel nom portent les deux guerres du XIXe siècle opposant notamment le Royaume-Uni à la Chine des Qing, dont la première entraîne la cession de l’île de Hong Kong ?"
+  ],
+  "group": "guerre"
+ },
+ {
+  "id": "la-crete-de-vimy",
+  "clues": [
+   "Lors de quelle bataille d’avril 1917 les Canadiens avancent-ils derrière un barrage roulant d’artillerie ?"
+  ],
+  "group": "guerre"
+ },
+ {
+  "id": "la-bataille-de-verdun",
+  "clues": [
+   "Quelle bataille opposa les armées française et allemande de février à décembre 1916 ?"
+  ],
+  "group": "guerre"
+ },
+ {
+  "id": "la-peste-noire",
+  "clues": [
+   "Quelle grande épidémie ravage la France au milieu du XIVe siècle, notamment en 1348 ?"
+  ]
+ },
+ {
+  "id": "le-congres-de-vienne",
+  "clues": [
+   "Quel congrès réorganisa l’Europe en 1814–1815 après les guerres napoléoniennes ?"
+  ]
+ },
+ {
+  "id": "le-projet-manhattan",
+  "clues": [
+   "Quel projet dirigé par les États-Unis développa les premières armes nucléaires pendant la Seconde Guerre mondiale ?"
+  ]
+ },
+ {
+  "id": "le-plan-marshall",
+  "clues": [
+   "Quel programme américain finança la reconstruction de l’Europe occidentale à partir de 1948 ?"
+  ]
+ },
+ {
+  "id": "la-dime",
+  "clues": [
+   "Quel prélèvement ecclésiastique portait sur les récoltes et est traditionnellement associé au dixième ?"
+  ]
+ },
+ {
+  "id": "la-gabelle",
+  "clues": [
+   "Quel impôt de l’Ancien Régime portait sur le sel ?"
+  ]
+ },
+ {
+  "id": "la-taille-impot",
+  "clues": [
+   "Quel principal impôt direct de l’Ancien Régime pesait surtout sur les roturiers ?"
+  ]
+ },
+ {
+  "id": "la-corvee",
+  "clues": [
+   "Comment appelait-on le travail gratuit dû au seigneur ou au roi ?"
+  ]
+ },
+ {
+  "id": "la-commission-laurendeau-dunton",
+  "clues": [
+   "Quelle commission royale créée en 1963 étudie le bilinguisme et le biculturalisme ?"
+  ]
+ },
+ {
+  "id": "commission-rowell-sirois",
+  "clues": [
+   "Quelle commission royale étudie les relations fédérales-provinciales à la fin des années 1930 ?"
+  ]
+ },
+ {
+  "id": "commission-bouchard-taylor",
+  "clues": [
+   "Quelle commission québécoise étudie les accommodements raisonnables en 2007 ?"
+  ]
+ },
+ {
+  "id": "commission-gomery",
+  "clues": [
+   "Quelle commission enquête sur le scandale des commandites ?"
+  ]
+ },
+ {
+  "id": "commission-charbonneau",
+  "clues": [
+   "Quelle commission québécoise enquête sur la corruption dans la construction ?"
+  ]
+ },
+ {
+  "id": "les-loyalistes",
+  "clues": [
+   "Comment appelle-t-on les partisans de la Couronne britannique qui s’installent au Canada après la Révolution américaine ?"
+  ]
+ },
+ {
+  "id": "les-patriotes",
+  "clues": [
+   "Quel nom portent les insurgés du Bas-Canada en 1837 et 1838 ?"
+  ]
+ },
+ {
+  "id": "les-acadiens",
+  "clues": [
+   "Quel peuple francophone des Maritimes subit le Grand Dérangement ?"
+  ]
+ },
+ {
+  "id": "les-metis",
+  "clues": [
+   "Quel peuple Louis Riel dirige-t-il lors de la résistance de la rivière Rouge ?"
+  ]
+ },
+ {
+  "id": "les-filles-du-roy",
+  "clues": [
+   "Quel nom donne-t-on aux femmes envoyées sous Louis XIV en Nouvelle-France pour s’y marier ?"
+  ]
+ },
+ {
+  "id": "le-phenix",
+  "clues": [
+   "Quel oiseau mythique renaît de ses cendres ?"
+  ]
+ },
+ {
+  "id": "cyclope",
+  "clues": [
+   "Quel monstre de L’Odyssée possède un seul œil ?"
+  ]
+ },
+ {
+  "id": "circe",
+  "clues": [
+   "Quelle magicienne transforme des compagnons d’Ulysse en cochons ?"
+  ]
+ },
+ {
+  "id": "glooscap",
+  "clues": [
+   "Quel héros est associé notamment aux récits mi’kmaq ?"
+  ]
+ },
+ {
+  "id": "jack",
+  "clues": [
+   "Quel héros grimpe vers un géant grâce à une plante magique ?"
+  ]
+ },
+ {
+  "id": "kiki",
+  "clues": [
+   "Quelle petite sorcière est accompagnée du chat noir Jiji ?"
+  ]
+ },
+ {
+  "id": "humpty-dumpty",
+  "clues": [
+   "Quel personnage de comptine anglaise tombe d’un mur ?"
+  ]
+ },
+ {
+  "id": "la-fee-marraine",
+  "clues": [
+   "Quel personnage transforme une citrouille en carrosse pour Cendrillon ?"
+  ]
+ },
+ {
+  "id": "ys",
+  "clues": [
+   "Quelle ville légendaire bretonne est engloutie sous la mer ?"
+  ]
+ },
+ {
+  "id": "le-graal",
+  "clues": [
+   "Quel objet sacré les chevaliers recherchent-ils ?"
+  ]
+ },
+ {
+  "id": "albert-einstein",
+  "clues": [
+   "Qui est associé à la théorie de la relativité ?"
+  ]
+ },
+ {
+  "id": "joseph-armand-bombardier",
+  "clues": [
+   "Quel créateur québécois est associé aux véhicules qui circulent sur la neige ?"
+  ]
+ },
+ {
+  "id": "b-b-king",
+  "clues": [
+   "Quel guitariste de blues donnait à ses guitares le nom Lucille ?"
+  ]
+ },
+ {
+  "id": "barbe-bleue",
+  "clues": [
+   "Quel personnage interdit d’ouvrir une pièce de son château ?"
+  ]
+ },
+ {
+  "id": "le-new-deal",
+  "clues": [
+   "Quel programme de Franklin D. Roosevelt répond à la Grande Dépression ?"
+  ]
+ },
+ {
+  "id": "la-nep",
+  "clues": [
+   "Quelle politique de Lénine réintroduit un commerce privé limité en 1921 ?"
+  ]
+ }
+]

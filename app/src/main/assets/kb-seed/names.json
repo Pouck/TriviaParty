@@ -69,7 +69,8 @@
  },
  {
   "id": "horse-in-tall-grass",
-  "labelFr": "Cheval"
+  "labelFr": "Cheval",
+  "article": "le"
  },
  {
   "id": "indian-peafowl",
@@ -208,7 +209,8 @@
  },
  {
   "id": "wolf",
-  "labelFr": "Loup"
+  "labelFr": "Loup",
+  "article": "le"
  },
  {
   "id": "fallingwater",
@@ -291,7 +293,8 @@
  },
  {
   "id": "alps",
-  "labelFr": "Alpes"
+  "labelFr": "Alpes",
+  "article": "les"
  },
  {
   "id": "aurora",
@@ -311,7 +314,12 @@
  },
  {
   "id": "forest",
-  "labelFr": "Forêt"
+  "labelFr": "forêt amazonienne",
+  "type": "landscape",
+  "article": "la",
+  "aliases": [
+   "Amazonie"
+  ]
  },
  {
   "id": "great-barrier-reef",
@@ -829,9 +837,10 @@
   "id": "locean-pacifique",
   "labelFr": "océan Pacifique",
   "article": "l’",
-  "type": "landscape",
+  "type": "sea",
   "aliases": [
-   "[l’][océan ]Pacifique"
+   "[l’][océan ]Pacifique",
+   "L’océan Pacifique"
   ]
  },
  {
@@ -1377,7 +1386,7 @@
  },
  {
   "id": "francois-ier",
-  "type": "political-figure"
+  "type": "person"
  },
  {
   "id": "thomas-jefferson",
@@ -1776,5 +1785,2884 @@
  {
   "id": "confederation-canadienne",
   "article": "la"
+ },
+ {
+  "id": "lamerique-du-nord",
+  "type": "continent",
+  "article": "l’",
+  "labelFr": "Amérique du Nord",
+  "aliases": [
+   "L’Amérique du Nord"
+  ]
+ },
+ {
+  "id": "lamerique-du-sud",
+  "type": "continent",
+  "article": "l’",
+  "labelFr": "Amérique du Sud",
+  "aliases": [
+   "L’Amérique du Sud"
+  ]
+ },
+ {
+  "id": "sri-lanka",
+  "type": "country",
+  "article": "le",
+  "labelFr": "Sri Lanka"
+ },
+ {
+  "id": "laustralie",
+  "type": "country",
+  "article": "l’",
+  "labelFr": "Australie",
+  "aliases": [
+   "L’Australie"
+  ]
+ },
+ {
+  "id": "ontario",
+  "type": "region",
+  "article": "l’"
+ },
+ {
+  "id": "london",
+  "type": "city"
+ },
+ {
+  "id": "rome",
+  "type": "city"
+ },
+ {
+  "id": "vienne",
+  "type": "city"
+ },
+ {
+  "id": "rio-de-janeiro",
+  "type": "city"
+ },
+ {
+  "id": "rabat",
+  "type": "city",
+  "labelFr": "Rabat"
+ },
+ {
+  "id": "canberra",
+  "type": "city",
+  "labelFr": "Canberra"
+ },
+ {
+  "id": "iqaluit",
+  "type": "city",
+  "labelFr": "Iqaluit"
+ },
+ {
+  "id": "victoria",
+  "type": "city",
+  "labelFr": "Victoria"
+ },
+ {
+  "id": "le-grand-sudbury",
+  "type": "city"
+ },
+ {
+  "id": "tigre",
+  "type": "river",
+  "article": "le"
+ },
+ {
+  "id": "seine",
+  "type": "river",
+  "article": "la"
+ },
+ {
+  "id": "tibre",
+  "type": "river",
+  "article": "le"
+ },
+ {
+  "id": "tamise",
+  "type": "river",
+  "article": "la"
+ },
+ {
+  "id": "danube",
+  "type": "river",
+  "article": "le"
+ },
+ {
+  "id": "neva",
+  "type": "river",
+  "article": "la"
+ },
+ {
+  "id": "liffey",
+  "type": "river",
+  "article": "la"
+ },
+ {
+  "id": "huangpu",
+  "type": "river",
+  "article": "le"
+ },
+ {
+  "id": "tage",
+  "type": "river",
+  "article": "le"
+ },
+ {
+  "id": "congo",
+  "type": "river",
+  "article": "le"
+ },
+ {
+  "id": "le-mackenzie",
+  "type": "river",
+  "article": "le"
+ },
+ {
+  "id": "swan",
+  "type": "river",
+  "article": "la",
+  "labelFr": "rivière Swan",
+  "aliases": [
+   "Swan"
+  ]
+ },
+ {
+  "id": "honshu",
+  "type": "island",
+  "labelFr": "Honshu"
+ },
+ {
+  "id": "oahu",
+  "type": "island",
+  "labelFr": "Oahu"
+ },
+ {
+  "id": "sicile",
+  "type": "island",
+  "article": "la",
+  "labelFr": "Sicile"
+ },
+ {
+  "id": "lile-du-cap-breton",
+  "type": "island",
+  "article": "l’",
+  "labelFr": "île du Cap-Breton",
+  "aliases": [
+   "L’île du Cap-Breton"
+  ]
+ },
+ {
+  "id": "lile-de-baffin",
+  "type": "island",
+  "article": "l’",
+  "labelFr": "île de Baffin",
+  "aliases": [
+   "L’île de Baffin"
+  ]
+ },
+ {
+  "id": "apennins",
+  "type": "mountain-range",
+  "article": "les"
+ },
+ {
+  "id": "pyrenees",
+  "type": "mountain-range",
+  "article": "les"
+ },
+ {
+  "id": "oural",
+  "type": "mountain-range",
+  "article": "l’"
+ },
+ {
+  "id": "lhimalaya",
+  "type": "mountain-range",
+  "article": "l’"
+ },
+ {
+  "id": "vesuve",
+  "type": "landscape",
+  "article": "le"
+ },
+ {
+  "id": "montagne-de-la-table",
+  "type": "landscape",
+  "article": "la"
+ },
+ {
+  "id": "tupungato",
+  "type": "landscape",
+  "article": "le"
+ },
+ {
+  "id": "mont-rainier",
+  "type": "landscape",
+  "article": "le",
+  "labelFr": "mont Rainier",
+  "aliases": [
+   "Mont Rainier"
+  ]
+ },
+ {
+  "id": "corcovado",
+  "type": "landscape",
+  "article": "le"
+ },
+ {
+  "id": "lac-victoria",
+  "type": "landscape",
+  "article": "le",
+  "labelFr": "lac Victoria",
+  "aliases": [
+   "Lac Victoria"
+  ]
+ },
+ {
+  "id": "le-bouclier-canadien",
+  "type": "landscape",
+  "article": "le"
+ },
+ {
+  "id": "le-grand-lac-de-lours",
+  "type": "landscape",
+  "article": "le"
+ },
+ {
+  "id": "locean-arctique",
+  "type": "sea",
+  "labelFr": "océan Arctique",
+  "article": "l’",
+  "aliases": [
+   "L’océan Arctique"
+  ]
+ },
+ {
+  "id": "la-mediterranee",
+  "type": "sea",
+  "labelFr": "mer Méditerranée",
+  "article": "la",
+  "aliases": [
+   "La Méditerranée"
+  ]
+ },
+ {
+  "id": "mer-du-nord",
+  "type": "sea",
+  "labelFr": "mer du Nord",
+  "article": "la",
+  "aliases": [
+   "Mer du Nord"
+  ]
+ },
+ {
+  "id": "mark-twain",
+  "type": "person"
+ },
+ {
+  "id": "ernest-hemingway",
+  "type": "person"
+ },
+ {
+  "id": "f-scott-fitzgerald",
+  "type": "person"
+ },
+ {
+  "id": "john-steinbeck",
+  "type": "person"
+ },
+ {
+  "id": "toni-morrison",
+  "type": "person"
+ },
+ {
+  "id": "jane-austen",
+  "type": "person"
+ },
+ {
+  "id": "george-orwell",
+  "type": "person"
+ },
+ {
+  "id": "mary-shelley",
+  "type": "person"
+ },
+ {
+  "id": "voltaire",
+  "type": "person"
+ },
+ {
+  "id": "emile-zola",
+  "type": "person"
+ },
+ {
+  "id": "gaston-miron",
+  "type": "person"
+ },
+ {
+  "id": "frank-herbert",
+  "type": "person"
+ },
+ {
+  "id": "jules-verne",
+  "type": "person"
+ },
+ {
+  "id": "arthur-conan-doyle",
+  "type": "person"
+ },
+ {
+  "id": "shigeru-miyamoto",
+  "type": "person"
+ },
+ {
+  "id": "claude-debussy",
+  "type": "person"
+ },
+ {
+  "id": "jean-sebastien-bach",
+  "type": "person"
+ },
+ {
+  "id": "maurice-ravel",
+  "type": "person"
+ },
+ {
+  "id": "andrew-lloyd-webber",
+  "type": "person"
+ },
+ {
+  "id": "bong-joon-ho",
+  "type": "person"
+ },
+ {
+  "id": "jean-pierre-jeunet",
+  "type": "person"
+ },
+ {
+  "id": "sergio-leone",
+  "type": "person"
+ },
+ {
+  "id": "james-cameron",
+  "type": "person"
+ },
+ {
+  "id": "stanley-kubrick",
+  "type": "person"
+ },
+ {
+  "id": "louis-de-funes",
+  "type": "person"
+ },
+ {
+  "id": "francois-cluzet",
+  "type": "person"
+ },
+ {
+  "id": "jean-reno",
+  "type": "person"
+ },
+ {
+  "id": "ian-mckellen",
+  "type": "person"
+ },
+ {
+  "id": "charlize-theron",
+  "type": "person"
+ },
+ {
+  "id": "mick-jagger",
+  "type": "person"
+ },
+ {
+  "id": "elton-john",
+  "type": "person"
+ },
+ {
+  "id": "johnny-hallyday",
+  "type": "person"
+ },
+ {
+  "id": "aretha-franklin",
+  "type": "person"
+ },
+ {
+  "id": "the-weeknd",
+  "type": "person"
+ },
+ {
+  "id": "queen",
+  "type": "band"
+ },
+ {
+  "id": "abba",
+  "type": "band"
+ },
+ {
+  "id": "harmonium",
+  "type": "band"
+ },
+ {
+  "id": "les-cowboys-fringants",
+  "type": "band"
+ },
+ {
+  "id": "la-bottine-souriante",
+  "type": "band"
+ },
+ {
+  "id": "the-great-gatsby",
+  "type": "book",
+  "labelFr": "Gatsby le Magnifique",
+  "aliases": [],
+  "originalTitle": "The Great Gatsby",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "le-vieil-homme-et-la-mer",
+  "type": "book",
+  "aliases": [],
+  "originalTitle": "The Old Man and the Sea",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "the-grapes-of-wrath",
+  "type": "book",
+  "labelFr": "Les Raisins de la colère",
+  "aliases": [],
+  "originalTitle": "The Grapes of Wrath",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "beloved",
+  "type": "book"
+ },
+ {
+  "id": "orgueil-et-prejuges",
+  "type": "book",
+  "aliases": [],
+  "originalTitle": "Pride and Prejudice",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "animal-farm",
+  "type": "book",
+  "labelFr": "La Ferme des animaux",
+  "aliases": [],
+  "originalTitle": "Animal Farm",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "frankenstein",
+  "type": "book"
+ },
+ {
+  "id": "candide",
+  "type": "book"
+ },
+ {
+  "id": "vingt-mille-lieues-sous-les-mers",
+  "type": "book"
+ },
+ {
+  "id": "sherlock-holmes",
+  "type": "fictional-character"
+ },
+ {
+  "id": "mario",
+  "type": "fictional-character"
+ },
+ {
+  "id": "cats",
+  "type": "musical"
+ },
+ {
+  "id": "the-phantom-of-the-opera",
+  "type": "musical",
+  "aliases": [
+   "Le Fantôme de l’Opéra"
+  ]
+ },
+ {
+  "id": "mamma-mia",
+  "type": "musical"
+ },
+ {
+  "id": "les-gardiens-de-la-galaxie",
+  "type": "fictional-group"
+ },
+ {
+  "id": "parasite",
+  "type": "film"
+ },
+ {
+  "id": "le-fabuleux-destin-damelie-poulain",
+  "type": "film"
+ },
+ {
+  "id": "titanic",
+  "type": "film"
+ },
+ {
+  "id": "ludwig-van-beethoven",
+  "type": "person"
+ },
+ {
+  "id": "antonio-vivaldi",
+  "type": "person"
+ },
+ {
+  "id": "tchaikovski",
+  "type": "person"
+ },
+ {
+  "id": "mozart",
+  "type": "person"
+ },
+ {
+  "id": "gabrielle-roy",
+  "type": "person"
+ },
+ {
+  "id": "hayao-miyazaki",
+  "type": "person"
+ },
+ {
+  "id": "catch-22",
+  "type": "book"
+ },
+ {
+  "id": "walden",
+  "type": "book"
+ },
+ {
+  "id": "the-sound-and-the-fury",
+  "type": "book",
+  "labelFr": "Le Bruit et la Fureur",
+  "aliases": [
+   "The Sound and the Fury"
+  ],
+  "originalTitle": "The Sound and the Fury",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "wuthering-heights",
+  "type": "book",
+  "labelFr": "Les Hauts de Hurlevent",
+  "aliases": [
+   "Wuthering Heights"
+  ],
+  "originalTitle": "Wuthering Heights",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "dracula",
+  "type": "book"
+ },
+ {
+  "id": "lord-of-the-flies",
+  "type": "book",
+  "labelFr": "Sa Majesté des mouches",
+  "aliases": [
+   "Lord of the Flies"
+  ],
+  "originalTitle": "Lord of the Flies",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "paradise-lost",
+  "type": "book",
+  "labelFr": "Le Paradis perdu",
+  "aliases": [
+   "Paradise Lost"
+  ],
+  "originalTitle": "Paradise Lost",
+  "originalLanguage": "en",
+  "kind": "un poème"
+ },
+ {
+  "id": "brave-new-world",
+  "type": "book",
+  "labelFr": "Le Meilleur des mondes",
+  "aliases": [
+   "Brave New World"
+  ],
+  "originalTitle": "Brave New World",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "persuasion",
+  "type": "book"
+ },
+ {
+  "id": "the-canterbury-tales",
+  "type": "book",
+  "labelFr": "Les Contes de Canterbury",
+  "aliases": [
+   "The Canterbury Tales"
+  ],
+  "originalTitle": "The Canterbury Tales",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "alice-au-pays-des-merveilles",
+  "type": "book",
+  "originalTitle": "Alice’s Adventures in Wonderland",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "la-reine-margot",
+  "type": "book"
+ },
+ {
+  "id": "le-rouge-et-le-noir",
+  "type": "book"
+ },
+ {
+  "id": "la-comedie-humaine",
+  "type": "book",
+  "kind": "un ensemble de romans"
+ },
+ {
+  "id": "tartuffe",
+  "type": "book",
+  "kind": "une pièce de théâtre"
+ },
+ {
+  "id": "madame-bovary",
+  "type": "book"
+ },
+ {
+  "id": "les-miserables",
+  "type": "book"
+ },
+ {
+  "id": "maria-chapdelaine",
+  "type": "book"
+ },
+ {
+  "id": "bonheur-doccasion",
+  "type": "book",
+  "kind": "un roman"
+ },
+ {
+  "id": "ebenezer-scrooge",
+  "type": "fictional-character"
+ },
+ {
+  "id": "dorian-gray",
+  "type": "fictional-character"
+ },
+ {
+  "id": "winston-smith",
+  "type": "fictional-character"
+ },
+ {
+  "id": "alice",
+  "type": "fictional-character"
+ },
+ {
+  "id": "dartagnan",
+  "type": "fictional-character"
+ },
+ {
+  "id": "erik",
+  "type": "fictional-character"
+ },
+ {
+  "id": "eugene-de-rastignac",
+  "type": "fictional-character"
+ },
+ {
+  "id": "charles-bovary",
+  "type": "fictional-character"
+ },
+ {
+  "id": "bernard-rieux",
+  "type": "fictional-character"
+ },
+ {
+  "id": "roland",
+  "type": "fictional-character"
+ },
+ {
+  "id": "jean-valjean",
+  "type": "fictional-character"
+ },
+ {
+  "id": "quasimodo",
+  "type": "fictional-character"
+ },
+ {
+  "id": "emma-woodhouse",
+  "type": "fictional-character"
+ },
+ {
+  "id": "emma-bovary",
+  "type": "fictional-character"
+ },
+ {
+  "id": "frodon",
+  "type": "fictional-character",
+  "labelFr": "Frodon Sacquet",
+  "aliases": [
+   "Frodon"
+  ]
+ },
+ {
+  "id": "gollum",
+  "type": "fictional-character",
+  "aliases": [
+   "Sméagol"
+  ]
+ },
+ {
+  "id": "jk-rowling",
+  "type": "person"
+ },
+ {
+  "id": "poudlard",
+  "type": "fictional-place"
+ },
+ {
+  "id": "pinocchio",
+  "type": "fictional-character"
+ },
+ {
+  "id": "paris",
+  "type": "city"
+ },
+ {
+  "id": "les-carpates",
+  "type": "mountain-range",
+  "labelFr": "Carpates",
+  "aliases": [
+   "Les Carpates"
+  ],
+  "article": "les"
+ },
+ {
+  "id": "lalgerie",
+  "type": "country",
+  "labelFr": "Algérie",
+  "aliases": [
+   "L’Algérie"
+  ],
+  "article": "l’"
+ },
+ {
+  "id": "lempire-romain",
+  "type": "civilization",
+  "labelFr": "Empire romain",
+  "aliases": [
+   "L’Empire romain"
+  ],
+  "article": "l’"
+ },
+ {
+  "id": "corleone",
+  "type": "family",
+  "labelFr": "Corleone",
+  "aliases": [
+   "Famille Corleone",
+   "Les Corleone"
+  ]
+ },
+ {
+  "id": "bruce-wayne",
+  "type": "fictional-character"
+ },
+ {
+  "id": "clark-kent",
+  "type": "fictional-character"
+ },
+ {
+  "id": "peter-parker",
+  "type": "fictional-character"
+ },
+ {
+  "id": "tony-stark",
+  "type": "fictional-character"
+ },
+ {
+  "id": "gotham-city",
+  "type": "fictional-place"
+ },
+ {
+  "id": "krypton",
+  "type": "planet"
+ },
+ {
+  "id": "le-wakanda",
+  "type": "fictional-place",
+  "article": "le"
+ },
+ {
+  "id": "mjolnir",
+  "type": "object"
+ },
+ {
+  "id": "le-death-note",
+  "type": "object",
+  "labelFr": "Death Note",
+  "aliases": [
+   "Le Death Note"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "porco-rosso",
+  "type": "film"
+ },
+ {
+  "id": "le-chateau-ambulant",
+  "type": "film"
+ },
+ {
+  "id": "kiki-la-petite-sorciere",
+  "type": "film"
+ },
+ {
+  "id": "chihiro",
+  "type": "fictional-character"
+ },
+ {
+  "id": "haku",
+  "type": "fictional-character"
+ },
+ {
+  "id": "le-roi-lion",
+  "type": "film"
+ },
+ {
+  "id": "pumbaa",
+  "type": "fictional-character"
+ },
+ {
+  "id": "simba",
+  "type": "fictional-character"
+ },
+ {
+  "id": "zootopia",
+  "type": "film",
+  "labelFr": "Zootopie",
+  "aliases": [
+   "Zootopia"
+  ]
+ },
+ {
+  "id": "e-t",
+  "type": "fictional-character",
+  "aliases": [
+   "E.T. l’extra-terrestre"
+  ]
+ },
+ {
+  "id": "avatar",
+  "type": "film"
+ },
+ {
+  "id": "pandora",
+  "type": "fictional-place"
+ },
+ {
+  "id": "fortnite",
+  "type": "video-game"
+ },
+ {
+  "id": "mario-kart",
+  "type": "video-game"
+ },
+ {
+  "id": "tetris",
+  "type": "video-game"
+ },
+ {
+  "id": "zelda",
+  "type": "fictional-character"
+ },
+ {
+  "id": "link",
+  "type": "fictional-character"
+ },
+ {
+  "id": "luigi",
+  "type": "fictional-character"
+ },
+ {
+  "id": "hyrule",
+  "type": "fictional-place"
+ },
+ {
+  "id": "night-city",
+  "type": "fictional-place"
+ },
+ {
+  "id": "la-reine-des-neiges",
+  "type": "film"
+ },
+ {
+  "id": "ode-a-la-joie",
+  "kind": "un morceau"
+ },
+ {
+  "id": "zeus",
+  "type": "deity"
+ },
+ {
+  "id": "jupiter",
+  "type": "deity"
+ },
+ {
+  "id": "minerve",
+  "type": "deity"
+ },
+ {
+  "id": "vesta",
+  "type": "deity"
+ },
+ {
+  "id": "venus",
+  "type": "deity"
+ },
+ {
+  "id": "neptune",
+  "type": "deity"
+ },
+ {
+  "id": "thesee",
+  "type": "mythological-figure"
+ },
+ {
+  "id": "jason",
+  "type": "mythological-figure"
+ },
+ {
+  "id": "ulysse",
+  "type": "mythological-figure"
+ },
+ {
+  "id": "telemaque",
+  "type": "mythological-figure"
+ },
+ {
+  "id": "cerbere",
+  "type": "mythological-figure"
+ },
+ {
+  "id": "pegase",
+  "type": "mythological-figure"
+ },
+ {
+  "id": "heracles",
+  "type": "mythological-figure",
+  "aliases": [
+   "Hercule",
+   "Heracles"
+  ]
+ },
+ {
+  "id": "ithaque",
+  "type": "island",
+  "article": ""
+ },
+ {
+  "id": "homere",
+  "type": "person"
+ },
+ {
+  "id": "lodyssee",
+  "type": "book",
+  "article": "l’",
+  "kind": "un poème épique"
+ },
+ {
+  "id": "charles-perrault",
+  "type": "person"
+ },
+ {
+  "id": "le-petit-chaperon-rouge",
+  "type": "book",
+  "kind": "un conte"
+ },
+ {
+  "id": "peau-dane",
+  "type": "book",
+  "kind": "un conte"
+ },
+ {
+  "id": "le-chat-botte",
+  "type": "book",
+  "kind": "un conte"
+ },
+ {
+  "id": "barbe-bleue",
+  "type": "book",
+  "kind": "un conte"
+ },
+ {
+  "id": "la-belle-au-bois-dormant",
+  "type": "book",
+  "kind": "un conte"
+ },
+ {
+  "id": "robin-des-bois",
+  "type": "fictional-character"
+ },
+ {
+  "id": "petit-jean",
+  "type": "fictional-character"
+ },
+ {
+  "id": "arthur",
+  "type": "fictional-character",
+  "aliases": [
+   "Roi Arthur",
+   "Le roi Arthur"
+  ]
+ },
+ {
+  "id": "guenievre",
+  "type": "fictional-character"
+ },
+ {
+  "id": "lancelot",
+  "type": "fictional-character",
+  "article": "-"
+ },
+ {
+  "id": "galahad",
+  "type": "fictional-character"
+ },
+ {
+  "id": "perceval",
+  "type": "fictional-character"
+ },
+ {
+  "id": "camelot",
+  "type": "fictional-place"
+ },
+ {
+  "id": "la-bretagne",
+  "type": "region",
+  "labelFr": "Bretagne",
+  "aliases": [
+   "La Bretagne"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "ys",
+  "type": "place",
+  "kind": "une ville engloutie",
+  "article": "-"
+ },
+ {
+  "id": "broceliande",
+  "type": "place",
+  "kind": "une forêt"
+ },
+ {
+  "id": "lord-durham",
+  "type": "person"
+ },
+ {
+  "id": "ledit-de-nantes",
+  "type": "law",
+  "labelFr": "Édit de Nantes",
+  "aliases": [
+   "L’édit de Nantes"
+  ],
+  "article": "l’"
+ },
+ {
+  "id": "la-societe-des-nations",
+  "type": "organization",
+  "labelFr": "Société des Nations",
+  "aliases": [
+   "La Société des Nations",
+   "SDN"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "bataille-de-marignan",
+  "type": "event"
+ },
+ {
+  "id": "gaule",
+  "type": "historical-region",
+  "article": "la"
+ },
+ {
+  "id": "la-revolution-francaise",
+  "type": "event",
+  "labelFr": "Révolution française",
+  "aliases": [
+   "La Révolution française"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "le-comite-de-salut-public",
+  "type": "organization",
+  "labelFr": "Comité de salut public",
+  "aliases": [
+   "Le Comité de salut public"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "minotaure",
+  "article": "le"
+ },
+ {
+  "id": "terre-neuve-aujourdhui-terre-neuve-et-labrador",
+  "type": "province",
+  "labelFr": "Terre-Neuve-et-Labrador",
+  "aliases": [
+   "Terre-Neuve",
+   "Terre-Neuve, aujourd’hui Terre-Neuve-et-Labrador"
+  ],
+  "article": "-"
+ },
+ {
+  "id": "drapeau-du-canada",
+  "article": "le"
+ },
+ {
+  "id": "le-plan-marshall",
+  "type": "policy",
+  "labelFr": "Plan Marshall",
+  "aliases": [
+   "Le plan Marshall"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "la-commission-laurendeau-dunton",
+  "type": "commission",
+  "labelFr": "Commission Laurendeau-Dunton",
+  "aliases": [
+   "La commission Laurendeau-Dunton"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "edith-piaf",
+  "type": "person"
+ },
+ {
+  "id": "louis-armstrong",
+  "type": "person"
+ },
+ {
+  "id": "duke-ellington",
+  "type": "person"
+ },
+ {
+  "id": "b-b-king",
+  "type": "person",
+  "article": "-"
+ },
+ {
+  "id": "ennio-morricone",
+  "type": "person"
+ },
+ {
+  "id": "celine-dion",
+  "type": "person"
+ },
+ {
+  "id": "gilles-vigneault",
+  "type": "person"
+ },
+ {
+  "id": "michael-jackson",
+  "type": "person"
+ },
+ {
+  "id": "bob-marley",
+  "type": "person"
+ },
+ {
+  "id": "jacques-brel",
+  "type": "person"
+ },
+ {
+  "id": "georges-brassens",
+  "type": "person"
+ },
+ {
+  "id": "charles-aznavour",
+  "type": "person"
+ },
+ {
+  "id": "miles-davis",
+  "type": "person"
+ },
+ {
+  "id": "ella-fitzgerald",
+  "type": "person"
+ },
+ {
+  "id": "joe-hisaishi",
+  "type": "person"
+ },
+ {
+  "id": "leonard-cohen",
+  "type": "person"
+ },
+ {
+  "id": "robert-charlebois",
+  "type": "person"
+ },
+ {
+  "id": "freddie-mercury",
+  "type": "person"
+ },
+ {
+  "id": "elvis-presley",
+  "type": "person"
+ },
+ {
+  "id": "john-williams",
+  "type": "person"
+ },
+ {
+  "id": "lindberg",
+  "type": "song"
+ },
+ {
+  "id": "les-beatles",
+  "type": "band",
+  "article": "les"
+ },
+ {
+  "id": "michel-tremblay",
+  "type": "person"
+ },
+ {
+  "id": "emile-nelligan",
+  "type": "person"
+ },
+ {
+  "id": "felix-leclerc",
+  "type": "person"
+ },
+ {
+  "id": "anne-hebert",
+  "type": "person"
+ },
+ {
+  "id": "hamlet",
+  "type": "fictional-character"
+ },
+ {
+  "id": "le-petit-poucet",
+  "type": "fictional-character"
+ },
+ {
+  "id": "boucle-dor",
+  "type": "fictional-character"
+ },
+ {
+  "id": "jack",
+  "type": "fictional-character",
+  "aliases": [
+   "Jack et le haricot magique"
+  ],
+  "article": "-"
+ },
+ {
+  "id": "excalibur",
+  "type": "object"
+ },
+ {
+  "id": "merlin",
+  "type": "fictional-character",
+  "aliases": [
+   "Merlin l’enchanteur"
+  ]
+ },
+ {
+  "id": "penelope",
+  "type": "mythological-figure"
+ },
+ {
+  "id": "circe",
+  "type": "mythological-figure",
+  "article": "-"
+ },
+ {
+  "id": "cyclope",
+  "type": "mythological-figure",
+  "article": "le"
+ },
+ {
+  "id": "la-tarasque",
+  "type": "mythological-figure",
+  "article": "la"
+ },
+ {
+  "id": "la-bete-du-gevaudan",
+  "type": "mythological-figure",
+  "article": "la"
+ },
+ {
+  "id": "les-korrigans",
+  "type": "mythological-figure",
+  "article": "les"
+ },
+ {
+  "id": "la-paella",
+  "type": "dish",
+  "labelFr": "Paella",
+  "aliases": [
+   "La paella"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "le-couscous",
+  "type": "dish",
+  "labelFr": "Couscous",
+  "aliases": [
+   "Le couscous"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "la-poutine",
+  "type": "dish",
+  "labelFr": "Poutine",
+  "aliases": [
+   "La poutine"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "une-pizza",
+  "type": "dish",
+  "labelFr": "Pizza",
+  "aliases": [
+   "Une pizza"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "le-sushi",
+  "type": "dish",
+  "labelFr": "Sushi",
+  "aliases": [
+   "Le sushi"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "un-taco",
+  "type": "dish",
+  "labelFr": "Taco",
+  "aliases": [
+   "Un taco"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-tiramisu",
+  "type": "dish",
+  "labelFr": "Tiramisu",
+  "aliases": [
+   "Le tiramisu"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-macaron",
+  "type": "dish",
+  "labelFr": "Macaron",
+  "aliases": [
+   "Le macaron"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-mochi",
+  "type": "dish",
+  "labelFr": "Mochi",
+  "aliases": [
+   "Le mochi"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "une-crepe",
+  "type": "dish",
+  "labelFr": "Crêpe",
+  "aliases": [
+   "Une crêpe"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "une-baguette",
+  "type": "dish",
+  "labelFr": "Baguette",
+  "aliases": [
+   "Une baguette"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "un-croissant",
+  "type": "dish",
+  "labelFr": "Croissant",
+  "aliases": [
+   "Un croissant"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-sirop-derable",
+  "type": "ingredient",
+  "labelFr": "Sirop d’érable",
+  "aliases": [
+   "Le sirop d’érable"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "la-feve-de-cacao",
+  "type": "ingredient",
+  "labelFr": "Fève de cacao",
+  "aliases": [
+   "La fève de cacao"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "le-pois-chiche",
+  "type": "ingredient",
+  "labelFr": "Pois chiche",
+  "aliases": [
+   "Le pois chiche"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "lamande",
+  "type": "ingredient",
+  "labelFr": "Amande",
+  "aliases": [
+   "L’amande"
+  ],
+  "article": "l’"
+ },
+ {
+  "id": "lavocat",
+  "type": "ingredient",
+  "labelFr": "Avocat",
+  "aliases": [
+   "L’avocat"
+  ],
+  "article": "l’"
+ },
+ {
+  "id": "le-safran",
+  "type": "ingredient",
+  "labelFr": "Safran",
+  "aliases": [
+   "Le safran"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "lorque",
+  "type": "animal",
+  "labelFr": "Orque",
+  "aliases": [
+   "L’orque"
+  ],
+  "article": "l’"
+ },
+ {
+  "id": "le-requin",
+  "type": "animal",
+  "labelFr": "Requin",
+  "aliases": [
+   "Le requin"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-corail",
+  "type": "animal",
+  "labelFr": "Corail",
+  "aliases": [
+   "Le corail"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "la-baleine-bleue",
+  "type": "animal",
+  "labelFr": "Baleine bleue",
+  "aliases": [
+   "La baleine bleue"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "un-grand-marlin",
+  "type": "animal",
+  "labelFr": "Marlin",
+  "aliases": [
+   "Un grand marlin"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "un-poisson-clown",
+  "type": "animal",
+  "labelFr": "Poisson-clown",
+  "aliases": [
+   "Un poisson-clown"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "une-baleine",
+  "type": "animal",
+  "labelFr": "Baleine",
+  "aliases": [
+   "Une baleine"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "la-cigale",
+  "type": "animal",
+  "labelFr": "Cigale",
+  "aliases": [
+   "La cigale"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "la-luciole",
+  "type": "animal",
+  "labelFr": "Luciole",
+  "aliases": [
+   "La luciole"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "le-phasme",
+  "type": "animal",
+  "labelFr": "Phasme",
+  "aliases": [
+   "Le phasme"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "la-chenille",
+  "type": "animal",
+  "labelFr": "Chenille",
+  "aliases": [
+   "La chenille"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "le-colibri",
+  "type": "animal",
+  "labelFr": "Colibri",
+  "aliases": [
+   "Le colibri"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-manchot",
+  "type": "animal",
+  "labelFr": "Manchot",
+  "aliases": [
+   "Le manchot"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-pic",
+  "type": "animal",
+  "labelFr": "Pic",
+  "aliases": [
+   "Le pic"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "la-poule",
+  "type": "animal",
+  "labelFr": "Poule",
+  "aliases": [
+   "La poule"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "le-plongeon-huard",
+  "type": "animal",
+  "labelFr": "Plongeon huard",
+  "aliases": [
+   "Le plongeon huard",
+   "Huard"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "lours-polaire",
+  "type": "animal",
+  "labelFr": "Ours polaire",
+  "aliases": [
+   "L’ours polaire"
+  ],
+  "article": "l’"
+ },
+ {
+  "id": "le-kangourou",
+  "type": "animal",
+  "labelFr": "Kangourou",
+  "aliases": [
+   "Le kangourou"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-renard",
+  "type": "animal",
+  "labelFr": "Renard",
+  "aliases": [
+   "Le renard"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-rat-musque",
+  "type": "animal",
+  "labelFr": "Rat musqué",
+  "aliases": [
+   "Le rat musqué"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "la-chauve-souris",
+  "type": "animal",
+  "labelFr": "Chauve-souris",
+  "aliases": [
+   "La chauve-souris"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "une-souris",
+  "type": "animal",
+  "labelFr": "Souris",
+  "aliases": [
+   "Une souris"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "une-louve",
+  "type": "animal",
+  "labelFr": "Louve",
+  "aliases": [
+   "Une louve"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "des-cochons",
+  "type": "animal",
+  "labelFr": "Cochons",
+  "aliases": [
+   "Des cochons"
+  ],
+  "article": "les"
+ },
+ {
+  "id": "un-laurier",
+  "type": "plant",
+  "labelFr": "Laurier",
+  "aliases": [
+   "Un laurier"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "une-rose",
+  "type": "plant",
+  "labelFr": "Rose",
+  "aliases": [
+   "Une rose"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "le-bambou",
+  "type": "plant",
+  "labelFr": "Bambou",
+  "aliases": [
+   "Le bambou"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "la-feuille-derable",
+  "type": "plant",
+  "labelFr": "Feuille d’érable",
+  "aliases": [
+   "La feuille d’érable"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "des-montres",
+  "type": "everyday-object",
+  "labelFr": "Montres",
+  "aliases": [
+   "Des montres"
+  ],
+  "article": "les"
+ },
+ {
+  "id": "une-coquille",
+  "type": "everyday-object",
+  "labelFr": "Coquillage",
+  "aliases": [
+   "Une coquille",
+   "Coquille"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "une-toupie",
+  "type": "everyday-object",
+  "labelFr": "Toupie",
+  "aliases": [
+   "Une toupie"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "un-tapis",
+  "type": "everyday-object",
+  "labelFr": "Tapis",
+  "aliases": [
+   "Un tapis"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "des-livres",
+  "type": "everyday-object",
+  "labelFr": "Livres",
+  "aliases": [
+   "Des livres"
+  ],
+  "article": "les"
+ },
+ {
+  "id": "les-bottes-de-sept-lieues",
+  "type": "everyday-object",
+  "labelFr": "Bottes de sept lieues",
+  "aliases": [
+   "Les bottes de sept lieues"
+  ],
+  "article": "les"
+ },
+ {
+  "id": "un-sabre-laser",
+  "type": "everyday-object",
+  "labelFr": "Sabre laser",
+  "aliases": [
+   "Un sabre laser"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "la-guillotine",
+  "type": "everyday-object",
+  "labelFr": "Guillotine",
+  "aliases": [
+   "La guillotine"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "un-violon",
+  "type": "musical-instrument",
+  "labelFr": "Violon",
+  "aliases": [
+   "Un violon"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "une-harpe",
+  "type": "musical-instrument",
+  "labelFr": "Harpe",
+  "aliases": [
+   "Une harpe"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "un-accordeon",
+  "type": "musical-instrument",
+  "labelFr": "Accordéon",
+  "aliases": [
+   "Un accordéon"
+  ],
+  "article": "l’"
+ },
+ {
+  "id": "le-trombone",
+  "type": "musical-instrument",
+  "labelFr": "Trombone",
+  "aliases": [
+   "Le trombone"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "la-flute-traversiere",
+  "type": "musical-instrument",
+  "labelFr": "Flûte traversière",
+  "aliases": [
+   "La flûte traversière"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "la-trompette",
+  "type": "musical-instrument",
+  "labelFr": "Trompette",
+  "aliases": [
+   "La trompette"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "un-saxophone",
+  "type": "musical-instrument",
+  "labelFr": "Saxophone",
+  "aliases": [
+   "Un saxophone"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "un-harmonica",
+  "type": "musical-instrument",
+  "labelFr": "Harmonica",
+  "aliases": [
+   "Un harmonica"
+  ],
+  "article": "l’"
+ },
+ {
+  "id": "une-batterie",
+  "type": "musical-instrument",
+  "labelFr": "Batterie",
+  "aliases": [
+   "Une batterie"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "un-archet",
+  "type": "musical-instrument",
+  "labelFr": "Archet",
+  "aliases": [
+   "Un archet"
+  ],
+  "article": "l’"
+ },
+ {
+  "id": "le-jazz",
+  "type": "music-genre",
+  "labelFr": "Jazz",
+  "aliases": [
+   "Le jazz"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-reggae",
+  "type": "music-genre",
+  "labelFr": "Reggae",
+  "aliases": [
+   "Le reggae"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-scat",
+  "type": "music-genre",
+  "labelFr": "Scat",
+  "aliases": [
+   "Le scat"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-chant-choral",
+  "type": "music-genre",
+  "labelFr": "Chant choral",
+  "aliases": [
+   "Le chant choral"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-basketball",
+  "type": "sport",
+  "labelFr": "Basketball",
+  "aliases": [
+   "Le basketball"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "les-quilles-a-cinq",
+  "type": "sport",
+  "labelFr": "Quilles à cinq",
+  "aliases": [
+   "Les quilles à cinq"
+  ],
+  "article": "les"
+ },
+ {
+  "id": "le-hockey-sur-glace",
+  "type": "sport",
+  "labelFr": "Hockey sur glace",
+  "aliases": [
+   "Le hockey sur glace"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "trivial-pursuit",
+  "type": "board-game",
+  "article": "le"
+ },
+ {
+  "id": "pac-man",
+  "type": "video-game",
+  "article": "-"
+ },
+ {
+  "id": "le-stimulateur-cardiaque",
+  "type": "invention",
+  "labelFr": "Stimulateur cardiaque",
+  "aliases": [
+   "Le stimulateur cardiaque"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-vaccin-bcg",
+  "type": "invention",
+  "labelFr": "Vaccin BCG",
+  "aliases": [
+   "Le vaccin BCG"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "la-souffleuse-a-neige",
+  "type": "invention",
+  "labelFr": "Souffleuse à neige",
+  "aliases": [
+   "La souffleuse à neige"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "lautoneige-b7",
+  "type": "invention",
+  "labelFr": "Autoneige B7",
+  "aliases": [
+   "L’autoneige B7"
+  ],
+  "article": "l’"
+ },
+ {
+  "id": "une-lampe-a-incandescence",
+  "type": "invention",
+  "labelFr": "Lampe à incandescence",
+  "aliases": [
+   "Une lampe à incandescence"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "le-blackberry",
+  "type": "invention",
+  "labelFr": "BlackBerry",
+  "aliases": [
+   "Le BlackBerry"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-fauteuil-roulant-electrique",
+  "type": "invention",
+  "labelFr": "Fauteuil roulant électrique",
+  "aliases": [
+   "Le fauteuil roulant électrique"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-chasse-neige-rotatif",
+  "type": "invention",
+  "labelFr": "Chasse-neige rotatif",
+  "aliases": [
+   "Le chasse-neige rotatif"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-microscope",
+  "type": "invention",
+  "labelFr": "Microscope",
+  "aliases": [
+   "Le microscope"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-canadarm",
+  "type": "invention",
+  "labelFr": "Canadarm",
+  "aliases": [
+   "Le Canadarm"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "imax",
+  "type": "invention",
+  "article": "l’"
+ },
+ {
+  "id": "la-solidification",
+  "type": "science-concept",
+  "labelFr": "Solidification",
+  "aliases": [
+   "La solidification"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "levaporation",
+  "type": "science-concept",
+  "labelFr": "Évaporation",
+  "aliases": [
+   "L’évaporation"
+  ],
+  "article": "l’"
+ },
+ {
+  "id": "la-gravite",
+  "type": "science-concept",
+  "labelFr": "Gravité",
+  "aliases": [
+   "La gravité"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "la-migration",
+  "type": "science-concept",
+  "labelFr": "Migration",
+  "aliases": [
+   "La migration"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "le-degre-celsius",
+  "type": "unit",
+  "labelFr": "Degré Celsius",
+  "aliases": [
+   "Le degré Celsius"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "loxygene",
+  "type": "chemical-element",
+  "labelFr": "Oxygène",
+  "aliases": [
+   "L’oxygène"
+  ],
+  "article": "l’"
+ },
+ {
+  "id": "le-fer",
+  "type": "chemical-element",
+  "labelFr": "Fer",
+  "aliases": [
+   "Le fer"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-cuivre",
+  "type": "chemical-element",
+  "labelFr": "Cuivre",
+  "aliases": [
+   "Le cuivre"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "au",
+  "type": "chemical-symbol",
+  "article": "-"
+ },
+ {
+  "id": "les-branchies",
+  "type": "body-part",
+  "labelFr": "Branchies",
+  "aliases": [
+   "Les branchies"
+  ],
+  "article": "les"
+ },
+ {
+  "id": "le-bec",
+  "type": "body-part",
+  "labelFr": "Bec",
+  "aliases": [
+   "Le bec"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "aux-mammiferes",
+  "type": "animal-class",
+  "labelFr": "Mammifères",
+  "aliases": [
+   "Aux mammifères"
+  ],
+  "article": "les"
+ },
+ {
+  "id": "le-soleil",
+  "type": "celestial-body",
+  "labelFr": "Soleil",
+  "aliases": [
+   "Le Soleil"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "apple",
+  "type": "company",
+  "article": "-"
+ },
+ {
+  "id": "desert-des-mojaves",
+  "type": "desert",
+  "article": "le"
+ },
+ {
+  "id": "desert-datacama",
+  "type": "desert",
+  "article": "le"
+ },
+ {
+  "id": "desert-de-gobi",
+  "type": "desert",
+  "article": "le"
+ },
+ {
+  "id": "desert-darabie",
+  "type": "desert",
+  "article": "le"
+ },
+ {
+  "id": "le-sahara",
+  "type": "desert",
+  "labelFr": "Sahara",
+  "aliases": [
+   "Le Sahara"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "mer-caspienne",
+  "type": "sea",
+  "article": "la"
+ },
+ {
+  "id": "la-baie-dhudson",
+  "type": "sea",
+  "labelFr": "Baie d’Hudson",
+  "aliases": [
+   "La baie d’Hudson"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "lac-michigan",
+  "type": "lake",
+  "article": "le"
+ },
+ {
+  "id": "andes",
+  "type": "mountain-range",
+  "article": "les"
+ },
+ {
+  "id": "lantarctique",
+  "type": "continent",
+  "labelFr": "Antarctique",
+  "aliases": [
+   "L’Antarctique"
+  ],
+  "article": "l’"
+ },
+ {
+  "id": "le-mont-logan",
+  "type": "landscape",
+  "labelFr": "Mont Logan",
+  "aliases": [
+   "Le mont Logan"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "la-vallee-de-lokanagan",
+  "type": "valley",
+  "labelFr": "Vallée de l’Okanagan",
+  "aliases": [
+   "La vallée de l’Okanagan"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "le-palais-garnier",
+  "type": "building-or-site",
+  "labelFr": "Palais Garnier",
+  "aliases": [
+   "Le palais Garnier"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-palais-de-la-cite",
+  "type": "building-or-site",
+  "labelFr": "Palais de la Cité",
+  "aliases": [
+   "Le palais de la Cité"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "la-forteresse-de-louisbourg",
+  "type": "building-or-site",
+  "labelFr": "Forteresse de Louisbourg",
+  "aliases": [
+   "La forteresse de Louisbourg"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "le-canal-de-suez",
+  "type": "building-or-site",
+  "labelFr": "Canal de Suez",
+  "aliases": [
+   "Le canal de Suez"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-mur-de-berlin",
+  "type": "building-or-site",
+  "labelFr": "Mur de Berlin",
+  "aliases": [
+   "Le mur de Berlin"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "la-guerre-de-1812",
+  "type": "event",
+  "labelFr": "Guerre de 1812",
+  "aliases": [
+   "La guerre de 1812"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "les-guerres-de-lopium",
+  "type": "event",
+  "labelFr": "Guerres de l’opium",
+  "aliases": [
+   "Les guerres de l’opium"
+  ],
+  "article": "les"
+ },
+ {
+  "id": "la-crete-de-vimy",
+  "type": "event",
+  "labelFr": "Crête de Vimy",
+  "aliases": [
+   "La crête de Vimy"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "la-bataille-de-verdun",
+  "type": "event",
+  "labelFr": "Bataille de Verdun",
+  "aliases": [
+   "La bataille de Verdun"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "la-peste-noire",
+  "type": "event",
+  "labelFr": "Peste noire",
+  "aliases": [
+   "La peste noire"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "le-congres-de-vienne",
+  "type": "event",
+  "labelFr": "Congrès de Vienne",
+  "aliases": [
+   "Le congrès de Vienne"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "le-projet-manhattan",
+  "type": "event",
+  "labelFr": "Projet Manhattan",
+  "aliases": [
+   "Le projet Manhattan"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "la-dime",
+  "type": "tax",
+  "labelFr": "Dîme",
+  "aliases": [
+   "La dîme"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "les-loyalistes",
+  "type": "people-group",
+  "labelFr": "Loyalistes",
+  "aliases": [
+   "Les loyalistes"
+  ],
+  "article": "les"
+ },
+ {
+  "id": "le-phenix",
+  "type": "mythological-figure",
+  "labelFr": "Phénix",
+  "aliases": [
+   "Le phénix"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "glooscap",
+  "type": "mythological-figure",
+  "article": "-"
+ },
+ {
+  "id": "kiki",
+  "type": "fictional-character",
+  "article": "-"
+ },
+ {
+  "id": "humpty-dumpty",
+  "type": "fictional-character",
+  "article": "-"
+ },
+ {
+  "id": "la-fee-marraine",
+  "type": "fictional-character",
+  "labelFr": "Fée marraine",
+  "aliases": [
+   "La fée marraine"
+  ],
+  "article": "la"
+ },
+ {
+  "id": "le-graal",
+  "type": "object",
+  "labelFr": "Graal",
+  "aliases": [
+   "Le Graal",
+   "Saint Graal"
+  ],
+  "article": "le"
+ },
+ {
+  "id": "albert-einstein",
+  "type": "person",
+  "article": "-"
+ },
+ {
+  "id": "joseph-armand-bombardier",
+  "type": "person",
+  "article": "-"
+ },
+ {
+  "id": "mount-fuji",
+  "article": "le"
+ },
+ {
+  "id": "steven-spielberg",
+  "type": "person",
+  "article": "-"
+ },
+ {
+  "id": "charlie-chaplin",
+  "type": "person",
+  "article": "-"
+ },
+ {
+  "id": "alfred-hitchcock",
+  "type": "person",
+  "article": "-"
+ },
+ {
+  "id": "thucydide",
+  "type": "person",
+  "article": "-"
+ },
+ {
+  "id": "hippocrate",
+  "type": "person",
+  "article": "-"
+ },
+ {
+  "id": "diogene-de-sinope",
+  "type": "person",
+  "article": "-"
+ },
+ {
+  "id": "barbara",
+  "type": "person",
+  "article": "-"
+ },
+ {
+  "id": "james-naismith",
+  "type": "person",
+  "article": "-"
+ },
+ {
+  "id": "chopin",
+  "type": "person",
+  "article": "-",
+  "labelFr": "Frédéric Chopin",
+  "aliases": [
+   "Chopin"
+  ]
+ },
+ {
+  "id": "joseph-brant",
+  "type": "political-figure",
+  "article": "-"
+ },
+ {
+  "id": "solon",
+  "type": "political-figure",
+  "article": "-"
+ },
+ {
+  "id": "marius",
+  "type": "political-figure",
+  "article": "-"
+ },
+ {
+  "id": "indiana-jones",
+  "type": "fictional-character",
+  "article": "-"
+ },
+ {
+  "id": "james-bond",
+  "type": "fictional-character",
+  "article": "-"
+ },
+ {
+  "id": "atticus-finch",
+  "type": "fictional-character",
+  "article": "-"
+ },
+ {
+  "id": "holden-caulfield",
+  "type": "fictional-character",
+  "article": "-"
+ },
+ {
+  "id": "huckleberry-finn",
+  "type": "fictional-character",
+  "article": "-"
+ },
+ {
+  "id": "miss-havisham",
+  "type": "fictional-character",
+  "article": "-"
+ },
+ {
+  "id": "elizabeth-bennet",
+  "type": "fictional-character",
+  "article": "-"
+ },
+ {
+  "id": "edmond-dantes",
+  "type": "fictional-character",
+  "article": "-"
+ },
+ {
+  "id": "green-lantern",
+  "type": "fictional-character",
+  "article": "-"
+ },
+ {
+  "id": "ponyo",
+  "type": "fictional-character",
+  "article": "-"
+ },
+ {
+  "id": "sophie",
+  "type": "fictional-character",
+  "article": "-"
+ },
+ {
+  "id": "sonic",
+  "type": "fictional-character",
+  "article": "-"
+ },
+ {
+  "id": "back-to-the-future",
+  "type": "film",
+  "article": "-",
+  "labelFr": "Retour vers le futur",
+  "aliases": [
+   "Back to the Future"
+  ],
+  "originalTitle": "Back to the Future",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "the-matrix",
+  "type": "film",
+  "article": "-",
+  "labelFr": "Matrix",
+  "aliases": [
+   "The Matrix"
+  ],
+  "originalTitle": "The Matrix",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "pirates-des-caraibes-la-malediction-du-black-pearl",
+  "type": "film",
+  "article": "-",
+  "originalTitle": "Pirates of the Caribbean: The Curse of the Black Pearl",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "to-kill-a-mockingbird",
+  "type": "book",
+  "article": "-",
+  "labelFr": "Ne tirez pas sur l’oiseau moqueur",
+  "aliases": [
+   "To Kill a Mockingbird"
+  ],
+  "originalTitle": "To Kill a Mockingbird",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "moby-dick",
+  "type": "book"
+ },
+ {
+  "id": "fahrenheit-451",
+  "type": "book"
+ },
+ {
+  "id": "le-petit-prince",
+  "type": "book"
+ },
+ {
+  "id": "le-comte-de-monte-cristo",
+  "type": "book"
+ },
+ {
+  "id": "minecraft",
+  "type": "video-game"
+ },
+ {
+  "id": "les-trois-petits-cochons",
+  "type": "fictional-group",
+  "article": "les",
+  "labelFr": "Trois Petits Cochons",
+  "aliases": [
+   "Les Trois Petits Cochons"
+  ]
+ },
+ {
+  "id": "dionysos",
+  "type": "deity",
+  "article": "-"
+ },
+ {
+  "id": "hermes",
+  "type": "deity",
+  "article": "-"
+ },
+ {
+  "id": "artemis",
+  "type": "deity",
+  "article": "-"
+ },
+ {
+  "id": "janus",
+  "type": "deity",
+  "article": "-"
+ },
+ {
+  "id": "junon",
+  "type": "deity",
+  "article": "-"
+ },
+ {
+  "id": "vulcain",
+  "type": "deity",
+  "article": "-"
+ },
+ {
+  "id": "diane",
+  "type": "deity",
+  "article": "-"
+ },
+ {
+  "id": "bacchus",
+  "type": "deity",
+  "article": "-"
+ },
+ {
+  "id": "dedale",
+  "type": "mythological-figure",
+  "article": "-"
+ },
+ {
+  "id": "persee",
+  "type": "mythological-figure",
+  "article": "-"
+ },
+ {
+  "id": "achille",
+  "type": "mythological-figure",
+  "article": "-"
+ },
+ {
+  "id": "enee",
+  "type": "mythological-figure",
+  "article": "-"
+ },
+ {
+  "id": "romulus",
+  "type": "mythological-figure",
+  "article": "-"
+ },
+ {
+  "id": "sedna",
+  "type": "mythological-figure",
+  "article": "-"
+ },
+ {
+  "id": "romulus-et-remus",
+  "type": "mythological-figure",
+  "article": "-"
+ },
+ {
+  "id": "les-sirenes",
+  "type": "mythological-figure",
+  "article": "les",
+  "labelFr": "Sirènes",
+  "aliases": [
+   "Les Sirènes"
+  ]
+ },
+ {
+  "id": "la-femme-du-ciel",
+  "type": "mythological-figure",
+  "article": "la",
+  "labelFr": "Femme du Ciel",
+  "aliases": [
+   "La Femme du Ciel"
+  ]
+ },
+ {
+  "id": "le-bouclier-dachille",
+  "type": "object",
+  "article": "le",
+  "labelFr": "Bouclier d’Achille",
+  "aliases": [
+   "Le bouclier d’Achille"
+  ]
+ },
+ {
+  "id": "une-bougie",
+  "type": "everyday-object",
+  "article": "la",
+  "labelFr": "Bougie",
+  "aliases": [
+   "Une bougie"
+  ]
+ },
+ {
+  "id": "un-miroir",
+  "type": "everyday-object",
+  "article": "le",
+  "labelFr": "Miroir",
+  "aliases": [
+   "Un miroir"
+  ]
+ },
+ {
+  "id": "un-parapluie",
+  "type": "everyday-object",
+  "article": "le",
+  "labelFr": "Parapluie",
+  "aliases": [
+   "Un parapluie"
+  ]
+ },
+ {
+  "id": "un-livre",
+  "type": "everyday-object",
+  "article": "le",
+  "labelFr": "Livre",
+  "aliases": [
+   "Un livre"
+  ]
+ },
+ {
+  "id": "un-peigne",
+  "type": "everyday-object",
+  "article": "le",
+  "labelFr": "Peigne",
+  "aliases": [
+   "Un peigne"
+  ]
+ },
+ {
+  "id": "un-aimant",
+  "type": "everyday-object",
+  "article": "l’",
+  "labelFr": "Aimant",
+  "aliases": [
+   "Un aimant"
+  ]
+ },
+ {
+  "id": "le-chocolat",
+  "type": "ingredient",
+  "article": "le",
+  "labelFr": "Chocolat",
+  "aliases": [
+   "Le chocolat"
+  ]
+ },
+ {
+  "id": "la-mante-religieuse",
+  "type": "animal",
+  "article": "la",
+  "labelFr": "Mante religieuse",
+  "aliases": [
+   "La mante religieuse"
+  ]
+ },
+ {
+  "id": "la-libellule",
+  "type": "animal",
+  "article": "la",
+  "labelFr": "Libellule",
+  "aliases": [
+   "La libellule"
+  ]
+ },
+ {
+  "id": "le-zero",
+  "type": "math-concept",
+  "article": "le",
+  "labelFr": "Zéro",
+  "aliases": [
+   "Le zéro"
+  ]
+ },
+ {
+  "id": "un-triangle",
+  "type": "math-concept",
+  "article": "le",
+  "labelFr": "Triangle",
+  "aliases": [
+   "Un triangle"
+  ]
+ },
+ {
+  "id": "un-nombre-pair",
+  "type": "math-concept",
+  "article": "le",
+  "labelFr": "Nombre pair",
+  "aliases": [
+   "Un nombre pair"
+  ]
+ },
+ {
+  "id": "un-carre",
+  "type": "math-concept",
+  "article": "le",
+  "labelFr": "Carré",
+  "aliases": [
+   "Un carré"
+  ]
+ },
+ {
+  "id": "la-moitie",
+  "type": "math-concept",
+  "article": "la",
+  "labelFr": "Moitié",
+  "aliases": [
+   "La moitié"
+  ]
  }
 ]

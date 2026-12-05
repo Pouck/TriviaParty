@@ -76,6 +76,50 @@ data class KbNameOverride(
 @Serializable
 data class KbMerge(val from: String, val into: String)
 
+/**
+ * Written clues that identify a thing ("Quel dessert italien ... ?"), for answers that are common
+ * things and concepts, which no relation describes. [group] narrows the wrong options (insects for
+ * an insect); [exclude] lists entities that would also fit a clue.
+ */
+@Serializable
+data class KbDefinition(
+    val id: String,
+    val clues: List<String> = emptyList(),
+    val group: String? = null,
+    val exclude: List<String> = emptyList()
+)
+
+/**
+ * People or characters a player would hesitate between (circles.json): composers, comic heroes,
+ * Roman gods. Wrong options come from the answer's circle first.
+ */
+@Serializable
+data class KbCircle(val id: String, val members: List<String>)
+
+/**
+ * Clues for "Qui suis-je ?" (riddles.json), in the first person. [hard], [medium] and [easy] join
+ * the thing's pool, from which a question draws a few, hardest first. [fixed] is instead a complete
+ * list in its own order (copied from the original questions). [group] and [exclude] steer the wrong
+ * options, as in [KbDefinition].
+ */
+@Serializable
+data class KbRiddle(
+    val id: String,
+    val hard: List<String> = emptyList(),
+    val medium: List<String> = emptyList(),
+    val easy: List<String> = emptyList(),
+    val fixed: List<String> = emptyList(),
+    val group: String? = null,
+    val exclude: List<String> = emptyList()
+)
+
+/**
+ * Works whose titles share something ("an animal"), asked as "which of these titles does not":
+ * three [members] and one of [intruders], works known not to share it.
+ */
+@Serializable
+data class KbTitleGroup(val id: String, val prompt: String, val members: List<String>, val intruders: List<String>)
+
 @Serializable
 data class KbFact(
     val subjectId: String,

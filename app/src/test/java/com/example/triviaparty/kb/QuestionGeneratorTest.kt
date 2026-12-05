@@ -33,7 +33,7 @@ class QuestionGeneratorTest {
     @Test
     fun noWrongOptionIsLinkedToTheAnswerOrTheAskedEntity() {
         val offenders = mutableListOf<String>()
-        generator.generateAll(Random(2)).filter { it.fact != null && it.isMultipleChoice }.forEach { q ->
+        generator.generateAll(Random(2)).filter { it.fact != null && it.isMultipleChoice && !it.angle.endsWith("(intrus)") && it.direction != PhrasedQuestion.DIRECTION_DATE }.forEach { q ->
             val askingTarget = q.direction != PhrasedQuestion.DIRECTION_SUBJECT
             val asked = if (askingTarget) q.fact!!.subjectId else q.fact!!.targetId!!
             val answerId = if (askingTarget) q.fact!!.targetId!! else q.fact!!.subjectId
@@ -46,9 +46,36 @@ class QuestionGeneratorTest {
     }
 
     @Test
+    fun datesAreAskedAsYearFromTheNineteenthCenturyAndAsCenturyBefore() {
+        val dates = generator.generateAll(Random(3)).filter { it.direction == PhrasedQuestion.DIRECTION_DATE }.associateBy { it.id }
+        assertTrue(dates.size > 50)
+        val modern = dates.getValue("gen:date:event.date:confederation-canadienne:year")
+        assertEquals("1867", modern.answer)
+        assertEquals(4, modern.options.distinct().size)
+        assertTrue(modern.options.all { it.toInt() in 1..2026 })
+        // Art and buildings are never asked as an exact year: famous works get their decade.
+        assertEquals("Années 1930", dates.getValue("gen:date:artwork.creation:guernica:decade").answer)
+        assertTrue(dates.keys.none { it.startsWith("gen:date:artwork.creation") && it.endsWith(":year") })
+        assertTrue(dates.keys.none { it.startsWith("gen:date:design.competition") })
+        // Approximate and ancient dates only ever give the century, in both writings.
+        val old = dates.getValue("gen:date:artwork.creation:girl-with-a-pearl-earring:century")
+        assertEquals("XVIIe siècle", old.answer)
+        assertTrue(old.prompt.startsWith("De quel siècle date"))
+        assertTrue(old.acceptableAnswers.containsAll(listOf("XVIIe", "17e siècle")))
+        assertTrue(dates.keys.none { it.endsWith(":year") && dates.getValue(it).answer.toInt() < 1800 && dates.getValue(it).answer.toInt() !in setOf(476, 800, 1066, 1453, 1492, 1515, 1789) })
+        // A date range is never asked as one exact year; from 1800 on it is a decade, if it fits in one.
+        assertTrue("gen:date:artwork.creation:the-kiss:year" !in dates)
+        val decades = dates.values.filter { it.id.endsWith(":decade") }
+        assertTrue(decades.isNotEmpty())
+        assertTrue(decades.all { it.answer.startsWith("Années 1") && it.options.distinct().size == 4 && it.prompt.contains("décennie") })
+    }
+
+    @Test
     fun disambiguationSuffixesNeverAppearInAnswersOrOptions() {
         val all = generator.generateAll(Random(4))
-        val leaks = all.flatMap { q -> (q.options + q.answer).filter { Regex("""\([^)]*\)$""").containsMatchIn(it) && !it.contains("attribué") }.map { "${q.id}: $it" } }
+        // "Original (Français)" is a work's two titles, not a disambiguation suffix.
+        val translated = kb.entities.filter { !it.originalTitle.isNullOrBlank() }.map { "${it.originalTitle} (${it.displayName})" }.toSet()
+        val leaks = all.flatMap { q -> (q.options + q.answer).filter { Regex("""\([^)]*\)$""").containsMatchIn(it) && !it.contains("attribué") && it !in translated }.map { "${q.id}: $it" } }
         assertTrue(leaks.take(5).toString(), leaks.isEmpty())
         val venus = all.filter { it.fact != null }.first { it.fact!!.subjectId == "the-birth-of-venus-by-sandro-botticelli" || it.fact!!.targetId == "the-birth-of-venus-by-sandro-botticelli" }
         assertTrue(venus.acceptableAnswers.any { it == "La Naissance de Vénus" } || venus.answer != "La Naissance de Vénus (Botticelli)")
@@ -116,7 +143,7 @@ class QuestionGeneratorTest {
                 kb.entitiesById[f.subjectId]?.let { phraser.effectiveType(it) } == "fictional-character"
         }.mapNotNull { kb.entitiesById[it.targetId!!]?.displayName }.toSet()
         val questions = generator.generateAll(Random(12)).filter { q ->
-            q.isMultipleChoice && q.direction != PhrasedQuestion.DIRECTION_IDENTIFY && q.fact!!.predicate == "created_by" &&
+            q.isMultipleChoice && q.fact != null && q.fact.predicate == "created_by" &&
                 q.direction != PhrasedQuestion.DIRECTION_SUBJECT &&
                 kb.entitiesById[q.fact!!.subjectId]?.let { phraser.effectiveType(it) } == "fictional-character"
         }
@@ -153,6 +180,53 @@ class QuestionGeneratorTest {
         assertNull(real.labelFr)
         assertEquals("Les Tournesols", overlaid.labelFr)
         assertEquals("Zonnebloemen", overlaid.originalTitle)
+    }
+
+    @Test
+    fun definedThingsAreAskedFromTheirClueAmongThingsOfTheSameKind() {
+        val defined = generator.generateAll(Random(16)).filter { it.direction == PhrasedQuestion.DIRECTION_DEFINITION }
+        assertTrue(defined.size > 150)
+        assertTrue(defined.filterNot { it.options.size == 4 }.map { it.id }.toString(), defined.all { it.options.size == 4 })
+        val cicada = defined.first { it.subjectIds == listOf("la-cigale") }
+        assertEquals(4, cicada.options.distinct().size)
+        assertEquals(cicada.answer, cicada.options[cicada.correctIndex!!])
+    }
+
+    @Test
+    fun whoAmIDrawsSeveralCluesFromEveryTopicWithoutNamingTheAnswer() {
+        val riddles = generator.generateAll(Random(18)).filter { it.direction == PhrasedQuestion.DIRECTION_RIDDLE }
+        assertTrue(riddles.size > 350)
+        assertTrue(riddles.all { it.clues.size >= 3 && it.clues.distinct().size == it.clues.size })
+        val named = riddles.filter { q -> q.clues.any { " ${AnswerMatcher.key(q.answer)} " in " ${AnswerMatcher.key(it.replace(Regex("""[^\p{L}\p{N}'’]+"""), " "))} " } }
+        assertTrue(named.map { it.id }.toString(), named.isEmpty())
+        // An artwork is a clue through its author, without its title.
+        val horse = (1..20).flatMap { generator.riddles(kb.entitiesById.getValue("horse-in-tall-grass"), Random(it)) }.flatMap { it.clues }.toSet()
+        assertTrue(horse.toString(), "Un célèbre tableau de Jacques-Louis David me représente." in horse)
+        assertTrue(horse.toString(), horse.none { "Guernica" in it })
+        // Topics without any hand-written clue get theirs from their relations.
+        val rodin = generator.riddles(kb.entitiesById.getValue("auguste-rodin"), Random(1))
+        assertTrue(rodin.any { q -> q.clues.all { it.startsWith("On me doit") } })
+        assertTrue(riddles.any { it.id.startsWith("gen:riddle:john-a-macdonald:original") })
+        // A relation does not repeat what a hand-written clue says.
+        val malaysia = (1..20).flatMap { generator.riddles(kb.entitiesById.getValue("malaisie"), Random(it)) }.map { it.clues }
+        assertTrue(malaysia.toString(), malaysia.none { clues -> clues.count { "Kuala Lumpur" in it } > 1 })
+    }
+
+    @Test
+    fun wrongOptionsComeFromTheAnswersCircleAndCityNamesKeepTheirArticle() {
+        val mozart = kb.entitiesById.getValue("mozart")
+        assertTrue(generator.distractors(mozart, mozart, Random(19)).all { kb.circleOf(it.id) == "compositeur" })
+        val all = generator.generateAll(Random(19))
+        assertTrue(all.any { "Quelle œuvre représente Le Havre ?" == it.prompt })
+        assertTrue(all.none { q -> (q.clues + q.prompt).any { "le Havre" in it || "à la Haye" in it } })
+    }
+
+    @Test
+    fun titlesGiveAnOddOneOut() {
+        val all = generator.generateAll(Random(17))
+        val titles = all.filter { it.direction == PhrasedQuestion.DIRECTION_TITLES }
+        assertEquals(3, titles.size)
+        assertTrue(titles.all { q -> q.options.distinct().size == 4 })
     }
 
     @Test

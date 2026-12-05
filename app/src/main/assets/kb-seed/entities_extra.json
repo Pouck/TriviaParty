@@ -3423,5 +3423,3684 @@
   ],
   "verified": false,
   "article": "la"
+ },
+ {
+  "id": "europe",
+  "type": "continent",
+  "label": "Europe",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "asie",
+  "type": "continent",
+  "label": "Asie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "afrique",
+  "type": "continent",
+  "label": "Afrique",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "oceanie",
+  "type": "continent",
+  "label": "Océanie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "irlande",
+  "type": "country",
+  "label": "Irlande",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "irak",
+  "type": "country",
+  "label": "Irak",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "maroc",
+  "type": "country",
+  "label": "Maroc",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "chili",
+  "type": "country",
+  "label": "Chili",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "bresil",
+  "type": "country",
+  "label": "Brésil",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "tanzanie",
+  "type": "country",
+  "label": "Tanzanie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "ouganda",
+  "type": "country",
+  "label": "Ouganda",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "kenya",
+  "type": "country",
+  "label": "Kenya",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "andorre",
+  "type": "country",
+  "label": "Andorre",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "kazakhstan",
+  "type": "country",
+  "label": "Kazakhstan",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "republique-democratique-du-congo",
+  "type": "country",
+  "label": "République démocratique du Congo",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "la-colombie-britannique",
+  "type": "region",
+  "label": "Colombie-Britannique",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "les-territoires-du-nord-ouest",
+  "type": "region",
+  "label": "Territoires du Nord-Ouest",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "etat-de-washington",
+  "type": "region",
+  "label": "État de Washington",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "saint-petersbourg",
+  "type": "city",
+  "label": "Saint-Pétersbourg",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dublin",
+  "type": "city",
+  "label": "Dublin",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ },
+ {
+  "id": "perth",
+  "type": "city",
+  "label": "Perth",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ },
+ {
+  "id": "kinshasa",
+  "type": "city",
+  "label": "Kinshasa",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ },
+ {
+  "id": "bagdad",
+  "type": "city",
+  "label": "Bagdad",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ },
+ {
+  "id": "palerme",
+  "type": "city",
+  "label": "Palerme",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ },
+ {
+  "id": "honolulu",
+  "type": "city",
+  "label": "Honolulu",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ },
+ {
+  "id": "naples",
+  "type": "city",
+  "label": "Naples",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ },
+ {
+  "id": "le-cap",
+  "type": "city",
+  "label": "Le Cap",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ },
+ {
+  "id": "seattle",
+  "type": "city",
+  "label": "Seattle",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ },
+ {
+  "id": "santiago-du-chili",
+  "type": "city",
+  "label": "Santiago",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mont-thor",
+  "type": "landscape",
+  "label": "mont Thor",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "cabot-trail",
+  "type": "place",
+  "label": "Cabot Trail",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "locean-atlantique",
+  "type": "sea",
+  "label": "océan Atlantique",
+  "aliases": [
+   "Atlantique"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "jean-tabary",
+  "type": "person",
+  "label": "Jean Tabary",
+  "aliases": [],
+  "categoryIds": [
+   "literature",
+   "literature.comics"
+  ],
+  "verified": false
+ },
+ {
+  "id": "rolling-stones",
+  "type": "band",
+  "label": "Les Rolling Stones",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "germinal",
+  "type": "book",
+  "label": "Germinal",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lhomme-rapaille",
+  "type": "book",
+  "label": "L’Homme rapaillé",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dune-roman",
+  "type": "book",
+  "label": "Dune",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "les-aventures-de-tom-sawyer",
+  "type": "book",
+  "label": "Les Aventures de Tom Sawyer",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "originalTitle": "The Adventures of Tom Sawyer",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "tom-sawyer",
+  "type": "fictional-character",
+  "label": "Tom Sawyer",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "capitaine-nemo",
+  "type": "fictional-character",
+  "label": "Capitaine Nemo",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "clair-de-lune",
+  "type": "musical-work",
+  "label": "Clair de lune",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "concertos-brandebourgeois",
+  "type": "musical-work",
+  "label": "Concertos brandebourgeois",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "bolero",
+  "type": "musical-work",
+  "label": "Boléro",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "bohemian-rhapsody",
+  "type": "song",
+  "label": "Bohemian Rhapsody",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "blinding-lights",
+  "type": "song",
+  "label": "Blinding Lights",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "la-manifestation",
+  "type": "song",
+  "label": "La Manifestation",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "pour-un-instant",
+  "type": "song",
+  "label": "Pour un instant",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "rocket-man",
+  "type": "song",
+  "label": "Rocket Man",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "gamora",
+  "type": "fictional-character",
+  "label": "Gamora",
+  "aliases": [],
+  "categoryIds": [
+   "culture",
+   "culture.superheroes",
+   "culture.superheroes.marvel"
+  ],
+  "verified": false
+ },
+ {
+  "id": "rocket-raccoon",
+  "type": "fictional-character",
+  "label": "Rocket",
+  "aliases": [
+   "Rocket Raccoon"
+  ],
+  "categoryIds": [
+   "culture",
+   "culture.superheroes",
+   "culture.superheroes.marvel"
+  ],
+  "verified": false
+ },
+ {
+  "id": "le-bon-la-brute-et-le-truand",
+  "type": "film",
+  "label": "Le Bon, la Brute et le Truand",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "originalTitle": "Il buono, il brutto, il cattivo",
+  "originalLanguage": "it"
+ },
+ {
+  "id": "2001-lodyssee-de-lespace",
+  "type": "film",
+  "label": "2001, l’Odyssée de l’espace",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "originalTitle": "2001: A Space Odyssey",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "la-grande-vadrouille",
+  "type": "film",
+  "label": "La Grande Vadrouille",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "role-lefort-grande-vadrouille",
+  "type": "film-role",
+  "label": "Stanislas Lefort dans La Grande Vadrouille",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "role-philippe-intouchables",
+  "type": "film-role",
+  "label": "Philippe dans Intouchables",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "role-godefroy-visiteurs",
+  "type": "film-role",
+  "label": "Godefroy de Montmirail dans Les Visiteurs",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "role-gandalf-seigneur-des-anneaux",
+  "type": "film-role",
+  "label": "Gandalf dans Le Seigneur des anneaux",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "role-furiosa-mad-max",
+  "type": "film-role",
+  "label": "Furiosa dans Mad Max: Fury Road",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "les-quatre-saisons",
+  "type": "musical-work",
+  "label": "Les Quatre Saisons",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "le-lac-des-cygnes",
+  "type": "musical-work",
+  "label": "Le Lac des cygnes",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "requiem-de-mozart",
+  "type": "musical-work",
+  "label": "Requiem",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "georges-bizet",
+  "type": "person",
+  "label": "Georges Bizet",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "giuseppe-verdi",
+  "type": "person",
+  "label": "Giuseppe Verdi",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "giacomo-puccini",
+  "type": "person",
+  "label": "Giacomo Puccini",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "gioachino-rossini",
+  "type": "person",
+  "label": "Gioachino Rossini",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "camille-saint-saens",
+  "type": "person",
+  "label": "Camille Saint-Saëns",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "modeste-moussorgski",
+  "type": "person",
+  "label": "Modeste Moussorgski",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "antonin-dvorak",
+  "type": "person",
+  "label": "Antonín Dvořák",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "bedrich-smetana",
+  "type": "person",
+  "label": "Bedřich Smetana",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "edvard-grieg",
+  "type": "person",
+  "label": "Edvard Grieg",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "igor-stravinsky",
+  "type": "person",
+  "label": "Igor Stravinsky",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "erik-satie",
+  "type": "person",
+  "label": "Erik Satie",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "jacques-offenbach",
+  "type": "person",
+  "label": "Jacques Offenbach",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "johann-strauss-fils",
+  "type": "person",
+  "label": "Johann Strauss fils",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "johann-pachelbel",
+  "type": "person",
+  "label": "Johann Pachelbel",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "georg-friedrich-haendel",
+  "type": "person",
+  "label": "Georg Friedrich Haendel",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ode-a-la-joie",
+  "type": "musical-work",
+  "label": "Ode à la joie",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lettre-a-elise",
+  "type": "musical-work",
+  "label": "Lettre à Élise",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "la-flute-enchantee",
+  "type": "musical-work",
+  "label": "La Flûte enchantée",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "une-petite-musique-de-nuit",
+  "type": "musical-work",
+  "label": "Une petite musique de nuit",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "don-giovanni",
+  "type": "musical-work",
+  "label": "Don Giovanni",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "casse-noisette",
+  "type": "musical-work",
+  "label": "Casse-Noisette",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "carmen",
+  "type": "musical-work",
+  "label": "Carmen",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "la-traviata",
+  "type": "musical-work",
+  "label": "La Traviata",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "nabucco",
+  "type": "musical-work",
+  "label": "Nabucco",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "tosca",
+  "type": "musical-work",
+  "label": "Tosca",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "madame-butterfly",
+  "type": "musical-work",
+  "label": "Madame Butterfly",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "le-barbier-de-seville",
+  "type": "musical-work",
+  "label": "Le Barbier de Séville",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "le-carnaval-des-animaux",
+  "type": "musical-work",
+  "label": "Le Carnaval des animaux",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "tableaux-dune-exposition",
+  "type": "musical-work",
+  "label": "Tableaux d’une exposition",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "symphonie-du-nouveau-monde",
+  "type": "musical-work",
+  "label": "Symphonie du Nouveau Monde",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "la-moldau",
+  "type": "musical-work",
+  "label": "La Moldau",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "peer-gynt",
+  "type": "musical-work",
+  "label": "Peer Gynt",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "le-sacre-du-printemps",
+  "type": "musical-work",
+  "label": "Le Sacre du printemps",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "gymnopedies",
+  "type": "musical-work",
+  "label": "Gymnopédies",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "toccata-et-fugue-en-re-mineur",
+  "type": "musical-work",
+  "label": "Toccata et fugue en ré mineur",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "orphee-aux-enfers",
+  "type": "musical-work",
+  "label": "Orphée aux Enfers",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "le-beau-danube-bleu",
+  "type": "musical-work",
+  "label": "Le Beau Danube bleu",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "canon-en-re",
+  "type": "musical-work",
+  "label": "Canon en ré",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "le-messie",
+  "type": "musical-work",
+  "label": "Le Messie",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "joseph-heller",
+  "type": "person",
+  "label": "Joseph Heller",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "henry-david-thoreau",
+  "type": "person",
+  "label": "Henry David Thoreau",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "william-faulkner",
+  "type": "person",
+  "label": "William Faulkner",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "charles-dickens",
+  "type": "person",
+  "label": "Charles Dickens",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "emily-bronte",
+  "type": "person",
+  "label": "Emily Brontë",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "bram-stoker",
+  "type": "person",
+  "label": "Bram Stoker",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "william-golding",
+  "type": "person",
+  "label": "William Golding",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "john-milton",
+  "type": "person",
+  "label": "John Milton",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "aldous-huxley",
+  "type": "person",
+  "label": "Aldous Huxley",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "geoffrey-chaucer",
+  "type": "person",
+  "label": "Geoffrey Chaucer",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "oscar-wilde",
+  "type": "person",
+  "label": "Oscar Wilde",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lewis-carroll",
+  "type": "person",
+  "label": "Lewis Carroll",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "alexandre-dumas",
+  "type": "person",
+  "label": "Alexandre Dumas",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "stendhal",
+  "type": "person",
+  "label": "Stendhal",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "honore-de-balzac",
+  "type": "person",
+  "label": "Honoré de Balzac",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "moliere",
+  "type": "person",
+  "label": "Molière",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "gustave-flaubert",
+  "type": "person",
+  "label": "Gustave Flaubert",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "albert-camus",
+  "type": "person",
+  "label": "Albert Camus",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "louis-hemon",
+  "type": "person",
+  "label": "Louis Hémon",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "gaston-leroux",
+  "type": "person",
+  "label": "Gaston Leroux",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "carlo-collodi",
+  "type": "person",
+  "label": "Carlo Collodi",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "jrr-tolkien",
+  "type": "person",
+  "label": "J. R. R. Tolkien",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "jk-rowling",
+  "type": "person",
+  "label": "J. K. Rowling",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "francis-ford-coppola",
+  "type": "person",
+  "label": "Francis Ford Coppola",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ridley-scott",
+  "type": "person",
+  "label": "Ridley Scott",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "a-tale-of-two-cities",
+  "type": "book",
+  "label": "Un conte de deux villes",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "originalTitle": "A Tale of Two Cities",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "a-christmas-carol",
+  "type": "book",
+  "label": "Un chant de Noël",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "originalTitle": "A Christmas Carol",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "emma-roman",
+  "type": "book",
+  "label": "Emma",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "le-portrait-de-dorian-gray",
+  "type": "book",
+  "label": "Le Portrait de Dorian Gray",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "originalTitle": "The Picture of Dorian Gray",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "1984-roman",
+  "type": "book",
+  "label": "1984",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "les-trois-mousquetaires",
+  "type": "book",
+  "label": "Les Trois Mousquetaires",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "le-pere-goriot",
+  "type": "book",
+  "label": "Le Père Goriot",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "la-peste-camus",
+  "type": "book",
+  "label": "La Peste",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "notre-dame-de-paris-roman",
+  "type": "book",
+  "label": "Notre-Dame de Paris",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "kind": "un roman"
+ },
+ {
+  "id": "le-fantome-de-lopera",
+  "type": "book",
+  "label": "Le Fantôme de l’Opéra",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "le-seigneur-des-anneaux",
+  "type": "book",
+  "label": "Le Seigneur des anneaux",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "originalTitle": "The Lord of the Rings",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "la-chanson-de-roland",
+  "type": "book",
+  "label": "La Chanson de Roland",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "kind": "une chanson de geste"
+ },
+ {
+  "id": "harry-potter",
+  "type": "franchise",
+  "label": "Harry Potter",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "mordor",
+  "type": "fictional-place",
+  "label": "Mordor",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "bon-cop-bad-cop",
+  "type": "film",
+  "label": "Bon Cop, Bad Cop",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "monsieur-lazhar",
+  "type": "film",
+  "label": "Monsieur Lazhar",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "bachir-lazhar",
+  "type": "fictional-character",
+  "label": "Bachir Lazhar",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "gladiator-film",
+  "type": "film",
+  "label": "Gladiator",
+  "aliases": [
+   "Gladiator (2000)"
+  ],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "le-parrain",
+  "type": "film",
+  "label": "Le Parrain",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "originalTitle": "The Godfather",
+  "originalLanguage": "en"
+ },
+ {
+  "id": "le-voyage-de-chihiro",
+  "type": "film",
+  "label": "Le Voyage de Chihiro",
+  "aliases": [],
+  "categoryIds": [
+   "culture",
+   "culture.animation"
+  ],
+  "verified": false
+ },
+ {
+  "id": "timon",
+  "type": "fictional-character",
+  "label": "Timon",
+  "aliases": [],
+  "categoryIds": [
+   "culture",
+   "culture.animation"
+  ],
+  "verified": false
+ },
+ {
+  "id": "judy-hopps",
+  "type": "fictional-character",
+  "label": "Judy Hopps",
+  "aliases": [],
+  "categoryIds": [
+   "culture",
+   "culture.animation"
+  ],
+  "verified": false
+ },
+ {
+  "id": "nick-wilde",
+  "type": "fictional-character",
+  "label": "Nick Wilde",
+  "aliases": [],
+  "categoryIds": [
+   "culture",
+   "culture.animation"
+  ],
+  "verified": false
+ },
+ {
+  "id": "elliott",
+  "type": "fictional-character",
+  "label": "Elliott",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "the-legend-of-zelda",
+  "type": "video-game",
+  "label": "The Legend of Zelda",
+  "aliases": [],
+  "categoryIds": [
+   "gaming",
+   "culture"
+  ],
+  "verified": false
+ },
+ {
+  "id": "cyberpunk-2077",
+  "type": "video-game",
+  "label": "Cyberpunk 2077",
+  "aliases": [],
+  "categoryIds": [
+   "gaming",
+   "culture"
+  ],
+  "verified": false
+ },
+ {
+  "id": "genre-action-aventure",
+  "type": "genre",
+  "label": "Action-aventure",
+  "aliases": [],
+  "categoryIds": [
+   "gaming",
+   "culture"
+  ],
+  "verified": false
+ },
+ {
+  "id": "genre-jeu-de-role",
+  "type": "genre",
+  "label": "Jeu de rôle",
+  "aliases": [],
+  "categoryIds": [
+   "gaming",
+   "culture"
+  ],
+  "verified": false
+ },
+ {
+  "id": "genre-battle-royale",
+  "type": "genre",
+  "label": "Battle royale",
+  "aliases": [],
+  "categoryIds": [
+   "gaming",
+   "culture"
+  ],
+  "verified": false
+ },
+ {
+  "id": "genre-course",
+  "type": "genre",
+  "label": "Course",
+  "aliases": [],
+  "categoryIds": [
+   "gaming",
+   "culture"
+  ],
+  "verified": false
+ },
+ {
+  "id": "genre-puzzle",
+  "type": "genre",
+  "label": "Puzzle",
+  "aliases": [],
+  "categoryIds": [
+   "gaming",
+   "culture"
+  ],
+  "verified": false
+ },
+ {
+  "id": "symphonie-no-9-beethoven",
+  "type": "musical-work",
+  "label": "Neuvième symphonie de Beethoven",
+  "aliases": [
+   "La Neuvième",
+   "Symphonie n° 9",
+   "Neuvième symphonie"
+  ],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "libere-delivre",
+  "type": "song",
+  "label": "Libérée, délivrée",
+  "aliases": [
+   "Let It Go"
+  ],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "gandalf",
+  "type": "fictional-character",
+  "label": "Gandalf",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "aragorn",
+  "type": "fictional-character",
+  "label": "Aragorn",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "legolas",
+  "type": "fictional-character",
+  "label": "Legolas",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "sam-gamegie",
+  "type": "fictional-character",
+  "label": "Sam Gamegie",
+  "aliases": [
+   "Sam",
+   "Samsagace Gamegie"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "gimli",
+  "type": "fictional-character",
+  "label": "Gimli",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "boromir",
+  "type": "fictional-character",
+  "label": "Boromir",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "bilbo-sacquet",
+  "type": "fictional-character",
+  "label": "Bilbon Sacquet",
+  "aliases": [
+   "Bilbo",
+   "Bilbo Baggins",
+   "Bilbon"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "aphrodite",
+  "type": "deity",
+  "label": "Aphrodite",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false
+ },
+ {
+  "id": "hestia",
+  "type": "deity",
+  "label": "Hestia",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ares",
+  "type": "deity",
+  "label": "Arès",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false
+ },
+ {
+  "id": "minotaure",
+  "type": "mythological-figure",
+  "label": "Minotaure",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "hades",
+  "type": "mythological-figure",
+  "label": "Hadès",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false
+ },
+ {
+  "id": "bellerophon",
+  "type": "mythological-figure",
+  "label": "Bellérophon",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false
+ },
+ {
+  "id": "hercule",
+  "type": "mythological-figure",
+  "label": "Hercule",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false
+ },
+ {
+  "id": "argonautes",
+  "type": "fictional-group",
+  "label": "Argonautes",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "liliade",
+  "type": "book",
+  "label": "L’Iliade",
+  "aliases": [],
+  "categoryIds": [
+   "literature",
+   "mythology"
+  ],
+  "verified": false,
+  "article": "l’",
+  "kind": "un poème épique"
+ },
+ {
+  "id": "cendrillon",
+  "type": "book",
+  "label": "Cendrillon",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "kind": "un conte"
+ },
+ {
+  "id": "frere-tuck",
+  "type": "fictional-character",
+  "label": "Frère Tuck",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false
+ },
+ {
+  "id": "will-scarlet",
+  "type": "fictional-character",
+  "label": "Will Scarlet",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false
+ },
+ {
+  "id": "chretien-de-troyes",
+  "type": "person",
+  "label": "Chrétien de Troyes",
+  "aliases": [],
+  "categoryIds": [
+   "literature",
+   "folklore"
+  ],
+  "verified": false
+ },
+ {
+  "id": "perceval-ou-le-conte-du-graal",
+  "type": "book",
+  "label": "Perceval ou le Conte du Graal",
+  "aliases": [
+   "Le Conte du Graal"
+  ],
+  "categoryIds": [
+   "literature",
+   "folklore"
+  ],
+  "verified": false
+ },
+ {
+  "id": "rapport-durham",
+  "type": "document",
+  "label": "Rapport Durham",
+  "aliases": [
+   "Rapport Durham de 1839"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false
+ },
+ {
+  "id": "henri-iv",
+  "type": "person",
+  "label": "Henri IV",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false
+ },
+ {
+  "id": "onu",
+  "type": "organization",
+  "label": "Organisation des Nations unies",
+  "aliases": [
+   "ONU",
+   "L’ONU",
+   "Nations unies"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "prise-de-la-bastille",
+  "type": "event",
+  "label": "Prise de la Bastille",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "naufrage-du-titanic",
+  "type": "event",
+  "label": "Naufrage du Titanic",
+  "aliases": [
+   "Titanic",
+   "Le naufrage du Titanic"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "louise-forestier",
+  "type": "person",
+  "label": "Louise Forestier",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "madonna",
+  "type": "person",
+  "label": "Madonna",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "bruce-springsteen",
+  "type": "person",
+  "label": "Bruce Springsteen",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "pink-floyd",
+  "type": "band",
+  "label": "Pink Floyd",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "what-a-wonderful-world",
+  "type": "song",
+  "label": "What a Wonderful World",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "my-heart-will-go-on",
+  "type": "song",
+  "label": "My Heart Will Go On",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mon-pays",
+  "type": "song",
+  "label": "Mon pays",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "billie-jean",
+  "type": "song",
+  "label": "Billie Jean",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "no-woman-no-cry",
+  "type": "song",
+  "label": "No Woman, No Cry",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ne-me-quitte-pas",
+  "type": "song",
+  "label": "Ne me quitte pas",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "les-copains-dabord",
+  "type": "song",
+  "label": "Les Copains d’abord",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "hallelujah",
+  "type": "song",
+  "label": "Hallelujah",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lindberg",
+  "type": "song",
+  "label": "Lindberg",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "heartbreak-hotel",
+  "type": "song",
+  "label": "Heartbreak Hotel",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "la-vie-en-rose",
+  "type": "song",
+  "label": "La Vie en rose",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "non-je-ne-regrette-rien",
+  "type": "song",
+  "label": "Non, je ne regrette rien",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "like-a-prayer",
+  "type": "song",
+  "label": "Like a Prayer",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "born-in-the-usa",
+  "type": "song",
+  "label": "Born in the U.S.A.",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "respect",
+  "type": "song",
+  "label": "Respect",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "redemption-song",
+  "type": "song",
+  "label": "Redemption Song",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "suzanne",
+  "type": "song",
+  "label": "Suzanne",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "hound-dog",
+  "type": "song",
+  "label": "Hound Dog",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "summertime",
+  "type": "song",
+  "label": "Summertime",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "la-boheme-aznavour",
+  "type": "song",
+  "label": "La Bohème",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "kind-of-blue",
+  "type": "album",
+  "label": "Kind of Blue",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dark-side-of-the-moon",
+  "type": "album",
+  "label": "The Dark Side of the Moon",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "abbey-road",
+  "type": "album",
+  "label": "Abbey Road",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "star-wars-film",
+  "type": "film",
+  "label": "Star Wars",
+  "aliases": [
+   "La Guerre des étoiles",
+   "Star Wars épisode IV"
+  ],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "les-dents-de-la-mer",
+  "type": "film",
+  "label": "Les Dents de la mer",
+  "aliases": [
+   "Jaws"
+  ],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "il-etait-une-fois-dans-louest",
+  "type": "film",
+  "label": "Il était une fois dans l’Ouest",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false
+ },
+ {
+  "id": "surnom-la-mome",
+  "type": "nickname",
+  "label": "La Môme",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "surnom-le-king",
+  "type": "nickname",
+  "label": "Le King",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "surnom-satchmo",
+  "type": "nickname",
+  "label": "Satchmo",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "surnom-lady-ella",
+  "type": "nickname",
+  "label": "First Lady of Song",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "surnom-roi-de-la-pop",
+  "type": "nickname",
+  "label": "Le Roi de la pop",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "surnom-reine-de-la-pop",
+  "type": "nickname",
+  "label": "La Reine de la pop",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "surnom-le-boss",
+  "type": "nickname",
+  "label": "Le Boss",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "surnom-reine-de-la-soul",
+  "type": "nickname",
+  "label": "La Reine de la soul",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "surnom-idole-des-jeunes",
+  "type": "nickname",
+  "label": "L’idole des jeunes",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "surnom-duke",
+  "type": "nickname",
+  "label": "Duke",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "surnom-roi-soleil",
+  "type": "nickname",
+  "label": "Le Roi-Soleil",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "surnom-petit-caporal",
+  "type": "nickname",
+  "label": "Le Petit Caporal",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "les-belles-soeurs",
+  "type": "book",
+  "label": "Les Belles-Sœurs",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "kind": "une pièce de théâtre"
+ },
+ {
+  "id": "le-vaisseau-dor",
+  "type": "book",
+  "label": "Le Vaisseau d’or",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "kind": "un poème"
+ },
+ {
+  "id": "pieds-nus-dans-laube",
+  "type": "book",
+  "label": "Pieds nus dans l’aube",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "kind": "un roman"
+ },
+ {
+  "id": "kamouraska",
+  "type": "book",
+  "label": "Kamouraska",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "kind": "un roman"
+ },
+ {
+  "id": "william-shakespeare",
+  "type": "person",
+  "label": "William Shakespeare",
+  "aliases": [
+   "Shakespeare"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false
+ },
+ {
+  "id": "les-trois-ours",
+  "type": "book",
+  "label": "Les Trois Ours",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "kind": "un conte"
+ },
+ {
+  "id": "jack-et-le-haricot-magique",
+  "type": "book",
+  "label": "Jack et le Haricot magique",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "kind": "un conte"
+ },
+ {
+  "id": "tarascon",
+  "type": "city",
+  "label": "Tarascon",
+  "aliases": [],
+  "categoryIds": [
+   "geography",
+   "folklore"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "gevaudan",
+  "type": "region",
+  "label": "Gévaudan",
+  "aliases": [],
+  "categoryIds": [
+   "geography",
+   "folklore"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "nirvana",
+  "type": "band",
+  "label": "Nirvana",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fleetwood-mac",
+  "type": "band",
+  "label": "Fleetwood Mac",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "nevermind",
+  "type": "album",
+  "label": "Nevermind",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "rumours",
+  "type": "album",
+  "label": "Rumours",
+  "aliases": [],
+  "categoryIds": [
+   "music"
+  ],
+  "verified": false
+ },
+ {
+  "id": "durandal",
+  "type": "object",
+  "label": "Durandal",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false
+ },
+ {
+  "id": "egide",
+  "type": "object",
+  "label": "Égide",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "trident-de-poseidon",
+  "type": "object",
+  "label": "Trident de Poséidon",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "le-risotto",
+  "type": "dish",
+  "label": "Risotto",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "la-choucroute",
+  "type": "dish",
+  "label": "Choucroute",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "le-baklava",
+  "type": "dish",
+  "label": "Baklava",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "la-creme-brulee",
+  "type": "dish",
+  "label": "Crème brûlée",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "le-bretzel",
+  "type": "dish",
+  "label": "Bretzel",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "le-naan",
+  "type": "dish",
+  "label": "Naan",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "le-miel",
+  "type": "ingredient",
+  "label": "Miel",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "la-cannelle",
+  "type": "ingredient",
+  "label": "Cannelle",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "la-vanille",
+  "type": "ingredient",
+  "label": "Vanille",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "le-grillon",
+  "type": "animal",
+  "label": "Grillon",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "la-sauterelle",
+  "type": "animal",
+  "label": "Sauterelle",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "le-koala",
+  "type": "animal",
+  "label": "Koala",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "le-chene",
+  "type": "plant",
+  "label": "Chêne",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "le-tournesol",
+  "type": "plant",
+  "label": "Tournesol",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "le-blues",
+  "type": "music-genre",
+  "label": "Blues",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "le-flamenco",
+  "type": "music-genre",
+  "label": "Flamenco",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "le-tango",
+  "type": "music-genre",
+  "label": "Tango",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "la-crosse",
+  "type": "sport",
+  "label": "Crosse",
+  "aliases": [
+   "Lacrosse"
+  ],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "le-curling",
+  "type": "sport",
+  "label": "Curling",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "la-ringuette",
+  "type": "sport",
+  "label": "Ringuette",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "le-monopoly",
+  "type": "board-game",
+  "label": "Monopoly",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "le-scrabble",
+  "type": "board-game",
+  "label": "Scrabble",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "le-pictionary",
+  "type": "board-game",
+  "label": "Pictionary",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "le-jeu-dechecs",
+  "type": "board-game",
+  "label": "Jeu d’échecs",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "le-telescope",
+  "type": "invention",
+  "label": "Télescope",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "le-stethoscope",
+  "type": "invention",
+  "label": "Stéthoscope",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "la-condensation",
+  "type": "science-concept",
+  "label": "Condensation",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "la-fusion",
+  "type": "science-concept",
+  "label": "Fusion",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "le-magnetisme",
+  "type": "science-concept",
+  "label": "Magnétisme",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "lhibernation",
+  "type": "science-concept",
+  "label": "Hibernation",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "la-photosynthese",
+  "type": "science-concept",
+  "label": "Photosynthèse",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "la-metamorphose",
+  "type": "science-concept",
+  "label": "Métamorphose",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "le-kelvin",
+  "type": "unit",
+  "label": "Kelvin",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "le-metre",
+  "type": "unit",
+  "label": "Mètre",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "le-kilogramme",
+  "type": "unit",
+  "label": "Kilogramme",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "lhelium",
+  "type": "chemical-element",
+  "label": "Hélium",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "le-carbone",
+  "type": "chemical-element",
+  "label": "Carbone",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "symbole-ag",
+  "type": "chemical-symbol",
+  "label": "Ag",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "symbole-fe",
+  "type": "chemical-symbol",
+  "label": "Fe",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "symbole-cu",
+  "type": "chemical-symbol",
+  "label": "Cu",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "symbole-pb",
+  "type": "chemical-symbol",
+  "label": "Pb",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "les-poumons",
+  "type": "body-part",
+  "label": "Poumons",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "les-nageoires",
+  "type": "body-part",
+  "label": "Nageoires",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "les-antennes",
+  "type": "body-part",
+  "label": "Antennes",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "classe-poissons",
+  "type": "animal-class",
+  "label": "Poissons",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "classe-reptiles",
+  "type": "animal-class",
+  "label": "Reptiles",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "classe-amphibiens",
+  "type": "animal-class",
+  "label": "Amphibiens",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "classe-oiseaux",
+  "type": "animal-class",
+  "label": "Oiseaux",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "letoile-polaire",
+  "type": "celestial-body",
+  "label": "Étoile polaire",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "la-comete-de-halley",
+  "type": "celestial-body",
+  "label": "Comète de Halley",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "microsoft",
+  "type": "company",
+  "label": "Microsoft",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "nintendo-entreprise",
+  "type": "company",
+  "label": "Nintendo",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "samsung",
+  "type": "company",
+  "label": "Samsung",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "sony",
+  "type": "company",
+  "label": "Sony",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "lac-superieur",
+  "type": "lake",
+  "label": "Lac Supérieur",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "lac-ontario",
+  "type": "lake",
+  "label": "Lac Ontario",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "lac-erie",
+  "type": "lake",
+  "label": "Lac Érié",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "lac-huron",
+  "type": "lake",
+  "label": "Lac Huron",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "mont-blanc",
+  "type": "landscape",
+  "label": "Mont Blanc",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "denali",
+  "type": "landscape",
+  "label": "Denali",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "vallee-de-la-mort",
+  "type": "valley",
+  "label": "Vallée de la Mort",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "vallee-des-rois",
+  "type": "valley",
+  "label": "Vallée des Rois",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "vallee-de-la-loire",
+  "type": "valley",
+  "label": "Vallée de la Loire",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "la-gabelle",
+  "type": "tax",
+  "label": "Gabelle",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "la-taille-impot",
+  "type": "tax",
+  "label": "Taille",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "la-corvee",
+  "type": "tax",
+  "label": "Corvée",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "commission-rowell-sirois",
+  "type": "commission",
+  "label": "Commission Rowell-Sirois",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "commission-bouchard-taylor",
+  "type": "commission",
+  "label": "Commission Bouchard-Taylor",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "commission-gomery",
+  "type": "commission",
+  "label": "Commission Gomery",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "commission-charbonneau",
+  "type": "commission",
+  "label": "Commission Charbonneau",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "les-patriotes",
+  "type": "people-group",
+  "label": "Patriotes",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "les-acadiens",
+  "type": "people-group",
+  "label": "Acadiens",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "les-metis",
+  "type": "people-group",
+  "label": "Métis",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "les-filles-du-roy",
+  "type": "people-group",
+  "label": "Filles du Roy",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "le-new-deal",
+  "type": "policy",
+  "label": "New Deal",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "la-nep",
+  "type": "policy",
+  "label": "Nouvelle politique économique",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "chien",
+  "type": "animal",
+  "label": "Chien",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "taureau",
+  "type": "animal",
+  "label": "Taureau",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "iowa",
+  "type": "region",
+  "label": "Iowa",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "arles",
+  "type": "city",
+  "label": "Arles",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "giverny",
+  "type": "city",
+  "label": "Giverny",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "suffolk",
+  "type": "region",
+  "label": "Suffolk",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "nagasaki",
+  "type": "city",
+  "label": "Nagasaki",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "seville",
+  "type": "city",
+  "label": "Séville",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "lac-saint-jean",
+  "type": "region",
+  "label": "Lac-Saint-Jean",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "hera",
+  "type": "deity",
+  "label": "Héra",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "hephaistos",
+  "type": "deity",
+  "label": "Héphaïstos",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "dark-vador",
+  "type": "fictional-character",
+  "label": "Dark Vador",
+  "aliases": [
+   "Darth Vader"
+  ],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "marty-mcfly",
+  "type": "fictional-character",
+  "label": "Marty McFly",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "neo",
+  "type": "fictional-character",
+  "label": "Neo",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "jack-sparrow",
+  "type": "fictional-character",
+  "label": "Jack Sparrow",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "vito-corleone",
+  "type": "fictional-character",
+  "label": "Vito Corleone",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "jack-dawson",
+  "type": "fictional-character",
+  "label": "Jack Dawson",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "maximus",
+  "type": "fictional-character",
+  "label": "Maximus",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "rocky-balboa",
+  "type": "fictional-character",
+  "label": "Rocky Balboa",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "forrest-gump",
+  "type": "fictional-character",
+  "label": "Forrest Gump",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "mary-poppins",
+  "type": "fictional-character",
+  "label": "Mary Poppins",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "king-kong",
+  "type": "fictional-character",
+  "label": "King Kong",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "che-guevara",
+  "type": "political-figure",
+  "label": "Che Guevara",
+  "aliases": [
+   "Ernesto Guevara"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "emiliano-zapata",
+  "type": "political-figure",
+  "label": "Emiliano Zapata",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "salvador-allende",
+  "type": "political-figure",
+  "label": "Salvador Allende",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "gengis-khan",
+  "type": "political-figure",
+  "label": "Gengis Khan",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "akbar",
+  "type": "political-figure",
+  "label": "Akbar",
+  "aliases": [
+   "Akbar le Grand"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
  }
 ]

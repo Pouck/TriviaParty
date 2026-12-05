@@ -1,0 +1,4387 @@
+[
+ {
+  "id": "horse-in-tall-grass",
+  "hard": [
+   "Je peux dormir debout.",
+   "On mesure ma taille au garrot."
+  ],
+  "medium": [
+   "On me ferre pour protéger mes sabots.",
+   "On dit que je hennis."
+  ],
+  "easy": [
+   "Mon petit s’appelle le poulain."
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "wolf",
+  "hard": [
+   "Je vis et chasse en meute.",
+   "On raconte qu’une femelle de mon espèce a allaité Romulus et Rémus."
+  ],
+  "medium": [
+   "Chez Charles Perrault, je dévore une grand-mère.",
+   "Je suis l’ancêtre du chien."
+  ],
+  "easy": [
+   "Je hurle, et quand on parle de moi, on voit ma queue."
+  ],
+  "group": "mammifere",
+  "exclude": [
+   "une-louve",
+   "chien"
+  ]
+ },
+ {
+  "id": "chien",
+  "hard": [
+   "J’ai un odorat bien plus fin que celui des humains.",
+   "On m’emploie pour guider les personnes aveugles."
+  ],
+  "medium": [
+   "Je remue la queue quand je suis content.",
+   "Ma maison s’appelle une niche."
+  ],
+  "easy": [
+   "On dit de moi que je suis le meilleur ami de l’homme."
+  ],
+  "group": "mammifere",
+  "exclude": [
+   "wolf"
+  ]
+ },
+ {
+  "id": "taureau",
+  "hard": [
+   "Je donne mon nom à un signe du zodiaque.",
+   "Dans la légende, Zeus prend ma forme pour enlever Europe."
+  ],
+  "medium": [
+   "Je charge dans les arènes.",
+   "On dit qu’il faut me prendre par les cornes."
+  ],
+  "easy": [
+   "Je suis le mâle de la vache."
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "le-requin",
+  "hard": [
+   "Mon squelette est fait de cartilage.",
+   "Mes dents se remplacent tout au long de ma vie."
+  ],
+  "medium": [
+   "Mon aileron dorsal qui fend l’eau fait fuir les baigneurs."
+  ],
+  "easy": [
+   "Le grand blanc est l’un des plus célèbres membres de ma famille."
+  ],
+  "group": "mer"
+ },
+ {
+  "id": "laraignee",
+  "hard": [
+   "Je ne suis pas un insecte.",
+   "Dans la mythologie, Arachné est changée en l’un des miens."
+  ],
+  "medium": [
+   "J’ai huit pattes."
+  ],
+  "easy": [
+   "Je tisse une toile pour capturer mes proies."
+  ],
+  "group": "insecte"
+ },
+ {
+  "id": "le-corail",
+  "hard": [
+   "Je vis en colonies et l’on m’a longtemps pris pour une plante.",
+   "Je blanchis quand l’eau devient trop chaude."
+  ],
+  "medium": [
+   "Mon squelette calcaire construit de grands récifs."
+  ],
+  "easy": [
+   "La Grande Barrière d’Australie est faite de moi."
+  ],
+  "group": "mer"
+ },
+ {
+  "id": "un-grand-marlin",
+  "hard": [
+   "Je suis l’un des poissons les plus rapides.",
+   "Les pêcheurs sportifs me recherchent au large."
+  ],
+  "medium": [
+   "Dans Le Vieil Homme et la Mer, un pêcheur cubain lutte contre moi."
+  ],
+  "easy": [
+   "Mon museau forme un long rostre pointu."
+  ],
+  "group": "mer"
+ },
+ {
+  "id": "une-souris",
+  "hard": [
+   "Je suis un petit rongeur très utilisé dans les laboratoires.",
+   "On dit qu’une montagne a accouché de moi."
+  ],
+  "medium": [
+   "Le chat me poursuit.",
+   "Mon nom désigne aussi un accessoire d’ordinateur."
+  ],
+  "easy": [
+   "Quand une dent de lait tombe, une petite créature de mon espèce passe la chercher."
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "la-poule",
+  "hard": [
+   "Je descends d’un oiseau sauvage d’Asie.",
+   "Henri IV voulait, dit-on, me voir au pot chaque dimanche."
+  ],
+  "medium": [
+   "Je picore et je caquette.",
+   "Mes petits sont les poussins."
+  ],
+  "easy": [
+   "Je ponds les œufs qu’on mange le plus souvent."
+  ],
+  "group": "oiseau"
+ },
+ {
+  "id": "lours-polaire",
+  "hard": [
+   "Sous ma fourrure, ma peau est noire.",
+   "Je chasse surtout le phoque."
+  ],
+  "medium": [
+   "Je vis sur la banquise de l’Arctique."
+  ],
+  "easy": [
+   "Je suis un grand ours au pelage blanc."
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "la-luciole",
+  "hard": [
+   "Je suis un coléoptère.",
+   "Ma lumière sert à attirer un partenaire."
+  ],
+  "medium": [
+   "Les soirs d’été, je clignote dans les herbes."
+  ],
+  "easy": [
+   "On m’appelle aussi la mouche à feu."
+  ],
+  "group": "insecte"
+ },
+ {
+  "id": "le-plongeon-huard",
+  "hard": [
+   "Mon cri résonne sur les lacs du Nord.",
+   "Je marche très mal sur la terre ferme."
+  ],
+  "medium": [
+   "Je suis un oiseau aquatique à la tête noire et aux yeux rouges."
+  ],
+  "easy": [
+   "Je figure sur la pièce d’un dollar canadien."
+  ],
+  "group": "oiseau"
+ },
+ {
+  "id": "une-baleine",
+  "hard": [
+   "Certaines espèces de ma famille filtrent leur nourriture avec des fanons.",
+   "Je suis un mammifère qui chante sous l’eau."
+  ],
+  "medium": [
+   "Je souffle un jet par mon évent.",
+   "La plus grande de mon groupe, la bleue, est le plus gros animal connu."
+  ],
+  "easy": [
+   "Dans Pinocchio de Disney, Monstro en est une."
+  ],
+  "group": "mer",
+  "exclude": [
+   "lorque"
+  ]
+ },
+ {
+  "id": "la-chenille",
+  "hard": [
+   "Je grandis en muant plusieurs fois.",
+   "Je dévore des feuilles."
+  ],
+  "medium": [
+   "Je m’enferme dans une chrysalide ou un cocon."
+  ],
+  "easy": [
+   "Je deviendrai un papillon."
+  ],
+  "group": "insecte"
+ },
+ {
+  "id": "le-rat-musque",
+  "hard": [
+   "Je suis un rongeur semi-aquatique d’Amérique du Nord.",
+   "Ma queue est aplatie sur les côtés."
+  ],
+  "medium": [
+   "Je construis des huttes de plantes dans les marais."
+  ],
+  "easy": [
+   "Mon nom évoque un rat à l’odeur forte."
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "le-renard",
+  "hard": [
+   "Mon mâle et ma femelle vivent dans un terrier.",
+   "Un roman médiéval raconte mes ruses contre le loup Ysengrin."
+  ],
+  "medium": [
+   "Je flatte un corbeau pour lui prendre son fromage.",
+   "Dans Le Petit Prince, je demande à être apprivoisé."
+  ],
+  "easy": [
+   "Je suis roux, avec une queue touffue, et réputé rusé."
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "la-cigale",
+  "hard": [
+   "Mes larves passent des années sous terre.",
+   "Seuls les mâles de mon espèce chantent."
+  ],
+  "medium": [
+   "Mon chant accompagne les étés de Provence."
+  ],
+  "easy": [
+   "Chez La Fontaine, j’ai chanté tout l’été et la fourmi refuse de m’aider."
+  ],
+  "group": "insecte"
+ },
+ {
+  "id": "lorque",
+  "hard": [
+   "Je chasse en groupes familiaux qui ont leurs propres cris.",
+   "Je suis le plus grand membre de la famille des dauphins."
+  ],
+  "medium": [
+   "Mon corps est noir et blanc."
+  ],
+  "easy": [
+   "Dans le film Sauvez Willy, Willy est l’un des miens."
+  ],
+  "group": "mer",
+  "exclude": [
+   "une-baleine"
+  ]
+ },
+ {
+  "id": "la-chauve-souris",
+  "hard": [
+   "Je me repère grâce à l’écho de mes cris.",
+   "Je suis le seul mammifère capable d’un véritable vol."
+  ],
+  "medium": [
+   "Je dors la tête en bas."
+  ],
+  "easy": [
+   "Batman m’a prise pour emblème."
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "le-grillon",
+  "hard": [
+   "Je produis mon chant en frottant mes ailes.",
+   "Je vis souvent dans un petit terrier."
+  ],
+  "medium": [
+   "Dans Pinocchio, Jiminy est l’un des miens."
+  ],
+  "easy": [
+   "Je fais « cri-cri » les soirs d’été."
+  ],
+  "group": "insecte"
+ },
+ {
+  "id": "la-sauterelle",
+  "hard": [
+   "J’ai de longues antennes.",
+   "Mes organes pour entendre sont sur mes pattes avant."
+  ],
+  "medium": [
+   "Je suis souvent verte et je me cache dans l’herbe."
+  ],
+  "easy": [
+   "Mon nom dit que je me déplace par bonds."
+  ],
+  "group": "insecte"
+ },
+ {
+  "id": "le-koala",
+  "hard": [
+   "Je dors la plus grande partie de la journée.",
+   "Je suis un marsupial."
+  ],
+  "medium": [
+   "Je me nourris presque uniquement de feuilles d’eucalyptus."
+  ],
+  "easy": [
+   "Je vis en Australie et je ressemble à une peluche grise."
+  ],
+  "group": "mammifere"
+ },
+ {
+  "id": "le-soleil",
+  "hard": [
+   "Ma lumière met environ huit minutes à vous parvenir.",
+   "Je suis surtout fait d’hydrogène et d’hélium."
+  ],
+  "medium": [
+   "Huit planètes tournent autour de moi."
+  ],
+  "easy": [
+   "Je me lève à l’est."
+  ]
+ },
+ {
+  "id": "letoile-polaire",
+  "hard": [
+   "J’appartiens à la Petite Ourse.",
+   "Les navigateurs se sont longtemps guidés sur moi."
+  ],
+  "medium": [
+   "Je semble rester immobile pendant que le ciel tourne."
+  ],
+  "easy": [
+   "J’indique le nord."
+  ]
+ },
+ {
+  "id": "la-comete-de-halley",
+  "hard": [
+   "La tapisserie de Bayeux me représente.",
+   "Mon dernier passage remonte à 1986."
+  ],
+  "medium": [
+   "Un astronome anglais a prédit mon retour et m’a donné son nom."
+  ],
+  "easy": [
+   "Je suis une comète visible environ tous les 76 ans."
+  ]
+ },
+ {
+  "id": "le-havre",
+  "hard": [
+   "François Ier a fondé mon port en 1517.",
+   "Auguste Perret m’a reconstruit après la Seconde Guerre mondiale."
+  ],
+  "medium": [
+   "Je suis située à l’embouchure de la Seine."
+  ],
+  "easy": [
+   "Je suis un grand port de Normandie."
+  ],
+  "group": "ville-france"
+ },
+ {
+  "id": "arles",
+  "hard": [
+   "J’accueille chaque été de grandes rencontres de photographie.",
+   "Van Gogh a vécu chez moi dans une maison jaune."
+  ],
+  "medium": [
+   "Je possède des arènes romaines.",
+   "Je suis traversée par le Rhône."
+  ],
+  "easy": [
+   "Je suis une ville de Provence, aux portes de la Camargue."
+  ],
+  "group": "ville-france"
+ },
+ {
+  "id": "giverny",
+  "hard": [
+   "Je suis un petit village de Normandie.",
+   "Un pont japonais enjambe chez moi un bassin célèbre."
+  ],
+  "medium": [
+   "Claude Monet y a aménagé son jardin."
+  ],
+  "easy": [
+   "On vient chez moi voir la maison de Monet et ses nymphéas."
+  ],
+  "group": "ville-france"
+ },
+ {
+  "id": "nagasaki",
+  "hard": [
+   "Pendant la fermeture du Japon, les Hollandais commerçaient dans mon port.",
+   "Je suis située sur l’île de Kyushu."
+  ],
+  "medium": [
+   "J’ai été bombardée le 9 août 1945."
+  ],
+  "easy": [
+   "Je suis la seconde ville japonaise frappée par la bombe atomique."
+  ],
+  "group": "ville-japon"
+ },
+ {
+  "id": "seville",
+  "hard": [
+   "Christophe Colomb repose, dit-on, dans ma cathédrale.",
+   "Ma tour s’appelle la Giralda."
+  ],
+  "medium": [
+   "Je suis traversée par le Guadalquivir."
+  ],
+  "easy": [
+   "Je suis la grande ville d’Andalousie, patrie imaginaire d’un célèbre barbier."
+  ],
+  "group": "ville-espagne"
+ },
+ {
+  "id": "iowa",
+  "hard": [
+   "Ma capitale est Des Moines.",
+   "Je suis bordé par le Mississippi et le Missouri."
+  ],
+  "medium": [
+   "Mes champs de maïs sont immenses."
+  ],
+  "easy": [
+   "Je suis un État du Midwest américain connu pour ses caucus présidentiels."
+  ],
+  "group": "etat-us"
+ },
+ {
+  "id": "suffolk",
+  "hard": [
+   "Ma principale ville est Ipswich.",
+   "La vallée de la Stour marque ma limite sud."
+  ],
+  "medium": [
+   "Le peintre John Constable y est né."
+  ],
+  "easy": [
+   "Je suis un comté de l’est de l’Angleterre, au sud du Norfolk."
+  ],
+  "group": "comte"
+ },
+ {
+  "id": "lac-saint-jean",
+  "hard": [
+   "La rivière Saguenay sort de moi.",
+   "La ville d’Alma est l’une des miennes."
+  ],
+  "medium": [
+   "Maria Chapdelaine vit près de moi."
+  ],
+  "easy": [
+   "Je suis une région du Québec célèbre pour ses bleuets."
+  ],
+  "group": "region-canada"
+ },
+ {
+  "id": "le-quebec",
+  "hard": [
+   "Ma devise est « Je me souviens »."
+  ],
+  "medium": [
+   "Mon drapeau porte des fleurs de lys.",
+   "Le français est ma langue officielle."
+  ],
+  "easy": [
+   "Je suis la plus grande province du Canada."
+  ],
+  "group": "region-canada"
+ },
+ {
+  "id": "ontario",
+  "hard": [
+   "Mon nom viendrait d’un mot autochtone évoquant une belle eau.",
+   "Je borde la baie d’Hudson au nord."
+  ],
+  "medium": [
+   "La capitale du Canada se trouve sur mon territoire."
+  ],
+  "easy": [
+   "Je suis la province la plus peuplée du Canada, dont Toronto est la capitale."
+  ],
+  "group": "region-canada",
+  "exclude": [
+   "lac-ontario"
+  ]
+ },
+ {
+  "id": "mount-fuji",
+  "hard": [
+   "On me gravit surtout en juillet et en août.",
+   "Je suis un volcan endormi depuis le début du XVIIIe siècle."
+  ],
+  "medium": [
+   "Mon cône enneigé est un symbole national."
+  ],
+  "easy": [
+   "Je suis le plus haut sommet du Japon."
+  ],
+  "group": "montagne"
+ },
+ {
+  "id": "alps",
+  "hard": [
+   "Hannibal a franchi mes cols avec des éléphants.",
+   "Je m’étends sur huit pays."
+  ],
+  "medium": [
+   "On pratique chez moi le ski à Chamonix et à Zermatt."
+  ],
+  "easy": [
+   "Mon plus haut sommet est le mont Blanc."
+  ],
+  "group": "chaine"
+ },
+ {
+  "id": "les-carpates",
+  "hard": [
+   "Je traverse notamment la Slovaquie, l’Ukraine et la Roumanie.",
+   "Des ours et des loups vivent encore dans mes forêts."
+  ],
+  "medium": [
+   "Je décris un grand arc en Europe centrale et orientale."
+  ],
+  "easy": [
+   "La Transylvanie du comte Dracula est entourée par moi."
+  ],
+  "group": "chaine"
+ },
+ {
+  "id": "le-mont-logan",
+  "hard": [
+   "Je suis couvert de glaciers dans le parc national Kluane.",
+   "Je porte le nom d’un géologue."
+  ],
+  "medium": [
+   "Je me dresse au Yukon."
+  ],
+  "easy": [
+   "Je suis le plus haut sommet du Canada."
+  ],
+  "group": "montagne"
+ },
+ {
+  "id": "mount-kilimanjaro",
+  "hard": [
+   "Mon point culminant s’appelle le pic Uhuru.",
+   "Je suis un ancien volcan."
+  ],
+  "medium": [
+   "Mes glaciers dominent la savane et reculent."
+  ],
+  "easy": [
+   "Je suis le plus haut sommet d’Afrique."
+  ],
+  "group": "montagne"
+ },
+ {
+  "id": "mount-everest",
+  "hard": [
+   "Les Tibétains m’appellent Chomolungma.",
+   "Edmund Hillary et Tensing Norgay m’ont vaincu en 1953."
+  ],
+  "medium": [
+   "Je me dresse entre le Népal et la Chine."
+  ],
+  "easy": [
+   "Je suis le plus haut sommet du monde."
+  ],
+  "group": "montagne"
+ },
+ {
+  "id": "mont-blanc",
+  "hard": [
+   "Ma première ascension date de 1786.",
+   "Un long tunnel passe sous moi vers l’Italie."
+  ],
+  "medium": [
+   "La ville de Chamonix est à mes pieds."
+  ],
+  "easy": [
+   "Je suis le plus haut sommet des Alpes."
+  ],
+  "group": "montagne"
+ },
+ {
+  "id": "denali",
+  "hard": [
+   "On m’a longtemps appelé du nom d’un président américain, McKinley."
+  ],
+  "medium": [
+   "Je me dresse en Alaska."
+  ],
+  "easy": [
+   "Je suis le plus haut sommet d’Amérique du Nord."
+  ],
+  "group": "montagne"
+ },
+ {
+  "id": "desert-datacama",
+  "hard": [
+   "On extrayait chez moi du nitrate.",
+   "De grands télescopes profitent de mon ciel très pur."
+  ],
+  "medium": [
+   "Je m’étends le long du Pacifique, à l’ouest des Andes."
+  ],
+  "easy": [
+   "Je suis le désert du nord du Chili, l’un des plus arides au monde."
+  ],
+  "group": "desert"
+ },
+ {
+  "id": "desert-darabie",
+  "hard": [
+   "Mon grand erg de sable s’appelle le Rub al-Khali.",
+   "D’immenses gisements de pétrole entourent mes dunes."
+  ],
+  "medium": [
+   "Les Bédouins me parcourent depuis des siècles."
+  ],
+  "easy": [
+   "Je couvre la plus grande partie d’une péninsule du Moyen-Orient."
+  ],
+  "group": "desert"
+ },
+ {
+  "id": "desert-de-gobi",
+  "hard": [
+   "On a découvert chez moi des œufs de dinosaures.",
+   "Le chameau à deux bosses vit sur mes terres."
+  ],
+  "medium": [
+   "Mes hivers sont glacials."
+  ],
+  "easy": [
+   "Je m’étends entre la Mongolie et la Chine."
+  ],
+  "group": "desert"
+ },
+ {
+  "id": "desert-des-mojaves",
+  "hard": [
+   "L’arbre de Josué est l’une de mes plantes typiques.",
+   "La vallée de la Mort fait partie de moi."
+  ],
+  "medium": [
+   "La route 66 me traverse."
+  ],
+  "easy": [
+   "Je suis le désert du sud-ouest américain où brille Las Vegas."
+  ],
+  "group": "desert"
+ },
+ {
+  "id": "lac-michigan",
+  "hard": [
+   "Je suis le seul des Grands Lacs entièrement situé aux États-Unis."
+  ],
+  "medium": [
+   "Le détroit de Mackinac me relie à un lac voisin."
+  ],
+  "easy": [
+   "La ville de Chicago borde ma rive."
+  ],
+  "group": "grand-lac"
+ },
+ {
+  "id": "lac-superieur",
+  "hard": [
+   "Je me déverse par la rivière Sainte-Marie.",
+   "La ville de Thunder Bay borde ma rive."
+  ],
+  "medium": [
+   "Je suis le plus au nord et le plus froid des Grands Lacs."
+  ],
+  "easy": [
+   "Je suis le plus vaste des Grands Lacs."
+  ],
+  "group": "grand-lac"
+ },
+ {
+  "id": "lac-ontario",
+  "hard": [
+   "Le Saint-Laurent prend sa source à ma sortie."
+  ],
+  "medium": [
+   "Les eaux des chutes du Niagara se jettent chez moi."
+  ],
+  "easy": [
+   "La ville de Toronto borde ma rive."
+  ],
+  "group": "grand-lac",
+  "exclude": [
+   "ontario"
+  ]
+ },
+ {
+  "id": "lac-erie",
+  "hard": [
+   "Je suis le moins profond des Grands Lacs.",
+   "La ville de Cleveland borde ma rive."
+  ],
+  "medium": [
+   "La rivière Niagara sort de moi."
+  ],
+  "easy": [
+   "Mon nom vient d’un peuple autochtone et tient en quatre lettres."
+  ],
+  "group": "grand-lac"
+ },
+ {
+  "id": "lac-huron",
+  "hard": [
+   "La baie Georgienne fait partie de moi."
+  ],
+  "medium": [
+   "Je porte l’île Manitoulin, la plus grande île lacustre du monde."
+  ],
+  "easy": [
+   "Mon nom est celui que les Français donnaient aux Wendats."
+  ],
+  "group": "grand-lac"
+ },
+ {
+  "id": "la-baie-dhudson",
+  "hard": [
+   "La baie James me prolonge au sud.",
+   "Je gèle presque entièrement en hiver."
+  ],
+  "medium": [
+   "Je porte le nom d’un navigateur anglais abandonné par son équipage."
+  ],
+  "easy": [
+   "Une célèbre compagnie de traite des fourrures a pris mon nom."
+  ],
+  "group": "mer"
+ },
+ {
+  "id": "mer-caspienne",
+  "hard": [
+   "La Volga se jette chez moi.",
+   "On pêche chez moi l’esturgeon et son caviar."
+  ],
+  "medium": [
+   "La Russie et l’Iran sont deux de mes riverains."
+  ],
+  "easy": [
+   "Malgré mon nom, je suis le plus grand lac du monde."
+  ],
+  "group": "mer"
+ },
+ {
+  "id": "la-vallee-de-lokanagan",
+  "hard": [
+   "Un long lac occupe mon fond.",
+   "La ville de Kelowna est située chez moi."
+  ],
+  "medium": [
+   "Mes vergers et mes vignobles sont réputés."
+  ],
+  "easy": [
+   "Je suis une vallée ensoleillée de Colombie-Britannique."
+  ],
+  "group": "vallee"
+ },
+ {
+  "id": "vallee-de-la-mort",
+  "hard": [
+   "Mon point le plus bas, Badwater, est sous le niveau de la mer.",
+   "Des pierres y semblent se déplacer seules."
+  ],
+  "medium": [
+   "On a relevé chez moi des températures records."
+  ],
+  "easy": [
+   "Mon nom sinistre désigne un parc de Californie."
+  ],
+  "group": "vallee"
+ },
+ {
+  "id": "vallee-des-rois",
+  "hard": [
+   "Je suis située face à l’ancienne Thèbes.",
+   "Les tombes y sont creusées dans la roche."
+  ],
+  "medium": [
+   "Howard Carter y a fait en 1922 une découverte célèbre."
+  ],
+  "easy": [
+   "On y a trouvé le tombeau de Toutânkhamon."
+  ],
+  "group": "vallee"
+ },
+ {
+  "id": "vallee-de-la-loire",
+  "hard": [
+   "Mon paysage est inscrit au patrimoine mondial.",
+   "On me surnomme le jardin de la France."
+  ],
+  "medium": [
+   "Mes vignobles produisent le vouvray et le sancerre."
+  ],
+  "easy": [
+   "Je suis célèbre pour des châteaux comme Chambord et Chenonceau."
+  ],
+  "group": "vallee"
+ },
+ {
+  "id": "eiffel-tower",
+  "fixed": [
+   "Mes pièces de fer puddlé sont assemblées à l’aide de rivets.",
+   "Je suis construite pour l’Exposition universelle de 1889.",
+   "Je me dresse au Champ-de-Mars et porte le nom de l’entrepreneur qui m’a réalisée.",
+   "Je suis la célèbre tour métallique devenue un symbole de Paris."
+  ]
+ },
+ {
+  "id": "louis-xiv",
+  "fixed": [
+   "Mon règne dure plus de soixante-dix ans.",
+   "Je fais de Versailles le centre de ma cour.",
+   "Je suis associé à la monarchie absolue.",
+   "On me surnomme le Roi-Soleil."
+  ]
+ },
+ {
+  "id": "colosseum-building-or-site",
+  "fixed": [
+   "Mon chantier commence sous Vespasien, puis Titus m’inaugure en 80 de notre ère.",
+   "Mon plan elliptique entoure une arène et des gradins.",
+   "Des gladiateurs et des animaux ont participé aux spectacles que j’accueillais.",
+   "Je suis le célèbre amphithéâtre antique de Rome."
+  ]
+ },
+ {
+  "id": "parthenon",
+  "fixed": [
+   "Je suis construit au Ve siècle avant notre ère, à l’époque de Périclès.",
+   "Mes colonnes appartiennent principalement à l’ordre dorique.",
+   "J’étais consacré à Athéna et j’abritais une statue réalisée par Phidias.",
+   "Je suis le grand temple qui domine l’Acropole d’Athènes."
+  ]
+ },
+ {
+  "id": "la-grande-pyramide-de-kheops",
+  "fixed": [
+   "Je suis un monument funéraire de la IVe dynastie égyptienne.",
+   "Je suis la seule merveille de l’Antiquité encore largement conservée.",
+   "Deux autres grandes pyramides se dressent à mes côtés.",
+   "Une galerie ascendante mène à la chambre funéraire dite du Roi."
+  ]
+ },
+ {
+  "id": "petra",
+  "fixed": [
+   "Un système de canalisations et de citernes permettait d’utiliser l’eau dans mon environnement aride.",
+   "Je fus un important centre caravanier des Nabatéens.",
+   "Le défilé du Siq conduit à ma façade appelée le Trésor.",
+   "Je suis la célèbre cité aux façades taillées dans la roche rose, en Jordanie."
+  ]
+ },
+ {
+  "id": "angkor-wat",
+  "fixed": [
+   "Je suis construit au XIIe siècle sous le roi Suryavarman II.",
+   "À l’origine consacré à Vishnou, je deviens ensuite un lieu de culte bouddhiste.",
+   "Mes tours figurent sur le drapeau national du pays où je me trouve.",
+   "Je suis le célèbre temple khmer près de Siem Reap, au Cambodge."
+  ]
+ },
+ {
+  "id": "sydney-opera-house-building-or-site",
+  "fixed": [
+   "Le projet de mon architecte danois remporte un concours international en 1957.",
+   "Je suis construit à Bennelong Point, au bord d’un port australien.",
+   "Mes grandes coques blanches abritent des salles de spectacle.",
+   "Je réunis plusieurs scènes où se produisent des compagnies artistiques résidentes."
+  ]
+ },
+ {
+  "id": "fallingwater",
+  "fixed": [
+   "Je suis une résidence de week-end commandée par la famille Kaufmann en Pennsylvanie.",
+   "Mes terrasses en porte-à-faux s’avancent au-dessus d’un ruisseau.",
+   "Frank Lloyd Wright m’intègre directement à une cascade.",
+   "Mon nom anglais évoque l’eau qui tombe sous mes terrasses."
+  ]
+ },
+ {
+  "id": "notre-dame-de-paris-building-or-site",
+  "fixed": [
+   "Mes arcs-boutants soutiennent un édifice gothique commencé au XIIe siècle.",
+   "Trois grandes roses de vitraux font partie de mes trésors.",
+   "Victor Hugo m’a rendue célèbre dans un roman peuplé de Quasimodo et d’Esmeralda.",
+   "Je suis la grande cathédrale de l’île de la Cité, à Paris."
+  ]
+ },
+ {
+  "id": "la-sagrada-familia",
+  "fixed": [
+   "Mon chantier débute en 1882 ; Antoni Gaudí en reprend la direction l’année suivante.",
+   "Mes colonnes ramifiées évoquent une forêt de pierre.",
+   "Mes façades racontent notamment la Nativité et la Passion du Christ.",
+   "Je suis la basilique emblématique de Gaudí, à Barcelone."
+  ]
+ },
+ {
+  "id": "palace-of-versailles",
+  "fixed": [
+   "À l’origine, je suis un pavillon de chasse de Louis XIII.",
+   "Mes jardins sont étroitement associés au travail d’André Le Nôtre.",
+   "Ma galerie des Glaces est l’une de mes salles les plus célèbres.",
+   "Je suis le palais près de Paris où Louis XIV installe sa cour."
+  ]
+ },
+ {
+  "id": "le-chateau-de-chambord",
+  "fixed": [
+   "François Ier lance mon chantier en 1519.",
+   "Ma silhouette de la Renaissance rassemble tours, cheminées et terrasses.",
+   "Mon escalier à double révolution permet d’emprunter deux parcours distincts.",
+   "Je suis le célèbre château de François Ier, près de Blois."
+  ]
+ },
+ {
+  "id": "alhambra-building-or-site",
+  "fixed": [
+   "Mes palais conservent un remarquable héritage de la dynastie nasride.",
+   "Mes décors associent calligraphie, motifs géométriques et stucs sculptés.",
+   "Ma cour des Lions comporte une célèbre fontaine portée par douze lions.",
+   "Je suis l’ensemble palatial fortifié qui domine Grenade, en Espagne."
+  ]
+ },
+ {
+  "id": "taj-mahal",
+  "fixed": [
+   "Je suis un mausolée moghol élevé au XVIIe siècle.",
+   "Mon ensemble associe un jardin symétrique, du marbre blanc et des incrustations de pierres.",
+   "Shah Jahan me fait construire en mémoire de Mumtaz Mahal.",
+   "Je suis le célèbre monument de marbre blanc situé à Agra, en Inde."
+  ]
+ },
+ {
+  "id": "hagia-sophia",
+  "fixed": [
+   "L’empereur Justinien me fait reconstruire au VIe siècle.",
+   "Ma vaste coupole est un symbole de l’architecture byzantine.",
+   "Au fil de mon histoire, j’ai servi d’église, de mosquée et de musée.",
+   "Mon nom signifie « Sagesse divine » ; je me trouve à Istanbul."
+  ]
+ },
+ {
+  "id": "guernica",
+  "fixed": [
+   "J’ai été peint pour le pavillon espagnol de l’Exposition de Paris de 1937.",
+   "Je réunis un cheval, un taureau et une mère portant son enfant.",
+   "Mes noirs, blancs et gris évoquent la guerre.",
+   "Picasso m’a donné le nom d’une ville basque bombardée."
+  ]
+ },
+ {
+  "id": "la-persistance-de-la-memoire",
+  "fixed": [
+   "Je suis une petite toile surréaliste achevée en 1931.",
+   "Des fourmis se rassemblent sur un objet posé dans mon paysage.",
+   "Plusieurs de mes montres deviennent molles et se déforment.",
+   "Je suis le célèbre tableau de Salvador Dalí aux montres molles."
+  ]
+ },
+ {
+  "id": "water-lilies",
+  "fixed": [
+   "J’ai été offert à la France pour célébrer la paix après la Grande Guerre.",
+   "Mes panneaux entourent deux salles ovales.",
+   "Je représente l’eau et les plantes du jardin de Giverny.",
+   "Je suis l’ensemble de Monet au musée de l’Orangerie."
+  ]
+ },
+ {
+  "id": "arnolfini-portrait",
+  "fixed": [
+   "Une inscription affirme que mon peintre était présent en 1434.",
+   "Mon miroir convexe révèle d’autres personnages.",
+   "Je montre un couple debout et un petit chien.",
+   "De nombreux objets domestiques de la scène ont été interprétés comme des symboles."
+  ]
+ },
+ {
+  "id": "nighthawks",
+  "fixed": [
+   "Je suis une toile américaine achevée en 1942.",
+   "La rue qui m’entoure paraît déserte et obscure.",
+   "Trois clients et un serveur sont visibles derrière la grande vitre d’un café éclairé.",
+   "Je suis la célèbre scène nocturne de café peinte par Edward Hopper."
+  ]
+ },
+ {
+  "id": "la-statue-de-la-liberte",
+  "fixed": [
+   "Ma peau de cuivre recouvre une structure métallique.",
+   "Cadeau de la France aux États-Unis, je suis inaugurée en 1886.",
+   "Je porte une couronne à rayons et une torche levée.",
+   "Je suis la statue de Bartholdi dans le port de New York."
+  ]
+ },
+ {
+  "id": "the-burghers-of-calais",
+  "fixed": [
+   "J’évoque un siège pendant la guerre de Cent Ans.",
+   "Je rassemble six hommes aux expressions graves.",
+   "Mes personnages portent une corde au cou ou les clés de leur ville.",
+   "Rodin m’a créé pour les habitants qui se sont livrés pour sauver Calais."
+  ]
+ },
+ {
+  "id": "bird-in-space",
+  "fixed": [
+   "Je fais partie d’une série de sculptures de Constantin Brancusi.",
+   "Ma forme abandonne les détails anatomiques au profit d’une ligne élancée.",
+   "Je suggère l’élan du vol sans montrer de plumes ni d’ailes déployées.",
+   "Brancusi a décliné cette forme en plusieurs versions de bronze et de marbre."
+  ]
+ },
+ {
+  "id": "moai",
+  "fixed": [
+   "Nous représentons des ancêtres et pouvons être placés sur des plateformes cérémonielles.",
+   "Nos silhouettes de pierre possèdent de grandes têtes aux traits allongés.",
+   "Nous sommes associés au peuple rapanui et à son île du Pacifique.",
+   "Nous sommes les statues monumentales de l’île de Pâques."
+  ]
+ },
+ {
+  "id": "le-david-en-bronze-de-donatello",
+  "fixed": [
+   "Je suis une œuvre de la Renaissance conservée au musée du Bargello.",
+   "Je porte un chapeau et des bottes, tout en étant presque nu.",
+   "La tête de Goliath repose à mes pieds ; mon matériau est le bronze.",
+   "Ma posture déhanchée contraste avec la raideur de nombreuses figures médiévales."
+  ]
+ },
+ {
+  "id": "linsuline",
+  "fixed": [
+   "Je suis une hormone.",
+   "Je joue un rôle dans la régulation du sucre sanguin.",
+   "L’équipe de Banting travaille à mon usage médical à Toronto.",
+   "Je suis essentielle au traitement de nombreux diabétiques."
+  ]
+ },
+ {
+  "id": "imax",
+  "fixed": [
+   "Je suis un système de cinéma.",
+   "Des Canadiens ont participé à mon développement.",
+   "Je suis associé à une très grande image.",
+   "Je suis célèbre pour mes écrans géants et immersifs."
+  ]
+ },
+ {
+  "id": "louis-riel",
+  "fixed": [
+   "Né à Saint-Boniface en 1844, j’étudie au Petit Séminaire de Montréal.",
+   "Je préside le Comité national des Métis pour défendre les droits de mon peuple.",
+   "Mon gouvernement provisoire prépare une liste de droits avant la création du Manitoba en 1870.",
+   "Après la Résistance du Nord-Ouest, je suis pendu à Regina pour haute trahison en 1885.",
+   "Je suis le chef métis reconnu comme un fondateur du Manitoba."
+  ]
+ },
+ {
+  "id": "john-a-macdonald",
+  "fixed": [
+   "Né à Glasgow, j’arrive au Haut-Canada avec ma famille en 1820 et deviens avocat à Kingston.",
+   "Je forme une importante alliance politique avec George-Étienne Cartier.",
+   "Je joue un rôle central aux conférences de Charlottetown et de Québec en 1864.",
+   "Le scandale du Pacifique me fait quitter le pouvoir en 1873 ; je reviens avec la Politique nationale.",
+   "Je suis le premier premier ministre du Canada, de 1867 à 1873, puis de 1878 à 1891."
+  ]
+ },
+ {
+  "id": "samuel-de-champlain",
+  "fixed": [
+   "Né à Brouage, je cartographie une partie du littoral atlantique nord-américain.",
+   "En 1609, je combats aux côtés d’alliés autochtones contre des Haudenosaunee.",
+   "En 1629, les frères Kirke prennent le poste français que je dirige.",
+   "On me surnomme le père de la Nouvelle-France.",
+   "Je suis l’explorateur français qui fonde Québec en 1608."
+  ]
+ },
+ {
+  "id": "samuel-de-champlain",
+  "fixed": [
+   "Je cartographie des régions d’Amérique du Nord.",
+   "Je noue des alliances avec des nations autochtones.",
+   "Je participe au développement de la Nouvelle-France.",
+   "Je fonde Québec en 1608."
+  ]
+ },
+ {
+  "id": "wilfrid-laurier",
+  "fixed": [
+   "Né à Saint-Lin, je deviens chef du Parti libéral fédéral en 1887.",
+   "Je remporte les élections de 1896 en proposant un compromis sur les écoles du Manitoba.",
+   "Sous mon gouvernement, l’Alberta et la Saskatchewan deviennent des provinces et la marine canadienne est créée.",
+   "Je suis associé à l’idée que le XXe siècle appartiendrait au Canada.",
+   "Je suis le premier Canadien français à devenir premier ministre du Canada."
+  ]
+ },
+ {
+  "id": "william-lyon-mackenzie-king",
+  "fixed": [
+   "Mes journaux intimes révèlent mon intérêt pour le spiritisme et les séances avec des médiums.",
+   "Né à Berlin, aujourd’hui Kitchener, je dirige le Canada pendant la Seconde Guerre mondiale.",
+   "Je fais face à une grave crise de la conscription en 1944.",
+   "Ma formule politique est : « La conscription si nécessaire, mais pas nécessairement la conscription. »",
+   "Je suis le premier ministre canadien ayant exercé cette fonction le plus longtemps, plus de 21 ans."
+  ]
+ },
+ {
+  "id": "lester-b-pearson",
+  "fixed": [
+   "Je suis enseignant et historien avant de commencer une carrière diplomatique.",
+   "Je préside l’Assemblée générale des Nations unies en 1952.",
+   "Lors de la crise de Suez, je propose une force d’urgence des Nations unies.",
+   "Cette initiative me vaut le prix Nobel de la paix en 1957.",
+   "Premier ministre de 1963 à 1968, je dirige le gouvernement qui adopte le drapeau à la feuille d’érable."
+  ]
+ },
+ {
+  "id": "pierre-trudeau",
+  "fixed": [
+   "Juriste montréalais, je participe à la fondation de la revue Cité libre.",
+   "Élu député fédéral en 1965, je suscite la « trudeaumanie » lors de mon accession au pouvoir en 1968.",
+   "Mon gouvernement adopte la Loi sur les langues officielles et rapatrie la Constitution en 1982.",
+   "Pendant la crise d’Octobre de 1970, je réponds à un journaliste : « Just watch me. »",
+   "Je suis le quinzième premier ministre du Canada et le père de Justin Trudeau."
+  ]
+ },
+ {
+  "id": "terry-fox",
+  "fixed": [
+   "Né à Winnipeg, je grandis à Port Coquitlam ; un cancer entraîne l’amputation de ma jambe droite en 1977.",
+   "Le coureur amputé Dick Traum m’inspire à préparer une longue course de collecte de fonds.",
+   "Le 12 avril 1980, je commence à Saint-Jean, à Terre-Neuve, en trempant ma jambe artificielle dans l’Atlantique.",
+   "Après 143 jours, je dois arrêter près de Thunder Bay parce que le cancer a atteint mes poumons.",
+   "Je suis le jeune athlète canadien qui lance le Marathon de l’espoir."
+  ]
+ },
+ {
+  "id": "elsie-macgill",
+  "fixed": [
+   "Née à Vancouver en 1905, je deviens la première Canadienne diplômée en génie électrique.",
+   "À Canadian Car and Foundry, je supervise la production de chasseurs Hawker Hurricane.",
+   "Mon travail me vaut le surnom de « Queen of the Hurricanes ».",
+   "Militante pour les droits des femmes, je siège à la Commission royale d’enquête sur la situation de la femme.",
+   "Je suis l’ingénieure aéronautique canadienne surnommée la reine des Hurricane."
+  ]
+ },
+ {
+  "id": "les-miserables",
+  "fixed": [
+   "Mon auteur reprend mon écriture pendant son exil à Guernesey ; je parais en 1862.",
+   "Mes épisodes conduisent le lecteur des barricades de juin 1832 aux égouts de Paris.",
+   "L’inspecteur Javert poursuit mon personnage central, un ancien forçat.",
+   "Je suis le roman de Victor Hugo racontant le destin de Jean Valjean."
+  ]
+ },
+ {
+  "id": "les-miserables",
+  "fixed": [
+   "Je décris notamment la misère au XIXe siècle.",
+   "Javert poursuit mon personnage principal.",
+   "Cosette et Jean Valjean appartiennent à mon récit.",
+   "Je suis le grand roman de Victor Hugo sur cet ancien forçat."
+  ]
+ },
+ {
+  "id": "orgueil-et-prejuges",
+  "fixed": [
+   "Je suis un roman de Jane Austen.",
+   "Mon héroïne a quatre sœurs.",
+   "Mr Darcy occupe une place centrale dans mon intrigue.",
+   "Je raconte l’histoire d’Elizabeth Bennet."
+  ]
+ },
+ {
+  "id": "istanbul",
+  "fixed": [
+   "Le Bosphore traverse ma ville.",
+   "Je m’étends en Europe et en Asie.",
+   "J’ai porté le nom de Constantinople.",
+   "Je suis la grande ville turque où se trouve Sainte-Sophie."
+  ]
+ },
+ {
+  "id": "iron-man",
+  "fixed": [
+   "Je suis un inventeur et un homme d’affaires.",
+   "Mon assistant informatique m’aide à combattre.",
+   "Mon armure vole et porte de nombreuses armes.",
+   "Je suis Tony Stark, l’homme de fer."
+  ]
+ },
+ {
+  "id": "un-poisson-clown",
+  "fixed": [
+   "Je suis un petit poisson des récifs.",
+   "Je vis souvent près d’anémones.",
+   "Mon corps peut être orange à bandes blanches.",
+   "Nemo appartient à mon groupe."
+  ]
+ },
+ {
+  "id": "elsa",
+  "fixed": [
+   "Je cache un pouvoir que je maîtrise mal.",
+   "Ma sœur s’appelle Anna.",
+   "Je peux créer de la glace et de la neige.",
+   "Je suis la reine d’Arendelle dans La Reine des neiges."
+  ]
+ },
+ {
+  "id": "john-williams",
+  "fixed": [
+   "Je suis un compositeur américain.",
+   "J’ai souvent travaillé avec Steven Spielberg.",
+   "J’ai composé les thèmes d’Indiana Jones et de Harry Potter.",
+   "La musique de Star Wars est aussi mon œuvre."
+  ]
+ },
+ {
+  "id": "les-dents-de-la-mer",
+  "fixed": [
+   "Mon intrigue oppose la sécurité des habitants aux intérêts touristiques d’une station balnéaire.",
+   "Un policier, un biologiste marin et un pêcheur partent ensemble en mer.",
+   "La communauté d’Amity est terrorisée par un grand requin blanc.",
+   "Je suis le film de Steven Spielberg, sorti en 1975, qui a fait craindre les baignades en mer."
+  ]
+ },
+ {
+  "id": "le-fabuleux-destin-damelie-poulain",
+  "fixed": [
+   "Mon héroïne décide d’améliorer discrètement la vie des gens qu’elle observe.",
+   "Elle croise notamment un collectionneur de photos nommé Nino Quincampoix.",
+   "Audrey Tautou y joue une serveuse du quartier de Montmartre.",
+   "Je suis le film de Jean-Pierre Jeunet dont l’héroïne parisienne porte le prénom Amélie."
+  ]
+ },
+ {
+  "id": "hamlet",
+  "fixed": [
+   "Le fantôme de mon père me confie un terrible secret.",
+   "Mon oncle Claudius occupe désormais le trône.",
+   "Je cherche à venger mon père assassiné.",
+   "Je suis le prince de Danemark créé par Shakespeare."
+  ]
+ },
+ {
+  "id": "candide",
+  "fixed": [
+   "Je suis un conte philosophique.",
+   "Pangloss enseigne l’optimisme à mon héros.",
+   "Je me moque de l’idée du meilleur des mondes.",
+   "Voltaire est mon auteur."
+  ]
+ },
+ {
+  "id": "platon",
+  "fixed": [
+   "La condamnation de mon maître nourrit ma réflexion sur la justice et la cité idéale.",
+   "Je fonde à Athènes une école appelée l’Académie, vers 387 avant notre ère.",
+   "Dans l’un de mes dialogues, des prisonniers prennent les ombres d’une caverne pour la réalité.",
+   "Élève de Socrate, je deviens le maître d’Aristote."
+  ]
+ },
+ {
+  "id": "delphes",
+  "fixed": [
+   "Mon sanctuaire du mont Parnasse est associé à la maxime « Connais-toi toi-même ».",
+   "Des cités et des dirigeants viennent consulter ma prêtresse, la Pythie.",
+   "Les Grecs placent chez moi l’omphalos, symbole du centre du monde.",
+   "Je suis le célèbre sanctuaire grec de l’oracle d’Apollon."
+  ]
+ },
+ {
+  "id": "alexandre-le-grand",
+  "fixed": [
+   "Je succède à mon père Philippe II après son assassinat lors de fêtes de mariage.",
+   "Selon un récit célèbre, je tranche le nœud gordien au lieu de le dénouer.",
+   "Mes conquêtes me conduisent jusqu’à l’Indus, mais mon armée refuse d’aller plus loin.",
+   "Roi de Macédoine et conquérant de l’Empire perse, je meurs à Babylone à 32 ans."
+  ]
+ },
+ {
+  "id": "socrate",
+  "fixed": [
+   "Je fais réfléchir mes interlocuteurs en leur posant des questions.",
+   "Je n’ai laissé aucun écrit de ma main.",
+   "Je suis condamné à Athènes en 399 avant notre ère.",
+   "Platon raconte mes dialogues ; je meurs après avoir bu la ciguë."
+  ]
+ },
+ {
+  "id": "aristote",
+  "fixed": [
+   "Mes recherches portent sur de nombreux domaines du savoir.",
+   "Je fonde une école appelée le Lycée à Athènes.",
+   "J’ai étudié dans l’Académie de Platon.",
+   "J’ai été le précepteur d’Alexandre le Grand."
+  ]
+ },
+ {
+  "id": "the-great-gatsby",
+  "fixed": [
+   "Je décris les excès et les désillusions de l’Amérique des années 1920.",
+   "Nick Carraway raconte les événements depuis Long Island, où il habite près d’une vaste demeure.",
+   "Un millionnaire organise des fêtes somptueuses dans l’espoir de retrouver Daisy Buchanan.",
+   "Je suis le roman de F. Scott Fitzgerald dont le titre porte le nom de ce mystérieux millionnaire."
+  ]
+ },
+ {
+  "id": "the-great-gatsby",
+  "fixed": [
+   "Je suis un roman de Fitzgerald.",
+   "Nick Carraway est mon narrateur.",
+   "Daisy Buchanan est aimée par mon héros.",
+   "Il donne de grandes fêtes à Long Island."
+  ]
+ },
+ {
+  "id": "le-vieil-homme-et-la-mer",
+  "fixed": [
+   "Je suis un récit d’Hemingway.",
+   "Mon héros est un vieux pêcheur cubain.",
+   "Il lutte contre un grand marlin.",
+   "Ce roman publié en 1952 vaut à son auteur le prix Pulitzer en 1953."
+  ]
+ },
+ {
+  "id": "frankenstein",
+  "fixed": [
+   "Je nais d’un défi littéraire lancé lors d’un séjour près du lac Léman en 1816, puis parais en 1818.",
+   "Mon sous-titre est The Modern Prometheus, et mon récit s’ouvre sur des lettres d’un explorateur.",
+   "Une créature rejetée exige une compagne, que son créateur commence puis détruit.",
+   "Je suis le roman de Mary Shelley dans lequel Victor donne vie à une créature."
+  ]
+ },
+ {
+  "id": "frankenstein",
+  "fixed": [
+   "Je suis un roman publié en 1818.",
+   "Un savant y crée un être vivant.",
+   "Le nom du savant est souvent donné par erreur à la créature.",
+   "Mary Shelley est mon autrice."
+  ]
+ },
+ {
+  "id": "animal-farm",
+  "fixed": [
+   "Publiée en 1945, je suis une satire qui évoque la révolution russe et le stalinisme.",
+   "Un vieux verrat inspire la révolte d’animaux contre le fermier Jones.",
+   "Les cochons au pouvoir modifient peu à peu les règles pour justifier leurs privilèges.",
+   "Je suis la fable politique de George Orwell dont les animaux prennent le contrôle d’une ferme."
+  ]
+ },
+ {
+  "id": "animal-farm",
+  "fixed": [
+   "Je suis une fable politique de 1945.",
+   "Des animaux renversent leur fermier.",
+   "Des cochons prennent ensuite le pouvoir.",
+   "Je suis la ferme de George Orwell."
+  ]
+ },
+ {
+  "id": "dracula",
+  "fixed": [
+   "Je suis un roman gothique de Bram Stoker.",
+   "Jonathan Harker y visite un château.",
+   "Mon personnage célèbre vient de Transylvanie.",
+   "Il est un comte vampire."
+  ]
+ },
+ {
+  "id": "alice-au-pays-des-merveilles",
+  "fixed": [
+   "Je suis un récit de Lewis Carroll.",
+   "Une petite fille tombe dans un terrier.",
+   "Un chapelier et un chat étrange apparaissent.",
+   "John Tenniel illustre la première édition de ce récit, parue en 1865."
+  ]
+ },
+ {
+  "id": "emma-bovary",
+  "fixed": [
+   "Je vis en Normandie et supporte mal une existence provinciale éloignée de mes rêves romanesques.",
+   "Mes liaisons et mes dépenses me conduisent à une situation désespérée.",
+   "Mon histoire, publiée en revue en 1856, vaut à son auteur un procès en 1857.",
+   "Je suis l’épouse de Charles et l’héroïne de Madame Bovary, de Gustave Flaubert."
+  ]
+ },
+ {
+  "id": "madame-bovary",
+  "fixed": [
+   "Je suis un roman de Flaubert.",
+   "Mon héroïne vit en Normandie.",
+   "Elle s’ennuie auprès de son mari médecin.",
+   "Je porte le nom d’Emma et de son mari Charles Bovary."
+  ]
+ },
+ {
+  "id": "victor-hugo",
+  "fixed": [
+   "Une partie de mon exil se déroule sur l’île de Guernesey.",
+   "Je suis poète, dramaturge et romancier français du XIXe siècle.",
+   "J’écris Notre-Dame de Paris.",
+   "Je suis l’auteur des Misérables."
+  ]
+ },
+ {
+  "id": "athena",
+  "fixed": [
+   "La chouette est l’un de mes symboles.",
+   "Selon le mythe, je nais de la tête de Zeus.",
+   "Je protège la cité d’Athènes.",
+   "Je suis la déesse grecque de la sagesse."
+  ]
+ },
+ {
+  "id": "meduse",
+  "fixed": [
+   "Dans la tradition grecque ancienne, je suis l’une des trois filles de Phorcys et de Céto appelées Gorgones.",
+   "Contrairement à mes deux sœurs, je suis mortelle.",
+   "Mon regard peut changer en pierre ceux qui me regardent directement.",
+   "Gorgone à la chevelure de serpents, je suis décapitée par Persée."
+  ]
+ },
+ {
+  "id": "mars",
+  "fixed": [
+   "Mon rôle romain associe la guerre à la protection de la communauté et, dans certains rites, des champs.",
+   "Dans la légende romaine, je suis le père des jumeaux Romulus et Rémus.",
+   "Mes prêtres, les Saliens, portent des boucliers sacrés dont un aurait été envoyé du ciel.",
+   "Je suis le dieu romain de la guerre, et le mois de mars porte mon nom."
+  ]
+ },
+ {
+  "id": "neptune",
+  "fixed": [
+   "Mes tempêtes menacent les marins.",
+   "On me représente avec un trident.",
+   "Mon équivalent grec est Poséidon.",
+   "Je suis le dieu romain des mers."
+  ]
+ },
+ {
+  "id": "la-colonne-trajane",
+  "fixed": [
+   "Je commémore les campagnes romaines victorieuses contre les Daces.",
+   "Mon fût de marbre s’élève à près de 30 mètres, sans compter mon piédestal.",
+   "Un long relief en spirale raconte des marches, des travaux militaires et des combats.",
+   "Je me dresse dans le forum de l’empereur Trajan, à Rome."
+  ]
+ },
+ {
+  "id": "pantheon-rome",
+  "fixed": [
+   "Ma coupole romaine utilise un béton dont les matériaux deviennent plus légers vers le sommet.",
+   "Je possède une immense coupole de béton non armé, d’environ 43 mètres de diamètre.",
+   "Une ouverture circulaire d’environ neuf mètres, l’oculus, perce le sommet de ma coupole.",
+   "Mon portique porte le nom d’Agrippa ; mon édifice actuel appartient à l’époque d’Hadrien, et je suis aujourd’hui une église."
+  ]
+ },
+ {
+  "id": "auguste",
+  "fixed": [
+   "Mon règne ouvre une longue période de paix romaine.",
+   "Je suis l’héritier adoptif de Jules César.",
+   "Je remporte la bataille d’Actium contre Marc Antoine.",
+   "Je suis le premier empereur romain."
+  ]
+ },
+ {
+  "id": "crassus",
+  "fixed": [
+   "Ma fortune provient notamment de l’immobilier et de l’achat de biens à bas prix dans une Rome exposée aux incendies.",
+   "Je m’allie à César et à Pompée dans le premier triumvirat.",
+   "Mon expédition contre les Parthes s’achève par la défaite de Carrhes.",
+   "Romain réputé immensément riche, je suis tué en 53 avant notre ère ; un récit tardif évoque de l’or versé dans ma bouche."
+  ]
+ },
+ {
+  "id": "caton-le-jeune",
+  "fixed": [
+   "La philosophie stoïcienne inspire ma conduite dans les crises de la fin de la République.",
+   "Je m’oppose à César au nom des institutions républicaines.",
+   "Après la victoire de César, je choisis de mourir à Utique en 46 avant notre ère.",
+   "Je porte le même nom que mon arrière-grand-père, surnommé « l’Ancien », mais on me surnomme « le Jeune »."
+  ]
+ },
+ {
+  "id": "antonin-le-pieux",
+  "fixed": [
+   "Hadrien m’adopte comme successeur, à condition que j’adopte à mon tour deux jeunes héritiers.",
+   "Mon règne de 138 à 161 est relativement paisible, et je reste en Italie.",
+   "Une tradition antique loue ma bonne gestion et l’importante réserve laissée au Trésor.",
+   "Quatrième des « cinq bons empereurs », je règne entre Hadrien et Marc Aurèle."
+  ]
+ },
+ {
+  "id": "buste-darles-presume-representer-jules-cesar",
+  "fixed": [
+   "Je forme une alliance politique avec Pompée et Crassus.",
+   "Je franchis le Rubicon avec mon armée.",
+   "Je suis assassiné lors des ides de mars.",
+   "Je suis le général romain qui bat Vercingétorix à Alésia."
+  ]
+ },
+ {
+  "id": "andes",
+  "fixed": [
+   "Je suis une chaîne de montagnes.",
+   "Je traverse notamment le Pérou et le Chili.",
+   "Je longe l’ouest de l’Amérique du Sud.",
+   "Mon nom est celui de sa grande cordillère."
+  ]
+ },
+ {
+  "id": "george-washington",
+  "fixed": [
+   "Je dirige les forces américaines pendant la guerre d’indépendance.",
+   "Mon nom est celui de la capitale fédérale.",
+   "J’apparais sur le billet américain d’un dollar.",
+   "Je suis le premier président des États-Unis."
+  ]
+ },
+ {
+  "id": "abraham-lincoln",
+  "fixed": [
+   "Je suis président pendant la guerre de Sécession.",
+   "Je prononce le discours de Gettysburg.",
+   "Je suis assassiné au théâtre Ford.",
+   "Je suis associé à l’émancipation des esclaves."
+  ]
+ },
+ {
+  "id": "green-sea-turtle",
+  "fixed": [
+   "Je suis un reptile.",
+   "Je respire de l’air mais nage dans l’océan.",
+   "Les femelles pondent sur les plages.",
+   "Je porte une carapace et des pattes en nageoires."
+  ]
+ },
+ {
+  "id": "north-american-beaver",
+  "fixed": [
+   "Je suis un rongeur semi-aquatique.",
+   "Ma queue est large et aplatie.",
+   "Je coupe des arbres avec mes incisives.",
+   "Je construis des barrages."
+  ]
+ },
+ {
+  "id": "lelephant",
+  "fixed": [
+   "Je suis un grand mammifère terrestre.",
+   "Mes oreilles et mes défenses sont célèbres.",
+   "Je peux saisir des objets avec mon nez allongé.",
+   "Ce nez s’appelle une trompe."
+  ]
+ },
+ {
+  "id": "edith-piaf",
+  "fixed": [
+   "Je suis une figure de la chanson française.",
+   "Non, je ne regrette rien est un de mes succès.",
+   "Je suis surnommée la Môme.",
+   "On m’associe à La Vie en rose."
+  ]
+ },
+ {
+  "id": "tchaikovski",
+  "fixed": [
+   "Je suis un compositeur russe.",
+   "Casse-Noisette est un de mes ballets.",
+   "La Belle au bois dormant est un autre de mes ballets.",
+   "J’ai composé Le Lac des cygnes."
+  ]
+ },
+ {
+  "id": "ludwig-van-beethoven",
+  "fixed": [
+   "Je suis né à Bonn.",
+   "Ma surdité progresse pendant ma carrière.",
+   "La Cinquième et la Neuvième sont mes symphonies célèbres.",
+   "J’ai mis l’Ode à la joie en musique."
+  ]
+ },
+ {
+  "id": "boucle-dor",
+  "fixed": [
+   "Je découvre un repas et des meubles sans permission.",
+   "Je préfère ce qui n’est ni trop grand ni trop petit.",
+   "Les propriétaires de la maison sont trois ours.",
+   "Mon nom évoque ma chevelure blonde."
+  ]
+ },
+ {
+  "id": "jack",
+  "fixed": [
+   "Je reçois des graines en échange d’un animal.",
+   "Une plante géante pousse pendant la nuit.",
+   "Je rencontre un géant dans le ciel.",
+   "Je suis le héros du Haricot magique."
+  ]
+ },
+ {
+  "id": "le-petit-poucet",
+  "fixed": [
+   "Je suis le plus jeune de sept frères.",
+   "Je guide ma fratrie grâce à des cailloux.",
+   "J’échappe à un ogre et prends ses bottes.",
+   "Je suis le petit héros de Perrault nommé comme un doigt."
+  ]
+ },
+ {
+  "id": "le-tiramisu",
+  "fixed": [
+   "Je suis un dessert italien.",
+   "Je contiens souvent du mascarpone.",
+   "Le café imbibe mes biscuits.",
+   "On saupoudre généralement mon dessus de cacao."
+  ]
+ },
+ {
+  "id": "le-couscous",
+  "fixed": [
+   "Je suis un plat des cuisines du Maghreb.",
+   "Je peux accompagner viande ou légumes.",
+   "Mon élément central est constitué de petits grains.",
+   "Ces grains sont généralement faits de semoule."
+  ]
+ },
+ {
+  "id": "le-macaron",
+  "fixed": [
+   "Je suis un petit gâteau.",
+   "Mes coques sont souvent colorées.",
+   "Elles sont réunies par une garniture.",
+   "Ma version parisienne compte deux coques à base d’amande."
+  ]
+ },
+ {
+  "id": "le-mochi",
+  "fixed": [
+   "Je suis un aliment japonais.",
+   "Ma texture est souple et collante.",
+   "Je peux entourer une garniture sucrée.",
+   "Je suis fait de riz gluant pilé."
+  ]
+ },
+ {
+  "id": "aquaman",
+  "fixed": [
+   "Mes aventures se déroulent souvent sous l’eau.",
+   "Je peux communiquer avec des créatures marines.",
+   "Je porte un trident et règne sur Atlantis.",
+   "Je suis Arthur Curry, le héros aquatique de DC."
+  ]
+ },
+ {
+  "id": "wonder-woman",
+  "fixed": [
+   "Je viens de Themyscira.",
+   "Je suis une guerrière amazone.",
+   "Mes bracelets et mon lasso sont célèbres.",
+   "Je suis Diana, membre de la Ligue des justiciers."
+  ]
+ },
+ {
+  "id": "cinderella",
+  "fixed": [
+   "Je vis avec une famille qui me traite mal.",
+   "Ma marraine m’aide à aller au bal.",
+   "Je dois partir avant minuit.",
+   "Je perds une pantoufle de verre en quittant le palais."
+  ]
+ },
+ {
+  "id": "vasco-de-gama",
+  "fixed": [
+   "Je suis un navigateur portugais.",
+   "Je contourne l’Afrique par le cap de Bonne-Espérance.",
+   "Je débarque à Calicut en 1498.",
+   "J’ouvre une route maritime européenne vers l’Inde."
+  ]
+ },
+ {
+  "id": "jacques-cartier",
+  "fixed": [
+   "Je suis un navigateur de Saint-Malo.",
+   "Je traverse l’Atlantique au XVIe siècle.",
+   "Je remonte le Saint-Laurent.",
+   "Je suis l’explorateur français arrivé à Hochelaga en 1535."
+  ]
+ },
+ {
+  "id": "lantarctique",
+  "fixed": [
+   "Je suis un continent couvert en grande partie de glace.",
+   "Des équipes scientifiques y séjournent.",
+   "Le pôle Sud se trouve sur mon territoire.",
+   "Je suis le continent situé le plus au sud."
+  ]
+ },
+ {
+  "id": "colosseum-building-or-site",
+  "fixed": [
+   "Je suis une ville sur le Tibre.",
+   "On me surnomme la Ville éternelle.",
+   "Le Colisée est un de mes monuments.",
+   "Je suis la capitale de l’Italie."
+  ]
+ },
+ {
+  "id": "london",
+  "fixed": [
+   "Je suis traversée par la Tamise.",
+   "Buckingham Palace se trouve chez moi.",
+   "Big Ben est un de mes symboles.",
+   "Je suis la capitale du Royaume-Uni."
+  ]
+ },
+ {
+  "id": "totoro",
+  "fixed": [
+   "Je vis près de grands arbres.",
+   "Deux sœurs découvrent mon existence.",
+   "Je rencontre les enfants à un arrêt de bus sous la pluie.",
+   "Je suis le grand voisin gris du film de Miyazaki."
+  ]
+ },
+ {
+  "id": "kiki",
+  "fixed": [
+   "Je quitte ma famille pour apprendre à vivre seule.",
+   "Jiji est mon chat noir.",
+   "Je livre des colis en volant.",
+   "Je suis la petite sorcière sur son balai."
+  ]
+ },
+ {
+  "id": "neil-armstrong",
+  "fixed": [
+   "Je suis pilote puis astronaute.",
+   "Buzz Aldrin et Michael Collins sont mes coéquipiers.",
+   "Je commande Apollo 11.",
+   "Je suis le premier humain à marcher sur la Lune."
+  ]
+ },
+ {
+  "id": "martin-luther-king-jr",
+  "fixed": [
+   "Je suis pasteur et militant.",
+   "Je défends les droits civiques par la non-violence.",
+   "Je prononce un discours à Washington en 1963.",
+   "Ce discours est connu comme I Have a Dream."
+  ]
+ },
+ {
+  "id": "marie-antoinette",
+  "fixed": [
+   "Je suis née dans la dynastie des Habsbourg.",
+   "Je deviens reine de France.",
+   "La Révolution met fin à ma vie.",
+   "Je suis l’épouse de Louis XVI."
+  ]
+ },
+ {
+  "id": "napoleon",
+  "fixed": [
+   "Je suis né en Corse.",
+   "Je deviens Premier consul après le 18 Brumaire.",
+   "Je suis couronné empereur en 1804.",
+   "Je suis vaincu à Waterloo."
+  ]
+ },
+ {
+  "id": "charles-de-gaulle",
+  "fixed": [
+   "Je dirige la France libre pendant la guerre.",
+   "Je prononce l’appel du 18 juin 1940.",
+   "Je deviens président sous la Ve République.",
+   "On m’appelle souvent le Général."
+  ]
+ },
+ {
+  "id": "nelson-mandela",
+  "fixed": [
+   "Je lutte contre l’apartheid.",
+   "Je passe de nombreuses années en prison.",
+   "Je deviens président de l’Afrique du Sud en 1994.",
+   "On me surnomme Madiba."
+  ]
+ },
+ {
+  "id": "le-phasme",
+  "fixed": [
+   "Je mise sur le camouflage.",
+   "Je peux être confondu avec une partie de plante.",
+   "Mon corps est souvent long et fin.",
+   "Je suis l’insecte qui ressemble à une brindille."
+  ]
+ },
+ {
+  "id": "un-accordeon",
+  "fixed": [
+   "Je suis un instrument à vent.",
+   "Je porte des touches ou des boutons.",
+   "Mon soufflet s’ouvre et se ferme.",
+   "Je suis associé au bal musette."
+  ]
+ },
+ {
+  "id": "la-guitare",
+  "fixed": [
+   "Je suis un instrument à cordes pincées.",
+   "Mes modèles acoustiques ont souvent une caisse creuse.",
+   "J’ai généralement six cordes.",
+   "Je suis très présente dans le rock et la chanson."
+  ]
+ },
+ {
+  "id": "le-canadarm",
+  "fixed": [
+   "Je suis un appareil robotisé.",
+   "Je travaille dans l’espace.",
+   "J’ai été installé sur les navettes de la NASA.",
+   "Mon nom anglais rappelle le Canada et un bras."
+  ]
+ },
+ {
+  "id": "louis-armstrong",
+  "fixed": [
+   "Je viens de La Nouvelle-Orléans.",
+   "Je suis chanteur et trompettiste.",
+   "Ma voix est grave et rocailleuse.",
+   "Je chante What a Wonderful World."
+  ]
+ },
+ {
+  "id": "duke-ellington",
+  "fixed": [
+   "Je suis pianiste et compositeur.",
+   "Je dirige un grand orchestre de jazz.",
+   "Mon surnom évoque un titre de noblesse.",
+   "Je suis le Duke du jazz."
+  ]
+ },
+ {
+  "id": "b-b-king",
+  "fixed": [
+   "Je suis un grand artiste du blues.",
+   "Je joue de la guitare électrique.",
+   "Je donne à mes guitares le nom Lucille.",
+   "Mes initiales sont B. B."
+  ]
+ },
+ {
+  "id": "pikachu",
+  "fixed": [
+   "Je suis un Pokémon.",
+   "Mes joues peuvent produire de l’électricité.",
+   "Je suis un compagnon de Sacha dans le dessin animé.",
+   "Je suis jaune, avec une queue en forme d’éclair."
+  ]
+ },
+ {
+  "id": "pac-man",
+  "fixed": [
+   "Je suis un héros de jeu d’arcade.",
+   "Je mange des pastilles.",
+   "Des fantômes me poursuivent dans un labyrinthe.",
+   "Je suis un disque jaune à grande bouche."
+  ]
+ },
+ {
+  "id": "la-tarasque",
+  "fixed": [
+   "Je suis un monstre d’une légende provençale.",
+   "Sainte Marthe est associée à mon histoire.",
+   "Des fêtes me font défiler à Tarascon.",
+   "Mon nom rappelle celui de cette ville."
+  ]
+ },
+ {
+  "id": "ys",
+  "fixed": [
+   "Je suis une ville de légende bretonne.",
+   "Le roi Gradlon est lié à mon histoire.",
+   "Dahut apparaît dans plusieurs versions du récit.",
+   "Je suis la cité engloutie sous la mer."
+  ]
+ },
+ {
+  "id": "melusine-fictional-character",
+  "fixed": [
+   "Je suis une fée de récits médiévaux.",
+   "Je suis associée à Lusignan.",
+   "Un interdit protège mon intimité.",
+   "Je peux apparaître moitié femme, moitié serpent."
+  ]
+ },
+ {
+  "id": "la-bete-du-gevaudan",
+  "fixed": [
+   "Mon histoire se déroule au XVIIIe siècle.",
+   "Des attaques frappent une région de France.",
+   "Mon identité exacte reste discutée.",
+   "Mon nom est associé à celui d’une ancienne province du Massif central."
+  ]
+ },
+ {
+  "id": "les-korrigans",
+  "fixed": [
+   "Je suis un être du folklore breton.",
+   "Je suis souvent petit et facétieux.",
+   "On m’associe aux lieux et aux nuits mystérieuses.",
+   "Mon nom commence par « korri »."
+  ]
+ },
+ {
+  "id": "michel-tremblay",
+  "fixed": [
+   "Je suis un auteur montréalais.",
+   "Le Plateau-Mont-Royal occupe une grande place dans mon œuvre.",
+   "Mon théâtre a donné une place importante au joual.",
+   "Je suis l’auteur des Belles-Sœurs."
+  ]
+ },
+ {
+  "id": "gabrielle-roy",
+  "fixed": [
+   "Je suis née à Saint-Boniface, au Manitoba.",
+   "J’ai aussi travaillé comme institutrice.",
+   "Mon premier roman décrit Saint-Henri à Montréal.",
+   "J’ai écrit Bonheur d’occasion."
+  ]
+ },
+ {
+  "id": "emile-nelligan",
+  "fixed": [
+   "Je suis un poète de Montréal.",
+   "J’écris surtout à la fin du XIXe siècle.",
+   "Soir d’hiver est un de mes poèmes célèbres.",
+   "On m’associe au Vaisseau d’or."
+  ]
+ },
+ {
+  "id": "felix-leclerc",
+  "fixed": [
+   "Je suis écrivain, chanteur et guitariste.",
+   "Je suis associé à l’île d’Orléans.",
+   "J’ai écrit Pieds nus dans l’aube.",
+   "Mon prénom a donné son nom aux trophées de l’ADISQ."
+  ]
+ },
+ {
+  "id": "felix-leclerc",
+  "fixed": [
+   "Je suis écrivain et chansonnier.",
+   "Je m’accompagne souvent à la guitare.",
+   "Je suis associé à l’île d’Orléans.",
+   "Les trophées de l’ADISQ portent mon prénom."
+  ]
+ },
+ {
+  "id": "son-goku",
+  "fixed": [
+   "Je suis un Saiyan élevé sur Terre.",
+   "Je m’entraîne pour affronter des adversaires puissants.",
+   "Le Kamehameha est ma technique célèbre.",
+   "Je suis le héros principal de Dragon Ball."
+  ]
+ },
+ {
+  "id": "sailor-moon",
+  "fixed": [
+   "Dans ma vie quotidienne, je suis Usagi Tsukino.",
+   "Luna, une chatte parlante, m’accompagne.",
+   "Je combats avec les guerrières Sailor.",
+   "Je suis la guerrière associée à la Lune."
+  ]
+ },
+ {
+  "id": "naruto-uzumaki",
+  "fixed": [
+   "Je grandis dans le village de Konoha.",
+   "J’ai un démon-renard scellé en moi.",
+   "Je rêve de devenir Hokage.",
+   "Je suis le ninja blond qui adore les ramen."
+  ]
+ },
+ {
+  "id": "ennio-morricone",
+  "fixed": [
+   "Je suis un compositeur italien.",
+   "Ma musique de cinéma utilise parfois des sons inattendus.",
+   "Sergio Leone est un de mes collaborateurs célèbres.",
+   "J’ai composé pour Le Bon, la Brute et le Truand."
+  ]
+ },
+ {
+  "id": "celine-dion",
+  "fixed": [
+   "Je viens de Charlemagne, au Québec.",
+   "Je chante en français et en anglais.",
+   "Je remporte l’Eurovision pour la Suisse en 1988.",
+   "J’interprète My Heart Will Go On pour Titanic."
+  ]
+ },
+ {
+  "id": "gilles-vigneault",
+  "fixed": [
+   "Je viens de Natashquan.",
+   "La langue française et le Québec occupent mon œuvre.",
+   "Je chante Mon pays.",
+   "J’ai écrit Gens du pays."
+  ]
+ },
+ {
+  "id": "penelope",
+  "fixed": [
+   "Des prétendants veulent m’épouser.",
+   "Je défais la nuit ce que je tisse le jour.",
+   "Télémaque est mon fils.",
+   "Je suis l’épouse qui attend Ulysse."
+  ]
+ },
+ {
+  "id": "cyclope",
+  "fixed": [
+   "Je vis dans une grotte avec mes troupeaux.",
+   "Poséidon est mon père.",
+   "Un voyageur me dit s’appeler Personne.",
+   "Je suis le Cyclope aveuglé par Ulysse."
+  ]
+ },
+ {
+  "id": "circe",
+  "fixed": [
+   "Je vis sur l’île d’Ééa.",
+   "Je possède des pouvoirs magiques.",
+   "Je transforme des marins en cochons.",
+   "Je suis la magicienne rencontrée par Ulysse."
+  ]
+ },
+ {
+  "id": "ostrich-close-up",
+  "fixed": [
+   "Je viens d’Afrique.",
+   "Je cours très vite sur deux grandes pattes.",
+   "Je ponds les plus gros œufs des oiseaux vivants.",
+   "Je suis le plus grand oiseau, mais je ne vole pas."
+  ]
+ },
+ {
+  "id": "les-beatles",
+  "fixed": [
+   "Nous sommes un groupe de Liverpool.",
+   "Nos quatre membres sont devenus mondialement connus.",
+   "Nous avons enregistré Abbey Road.",
+   "Nous sommes John, Paul, George et Ringo."
+  ]
+ },
+ {
+  "id": "michael-jackson",
+  "fixed": [
+   "J’ai commencé avec mes frères.",
+   "Ma danse moonwalk est célèbre.",
+   "Billie Jean est un de mes succès.",
+   "Je suis le chanteur de Thriller."
+  ]
+ },
+ {
+  "id": "bob-marley",
+  "fixed": [
+   "Je suis un artiste jamaïcain.",
+   "Les Wailers m’accompagnent.",
+   "Le reggae a porté ma musique dans le monde.",
+   "Je chante notamment Three Little Birds."
+  ]
+ },
+ {
+  "id": "common-raven",
+  "fixed": [
+   "Je joue un rôle de transformateur dans des récits haïdas.",
+   "Je peux prendre une forme humaine.",
+   "Mon plumage est noir.",
+   "Je suis l’oiseau appelé Raven en anglais."
+  ]
+ },
+ {
+  "id": "la-lune",
+  "fixed": [
+   "Je ne produis pas ma propre lumière visible.",
+   "Mes phases changent au fil des semaines.",
+   "Apollo 11 a atteint ma surface.",
+   "Je suis le satellite naturel de la Terre."
+  ]
+ },
+ {
+  "id": "albert-einstein",
+  "fixed": [
+   "Je suis un physicien.",
+   "Mon visage aux cheveux blancs est célèbre.",
+   "E = mc² est associé à mon travail.",
+   "J’ai développé la relativité."
+  ]
+ },
+ {
+  "id": "excalibur",
+  "fixed": [
+   "Je suis un objet lié à la royauté légendaire.",
+   "La Dame du Lac m’est associée dans plusieurs versions.",
+   "Arthur me porte au combat.",
+   "Je suis son épée célèbre."
+  ]
+ },
+ {
+  "id": "common-octopus",
+  "fixed": [
+   "Je suis un mollusque.",
+   "Je peux changer rapidement d’apparence.",
+   "Je peux projeter de l’encre.",
+   "Je possède huit bras à ventouses."
+  ]
+ },
+ {
+  "id": "la-baleine-bleue",
+  "fixed": [
+   "Je suis un mammifère des océans.",
+   "Je me nourris surtout de krill.",
+   "Je respire à la surface.",
+   "Je suis le plus grand animal vivant."
+  ]
+ },
+ {
+  "id": "seahorse",
+  "fixed": [
+   "Je suis un poisson.",
+   "Le mâle porte les œufs dans une poche.",
+   "Ma queue s’enroule autour de supports.",
+   "Ma tête ressemble à celle d’un cheval."
+  ]
+ },
+ {
+  "id": "le-kangourou",
+  "fixed": [
+   "Je suis associé à l’Australie.",
+   "Je me déplace souvent en bondissant.",
+   "Ma queue m’aide à garder l’équilibre.",
+   "Mon petit grandit dans une poche."
+  ]
+ },
+ {
+  "id": "platypus",
+  "fixed": [
+   "Je vis en Australie.",
+   "Je suis un mammifère qui pond des œufs.",
+   "Mes pattes sont palmées.",
+   "Mon bec ressemble à celui d’un canard."
+  ]
+ },
+ {
+  "id": "jacques-brel",
+  "fixed": [
+   "Je suis un chanteur belge francophone.",
+   "Je suis célèbre pour ma présence intense sur scène.",
+   "Je chante Amsterdam.",
+   "J’ai écrit Ne me quitte pas."
+  ]
+ },
+ {
+  "id": "georges-brassens",
+  "fixed": [
+   "Je chante souvent avec une guitare.",
+   "Mes textes jouent avec la poésie et l’ironie.",
+   "Je suis lié à la ville de Sète.",
+   "Je suis l’auteur des Copains d’abord."
+  ]
+ },
+ {
+  "id": "charles-aznavour",
+  "fixed": [
+   "Mes racines familiales sont arméniennes.",
+   "Je chante notamment Emmenez-moi.",
+   "Hier encore fait partie de mes succès.",
+   "Je suis l’interprète de La Bohème."
+  ]
+ },
+ {
+  "id": "antonio-vivaldi",
+  "fixed": [
+   "Je suis un compositeur italien.",
+   "On me surnomme le Prêtre roux.",
+   "Je suis violoniste.",
+   "J’ai composé Les Quatre Saisons."
+  ]
+ },
+ {
+  "id": "mozart",
+  "fixed": [
+   "Je suis né à Salzbourg.",
+   "Je compose dès mon enfance.",
+   "J’ai écrit Les Noces de Figaro.",
+   "Je suis le compositeur de La Flûte enchantée."
+  ]
+ },
+ {
+  "id": "robin-des-bois",
+  "fixed": [
+   "Mon histoire se déroule en Angleterre médiévale.",
+   "Le shérif de Nottingham est mon adversaire.",
+   "Je suis un archer associé à Sherwood.",
+   "Je suis le hors-la-loi qui aide les pauvres."
+  ]
+ },
+ {
+  "id": "humpty-dumpty",
+  "fixed": [
+   "Je suis un personnage d’une comptine anglaise.",
+   "Je m’assieds en hauteur avant de tomber.",
+   "Les hommes du roi ne peuvent me réparer.",
+   "Je suis souvent représenté comme un œuf."
+  ]
+ },
+ {
+  "id": "barbe-bleue",
+  "fixed": [
+   "Je suis un riche personnage inquiétant.",
+   "Je remets à mon épouse une clé interdite.",
+   "Une chambre révèle le sort de mes anciennes femmes.",
+   "Je suis l’homme à la barbe d’une couleur inhabituelle."
+  ]
+ },
+ {
+  "id": "une-pizza",
+  "fixed": [
+   "Je suis célèbre dans la cuisine italienne.",
+   "Je suis cuite au four.",
+   "Une pâte porte ma garniture.",
+   "Tomate et mozzarella me composent souvent."
+  ]
+ },
+ {
+  "id": "la-poutine",
+  "fixed": [
+   "Je suis associée au Québec.",
+   "Ma sauce est souvent brune.",
+   "Je contiens du fromage en grains.",
+   "Je réunis ce fromage, la sauce et des frites."
+  ]
+ },
+ {
+  "id": "le-sushi",
+  "fixed": [
+   "Je viens du Japon.",
+   "Je ne contiens pas toujours de poisson cru.",
+   "Mon riz est vinaigré.",
+   "Je suis servi en bouchées, parfois entourées d’algue."
+  ]
+ },
+ {
+  "id": "un-croissant",
+  "fixed": [
+   "Je suis une viennoiserie.",
+   "Ma pâte est généralement feuilletée.",
+   "Je suis souvent mangé au petit-déjeuner.",
+   "Ma forme rappelle une lune partielle."
+  ]
+ },
+ {
+  "id": "un-taco",
+  "fixed": [
+   "Je suis un plat mexicain.",
+   "Je peux contenir viande, légumes et salsa.",
+   "Ma garniture repose sur une tortilla.",
+   "Mon nom compte quatre lettres et commence par T."
+  ]
+ },
+ {
+  "id": "marco-polo",
+  "fixed": [
+   "Je viens de Venise.",
+   "Mon voyage me conduit vers l’Asie.",
+   "Je séjourne dans l’empire de Kubilai Khan.",
+   "Je suis le voyageur associé au Livre des merveilles."
+  ]
+ },
+ {
+  "id": "roald-amundsen",
+  "fixed": [
+   "Je suis un explorateur norvégien.",
+   "Je mène des expéditions dans les régions polaires.",
+   "Mon équipe arrive avant celle de Scott.",
+   "J’atteins le pôle Sud en décembre 1911."
+  ]
+ },
+ {
+  "id": "le-sahara",
+  "fixed": [
+   "Je couvre une grande partie du nord de l’Afrique.",
+   "Mon climat est très aride.",
+   "Je ne suis pas le plus grand désert si l’on compte les déserts polaires.",
+   "Je suis le plus grand désert chaud."
+  ]
+ },
+ {
+  "id": "le-japon",
+  "fixed": [
+   "Je suis un pays insulaire d’Asie.",
+   "Honshū est ma plus grande île.",
+   "Le mont Fuji est mon sommet emblématique.",
+   "Ma capitale est Tokyo."
+  ]
+ },
+ {
+  "id": "tokyo",
+  "fixed": [
+   "Je me trouve sur l’île de Honshū.",
+   "Je suis une immense métropole asiatique.",
+   "Kyoto a été une ancienne capitale de mon pays.",
+   "Je suis la capitale du Japon."
+  ]
+ },
+ {
+  "id": "jeanne-darc",
+  "fixed": [
+   "Je viens de Domrémy.",
+   "Je participe à la guerre de Cent Ans.",
+   "J’aide les forces françaises à Orléans.",
+   "On m’appelle la Pucelle d’Orléans."
+  ]
+ },
+ {
+  "id": "jeanne-darc",
+  "fixed": [
+   "Je viens de Domrémy.",
+   "Je participe à la guerre de Cent Ans.",
+   "Je contribue à la levée du siège d’Orléans.",
+   "Je suis la jeune héroïne appelée la Pucelle."
+  ]
+ },
+ {
+  "id": "francois-ier",
+  "fixed": [
+   "Je règne pendant la Renaissance.",
+   "Marignan marque le début de mon règne.",
+   "J’accueille Léonard de Vinci en France.",
+   "Mon prénom est François et je suis le premier de ce nom."
+  ]
+ },
+ {
+  "id": "coccinella-septempunctata",
+  "fixed": [
+   "Je suis un petit coléoptère.",
+   "Je mange souvent des pucerons.",
+   "Mes ailes visibles sont souvent rouges à points noirs.",
+   "On m’appelle parfois la bête à bon Dieu."
+  ]
+ },
+ {
+  "id": "western-honey-bee",
+  "fixed": [
+   "Je visite les fleurs.",
+   "Je participe à la pollinisation.",
+   "Certaines de mes espèces vivent dans des ruches.",
+   "L’abeille domestique produit du miel."
+  ]
+ },
+ {
+  "id": "un-violon",
+  "fixed": [
+   "Je suis un instrument à cordes.",
+   "On me tient entre l’épaule et le menton.",
+   "On me joue souvent avec un archet.",
+   "Je suis plus petit que le violoncelle."
+  ]
+ },
+ {
+  "id": "le-piano",
+  "fixed": [
+   "Je suis un instrument à clavier.",
+   "Des marteaux frappent mes cordes.",
+   "J’ai généralement des touches noires et blanches.",
+   "Un modèle courant possède 88 touches."
+  ]
+ },
+ {
+  "id": "une-harpe",
+  "fixed": [
+   "Je suis un instrument à cordes pincées.",
+   "Mon cadre est souvent triangulaire.",
+   "Je possède de nombreuses cordes de tailles différentes.",
+   "Je suis souvent représentée avec les anges."
+  ]
+ },
+ {
+  "id": "joseph-armand-bombardier",
+  "fixed": [
+   "Je viens de Valcourt.",
+   "Je développe des véhicules adaptés à l’hiver.",
+   "Mes véhicules peuvent transporter des gens sur la neige.",
+   "Mon nom est celui d’une célèbre entreprise québécoise."
+  ]
+ },
+ {
+  "id": "miles-davis",
+  "fixed": [
+   "Je suis un musicien américain de jazz.",
+   "Mon instrument principal est la trompette.",
+   "J’ai exploré plusieurs styles, dont le jazz électrique.",
+   "Mon album Kind of Blue est célèbre."
+  ]
+ },
+ {
+  "id": "ella-fitzgerald",
+  "fixed": [
+   "Je suis une grande chanteuse de jazz.",
+   "Je suis célèbre pour le scat.",
+   "J’ai enregistré avec Louis Armstrong.",
+   "On me surnomme la First Lady of Song."
+  ]
+ },
+ {
+  "id": "anne-hebert",
+  "fixed": [
+   "Je suis poète et romancière.",
+   "J’ai notamment écrit Les Chambres de bois.",
+   "Les Fous de Bassan appartient à mon œuvre.",
+   "Je suis l’autrice de Kamouraska."
+  ]
+ },
+ {
+  "id": "monkey-d-luffy",
+  "fixed": [
+   "Je rassemble un équipage de pirates.",
+   "Un fruit du démon a rendu mon corps élastique.",
+   "Je cherche le trésor One Piece.",
+   "Je suis le capitaine au chapeau de paille."
+  ]
+ },
+ {
+  "id": "hulk",
+  "fixed": [
+   "Une exposition aux rayons gamma change ma vie.",
+   "Dans ma vie humaine, je suis un scientifique.",
+   "La colère déclenche ma transformation.",
+   "Je suis le géant vert associé à Bruce Banner."
+  ]
+ },
+ {
+  "id": "joe-hisaishi",
+  "fixed": [
+   "Je suis un compositeur japonais.",
+   "J’écris souvent pour le cinéma d’animation.",
+   "Je collabore régulièrement avec Hayao Miyazaki.",
+   "J’ai composé la musique de Mon voisin Totoro."
+  ]
+ },
+ {
+  "id": "leonard-cohen",
+  "fixed": [
+   "Je suis né à Montréal.",
+   "Je suis aussi poète et romancier.",
+   "Suzanne fait partie de mes chansons.",
+   "J’ai écrit Hallelujah."
+  ]
+ },
+ {
+  "id": "robert-charlebois",
+  "fixed": [
+   "Je suis un artiste québécois aux spectacles énergiques.",
+   "J’allie chanson et rock.",
+   "Je chante Lindberg avec Louise Forestier.",
+   "J’interprète Je reviendrai à Montréal."
+  ]
+ },
+ {
+  "id": "le-colibri",
+  "fixed": [
+   "Je suis un petit oiseau des Amériques.",
+   "Mes ailes battent très rapidement.",
+   "Je me nourris souvent de nectar.",
+   "Je peux rester en vol devant une fleur."
+  ]
+ },
+ {
+  "id": "indian-peafowl",
+  "fixed": [
+   "Je suis un oiseau au cri puissant.",
+   "Le mâle porte des plumes aux motifs en forme d’yeux.",
+   "Il déploie sa traîne pour séduire.",
+   "Je suis l’oiseau qui fait la roue."
+  ]
+ },
+ {
+  "id": "le-manchot",
+  "fixed": [
+   "Mes ailes sont adaptées à la nage.",
+   "Je vis dans l’hémisphère Sud.",
+   "Je ne vole pas.",
+   "On me confond souvent avec le pingouin."
+  ]
+ },
+ {
+  "id": "le-pic",
+  "fixed": [
+   "Je cherche souvent des insectes dans le bois.",
+   "Je grimpe sur les troncs.",
+   "Mon bec frappe les arbres.",
+   "Mon nom français commence comme celui d’un outil pointu."
+  ]
+ },
+ {
+  "id": "freddie-mercury",
+  "fixed": [
+   "Je suis né sous le nom Farrokh Bulsara.",
+   "J’ai une voix très reconnaissable.",
+   "J’ai écrit Bohemian Rhapsody.",
+   "Je suis le chanteur emblématique de Queen."
+  ]
+ },
+ {
+  "id": "elvis-presley",
+  "fixed": [
+   "Graceland est ma célèbre demeure.",
+   "Je mêle notamment rock, country et gospel.",
+   "Je suis associé à Memphis.",
+   "On me surnomme le King."
+  ]
+ },
+ {
+  "id": "green-sea-turtle",
+  "fixed": [
+   "Dans le récit oneida, je reste au-dessus de l’eau.",
+   "Je reçois la Femme du Ciel.",
+   "La terre grandit sur mon dos.",
+   "Le nom Turtle Island rappelle mon rôle."
+  ]
+ },
+ {
+  "id": "glooscap",
+  "fixed": [
+   "Je suis un héros de récits wabanaki.",
+   "Je suis notamment associé à la tradition mi’kmaq.",
+   "Une Première Nation de Nouvelle-Écosse porte mon nom.",
+   "Dans les récits, je façonne le monde et viens en aide aux humains."
+  ]
+ },
+ {
+  "id": "mars-planet",
+  "fixed": [
+   "Je suis une planète du Système solaire.",
+   "Je possède Phobos et Déimos comme lunes.",
+   "Des robots explorent ma surface.",
+   "On me surnomme la planète rouge."
+  ]
+ },
+ {
+  "id": "le-microscope",
+  "fixed": [
+   "Je suis un appareil scientifique.",
+   "Je permets d’observer ce qui est très petit.",
+   "On m’utilise pour étudier des cellules.",
+   "Mes lentilles agrandissent l’image d’un échantillon."
+  ]
+ },
+ {
+  "id": "arthur",
+  "fixed": [
+   "Je rassemble de célèbres chevaliers.",
+   "Ma cour est associée à Camelot.",
+   "Guenièvre est mon épouse.",
+   "Je suis le roi de la Table ronde."
+  ]
+ },
+ {
+  "id": "merlin",
+  "fixed": [
+   "Je connais des secrets et des prophéties.",
+   "J’aide à préparer le règne d’un jeune souverain.",
+   "Je conseille Arthur.",
+   "Je suis l’enchanteur de la légende arthurienne."
+  ]
+ },
+ {
+  "id": "le-graal",
+  "fixed": [
+   "Je suis au centre d’une quête spirituelle.",
+   "Plusieurs chevaliers tentent de me retrouver.",
+   "Je suis souvent représenté comme une coupe sacrée.",
+   "Je suis l’objet recherché par les chevaliers de la Table ronde."
+  ]
+ },
+ {
+  "id": "lancelot",
+  "fixed": [
+   "Je suis un chevalier de la Table ronde.",
+   "Mon fils est Galahad.",
+   "J’aime la reine Guenièvre.",
+   "Mon surnom est « du Lac »."
+  ]
+ },
+ {
+  "id": "panda",
+  "fixed": [
+   "Je vis à l’état sauvage en Chine.",
+   "Mon pelage est noir et blanc.",
+   "Je mange surtout du bambou.",
+   "Je suis le célèbre ours associé à ce régime."
+  ]
+ },
+ {
+  "id": "asterix-fictional-character",
+  "fixed": [
+   "Je vis dans un village qui résiste à Rome.",
+   "Mon meilleur ami porte des menhirs.",
+   "Une potion me donne une force extraordinaire.",
+   "Je suis le petit guerrier gaulois au casque ailé."
+  ]
+ },
+ {
+  "id": "professeur-tournesol",
+  "fixed": [
+   "Mes inventions créent parfois des problèmes.",
+   "Je vis avec les amis de Tintin à Moulinsart.",
+   "Ma surdité provoque des malentendus.",
+   "Je suis le professeur au chapeau vert et au pendule."
+  ]
+ },
+ {
+  "id": "gargamel",
+  "fixed": [
+   "Je vis avec un chat.",
+   "Je tente sans cesse de capturer un petit peuple.",
+   "Mes ennemis sont les Schtroumpfs.",
+   "Je suis le sorcier accompagné d’Azraël."
+  ]
+ },
+ {
+  "id": "spirou",
+  "fixed": [
+   "Mes aventures paraissent dans un journal portant mon nom.",
+   "Un écureuil appelé Spip m’accompagne.",
+   "Fantasio est mon grand ami.",
+   "Je suis le héros en costume rouge de groom."
+  ]
+ },
+ {
+  "id": "les-dalton",
+  "fixed": [
+   "Nous sommes quatre frères hors-la-loi.",
+   "Nos tailles forment un escalier.",
+   "Joe est le plus petit et Averell le plus grand.",
+   "Nous affrontons souvent Lucky Luke."
+  ]
+ },
+ {
+  "id": "le-chat-botte",
+  "fixed": [
+   "Je suis l’héritage d’un fils de meunier.",
+   "Je fais passer mon maître pour un marquis.",
+   "Je piège un ogre capable de se transformer.",
+   "Je suis le chat qui porte des bottes."
+  ]
+ },
+ {
+  "id": "la-belle-au-bois-dormant",
+  "fixed": [
+   "Une fée me condamne lors de ma naissance.",
+   "Je me pique à un fuseau.",
+   "Je dors pendant cent ans.",
+   "Mon nom évoque une belle endormie dans un bois."
+  ]
+ },
+ {
+  "id": "superman",
+  "fixed": [
+   "J’ai été envoyé sur Terre alors que j’étais bébé.",
+   "Je travaille comme journaliste.",
+   "La kryptonite affaiblit mes pouvoirs.",
+   "Je suis Clark Kent, le héros à la cape rouge."
+  ]
+ },
+ {
+  "id": "batman",
+  "fixed": [
+   "Je n’ai pas de super-pouvoirs.",
+   "Alfred m’aide dans ma double vie.",
+   "Je protège Gotham depuis la Batcave.",
+   "Je suis Bruce Wayne, le Chevalier noir."
+  ]
+ },
+ {
+  "id": "ariel",
+  "fixed": [
+   "Je collectionne les objets du monde des humains.",
+   "Mon père est le roi Triton.",
+   "Je rêve de vivre sur terre avec le prince Éric.",
+   "Je suis La Petite Sirène de Disney."
+  ]
+ },
+ {
+  "id": "mulan",
+  "fixed": [
+   "Je prends la place de mon père dans l’armée.",
+   "Je me déguise pour pouvoir combattre.",
+   "Le petit dragon Mushu m’accompagne.",
+   "Je suis l’héroïne chinoise d’un film Disney."
+  ]
+ },
+ {
+  "id": "belle",
+  "fixed": [
+   "J’aime lire et rêve d’une autre vie.",
+   "Je suis retenue dans un château enchanté.",
+   "Lumière et Big Ben m’accueillent.",
+   "Je suis l’héroïne de La Belle et la Bête."
+  ]
+ },
+ {
+  "id": "stitch",
+  "fixed": [
+   "Je suis une expérience extraterrestre.",
+   "Mon numéro est 626.",
+   "Une petite fille d’Hawaï m’adopte.",
+   "Je suis le compagnon bleu de Lilo."
+  ]
+ },
+ {
+  "id": "laustralie",
+  "fixed": [
+   "Je suis un pays de l’hémisphère Sud.",
+   "Je suis célèbre pour mes marsupiaux.",
+   "Sydney abrite mon célèbre opéra.",
+   "Ma capitale est Canberra."
+  ]
+ },
+ {
+  "id": "paris",
+  "fixed": [
+   "Je suis traversée par la Seine.",
+   "Le Louvre est l’un de mes musées.",
+   "La tour Eiffel domine mon paysage.",
+   "Je suis la capitale de la France."
+  ]
+ },
+ {
+  "id": "chihiro",
+  "fixed": [
+   "Je traverse un lieu étrange avec mes parents.",
+   "Je dois travailler dans un établissement de bains.",
+   "Yubaba me retire une partie de mon nom.",
+   "Je suis la petite fille aidée par Haku."
+  ]
+ },
+ {
+  "id": "rosa-parks",
+  "fixed": [
+   "Je suis une figure des droits civiques.",
+   "Mon geste a lieu à Montgomery, en Alabama.",
+   "Je refuse de céder ma place dans un bus.",
+   "Mon prénom est Rosa."
+  ]
+ },
+ {
+  "id": "cleopatra",
+  "fixed": [
+   "Je règne à la fin de l’Égypte ptolémaïque.",
+   "Alexandrie est ma capitale.",
+   "Je suis liée à Jules César puis à Marc Antoine.",
+   "Je suis la célèbre reine d’Égypte de l’Antiquité."
+  ]
+ },
+ {
+  "id": "mahatma-gandhi",
+  "fixed": [
+   "Je suis juriste avant de devenir un dirigeant politique.",
+   "Je privilégie la résistance non violente.",
+   "Je conduis la marche du sel en Inde.",
+   "On me donne souvent le titre de Mahatma."
+  ]
+ },
+ {
+  "id": "mario",
+  "fixed": [
+   "Je suis un héros de Nintendo.",
+   "Luigi est mon frère.",
+   "Je sauve souvent la princesse Peach.",
+   "Je suis le plombier à la casquette rouge."
+  ]
+ },
+ {
+  "id": "light-yagami",
+  "fixed": [
+   "Je suis un lycéen très doué.",
+   "Un dieu de la mort nommé Ryuk me suit.",
+   "J’écris des noms dans un carnet qui tue.",
+   "Je suis le personnage appelé Kira dans Death Note."
+  ]
+ },
+ {
+  "id": "black-panther",
+  "fixed": [
+   "Je dirige un royaume riche en vibranium.",
+   "Mon costume évoque un grand félin.",
+   "Mon nom civil est T’Challa.",
+   "Je suis le héros protecteur du Wakanda."
+  ]
+ },
+ {
+  "id": "doctor-strange",
+  "fixed": [
+   "J’exerçais la chirurgie avant de perdre l’usage précis de mes mains.",
+   "Je découvre ensuite les arts mystiques.",
+   "Je porte une cape de lévitation.",
+   "Je suis le célèbre sorcier de Marvel."
+  ]
+ },
+ {
+  "id": "groot",
+  "fixed": [
+   "Je voyage avec les Gardiens de la Galaxie.",
+   "Rocket est mon compagnon.",
+   "Mon corps ressemble à un arbre.",
+   "Mon vocabulaire se réduit habituellement à une seule phrase."
+  ]
+ },
+ {
+  "id": "mamma-mia",
+  "fixed": [
+   "Je suis une comédie musicale.",
+   "Mon histoire mêle mariage et recherche d’un père.",
+   "Dancing Queen figure dans mon répertoire.",
+   "Mes chansons viennent du groupe ABBA."
+  ]
+ },
+ {
+  "id": "cats",
+  "fixed": [
+   "Je suis une comédie musicale d’Andrew Lloyd Webber.",
+   "Mes personnages s’inspirent de poèmes de T. S. Eliot.",
+   "Memory est ma chanson la plus célèbre.",
+   "Mon titre anglais désigne des chats."
+  ]
+ },
+ {
+  "id": "ulysse",
+  "fixed": [
+   "Je reviens de la guerre de Troie.",
+   "Mon voyage de retour dure dix ans.",
+   "J’utilise la ruse contre un Cyclope.",
+   "Je suis le roi d’Ithaque et l’époux de Pénélope."
+  ]
+ },
+ {
+  "id": "joseph-brant",
+  "fixed": [
+   "Né dans la région de l’Ohio, je porte le nom mohawk Thayendanegea.",
+   "J’étudie dans une école du Connecticut et traduis des textes religieux en mohawk.",
+   "Pendant la Révolution américaine, je combats aux côtés des Britanniques.",
+   "Je contribue à l’installation de membres des Six Nations près de la rivière Grand.",
+   "Je suis le chef mohawk dont le nom anglais a donné celui de Brantford."
+  ]
+ },
+ {
+  "id": "steven-spielberg",
+  "fixed": [
+   "Je réalise Duel, un suspense où un automobiliste est poursuivi par un camion.",
+   "Mon film Schindler’s List me vaut l’Oscar de la réalisation.",
+   "Je mets en scène E.T. et les dinosaures de Jurassic Park.",
+   "Je suis le réalisateur de Jaws et de plusieurs aventures d’Indiana Jones."
+  ]
+ },
+ {
+  "id": "charlie-chaplin",
+  "fixed": [
+   "Né à Londres en 1889, je suis acteur, réalisateur et compositeur.",
+   "Dans Modern Times, je confronte mon personnage à une chaîne de montage.",
+   "Une petite moustache, une canne et un chapeau melon font partie de mon image.",
+   "Je suis l’acteur et cinéaste qui a créé le personnage de Charlot."
+  ]
+ },
+ {
+  "id": "alfred-hitchcock",
+  "fixed": [
+   "J’aime faire de brèves apparitions dans mes propres films.",
+   "Rope expérimente un récit donnant l’impression de longs plans ininterrompus.",
+   "Je dirige James Stewart dans Rear Window et Vertigo.",
+   "Surnommé le maître du suspense, je réalise Psycho et The Birds."
+  ]
+ },
+ {
+  "id": "indiana-jones",
+  "fixed": [
+   "Mon père, professeur, est incarné par Sean Connery dans l’une de mes aventures.",
+   "Je recherche notamment l’Arche d’alliance et le Saint Graal.",
+   "Mon fouet et mon chapeau accompagnent mes expéditions ; je redoute les serpents.",
+   "Je suis l’archéologue aventurier incarné pendant des décennies par Harrison Ford."
+  ]
+ },
+ {
+  "id": "james-bond",
+  "fixed": [
+   "Mes aventures cinématographiques commencent avec Dr. No, en 1962.",
+   "M dirige mes missions et Q me fournit des équipements spéciaux.",
+   "Sean Connery, Roger Moore et Daniel Craig font partie des acteurs qui m’ont incarné.",
+   "Je suis l’agent secret britannique connu sous le numéro 007."
+  ]
+ },
+ {
+  "id": "back-to-the-future",
+  "fixed": [
+   "Mon histoire met en péril l’existence d’un adolescent lorsqu’il rencontre ses parents encore jeunes.",
+   "Une horloge frappée par la foudre joue un rôle décisif dans mon dénouement.",
+   "Doc Brown transforme une DeLorean en machine à voyager dans le temps.",
+   "Marty McFly est envoyé de 1985 à 1955 dans ce film de Robert Zemeckis."
+  ]
+ },
+ {
+  "id": "the-matrix",
+  "fixed": [
+   "Mon héros découvre que sa vie quotidienne masque une réalité fabriquée par des machines.",
+   "Morpheus lui propose de choisir entre une pilule rouge et une pilule bleue.",
+   "Keanu Reeves incarne Neo, qui affronte notamment l’agent Smith.",
+   "Je suis le film de science-fiction des Wachowski, sorti en 1999, consacré à une simulation informatique."
+  ]
+ },
+ {
+  "id": "pirates-des-caraibes-la-malediction-du-black-pearl",
+  "fixed": [
+   "Une malédiction transforme certains de mes personnages en squelettes sous la lumière de la lune.",
+   "Will Turner cherche à sauver Elizabeth Swann, enlevée à Port Royal.",
+   "Le capitaine Barbossa a pris le navire d’un pirate excentrique incarné par Johnny Depp.",
+   "L’action se déroule dans les Caraïbes, à l’époque des flibustiers."
+  ]
+ },
+ {
+  "id": "acropole",
+  "fixed": [
+   "Mes sanctuaires, ravagés par les Perses en 480 avant notre ère, sont reconstruits au siècle de Périclès.",
+   "Je domine Athènes depuis un plateau rocheux situé à environ 150 mètres au-dessus du niveau de la mer.",
+   "Mon temple le plus célèbre abritait une statue d’Athéna en or et en ivoire réalisée par Phidias.",
+   "Je suis la colline fortifiée d’Athènes sur laquelle se trouve le Parthénon."
+  ]
+ },
+ {
+  "id": "thucydide",
+  "fixed": [
+   "Mon récit d’une guerre de 27 ans reste inachevé et s’arrête aux événements de 411 avant notre ère.",
+   "J’analyse les conflits en étudiant les décisions humaines, les intérêts politiques et les rapports de force.",
+   "Général athénien, je suis exilé après la perte d’Amphipolis face aux Spartiates.",
+   "Je suis l’historien athénien auteur de l’Histoire de la guerre du Péloponnèse."
+  ]
+ },
+ {
+  "id": "hippocrate",
+  "fixed": [
+   "Les écrits associés à mon école accordent une grande place à l’observation et au pronostic des maladies.",
+   "Mon école cherche des causes naturelles aux maladies plutôt que des punitions divines.",
+   "La tradition médicale qui porte mon nom associe la santé à l’équilibre de quatre humeurs.",
+   "Médecin grec originaire de Cos, je donne mon nom à un célèbre serment de déontologie."
+  ]
+ },
+ {
+  "id": "diogene-de-sinope",
+  "fixed": [
+   "Philosophe venu de Sinope, je rejette le luxe ; la tradition me fait vivre dans une grande jarre.",
+   "Selon une anecdote, je demande à Alexandre de s’écarter parce qu’il me cache le soleil.",
+   "On raconte que je parcours la ville en plein jour avec une lampe, à la recherche d’un homme.",
+   "Je suis le célèbre philosophe cynique surnommé « le Chien »."
+  ]
+ },
+ {
+  "id": "solon",
+  "fixed": [
+   "On me confie des réformes à Athènes, où l’endettement menace la liberté de nombreux citoyens.",
+   "Ma « levée des fardeaux » supprime des dettes et interdit de garantir un prêt par la personne du débiteur.",
+   "Mes réformes répartissent les citoyens en quatre classes selon leur richesse agricole.",
+   "Poète et législateur athénien du VIe siècle avant notre ère, je figure parmi les Sept Sages."
+  ]
+ },
+ {
+  "id": "moby-dick",
+  "fixed": [
+   "Publié en 1851, mon récit commence par un narrateur qui se présente sous le nom d’Ismaël.",
+   "De longs chapitres de mon texte décrivent les baleines et les techniques de la chasse baleinière.",
+   "À bord du Pequod, le capitaine Achab poursuit une vengeance qui consume tout l’équipage.",
+   "Je suis le roman d’Herman Melville consacré à la poursuite d’un grand cachalot blanc."
+  ]
+ },
+ {
+  "id": "moby-dick",
+  "fixed": [
+   "Je suis un roman d’Herman Melville.",
+   "Ishmael raconte mon histoire.",
+   "Le capitaine Ahab commande le Pequod.",
+   "Une baleine blanche est au centre de sa chasse."
+  ]
+ },
+ {
+  "id": "atticus-finch",
+  "fixed": [
+   "Je suis avocat dans la ville fictive de Maycomb, en Alabama, pendant la Grande Dépression.",
+   "Veuf, j’élève Scout et Jem en leur enseignant à comprendre le point de vue des autres.",
+   "Je défends Tom Robinson, un homme noir injustement accusé de viol.",
+   "Je suis le père avocat de To Kill a Mockingbird, le roman de Harper Lee."
+  ]
+ },
+ {
+  "id": "holden-caulfield",
+  "fixed": [
+   "Adolescent de seize ans, je suis renvoyé de l’école Pencey Prep avant les vacances de Noël.",
+   "J’erre dans New York et me sens révolté par l’hypocrisie du monde adulte.",
+   "Ma sœur Phoebe m’écoute imaginer que je pourrais empêcher des enfants de tomber d’une falaise.",
+   "Je suis le jeune narrateur de The Catcher in the Rye, le roman de J. D. Salinger."
+  ]
+ },
+ {
+  "id": "to-kill-a-mockingbird",
+  "fixed": [
+   "Je suis un roman de Harper Lee.",
+   "Scout raconte une enfance en Alabama.",
+   "Son père défend Tom Robinson.",
+   "Cet avocat s’appelle Atticus Finch."
+  ]
+ },
+ {
+  "id": "fahrenheit-451",
+  "fixed": [
+   "Je suis un roman de Ray Bradbury.",
+   "Mon héros s’appelle Montag.",
+   "Les livres sont interdits dans mon monde.",
+   "Mes pompiers les brûlent."
+  ]
+ },
+ {
+  "id": "huckleberry-finn",
+  "fixed": [
+   "Je fuis un père violent dans l’Amérique du XIXe siècle.",
+   "Je descends le Mississippi sur un radeau avec Jim.",
+   "Mark Twain raconte mes aventures.",
+   "Je suis le jeune ami de Tom Sawyer, souvent surnommé Huck."
+  ]
+ },
+ {
+  "id": "miss-havisham",
+  "fixed": [
+   "Je demeure à Satis House, où les horloges sont arrêtées à neuf heures moins vingt.",
+   "Abandonnée le jour de mon mariage, je conserve ma robe de mariée et les vestiges du banquet.",
+   "J’élève Estella pour qu’elle fasse souffrir les hommes, mais j’en viens à regretter ma conduite.",
+   "Je suis la mariée délaissée de Great Expectations de Charles Dickens."
+  ]
+ },
+ {
+  "id": "elizabeth-bennet",
+  "fixed": [
+   "Je suis la deuxième de cinq sœurs et je me distingue par ma vivacité d’esprit.",
+   "Je me trompe d’abord sur le caractère d’un riche homme qui m’a dédaignée lors d’un bal.",
+   "Je refuse Mr Collins, puis une première demande en mariage du maître de Pemberley.",
+   "Je suis l’héroïne de Pride and Prejudice de Jane Austen, qui finit par épouser Darcy."
+  ]
+ },
+ {
+  "id": "le-petit-prince",
+  "fixed": [
+   "Je suis un conte illustré publié en 1943 par un écrivain également aviateur.",
+   "Mon narrateur, en panne dans le Sahara, rencontre un enfant venu de l’astéroïde B 612.",
+   "Une rose et un renard jouent un rôle essentiel dans ma réflexion sur les liens et la responsabilité.",
+   "Je suis le célèbre conte d’Antoine de Saint-Exupéry consacré à un petit voyageur venu d’une autre planète."
+  ]
+ },
+ {
+  "id": "le-petit-prince",
+  "fixed": [
+   "Mon narrateur est un aviateur.",
+   "Un enfant lui demande de dessiner un mouton.",
+   "Une rose et un renard marquent mon histoire.",
+   "Je suis le conte de Saint-Exupéry au petit héros venu d’un astéroïde."
+  ]
+ },
+ {
+  "id": "edmond-dantes",
+  "fixed": [
+   "Injustement enfermé au château d’If pendant quatorze ans, j’y reçois l’enseignement de l’abbé Faria.",
+   "Je m’évade en prenant la place de mon maître mort dans son sac funéraire, puis je retrouve un trésor.",
+   "Sous des identités comme l’abbé Busoni, je prépare ma vengeance contre ceux qui m’ont trahi.",
+   "Je suis le marin qui devient le comte de Monte-Cristo dans le roman d’Alexandre Dumas."
+  ]
+ },
+ {
+  "id": "le-comte-de-monte-cristo",
+  "fixed": [
+   "Je suis un roman d’Alexandre Dumas.",
+   "Mon héros est emprisonné au château d’If.",
+   "Il trouve un trésor et prépare sa vengeance.",
+   "Il s’appelle Edmond Dantès."
+  ]
+ },
+ {
+  "id": "dionysos",
+  "fixed": [
+   "Dans un mythe thébain, ma mère Sémélé meurt après avoir voulu voir Zeus dans sa gloire divine.",
+   "Zeus me sauve et achève ma gestation dans sa cuisse.",
+   "Mon cortège comprend des satyres et des ménades ; la vigne, le lierre et le thyrse me sont associés.",
+   "Je suis le dieu grec du vin, des fêtes et du théâtre."
+  ]
+ },
+ {
+  "id": "dionysos",
+  "fixed": [
+   "Je suis lié au théâtre et aux fêtes.",
+   "Des satyres et des ménades m’accompagnent.",
+   "La vigne est mon symbole.",
+   "Je suis le dieu grec du vin."
+  ]
+ },
+ {
+  "id": "dedale",
+  "fixed": [
+   "Selon un récit, ma jalousie envers mon neveu me conduit à le précipiter du haut de l’Acropole.",
+   "En Crète, Minos me charge de bâtir un labyrinthe pour enfermer le Minotaure.",
+   "Pour quitter l’île avec mon fils, je fabrique des ailes de plumes assemblées avec de la cire.",
+   "Je suis l’inventeur mythique et le père d’Icare, qui vole trop près du soleil."
+  ]
+ },
+ {
+  "id": "hermes",
+  "fixed": [
+   "Je protège voyageurs et messagers.",
+   "Je porte souvent un caducée.",
+   "Mes sandales sont ailées.",
+   "Je suis le messager des dieux grecs."
+  ]
+ },
+ {
+  "id": "artemis",
+  "fixed": [
+   "Je suis la sœur jumelle d’Apollon.",
+   "Les animaux sauvages m’accompagnent.",
+   "Mon arc me sert à chasser.",
+   "Je suis la déesse grecque de la chasse."
+  ]
+ },
+ {
+  "id": "le-bouclier-dachille",
+  "fixed": [
+   "Héphaïstos me façonne en décorant ma surface de scènes terrestres et célestes.",
+   "Je représente notamment deux cités, des travaux agricoles et une danse.",
+   "Thétis fait fabriquer les armes dont je fais partie après la mort de Patrocle.",
+   "Je suis la pièce défensive de l’armure d’Achille longuement décrite dans le chant XVIII de l’Iliade."
+  ]
+ },
+ {
+  "id": "persee",
+  "fixed": [
+   "J’utilise des objets magiques pour une mission dangereuse.",
+   "J’évite de regarder mon ennemie directement.",
+   "Je sauve aussi Andromède.",
+   "Je suis le héros qui décapite Méduse."
+  ]
+ },
+ {
+  "id": "achille",
+  "fixed": [
+   "Je combats pendant la guerre de Troie.",
+   "Patrocle est mon compagnon.",
+   "Mon nom évoque un point faible du corps.",
+   "Je suis le héros célèbre pour son talon."
+  ]
+ },
+ {
+  "id": "janus",
+  "fixed": [
+   "Je suis une divinité spécifiquement romaine, sans équivalent grec exact.",
+   "À Rome, les portes de mon sanctuaire sont traditionnellement ouvertes en temps de guerre et fermées en temps de paix.",
+   "J’incarne les passages et les commencements ; le mois de janvier me doit son nom.",
+   "Je suis le dieu romain représenté avec deux visages tournés dans des directions opposées."
+  ]
+ },
+ {
+  "id": "junon",
+  "fixed": [
+   "Je protège notamment le mariage.",
+   "Mon équivalente grecque est Héra.",
+   "Jupiter est mon époux.",
+   "Je suis la reine des dieux romains."
+  ]
+ },
+ {
+  "id": "vulcain",
+  "fixed": [
+   "Je travaille auprès des flammes.",
+   "Mon équivalent grec est Héphaïstos.",
+   "Je suis associé à la forge.",
+   "Je suis le dieu romain du feu et des forgerons."
+  ]
+ },
+ {
+  "id": "romulus",
+  "fixed": [
+   "Je grandis avec mon frère jumeau.",
+   "Une louve nous nourrit dans la légende.",
+   "Mon frère s’appelle Rémus.",
+   "Je suis le fondateur légendaire de Rome."
+  ],
+  "exclude": [
+   "romulus-et-remus"
+  ]
+ },
+ {
+  "id": "enee",
+  "fixed": [
+   "Je fuis Troie en flammes en portant mon père Anchise et en emmenant mon fils Ascagne.",
+   "Mon voyage me conduit à Carthage, où Didon s’éprend de moi.",
+   "Ma mère Vénus me protège dans ma quête d’une nouvelle terre en Italie.",
+   "Je suis le héros troyen dont Virgile raconte le voyage dans l’Énéide."
+  ]
+ },
+ {
+  "id": "romulus-et-remus",
+  "fixed": [
+   "Nous sommes les fils légendaires de la vestale Rhéa Silvia, menacés par le roi Amulius.",
+   "Abandonnés près du Tibre, nous sommes recueillis et allaités par une louve.",
+   "Devenus adultes, nous nous disputons au sujet d’une nouvelle ville ; un seul de nous survit.",
+   "Nous sommes les jumeaux de la légende de la fondation de Rome."
+  ],
+  "exclude": [
+   "romulus"
+  ]
+ },
+ {
+  "id": "diane",
+  "fixed": [
+   "Je suis associée à la nature sauvage.",
+   "Mon équivalente grecque est Artémis.",
+   "Je porte souvent un arc.",
+   "Je suis la déesse romaine de la chasse."
+  ]
+ },
+ {
+  "id": "bacchus",
+  "fixed": [
+   "Mes fêtes sont célèbres dans le monde romain.",
+   "Mon équivalent grec est Dionysos.",
+   "Je suis lié à la vigne.",
+   "Je suis le dieu romain du vin."
+  ]
+ },
+ {
+  "id": "marius",
+  "fixed": [
+   "Issu de la région d’Arpinum, je deviens un « homme nouveau » dans la vie politique romaine.",
+   "Je recrute notamment des citoyens pauvres sans propriété lors de la guerre contre Jugurtha.",
+   "Je remporte des victoires contre les Teutons et les Cimbres.",
+   "Général romain élu consul sept fois, je suis le grand rival de Sylla."
+  ]
+ },
+ {
+  "id": "barbara",
+  "fixed": [
+   "Je suis une autrice-compositrice-interprète française.",
+   "Mon surnom évoque une dame en noir.",
+   "Nantes appartient à mon répertoire.",
+   "Je chante L’Aigle noir."
+  ]
+ },
+ {
+  "id": "chopin",
+  "fixed": [
+   "Je suis un compositeur d’origine polonaise.",
+   "Je passe une partie de ma vie à Paris.",
+   "Mes nocturnes et polonaises sont célèbres.",
+   "Mon œuvre est surtout associée au piano."
+  ]
+ },
+ {
+  "id": "les-trois-petits-cochons",
+  "fixed": [
+   "Nous sommes trois frères dans un conte.",
+   "Nous construisons des abris de matériaux différents.",
+   "Un loup essaie de souffler nos maisons.",
+   "Notre maison de briques résiste."
+  ]
+ },
+ {
+  "id": "le-chocolat",
+  "fixed": [
+   "Je suis un aliment sucré ou amer.",
+   "Je peux être noir, au lait ou blanc.",
+   "Le cacao est essentiel aux versions noires et au lait.",
+   "Je me vends souvent en tablettes."
+  ]
+ },
+ {
+  "id": "green-lantern",
+  "fixed": [
+   "Je fais partie d’un corps de protecteurs de l’espace.",
+   "Mon pouvoir dépend de ma volonté.",
+   "Mon anneau crée des formes de lumière verte.",
+   "Mon nom signifie « lanterne verte »."
+  ]
+ },
+ {
+  "id": "une-bougie",
+  "fixed": [
+   "Je peux décorer une fête.",
+   "Je diminue quand on m’utilise.",
+   "Une mèche me traverse.",
+   "Ma cire fond près de ma flamme."
+  ]
+ },
+ {
+  "id": "un-miroir",
+  "fixed": [
+   "Je vous montre sans parler.",
+   "Je reproduis vos mouvements.",
+   "Je suis souvent dans une salle de bains.",
+   "Vous y regardez votre reflet."
+  ]
+ },
+ {
+  "id": "un-parapluie",
+  "fixed": [
+   "Je suis utile par mauvais temps.",
+   "Je peux être plié pour le transport.",
+   "Je m’ouvre au-dessus de votre tête.",
+   "Je vous protège de la pluie."
+  ]
+ },
+ {
+  "id": "un-livre",
+  "fixed": [
+   "Je peux raconter une histoire.",
+   "Vous me parcourez sans marcher.",
+   "Je possède des pages.",
+   "Ma couverture protège mon texte."
+  ]
+ },
+ {
+  "id": "un-peigne",
+  "fixed": [
+   "Je suis un petit objet de toilette.",
+   "Je porte des dents sans manger.",
+   "Je passe entre les mèches.",
+   "Je démêle vos cheveux."
+  ]
+ },
+ {
+  "id": "ponyo",
+  "fixed": [
+   "Je viens du monde marin.",
+   "Je rencontre un garçon appelé Sôsuke.",
+   "Je veux devenir une petite fille.",
+   "Je suis l’héroïne poisson du film de Miyazaki."
+  ]
+ },
+ {
+  "id": "sophie",
+  "fixed": [
+   "Je travaille dans une boutique de chapeaux.",
+   "Une sorcière me transforme en vieille femme.",
+   "Je rencontre Calcifer et le magicien Hauru.",
+   "Je suis l’héroïne du Château ambulant."
+  ]
+ },
+ {
+  "id": "la-mante-religieuse",
+  "fixed": [
+   "Je suis un insecte prédateur.",
+   "J’attends souvent immobile ma proie.",
+   "Mes pattes avant sont repliées devant moi.",
+   "Ma posture me donne un nom lié à la prière."
+  ]
+ },
+ {
+  "id": "la-libellule",
+  "fixed": [
+   "Je suis souvent observée près de l’eau.",
+   "Ma larve vit dans l’eau.",
+   "Je possède de grands yeux et deux paires d’ailes.",
+   "Je suis la chasseuse volante au long abdomen."
+  ]
+ },
+ {
+  "id": "james-naismith",
+  "fixed": [
+   "Je suis né au Canada.",
+   "J’enseigne l’éducation physique aux États-Unis.",
+   "J’utilise deux paniers de pêches pour créer un jeu.",
+   "J’invente le basketball."
+  ]
+ },
+ {
+  "id": "sonic",
+  "fixed": [
+   "Je suis un héros de Sega.",
+   "Je cours à grande vitesse.",
+   "Je ramasse souvent des anneaux.",
+   "Je suis un hérisson bleu."
+  ]
+ },
+ {
+  "id": "minecraft",
+  "fixed": [
+   "Je suis un jeu de construction et d’exploration.",
+   "Les joueurs fabriquent des outils et des abris.",
+   "Les creepers peuplent mon monde.",
+   "Mes paysages sont faits de blocs."
+  ]
+ },
+ {
+  "id": "le-zero",
+  "fixed": [
+   "Je suis un nombre entier.",
+   "M’ajouter à un nombre ne le change pas.",
+   "Je représente l’absence de quantité.",
+   "Je ne suis ni positif ni négatif."
+  ]
+ },
+ {
+  "id": "un-triangle",
+  "fixed": [
+   "Je suis une figure plane.",
+   "La somme de mes angles vaut 180 degrés en géométrie ordinaire.",
+   "J’ai trois côtés.",
+   "Mon nom commence par « tri »."
+  ]
+ },
+ {
+  "id": "un-nombre-pair",
+  "fixed": [
+   "Je suis un nombre entier.",
+   "Je peux être partagé en deux groupes égaux sans reste.",
+   "2, 4 et 6 sont des exemples de moi.",
+   "En écriture décimale, mon chiffre des unités est 0, 2, 4, 6 ou 8."
+  ]
+ },
+ {
+  "id": "un-carre",
+  "fixed": [
+   "Je suis un quadrilatère.",
+   "Tous mes angles sont droits.",
+   "Mes quatre côtés ont la même longueur.",
+   "Je ressemble à une case de damier."
+  ]
+ },
+ {
+  "id": "la-moitie",
+  "fixed": [
+   "Je suis une part d’un tout.",
+   "Deux parts comme moi reconstituent le tout.",
+   "Je correspond à 50 %.",
+   "Je suis ce qu’on obtient en divisant par deux."
+  ]
+ },
+ {
+  "id": "les-sirenes",
+  "fixed": [
+   "Dans l’art grec, nous avons un corps d’oiseau et une tête de femme.",
+   "Homère nous situe dans un pré entouré d’ossements de marins.",
+   "Notre chant attire les navigateurs vers leur perte.",
+   "Ulysse nous écoute attaché au mât, pendant que ses compagnons ont les oreilles bouchées avec de la cire."
+  ]
+ },
+ {
+  "id": "la-femme-du-ciel",
+  "fixed": [
+   "Mon récit est notamment raconté par les Oneida.",
+   "Des oiseaux me portent après ma chute.",
+   "Une tortue me reçoit au-dessus de l’eau.",
+   "Mon arrivée marque le début d’un récit de création."
+  ]
+ },
+ {
+  "id": "sedna",
+  "fixed": [
+   "Mon récit est raconté dans plusieurs régions inuit.",
+   "Les versions portent des noms et détails différents.",
+   "Je suis associée aux animaux marins.",
+   "Je suis la figure souvent appelée la maîtresse de la mer."
+  ]
+ },
+ {
+  "id": "un-aimant",
+  "fixed": [
+   "Je crée un champ autour de moi.",
+   "Je possède deux pôles.",
+   "J’attire notamment le fer.",
+   "On m’utilise parfois pour tenir un papier sur un réfrigérateur."
+  ]
+ },
+ {
+  "id": "le-japon",
+  "hard": [
+   "Ma monnaie est le yen.",
+   "Mon drapeau montre un disque rouge sur fond blanc."
+  ],
+  "medium": [
+   "On fête chez moi la floraison des cerisiers."
+  ],
+  "easy": [
+   "Je suis le pays du Soleil levant."
+  ],
+  "group": "pays-asie"
+ },
+ {
+  "id": "cambodge",
+  "hard": [
+   "Ma monnaie est le riel.",
+   "Le Tonlé Sap, un lac dont la rivière change de sens, se trouve chez moi."
+  ],
+  "medium": [
+   "Ma capitale est Phnom Penh."
+  ],
+  "easy": [
+   "Les temples d’Angkor figurent sur mon drapeau."
+  ],
+  "group": "pays-asie"
+ },
+ {
+  "id": "la-france",
+  "hard": [
+   "Ma devise tient en trois mots, hérités de la Révolution.",
+   "Je compte le plus grand nombre de fuseaux horaires au monde, grâce à mes outre-mer."
+  ],
+  "medium": [
+   "On me surnomme l’Hexagone."
+  ],
+  "easy": [
+   "La tour Eiffel se dresse dans ma capitale."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "la-chine",
+  "hard": [
+   "Mon calendrier traditionnel attribue un animal à chaque année.",
+   "On a inventé chez moi le papier et la boussole."
+  ],
+  "medium": [
+   "Le panda géant vit dans mes montagnes."
+  ],
+  "easy": [
+   "Une Grande Muraille traverse mon territoire."
+  ],
+  "group": "pays-asie"
+ },
+ {
+  "id": "legypte",
+  "hard": [
+   "Le canal de Suez traverse mon territoire.",
+   "La péninsule du Sinaï m’appartient."
+  ],
+  "medium": [
+   "Ma capitale est Le Caire."
+  ],
+  "easy": [
+   "Les pyramides de Gizeh font ma renommée."
+  ],
+  "group": "pays-afrique"
+ },
+ {
+  "id": "linde",
+  "hard": [
+   "Ma monnaie est la roupie et mon animal national, le tigre.",
+   "Une roue bleue à 24 rayons orne mon drapeau."
+  ],
+  "medium": [
+   "Le Gange est mon fleuve sacré."
+  ],
+  "easy": [
+   "Le Taj Mahal se trouve chez moi."
+  ],
+  "group": "pays-asie"
+ },
+ {
+  "id": "lalgerie",
+  "hard": [
+   "Depuis 2011, je suis le plus vaste pays d’Afrique.",
+   "J’ai obtenu mon indépendance en 1962."
+  ],
+  "medium": [
+   "Le Sahara couvre la plus grande partie de mon territoire."
+  ],
+  "easy": [
+   "Ma capitale porte presque le même nom que moi et domine la Méditerranée."
+  ],
+  "group": "pays-afrique"
+ },
+ {
+  "id": "laustralie",
+  "hard": [
+   "Ma capitale est Canberra.",
+   "Le commonwealth qui porte mon nom est né en 1901."
+  ],
+  "medium": [
+   "La Grande Barrière de corail borde ma côte nord-est."
+  ],
+  "easy": [
+   "Le kangourou et le koala vivent chez moi."
+  ],
+  "group": "pays-oceanie"
+ },
+ {
+  "id": "la-russie",
+  "hard": [
+   "Le lac Baïkal, le plus profond du monde, se trouve chez moi.",
+   "Le Transsibérien me traverse."
+  ],
+  "medium": [
+   "Ma capitale est Moscou."
+  ],
+  "easy": [
+   "Je suis le plus vaste pays du monde."
+  ],
+  "group": "pays-europe",
+  "exclude": [
+   "union-sovietique"
+  ]
+ },
+ {
+  "id": "le-perou",
+  "hard": [
+   "Ma monnaie est le sol.",
+   "Les lignes de Nazca sont tracées sur mon sol."
+  ],
+  "medium": [
+   "Ma capitale est Lima."
+  ],
+  "easy": [
+   "La cité inca du Machu Picchu se trouve chez moi."
+  ],
+  "group": "pays-amerique"
+ },
+ {
+  "id": "sri-lanka",
+  "hard": [
+   "On m’appelait autrefois Ceylan.",
+   "Un lion tenant une épée orne mon drapeau."
+  ],
+  "medium": [
+   "Mon thé est réputé dans le monde entier."
+  ],
+  "easy": [
+   "Je suis une grande île au sud-est de l’Inde."
+  ],
+  "group": "pays-asie"
+ },
+ {
+  "id": "espagne",
+  "hard": [
+   "Ma monnaie était la peseta.",
+   "Le Prado est mon grand musée."
+  ],
+  "medium": [
+   "La paella et le flamenco font ma renommée."
+  ],
+  "easy": [
+   "Ma capitale est Madrid."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "canada",
+  "hard": [
+   "Ma devise latine signifie « d’un océan à l’autre ».",
+   "J’ai le plus long littoral du monde."
+  ],
+  "medium": [
+   "Je partage avec mon voisin du sud la plus longue frontière du monde."
+  ],
+  "easy": [
+   "Une feuille d’érable orne mon drapeau."
+  ],
+  "group": "pays-amerique"
+ },
+ {
+  "id": "taiwan",
+  "hard": [
+   "Autrefois, des navigateurs portugais m’ont appelée Formosa.",
+   "La tour Taipei 101 domine ma capitale."
+  ],
+  "medium": [
+   "Une grande partie des puces électroniques les plus avancées est fabriquée chez moi."
+  ],
+  "easy": [
+   "Je suis une île séparée de la Chine continentale par un détroit."
+  ],
+  "group": "pays-asie"
+ },
+ {
+  "id": "etats-unis",
+  "hard": [
+   "Le pygargue à tête blanche est mon emblème.",
+   "Ma Constitution date de 1787."
+  ],
+  "medium": [
+   "Mon drapeau compte cinquante étoiles."
+  ],
+  "easy": [
+   "La statue de la Liberté accueille les navires à New York, chez moi."
+  ],
+  "group": "pays-amerique"
+ },
+ {
+  "id": "autriche",
+  "hard": [
+   "Ma monnaie était le schilling.",
+   "La valse et les cafés de ma capitale sont célèbres."
+  ],
+  "medium": [
+   "Mozart est né sur mon territoire actuel."
+  ],
+  "easy": [
+   "Ma capitale est Vienne."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "malaisie",
+  "hard": [
+   "Mon territoire est partagé entre une péninsule et le nord de Bornéo.",
+   "Ma monnaie est le ringgit."
+  ],
+  "medium": [
+   "Les tours Petronas dominent ma capitale."
+  ],
+  "easy": [
+   "Ma capitale est Kuala Lumpur."
+  ],
+  "group": "pays-asie"
+ },
+ {
+  "id": "belgique",
+  "hard": [
+   "J’ai trois langues officielles.",
+   "Mon indépendance remonte à 1830."
+  ],
+  "medium": [
+   "La bande dessinée, les frites et le chocolat font ma renommée."
+  ],
+  "easy": [
+   "Ma capitale, Bruxelles, accueille les institutions européennes."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "tchequie",
+  "hard": [
+   "La Bohême et la Moravie font partie de moi.",
+   "Je suis née en 1993 d’une séparation pacifique."
+  ],
+  "medium": [
+   "La bière pilsner a vu le jour chez moi."
+  ],
+  "easy": [
+   "Ma capitale est Prague."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "italie",
+  "hard": [
+   "Deux petits États sont enclavés dans mon territoire.",
+   "Ma monnaie était la lire."
+  ],
+  "medium": [
+   "Le Vésuve et l’Etna se trouvent chez moi."
+  ],
+  "easy": [
+   "Sur une carte, j’ai la forme d’une botte."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "pays-bas",
+  "hard": [
+   "Une grande part de mon territoire se trouve sous le niveau de la mer.",
+   "Mon ancienne monnaie était le florin."
+  ],
+  "medium": [
+   "Mes tulipes et mes moulins sont célèbres."
+  ],
+  "easy": [
+   "Ma capitale est Amsterdam."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "allemagne",
+  "hard": [
+   "Je compte seize Länder.",
+   "J’ai été réunifiée en 1990."
+  ],
+  "medium": [
+   "L’Oktoberfest se tient chez moi."
+  ],
+  "easy": [
+   "Ma capitale est Berlin."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "mali",
+  "hard": [
+   "Les mosquées en terre de Djenné se trouvent chez moi.",
+   "Au XIVe siècle, un empire de mon nom fut dirigé par Mansa Moussa."
+  ],
+  "medium": [
+   "La ville de Tombouctou est l’une des miennes."
+  ],
+  "easy": [
+   "Ma capitale est Bamako."
+  ],
+  "group": "pays-afrique"
+ },
+ {
+  "id": "mexique",
+  "hard": [
+   "Un aigle dévorant un serpent orne mon drapeau.",
+   "La civilisation aztèque a bâti sa capitale chez moi."
+  ],
+  "medium": [
+   "La fête des Morts y est très célébrée."
+  ],
+  "easy": [
+   "Le taco et le guacamole viennent de chez moi."
+  ],
+  "group": "pays-amerique"
+ },
+ {
+  "id": "turquie",
+  "hard": [
+   "Ma capitale est Ankara.",
+   "Les cheminées de fées de Cappadoce sont chez moi."
+  ],
+  "medium": [
+   "Le Bosphore sépare mes deux continents."
+  ],
+  "easy": [
+   "Istanbul est ma plus grande ville."
+  ],
+  "group": "pays-asie"
+ },
+ {
+  "id": "hongrie",
+  "hard": [
+   "Ma monnaie est le forint.",
+   "Ma langue n’est pas indo-européenne."
+  ],
+  "medium": [
+   "Le goulache et le paprika font ma réputation."
+  ],
+  "easy": [
+   "Ma capitale, Budapest, est traversée par le Danube."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "norvege",
+  "hard": [
+   "Le prix Nobel de la paix est remis dans ma capitale.",
+   "Ma monnaie est la couronne et le pétrole de la mer du Nord m’enrichit."
+  ],
+  "medium": [
+   "Mes fjords attirent les voyageurs."
+  ],
+  "easy": [
+   "Ma capitale est Oslo."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "portugal",
+  "hard": [
+   "Mon chant traditionnel est le fado.",
+   "Vasco de Gama est parti de mes côtes."
+  ],
+  "medium": [
+   "Le vin de Porto vient de chez moi."
+  ],
+  "easy": [
+   "Ma capitale est Lisbonne."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "royaume-uni",
+  "hard": [
+   "Je réunis quatre nations.",
+   "Je ne fais plus partie de l’Union européenne depuis 2020."
+  ],
+  "medium": [
+   "Ma monnaie est la livre sterling."
+  ],
+  "easy": [
+   "Big Ben sonne dans ma capitale."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "emirats-arabes-unis",
+  "hard": [
+   "Je suis une fédération de sept monarchies.",
+   "Je suis née en 1971."
+  ],
+  "medium": [
+   "Abou Dabi est ma capitale."
+  ],
+  "easy": [
+   "Dubaï et sa tour géante se trouvent chez moi."
+  ],
+  "group": "pays-asie"
+ },
+ {
+  "id": "grece",
+  "hard": [
+   "Mon drapeau est bleu et blanc, avec une croix.",
+   "Ma monnaie était la drachme."
+  ],
+  "medium": [
+   "Les premiers Jeux olympiques de l’Antiquité se tenaient chez moi."
+  ],
+  "easy": [
+   "Le Parthénon domine ma capitale."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "pologne",
+  "hard": [
+   "Ma monnaie est le złoty.",
+   "Marie Curie et Chopin sont nés chez moi."
+  ],
+  "medium": [
+   "La Vistule est mon grand fleuve."
+  ],
+  "easy": [
+   "Ma capitale est Varsovie."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "afrique-du-sud",
+  "hard": [
+   "J’ai trois capitales.",
+   "Le royaume du Lesotho est enclavé dans mon territoire."
+  ],
+  "medium": [
+   "Nelson Mandela en fut le président."
+  ],
+  "easy": [
+   "La montagne de la Table domine la ville du Cap, chez moi."
+  ],
+  "group": "pays-afrique"
+ },
+ {
+  "id": "israel",
+  "hard": [
+   "Mon Parlement s’appelle la Knesset.",
+   "Ma monnaie est le shekel."
+  ],
+  "medium": [
+   "La mer Morte borde une partie de mon territoire."
+  ],
+  "easy": [
+   "Mon drapeau porte une étoile de David."
+  ],
+  "group": "pays-asie"
+ },
+ {
+  "id": "viet-nam",
+  "hard": [
+   "Ma monnaie est le dong.",
+   "La baie d’Along est chez moi."
+  ],
+  "medium": [
+   "Le delta du Mékong fertilise mon sud."
+  ],
+  "easy": [
+   "Ma capitale est Hanoï."
+  ],
+  "group": "pays-asie"
+ },
+ {
+  "id": "argentine",
+  "hard": [
+   "Un soleil orne le centre de mon drapeau.",
+   "La pampa et la Patagonie s’étendent chez moi."
+  ],
+  "medium": [
+   "Le tango est né dans ma capitale et chez mon voisin."
+  ],
+  "easy": [
+   "Maradona et Messi ont porté mes couleurs."
+  ],
+  "group": "pays-amerique"
+ },
+ {
+  "id": "cuba",
+  "hard": [
+   "Mon drapeau porte une étoile blanche dans un triangle rouge.",
+   "José Martí est mon héros national."
+  ],
+  "medium": [
+   "Mes cigares sont célèbres."
+  ],
+  "easy": [
+   "Je suis la plus grande île des Caraïbes, dont La Havane est la capitale."
+  ],
+  "group": "pays-amerique"
+ },
+ {
+  "id": "ukraine",
+  "hard": [
+   "La centrale de Tchernobyl se trouve sur mon sol.",
+   "Mes terres noires font de moi un grenier à blé."
+  ],
+  "medium": [
+   "Mon drapeau est bleu et jaune."
+  ],
+  "easy": [
+   "Ma capitale est Kyiv."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "pakistan",
+  "hard": [
+   "Mon nom signifie « pays des purs ».",
+   "Le K2 se dresse à ma frontière avec la Chine."
+  ],
+  "medium": [
+   "L’Indus me traverse du nord au sud."
+  ],
+  "easy": [
+   "Ma capitale est Islamabad."
+  ],
+  "group": "pays-asie"
+ },
+ {
+  "id": "union-sovietique",
+  "hard": [
+   "J’ai été fondée en 1922.",
+   "J’ai envoyé le premier satellite artificiel dans l’espace."
+  ],
+  "medium": [
+   "La faucille et le marteau ornaient mon drapeau rouge."
+  ],
+  "easy": [
+   "J’ai disparu en 1991, au terme de la guerre froide."
+  ],
+  "group": "pays-europe",
+  "exclude": [
+   "la-russie"
+  ]
+ },
+ {
+  "id": "danemark",
+  "hard": [
+   "Mon drapeau, rouge à croix blanche, est l’un des plus anciens du monde.",
+   "Le Groenland fait partie de mon royaume."
+  ],
+  "medium": [
+   "Les briques Lego ont été inventées chez moi."
+  ],
+  "easy": [
+   "Ma capitale, Copenhague, abrite la statue de la Petite Sirène."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "suede",
+  "hard": [
+   "Ma monnaie est la couronne.",
+   "Alfred Nobel est né chez moi."
+  ],
+  "medium": [
+   "Le groupe ABBA et les magasins IKEA viennent de chez moi."
+  ],
+  "easy": [
+   "Ma capitale est Stockholm."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "irlande",
+  "hard": [
+   "Ma harpe est un emblème officiel.",
+   "La Chaussée des Géants se trouve sur mon île, mais pas dans mon État."
+  ],
+  "medium": [
+   "La fête de la Saint-Patrick est ma fête nationale."
+  ],
+  "easy": [
+   "Ma capitale est Dublin."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "irak",
+  "hard": [
+   "Les ruines de Babylone sont chez moi.",
+   "Mon territoire correspond en grande partie à l’ancienne Mésopotamie."
+  ],
+  "medium": [
+   "Le Tigre et l’Euphrate me traversent."
+  ],
+  "easy": [
+   "Ma capitale est Bagdad."
+  ],
+  "group": "pays-asie"
+ },
+ {
+  "id": "maroc",
+  "hard": [
+   "Les montagnes de l’Atlas traversent mon territoire.",
+   "Ma monnaie est le dirham et je suis un royaume."
+  ],
+  "medium": [
+   "La place Jemaa el-Fna anime Marrakech, chez moi."
+  ],
+  "easy": [
+   "Ma capitale est Rabat."
+  ],
+  "group": "pays-afrique"
+ },
+ {
+  "id": "chili",
+  "hard": [
+   "L’île de Pâques m’appartient.",
+   "Pablo Neruda est né chez moi."
+  ],
+  "medium": [
+   "Le désert d’Atacama occupe mon nord."
+  ],
+  "easy": [
+   "Je suis un long ruban entre les Andes et le Pacifique."
+  ],
+  "group": "pays-amerique"
+ },
+ {
+  "id": "bresil",
+  "hard": [
+   "Ma devise, écrite sur mon drapeau, est « Ordem e Progresso ».",
+   "Ma capitale a été construite de toutes pièces et inaugurée en 1960."
+  ],
+  "medium": [
+   "La plus grande partie de la forêt amazonienne est chez moi."
+  ],
+  "easy": [
+   "Le carnaval de Rio fait ma renommée."
+  ],
+  "group": "pays-amerique"
+ },
+ {
+  "id": "tanzanie",
+  "hard": [
+   "L’île de Zanzibar fait partie de moi.",
+   "La gorge d’Olduvai a livré chez moi des fossiles humains."
+  ],
+  "medium": [
+   "Le parc du Serengeti est célèbre pour ses migrations."
+  ],
+  "easy": [
+   "Le Kilimandjaro se dresse sur mon sol."
+  ],
+  "group": "pays-afrique"
+ },
+ {
+  "id": "ouganda",
+  "hard": [
+   "Une grue couronnée orne mon drapeau.",
+   "Ma capitale est Kampala."
+  ],
+  "medium": [
+   "Des gorilles de montagne vivent dans mes forêts."
+  ],
+  "easy": [
+   "Je borde le lac Victoria, entre le Kenya et le Congo."
+  ],
+  "group": "pays-afrique"
+ },
+ {
+  "id": "kenya",
+  "hard": [
+   "Un bouclier massaï orne mon drapeau.",
+   "La vallée du Grand Rift me traverse."
+  ],
+  "medium": [
+   "La réserve du Masai Mara attire les safaris."
+  ],
+  "easy": [
+   "Ma capitale est Nairobi."
+  ],
+  "group": "pays-afrique"
+ },
+ {
+  "id": "andorre",
+  "hard": [
+   "J’ai deux coprinces.",
+   "Le catalan est ma langue officielle."
+  ],
+  "medium": [
+   "On vient chez moi skier et faire des achats."
+  ],
+  "easy": [
+   "Je suis une petite principauté des Pyrénées, entre la France et l’Espagne."
+  ],
+  "group": "pays-europe"
+ },
+ {
+  "id": "kazakhstan",
+  "hard": [
+   "La base de lancement de Baïkonour est sur mon sol.",
+   "Ma monnaie est le tenge."
+  ],
+  "medium": [
+   "Ma capitale est Astana."
+  ],
+  "easy": [
+   "Je suis le plus vaste pays d’Asie centrale."
+  ],
+  "group": "pays-asie"
+ },
+ {
+  "id": "republique-democratique-du-congo",
+  "hard": [
+   "On m’a appelée Zaïre.",
+   "Mon sous-sol est riche en cobalt."
+  ],
+  "medium": [
+   "L’okapi ne vit à l’état sauvage que chez moi."
+  ],
+  "easy": [
+   "Ma capitale, Kinshasa, fait face à Brazzaville."
+  ],
+  "group": "pays-afrique"
+ },
+ {
+  "id": "lantarctique",
+  "hard": [
+   "Un traité de 1959 me réserve à la paix et à la science.",
+   "Amundsen a atteint mon pôle en 1911."
+  ],
+  "medium": [
+   "Aucun pays ne me possède officiellement et personne n’y vit en permanence."
+  ],
+  "easy": [
+   "Je suis le continent glacé du pôle Sud."
+  ]
+ },
+ {
+  "id": "lamerique-du-sud",
+  "hard": [
+   "Mon extrémité sud s’appelle le cap Horn.",
+   "Le lac Titicaca se trouve chez moi."
+  ],
+  "medium": [
+   "La cordillère des Andes me longe à l’ouest."
+  ],
+  "easy": [
+   "L’Amazone me traverse."
+  ]
+ },
+ {
+  "id": "lamerique-du-nord",
+  "hard": [
+   "La mer de Béring me sépare de l’Asie.",
+   "Le mont Denali est mon plus haut sommet."
+  ],
+  "medium": [
+   "Le Mississippi et le Missouri m’arrosent.",
+   "Le Grand Canyon et les chutes du Niagara sont chez moi."
+  ],
+  "easy": [
+   "Le Canada, les États-Unis et le Mexique se trouvent chez moi."
+  ]
+ },
+ {
+  "id": "europe",
+  "hard": [
+   "L’Oural marque traditionnellement ma limite orientale.",
+   "Mon nom vient d’une princesse enlevée par Zeus."
+  ],
+  "medium": [
+   "Les Alpes et le Danube sont chez moi."
+  ],
+  "easy": [
+   "On m’appelle souvent le Vieux Continent."
+  ]
+ },
+ {
+  "id": "asie",
+  "hard": [
+   "La mer Morte, point le plus bas des terres émergées, est chez moi.",
+   "La route de la soie me traversait."
+  ],
+  "medium": [
+   "L’Everest est mon plus haut sommet."
+  ],
+  "easy": [
+   "Je suis le continent le plus vaste et le plus peuplé."
+  ]
+ },
+ {
+  "id": "afrique",
+  "hard": [
+   "Le lac Victoria est mon plus grand lac.",
+   "On me considère comme le berceau de l’humanité."
+  ],
+  "medium": [
+   "Le Nil et le Sahara se trouvent chez moi."
+  ],
+  "easy": [
+   "Le Kilimandjaro est mon plus haut sommet."
+  ]
+ },
+ {
+  "id": "oceanie",
+  "hard": [
+   "La Mélanésie et la Micronésie font partie de moi.",
+   "La Nouvelle-Zélande est l’un de mes pays."
+  ],
+  "medium": [
+   "Je suis faite en grande partie d’îles du Pacifique."
+  ],
+  "easy": [
+   "L’Australie est mon plus grand pays."
+  ]
+ }
+]

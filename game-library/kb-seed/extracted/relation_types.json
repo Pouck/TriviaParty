@@ -252,5 +252,80 @@
   "inverse": "river_city",
   "ask_subject": "Quelle ville se trouve sur {t} ?",
   "ask_target": "Sur quel fleuve se trouve {s} ?"
+ },
+ "near": {
+  "symmetric": false,
+  "label": "près de",
+  "inverse": "has_near",
+  "ask_subject": "Quel lieu se trouve près {de_t} ?",
+  "ask_target": "Près de quelle ville se trouve {s} ?"
+ },
+ "borders": {
+  "symmetric": false,
+  "label": "borde",
+  "inverse": "bordered_by",
+  "ask_subject": "Quelle mer ou quel océan borde {t} ?",
+  "ask_target": "{s} borde quel lieu ?"
+ },
+ "played_by": {
+  "symmetric": false,
+  "label": "est joué par",
+  "inverse": "plays",
+  "ask_subject": "Qui a incarné {s} ?",
+  "ask_target": "Quel personnage a été incarné par {t} ?"
+ },
+ "set_in": {
+  "symmetric": false,
+  "label": "se déroule dans",
+  "inverse": "setting_of",
+  "ask_subject": "Quelle œuvre se déroule dans {t} ?",
+  "ask_target": "Où se déroule {s} ?"
+ },
+ "belongs_to": {
+  "symmetric": false,
+  "label": "appartient à",
+  "inverse": "owns",
+  "ask_subject": "Quel objet appartient à {t} ?",
+  "ask_target": "À qui appartient {s} ?"
+ },
+ "sibling_of": {
+  "symmetric": true,
+  "label": "est le frère ou la sœur de",
+  "ask_subject": "Qui est le frère ou la sœur de {t} ?",
+  "ask_target": "Qui est le frère ou la sœur de {s} ?"
+ },
+ "genre": {
+  "symmetric": false,
+  "label": "est du genre",
+  "inverse": "genre_of",
+  "ask_subject": "Quel jeu appartient au genre {t} ?",
+  "ask_target": "À quel genre appartient {s} ?"
+ },
+ "equivalent_of": {
+  "symmetric": false,
+  "label": "correspond à",
+  "inverse": "equivalent_of",
+  "ask_subject": "Quelle divinité romaine correspond à {t} ?",
+  "ask_target": "Quelle divinité grecque correspond à {s} ?"
+ },
+ "seat_of": {
+  "symmetric": false,
+  "label": "est le siège de",
+  "inverse": "seat",
+  "ask_subject": "Quel lieu est le siège de la cour {de_t} ?",
+  "ask_target": "De quel souverain {s} est-il le siège ?"
+ },
+ "won_by": {
+  "symmetric": false,
+  "label": "a été remportée par",
+  "inverse": "won",
+  "ask_subject": "Quelle bataille a été remportée par {t} ?",
+  "ask_target": "Qui a remporté {s} ?"
+ },
+ "nicknamed": {
+  "symmetric": false,
+  "label": "surnommé",
+  "ask_subject": "Qui est surnommé {t} ?",
+  "ask_target": "Quel surnom porte {s} ?"
  }
 }

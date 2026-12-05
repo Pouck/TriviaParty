@@ -49,7 +49,7 @@ class QuestionWordingTest {
         val expected = listOf(
             "musée" to setOf("museum"), "pays" to setOf("country"), "ville" to setOf("city", "city-state"),
             "fleuve" to setOf("river"), "civilisation" to setOf("civilization"),
-            "personnage" to setOf("fictional-character", "fictional-character-pair", "fictional-group", "animal"),
+            "personnage" to setOf("fictional-character", "fictional-character-pair", "fictional-group", "animal", "film-role"),
             "tableau" to setOf("painting"), "sculpture" to setOf("sculpture"),
             "édifice" to setOf("building-or-site", "museum", "landscape", "place"),
             "duo" to setOf("fictional-character-pair")
@@ -77,18 +77,36 @@ class QuestionWordingTest {
     }
 
     @Test
-    fun coCreatorsCanBeAskedForOneOrForBoth() {
+    fun coCreatorsAreAskedForBothNeverForJustOne() {
         val asked = all.filter { it.fact?.subjectId == "parthenon" && it.fact?.predicate == "created_by" }
             .filter { it.direction == PhrasedQuestion.DIRECTION_TARGET }
-        val one = asked.filter { it.answersNeeded == 1 }
-        assertEquals(asked.map { it.prompt }.toString(), 2, one.size)
-        one.forEach { q ->
-            assertTrue(q.prompt, q.prompt.endsWith("(une réponse suffit)"))
-            assertTrue(q.acceptableAnswers.containsAll(listOf("Ictinos", "Callicratès")))
-        }
-        val both = asked.single { it.answersNeeded == 2 }
+        // Naming one of two builders is too easy: only the "both" form remains.
+        val both = asked.single()
+        assertEquals(2, both.answersNeeded)
         assertEquals(2, both.requiredAnswers.size)
         assertTrue(both.prompt, both.prompt.endsWith("(2 réponses)"))
         assertTrue(both.options.isEmpty())
+    }
+
+    @Test
+    fun severalKnownAnswersGiveAWhichOfTheseIsNotQuestion() {
+        val odd = all.filter { it.angle.endsWith("(intrus)") }
+        assertTrue("no odd-one-out question was generated", odd.isNotEmpty())
+        val problems = odd.mapNotNull { q ->
+            val fact = q.fact!!
+            val asked = if (q.direction == PhrasedQuestion.DIRECTION_SUBJECT) fact.targetId!! else fact.subjectId
+            val linked = kb.linkedEntityIds(asked)
+            val options = q.options.map { name -> kb.entities.filter { it.displayName.contains(name, ignoreCase = true) || name.contains(it.displayName, ignoreCase = true) } }
+            val intruders = q.options.indices.filter { i -> q.options[i] == q.answer }
+            when {
+                q.options.size != 4 -> "${q.prompt}: ${q.options.size} options"
+                intruders.size != 1 || q.correctIndex != intruders.single() -> "${q.prompt}: answer not unique ${q.options}"
+                options.count { candidates -> candidates.any { it.id in linked } } != 3 -> "${q.prompt}: not three linked options ${q.options}"
+                else -> null
+            }
+        }
+        assertTrue(report(problems), problems.isEmpty())
+        val continent = all.filter { it.angle.endsWith("(intrus)") && it.fact?.targetId == "asie" }
+        assertTrue(continent.map { it.prompt }.toString(), continent.any { it.prompt == "Lequel de ces pays ne se trouve pas en Asie ?" })
     }
 }

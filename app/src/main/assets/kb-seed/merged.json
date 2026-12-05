@@ -54,5 +54,25 @@
  {
   "from": "jan-van-eyck-presumably-hubert-van-eyck",
   "into": "jan-van-eyck"
+ },
+ {
+  "from": "hokusai",
+  "into": "katsushika-hokusai"
+ },
+ {
+  "from": "la-neuvieme",
+  "into": "symphonie-no-9-beethoven"
+ },
+ {
+  "from": "chenonceau",
+  "into": "chateau-de-chenonceau"
+ },
+ {
+  "from": "jaws",
+  "into": "les-dents-de-la-mer"
+ },
+ {
+  "from": "lacropole-dathenes",
+  "into": "acropole"
  }
 ]

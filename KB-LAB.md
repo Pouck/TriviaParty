@@ -172,3 +172,211 @@ Source: `game-library/kb-seed/review/revue_decisions_reponses.csv`.
   a harder question that needs all of them (`GeneratedQuestion.answersNeeded` / `requiredAnswers`); the engine that
   validates answers must honour those fields.
 - `QuestionWordingTest` fails when new data breaks these rules. Run it after each expansion.
+
+## Questions the generator cannot rebuild (review of 2026-12-01)
+
+Coverage level 5 (687 original questions, answer not a typed entity) sorted into 15 groups in
+`game-library/kb-seed/review/revue_questions.html`; full list in `questions_non_reproductibles.csv`; the user's export is
+`revue_questions_reponses.csv`. Decisions: every group takes the recommended treatment (add to the base: places, people,
+works and characters, myth, history, "specific question with clues", science proper names; new shape: hand-written
+"Qui suis-je ?", definitions, objects/materials/symbols; keep hand-written for now: visual puzzles, logic, map letters,
+counting, long explanations). 36 individual questions are retired (listed as `question … drop` in the CSV); retiring a
+question does not retire its facts, which may still support other questions. Nothing was removed from the classic bank
+(temporary rule). Dates: exact year only for 1492, 1776, 1789 (Révolution, Bastille), 1793 (Louis XVI) and the added
+events Charlemagne 800, Hastings 1066, Constantinople 1453, Jules César -44, Québec 1608, plaines d'Abraham 1759; every
+other pre-1800 fact is asked as a century or era; 1800 and later, exact year.
+
+### TODO (user notes, review of 2026-12-01)
+
+Content
+- Music needs contemporary content: rock, pop, Québec singers and groups.
+- Add Norse mythology. Thor is not only Marvel: tie characters to their source, not only to a franchise.
+- Characters are tied too strictly to a film (Harry Potter, Frodo): they belong to the book too. Same for the original
+  name: "Frodon Sacquet" in French; "Frodo" is the likeliest answer and must be accepted (unless the question asks for
+  the family name).
+- Books (and films) need a short plot synopsis as a relation, to generate varied questions.
+- Famous excerpts from poems, plays, films: identify the title, author, or event/place (e.g. "La Bohème" → Rimbaud's
+  death).
+- Science is weak: most questions too easy (microscope), some too hard (BCG vaccine).
+- Modern dates that are mere nuggets (Palme d'or 1994) are too specialized to be an answer on their own.
+
+Formats
+- Visual charades are images like the others, only not revealed gradually. Some (capitals) already match an existing entity
+  and just add another picture.
+- Maps: show every country of a continent with a tag (not four); MCQ with a limited set of tags, or "identify this tag".
+  Flip relations: "in which continent is X", "which of these is not in continent Y".
+- Common objects and well-known animals are only valid as a picture reveal; as a text question they are too easy.
+- Too-niche answers (e.g. "which beings could be tried in medieval France for harming someone") belong in true/false or MCQ.
+- Hard-to-guess answer shapes (Guernica palette) are better as MCQ.
+- Answers with several parts ("Québec et Ontario"): "et" must be optional when typing.
+
+Quality
+- Imprecise answers: "hero → Heracles" also fits Hercules; "Bête du Gévaudan" also "loup du Gévaudan".
+- Some kept questions give away their answer (Phantom of the Opera).
+- "Qui suis-je ?" clue lists are hard to judge without the clues; some are probably too easy.
+- The facts finally retained must be validated, as for the first set.
+- Watch the "same as the group" default: inside one group, rows suit different relations. Review per row, not only per group.
+
+### Places added (2026-12-01)
+
+First of the "add to the base" groups. Script: scratchpad `places.py` (not kept; the result is in the overlays).
+- 31 entities (cities, countries, continents, regions) and 119 facts in `entities_extra.json` / `facts_extra.json`; 40 existing
+  anchors retyped in `names.json` (rivers, islands, mountain ranges, landscapes, continents, cities).
+- New relation `near` ("Près de quelle ville…"); new types `river`, `island`, `mountain-range`, `continent`.
+- New wording rules in `phrasing.json` (and `phrasing_spec.py`): city on an island ("Sur quelle île se trouve Tokyo ?"), country
+  on a continent ("Sur quel continent situe-t-on …"), summit in a range, range in a country, capital of a province or territory.
+  Continents say "en Europe" (`Phrasing.kt` and `phrase.py` `loc`).
+- Every country already in the base is placed on a continent; Russia and Turkey on two (answers "Europe et Asie").
+- Coverage of the places group: 46 questions, 37 now rebuilt, 3 retired by the user, 6 still missing: Arctic Ocean, New
+  Brunswick/Nova Scotia isthmus, 110th meridian, North Sea, Mediterranean, equator. They need a `borders` / `separates`
+  relation (two things on either side of a sea or line).
+- Questions like "Quelle ville se trouve en Australie ?" have an open set of right answers: serve them as multiple choice only.
+- Duplicate check by name found `london` (already Londres), `lamerique-du-nord` and `forest` (the Amazon forest, now "forêt
+  amazonienne", alias Amazonie): reused, not duplicated. Do the same name check for every group still to come.
+- The new facts are unverified; they go through the verification pass with the rest of the retained facts.
+
+### "Which of these is not …" and `borders` (2026-12-02)
+
+Naming one of several known right answers is too easy, so the one-of-n questions ("(une réponse suffit)") are gone wherever a
+rule has odd-one-out wording (`oddSubject` / `oddTarget` in `phrasing.json`; lab extension, the Python reference ignores them):
+- three or more known answers: "Lequel de ces pays ne se trouve pas en Asie ?" = three right options and one intruder;
+- two or three co-creators or countries: only the written "(N réponses)" form, which needs all of them;
+- the intruder must be known to stand in the same relation elsewhere (a museum with a known other city), never just an
+  unlinked entity: an entity with no known links could still be a right answer;
+- relations with a rule flag `oddOnly` (`borders`) are never asked plainly, because their known answers are never the full list
+  (France borders the Atlantic too); only the odd form, and only with three or more known answers.
+- Rules that have odd wording: `located_in`, `on_river`, `created_by`, `borders`. Others still use the old one-of-n forms.
+- Fixed on the way: "dans l'États-Unis" (the "État …" rule matched "États-Unis"); the Phraser golden fixture was regenerated (6 cases).
+- Seas and oceans (type `sea`) with `borders` facts; Egypt and the USSR are on two continents so they are never a safe intruder.
+- Still open: the combined creator entity "René Goscinny / Albert Uderzo" sits beside the two separate ones (Astérix gets a
+  "3 réponses" question); province neighbours need complete neighbour lists before they can use `borders`; the 110th meridian
+  and the equator are not relations.
+
+### People group F1 (2026-12-02): authors, composers, directors, actors, performers
+
+44 questions; 38 are now rebuilt (coverage: untyped answers 645 -> 588, generated questions 2868 -> 2939).
+- The answers were untyped anchors; they are retyped through `names.json` (person, band, book, film, song, musical-work,
+  musical, fictional-group) instead of being duplicated. Name check done first: only Tom Sawyer, Capitaine Nemo, Germinal,
+  L'Homme rapaillé, Dune, Clair de lune, Concertos brandebourgeois, Boléro, five songs, the Rolling Stones, Gamora, Rocket
+  and five films/roles were new. Hokusai is merged into Katsushika Hokusai.
+- New types: `musical-work` ("l'œuvre"), `musical` ("la comédie musicale"), `band`, `film-role`. `film-role` is a role in one
+  film, named with the film ("Gandalf dans Le Seigneur des anneaux"), linked to the actor by the new `played_by` relation
+  ("Qui incarne … ?"). It is the simplest way to put the film in the question without a per-fact qualifier.
+- New `created_by` rules, by role: films ("Qui réalise le film … ?"), songs by `interprète` (band: "Quel groupe a enregistré …",
+  person: "Quel artiste chante …"), musical works, musicals (composer, or `chansons` for ABBA). `member_of` has odd wording
+  ("Lequel de ces personnages ne fait pas partie des Gardiens de la Galaxie ?") and the role "chanteur principal".
+- Books carry the French title and the original one as an alias (an `originalTitle` shows as "Original (Français)" in answers,
+  which the disambiguation test rejects). Add `originalTitle` only if that display is wanted.
+- Goscinny / Uderzo / Tabary are separate people sharing `created_by`; the combined entities are dropped
+  (`dropped.json`), Astérix characters and Iznogoud point at the two people.
+- `Phraser`: "œ" counts as a vowel ("l'œuvre", "d'œuvre"); `phrase.py` WORKS list mirrors the new work types.
+- Not rebuilt (6): Rochester, la Créature, Mathilde Loisel (character-by-description, go with the characters group);
+  Johnny Hallyday and Aretha Franklin (nickname clue: needs a value relation, "surnommé …"); La Bottine Souriante (genre).
+- Open: reverse questions ("Quelle œuvre a été composée par Debussy ?") need at least three other works of the same type
+  before they have options; distractor choice is by type only, so "Rocket Man" gets Rouget de Lisle as a wrong option
+  (too easy: the difficulty-aware sampler on the TODO list should pick distractors from the same field).
+
+### Works and characters group F2 (2026-12-02)
+
+85 questions; 70 are now covered (44 same clue, 12 same answer other clue, 14 only as options of an odd-one-out question).
+- New relations (all in `phrasing.json`, `relation_types.json`): `set_in` (work -> place: "Où se déroule …", "Quel lieu fictif sert de
+  cadre à …", multi-answer "(2 réponses)"), `belongs_to` (Mjolnir, Death Note), `sibling_of` (Luigi), `genre` (video games),
+  plus rules for `appears_in` (families), `born_in` (fictional characters: "De quelle planète … est-il originaire ?"), `named_after`
+  (a series named after a character), `part_of` (a piece in a work: Ode à la joie in the Ninth, a song in a film).
+- New types: `fictional-place`, `video-game` ("le jeu vidéo « … »"), `genre` (lower-case in questions, capitalised as an option), `family`,
+  `object`. `kind` in `names.json` is used for works that are not what their type says (a play, a poem, a chanson de geste).
+- About 40 authors/books, 20 characters (appears_in + created_by), 25 more entities; Frodon accepts Frodo / Frodo Baggins /
+  Frodon Sacquet; Hogwarts is an alias of Poudlard; alter egos (Bruce Wayne/Batman, Clark Kent/Superman, Peter Parker/Spider-Man,
+  Tony Stark/Iron Man) use `same_person_as`; "Londres et Paris" and "Québec et Ontario" are now `set_in` with two answers.
+- Several originals now reach players as an odd-one-out option, not as the answer: Persuasion, La Reine Margot, La Comédie humaine,
+  La Chanson de Roland, Miyazaki's films (five known, so only "lequel n'a pas été réalisé par …").
+- Not rebuilt (15): the four art questions (Laocoon image, Guernica palette, MoMA, bronze: MCQ one-offs), the five award/date nuggets
+  (Parasite Oscar, Shrek, Pulp Fiction, Toy Story, Les Invasions barbares), the Zelda princess (the series name gives it away),
+  "titre original de La Mélodie du bonheur" (needs an original-title question shape), Les Félix, Flash, Magnavox Odyssey (date).
+- Reverse questions on a work that has the character's name in its title ("Quel personnage apparaît dans Le Portrait de Dorian Gray")
+  are dropped by the self-answering filter; the character is reached through `created_by` instead.
+- Gotcha met on the way: a quiet gradle run printed nothing while the seed-size test was failing; check the XML or run without `-q`.
+
+### Mythology and tales E2, history G1, date questions (2026-12-02 / 03)
+
+Written while the user was offline: everything below needs a review pass.
+- **E2 (27 questions):** 11 same clue, 8 same answer with another clue, 5 only as options of an odd-one-out (Petit Jean, Petit Chaperon rouge,
+  Peau d'âne, Perceval, Brocéliande), 3 not rebuilt (Tom Pouce, the name "Personne" Ulysses gives the Cyclops, the round table).
+  New relations: `equivalent_of` (Roman -> Greek: Jupiter/Zeus, Vénus/Aphrodite, Minerve/Athéna, Vesta/Hestia, Mars/Arès, Neptune/Poséidon,
+  Hercule/Héraclès; also Gaule -> France), `seat_of` (Camelot), `won_by` (Marignan). Existing relations reused: `killed` (Thésée/Minotaure),
+  `companion_of` (Cerbère/Hadès, Pégase/Bellérophon, Robin des Bois' companions, with odd wording), `parent_of` (Ulysse/Télémaque,
+  Lancelot/Galahad), `spouse_of`, `leader_of` (Jason, chef des Argonautes; Ulysse, roi d'Ithaque), `created_by` (Homère, Perrault, Chrétien de Troyes),
+  `located_in` (Ys and Brocéliande in Bretagne). Type `mythological-figure`. Heracles accepts Hercule.
+- **Not yet done for mythology:** Norse mythology and Thor not exclusive to Marvel (TODO list), what each god is the god of, the 12 labours.
+- **G1 (33 questions):** only the part that fits existing shapes: Édit de Nantes (law created_by Henri IV), Rapport Durham, ONU/SDN (`successor_of`),
+  Marignan, Chenonceau on the Cher (`on_river` now has a building wording), Prise de la Bastille and Comité de salut public part_of the Révolution.
+  Most of the rest are clue questions whose natural form is "which X happened in year Y": **not built** (the answer would be one of
+  several known events of the same year; needs a reverse date shape with distractors from other years). Also pending: titles
+  (premier ministre provincial, gouverneur général), Cabot/Perry/Gagarine ("first to …"), Ambroise Paré, Ibn Battûta, the Berlin principle.
+- **Dates (new generator shape):** `QuestionGenerator.generateDated`. From 1800 on: "En quelle année …" with four years (spread, never two a year apart).
+  Before 1800: "À quel siècle …" (roman numerals; BCE with "av. J.-C."), except `MEMORABLE_YEARS` (476, 800, 1066, 1453, 1492, 1515, 1789).
+  Approximate dates and ranges are never an exact year (the Kiss 1907-1909 gets the century). Century options never go past the 21st.
+  A prompt that already contains the answer (title with the year) is dropped. About 176 questions. The accepted answers for centuries are
+  "XVIIe siècle", "XVIIe", "17e siècle", "17e". Everything is unverified data: dates come from the seed and the lab overlays.
+- `dated` wording is chosen by subject type through keys like `event.date@law` (a law or a text does not "take place"): "De quand date …".
+  The reference `phrase.py` mirrors it; golden fixture regenerated (5 cases).
+- Data fixes found by reading the date questions: the `titanic` film carried the 1912 sinking (now its own event `naufrage-du-titanic`);
+  Lord Durham (a person) carried the 1839 date of his report (now the report's `publication`); Terre-Neuve's long label is cleaned.
+- `names.json` article "-" now means "no article" (a blank value still means unchanged): used for Lancelot, Terre-Neuve-et-Labrador.
+
+## Date question rules and group C2 (2026-12-04 / 05)
+
+Date rules changed after review: art and buildings are never asked as an exact year (famous works get a decade, others nothing from 1800 on);
+lesser-known Canadian dates are decade only (`DECADE_ONLY_DATES`), two are not asked (`NOT_ASKED_DATES`); ranges and approximate dates from
+1800 on are decades when they stay inside one; options are chronological; wrong centuries are the neighbouring ones.
+
+C2 ("who am I" with several clues): music people and songs, albums (new type `album`), film composers, nicknames (new relation `nicknamed`),
+Quebec literature, a few tales and legends, legendary objects. 42 of 80 originals are now reachable (37 same clue, 5 same answer).
+The rest are mostly dishes, animals, instruments, places and inventions, which need the common-noun shapes (D1/D3).
+All new facts are unverified.
+
+## Common-noun shape: written clues (2026-12-05)
+
+`definitions.json` holds written clues for common things and concepts (`id`, `clues`, `group`, `exclude`); the generator asks the thing among
+three others of its type, its own group first (insects for an insect). A thing may have several clues. Clues containing the answer are dropped.
+219 clues: 129 are the original question's own wording (coverage level "2 written clue": copied, not generated), the rest are new, written to
+give each type enough siblings. Dishes and instruments with a photo also get identification questions.
+Not covered: answers that are phrases or very specific details (see coverage.csv); cellules souches; "le fer ou l'or" (the clue holds the answer).
+Weak point: small groups always show the same four options (Grands Lacs, chemical symbols, commissions).
+All new clues and facts are unverified.
+
+Next (requested): return to what is not covered, drawing clues about animals and places from artworks that depict them or name them in their title.
+
+## Animals and places drawn from artworks (2026-12-05)
+
+`depicts` / `set_in` facts for works that show or involve an animal or a place without saying so in the title (Maman, Arnolfini, Carmen...).
+These links are meant as extra clues for "Qui suis-je ?" questions about the animal or place (see "Qui suis-je ?" below).
+`title_groups.json`: titles naming an animal, a place or a watercourse, asked as odd-one-out.
+Facts come from general knowledge and are unverified (e.g. which animals appear in Guernica, Constable's Hay Wain, Napoleon crossing the Alps).
+
+## "Qui suis-je ?" with several clues (2026-12-05)
+
+New shape `riddle`: prompt "Qui suis-je ?", `GeneratedQuestion.clues` hardest first, four options (a game can reveal clues for a buzzer,
+or offer the options). Works for any topic:
+- `riddles.json` `hard`/`medium`/`easy`: hand-written pool (59 animals, places, water, deserts, mountains, valleys, sky);
+- `riddles.json` `fixed`: the original complete clue lists, copied as they are (228; 70 skipped, their answer matching no single entity);
+- first-person clues from relations (`riddles` templates in phrasing.json, a lab extension phrase.py ignores);
+- art: "Un célèbre tableau de X me représente." (the author, not the title).
+A drawn question has four clues (never fewer than three), at most one giveaway, placed last, and at least one clue that is hand-written
+or true of that thing only. Clues naming the answer are dropped.
+Weak points: relation-only riddles are uneven (lists of "On peut voir X chez moi."); wrong options are chosen by type, so they do not
+always fit the clues. All new clues are unverified.
+
+All 70 unused original clue lists are now attached: their answers were retyped in names.json (people, characters, films, books, gods,
+everyday objects, new type `math-concept`; the Acropolis merged). Greek/Roman equivalents added (Bacchus, Diana, Juno, Vulcan, Mercury;
+Hera and Hephaestus created). Countries and continents have hand-written clues (unverified). A relation clue about something a written
+clue already names is left out.
+
+`circles.json` groups characters, people, gods and legends (composers, painters, comic heroes, Canadian politics...); wrong options come
+from the answer's circle first, in every question shape. The circles were assigned from categories and creator roles, then by hand.
+"Le Havre" / "La Haye" keep their capital (Kotlin and phrase.py). Countries no longer get the clue "On me trouve en <continent>".
+
+Tighter circles: film characters grew from 5 to 16 (11 added); animation is split into `disney`, `pixar` and `studio-ghibli`; world
+politics into `presidents-americains`, `dirigeants-europe`, `dirigeants-asie`, `droits-civiques`, `amerique-latine` (Che Guevara, Zapata,
+Allende added) and `souverains-asie` (Genghis Khan, Akbar added). Missing `leader_of` facts were added (US presidents, Canadian prime
+ministers, French kings, de Gaulle, Victoria, Allende), so a real leader is never offered as a wrong answer. All unverified.

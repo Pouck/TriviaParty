@@ -34,7 +34,9 @@ data class GeneratedQuestion(
     /** How many of [requiredAnswers] the player must give; 1 for an ordinary question. */
     val answersNeeded: Int = 1,
     /** For a question asking for several things: the accepted spellings of each one. */
-    val requiredAnswers: List<List<String>> = emptyList()
+    val requiredAnswers: List<List<String>> = emptyList(),
+    /** For "Qui suis-je ?": the clues, hardest first, to show or reveal one by one. */
+    val clues: List<String> = emptyList()
 ) {
     val isMultipleChoice: Boolean get() = options.isNotEmpty()
 }
@@ -93,6 +95,8 @@ class QuestionGenerator(
             roleKey(fact)?.let { if (it in roleKeys(other.id)) score += 2 }
         }
         if (franchises(answer.id).intersect(franchises(other.id)).isNotEmpty()) score += 4
+        // A composer among composers, a Roman god among Roman gods.
+        if (kb.circleOf(answer.id)?.let { it == kb.circleOf(other.id) } == true) score += 7
         val shared = answer.categoryIds.intersect(other.categoryIds.toSet())
         if (shared.any { !isRoot(it) }) score += 2 else if (shared.isNotEmpty()) score += 1
         // Asked for a fresco, other frescoes are the believable wrong answers.
@@ -101,7 +105,7 @@ class QuestionGenerator(
     }
 
     /** Wrong answers for [answer] when asking about [anchor]; fewer than needed means fall back. */
-    fun distractors(answer: KbEntity, anchor: KbEntity, random: Random, fact: KbFact? = null): List<KbEntity> {
+    fun distractors(answer: KbEntity, anchor: KbEntity, random: Random, fact: KbFact? = null, limit: Int = choiceCount - 1): List<KbEntity> {
         val forbidden = HashSet<String>().apply {
             add(answer.id); add(anchor.id)
             addAll(kb.linkedEntityIds(answer.id)); addAll(kb.linkedEntityIds(anchor.id))
@@ -117,7 +121,7 @@ class QuestionGenerator(
             .sortedByDescending { closeness(answer, it, fact, anchor) }
         val picked = mutableListOf<KbEntity>()
         for (candidate in pool) {
-            if (picked.size == choiceCount - 1) break
+            if (picked.size == limit) break
             if (picked.none { normalize(plainName(it)) == normalize(plainName(candidate)) }) picked += candidate
         }
         return picked
@@ -193,6 +197,137 @@ class QuestionGenerator(
         )
     }
 
+    private val groups: Map<String, String> = kb.definitions.mapNotNull { d -> d.group?.let { d.id to it } }.toMap()
+
+    /** One question per written clue: the thing is asked, among others of its type, its own group first. */
+    fun define(definition: KbDefinition, random: Random = Random.Default): List<GeneratedQuestion> {
+        val entity = kb.entitiesById[definition.id] ?: return emptyList()
+        if (phraser.effectiveType(entity) == PLACEHOLDER_TYPE) return emptyList()
+        val shown = plainName(entity)
+        return definition.clues.mapIndexedNotNull { index, clue ->
+            if (containsName(clue, listOf(shown, entity.displayName))) return@mapIndexedNotNull null
+            val wrong = distractors(entity, entity, random, limit = Int.MAX_VALUE)
+                .filter { it.id !in definition.exclude }
+                .sortedByDescending { definition.group != null && groups[it.id] == definition.group }
+                .take(choiceCount - 1)
+            val all = if (wrong.size == choiceCount - 1) (wrong.map { plainName(it) } + shown).shuffled(random) else emptyList()
+            GeneratedQuestion(
+                id = "gen:define:${entity.id}:$index", prompt = clue, answer = shown,
+                acceptableAnswers = acceptedAnswers(entity, shown, entity.displayName),
+                options = all, correctIndex = if (all.isEmpty()) null else all.indexOf(shown),
+                direction = PhrasedQuestion.DIRECTION_DEFINITION, fact = null, angle = "definition",
+                subjectIds = listOf(entity.id), categoryIds = entity.categoryIds, showsSubjectTitle = true,
+                reveal = entity.revealName?.takeIf { !it.equals(shown, ignoreCase = true) }
+            )
+        }
+    }
+
+    private val riddlesById: Map<String, List<KbRiddle>> = kb.riddles.groupBy { it.id }
+
+    /** [about] is the other thing a relation clue speaks of; null for a hand-written clue. */
+    private data class Clue(val text: String, val level: Int, val identifies: Boolean, val about: KbEntity? = null)
+
+    /** The clues the relations of [entity] give, in the first person. */
+    private fun factClues(entity: KbEntity): List<Clue> {
+        val asSubject = kb.factsBySubject[entity.id].orEmpty().filter { it.isRelation }
+        val asTarget = kb.relationsByTarget[entity.id].orEmpty()
+        return (asSubject.map { it to false } + asTarget.map { it to true }).mapNotNull { (fact, answerIsTarget) ->
+            val other = kb.entitiesById[if (answerIsTarget) fact.subjectId else fact.targetId] ?: return@mapNotNull null
+            if (isPlaceholderName(other) || phraser.effectiveType(other) == PLACEHOLDER_TYPE) return@mapNotNull null
+            if (fact.predicate == "depicts" && answerIsTarget) return@mapNotNull shownByArtClue(other)
+            val text = phraser.riddleClue(fact, answerIsTarget) ?: return@mapNotNull null
+            // Only one thing stands in this relation with the other one: the clue alone points to the answer.
+            val sharing = if (answerIsTarget) kb.factsBySubject[other.id].orEmpty() else kb.relationsByTarget[other.id].orEmpty()
+            val level = when (fact.predicate) {
+                in HARD_CLUES -> HARD
+                in EASY_CLUES -> EASY
+                else -> MEDIUM
+            }
+            Clue(text, level, sharing.count { it.predicate == fact.predicate } == 1, other)
+        }
+    }
+
+    /** "Un célèbre tableau de X me représente.": a work as a clue, through its author rather than its title. */
+    private fun shownByArtClue(work: KbEntity): Clue? {
+        val type = phraser.effectiveType(work)
+        val noun = work.kind?.takeIf { it.isNotBlank() } ?: ART_NOUNS[type] ?: return null
+        if (type !in ART_NOUNS) return null
+        val creator = kb.factsBySubject[work.id].orEmpty().filter { it.predicate == "created_by" }
+            .mapNotNull { kb.entitiesById[it.targetId] }.singleOrNull() ?: return null
+        val famous = (if (noun.startsWith("une ")) "Une célèbre " else "Un célèbre ") + noun.substringAfter(' ')
+        return Clue("$famous ${phraser.of(creator)} me représente.", MEDIUM, false)
+    }
+
+    /**
+     * "Qui suis-je ?" questions about one thing: one per fixed list, and one drawn from the pool of
+     * its hand-written clues and the clues its relations give. A drawn question has [RIDDLE_CLUES]
+     * clues (never fewer than [MIN_CLUES]), hardest first, and holds at least one clue that is
+     * hand-written or true of this thing only.
+     */
+    fun riddles(entity: KbEntity, random: Random = Random.Default): List<GeneratedQuestion> {
+        if (isPlaceholderName(entity) || phraser.effectiveType(entity) == PLACEHOLDER_TYPE) return emptyList()
+        val rows = riddlesById[entity.id].orEmpty()
+        val names = listOf(plainName(entity), entity.displayName) + entity.aliases
+        fun clean(clues: List<Clue>) = clues.filterNot { containsName(it.text, names) }.distinctBy { it.text }
+        val written = rows.flatMap { r ->
+            r.hard.map { Clue(it, HARD, true) } + r.medium.map { Clue(it, MEDIUM, true) } + r.easy.map { Clue(it, EASY, true) }
+        }
+        // What a hand-written clue already says is not said again by a relation ("Ma capitale est Oslo").
+        val told = factClues(entity).filterNot { c ->
+            c.about != null && written.any { containsName(it.text, listOf(plainName(c.about), c.about.displayName)) }
+        }
+        val pool = clean(written + told).shuffled(random)
+        val drawn = if (pool.size < MIN_CLUES || pool.none { it.identifies }) emptyList() else {
+            val picked = mutableListOf<Clue>()
+            // The giveaway comes last; before it, two hard clues if there are, then medium ones.
+            pool.firstOrNull { it.level == EASY }?.let { picked += it }
+            if (picked.none { it.identifies }) picked += pool.first { it.identifies }
+            fun take(level: Int, upTo: Int) = pool.filter { it.level == level && it !in picked }
+                .take(minOf(upTo, RIDDLE_CLUES - picked.size).coerceAtLeast(0)).let { picked += it }
+            take(HARD, 2); take(MEDIUM, RIDDLE_CLUES); take(HARD, RIDDLE_CLUES); take(EASY, RIDDLE_CLUES)
+            picked.sortedBy { it.level }.map { it.text }
+        }
+        val fixed = rows.filter { it.fixed.isNotEmpty() }.map { row -> clean(row.fixed.map { Clue(it, MEDIUM, true) }).map { it.text } }
+        val lists = (fixed.mapIndexed { index, clues -> "original:$index" to clues } + ("drawn" to drawn))
+            .filter { it.second.size >= MIN_CLUES }
+        if (lists.isEmpty()) return emptyList()
+        val shown = plainName(entity)
+        val group = rows.firstNotNullOfOrNull { it.group } ?: groups[entity.id]
+        val exclude = rows.flatMap { it.exclude }.toSet()
+        return lists.map { (key, clues) ->
+            val wrong = distractors(entity, entity, random, limit = Int.MAX_VALUE)
+                .filter { it.id !in exclude }
+                .sortedByDescending { group != null && groupOf(it.id) == group }
+                .take(choiceCount - 1)
+            val all = if (wrong.size == choiceCount - 1) (wrong.map { plainName(it) } + shown).shuffled(random) else emptyList()
+            GeneratedQuestion(
+                id = "gen:riddle:${entity.id}:$key", prompt = "Qui suis-je ?", answer = shown, clues = clues,
+                acceptableAnswers = acceptedAnswers(entity, shown, entity.displayName),
+                options = all, correctIndex = if (all.isEmpty()) null else all.indexOf(shown),
+                direction = PhrasedQuestion.DIRECTION_RIDDLE, fact = null, angle = "riddle",
+                subjectIds = listOf(entity.id), categoryIds = entity.categoryIds, showsSubjectTitle = true,
+                reveal = entity.revealName?.takeIf { !it.equals(shown, ignoreCase = true) }
+            )
+        }
+    }
+
+    private fun groupOf(id: String): String? = riddlesById[id]?.firstNotNullOfOrNull { it.group } ?: groups[id]
+
+    /** Three works whose titles share something, and one whose title does not: that one is asked. */
+    fun titleIntruder(group: KbTitleGroup, random: Random = Random.Default): GeneratedQuestion? {
+        val members = group.members.mapNotNull { kb.entitiesById[it] }.shuffled(random).take(choiceCount - 1)
+        val intruder = group.intruders.filter { it !in group.members }.mapNotNull { kb.entitiesById[it] }.randomOrNull(random) ?: return null
+        if (members.size < choiceCount - 1) return null
+        val shown = plainName(intruder)
+        val options = (members.map { plainName(it) } + shown).shuffled(random)
+        return GeneratedQuestion(
+            id = "gen:titles:${group.id}", prompt = group.prompt, answer = shown,
+            acceptableAnswers = acceptedAnswers(intruder, shown, shown), options = options, correctIndex = options.indexOf(shown),
+            direction = PhrasedQuestion.DIRECTION_TITLES, fact = null, angle = "titres",
+            subjectIds = members.map { it.id } + intruder.id, categoryIds = intruder.categoryIds, showsSubjectTitle = true
+        )
+    }
+
     /**
      * The whole pool of valid questions: every angle on every subject (relation asked in both
      * directions, each with the title shown and, where an image exists, with the image shown, plus
@@ -200,8 +335,142 @@ class QuestionGenerator(
      * away, is the sampler's job, not the pool's.
      */
     fun generateAll(random: Random = Random.Default): List<GeneratedQuestion> =
-        acceptEveryRightAnswer(kb.facts.filter { it.isRelation }.flatMap { generate(it, random) }) +
-            kb.entities.mapNotNull { identify(it, random) }
+        acceptEveryRightAnswer(kb.facts.filter { it.isRelation }.flatMap { generate(it, random) }, random) +
+            kb.facts.filter { it.isDated }.flatMap { generateDated(it, random) } +
+            kb.entities.mapNotNull { identify(it, random) } +
+            kb.definitions.flatMap { define(it, random) } +
+            kb.titleGroups.mapNotNull { titleIntruder(it, random) } +
+            kb.entities.flatMap { riddles(it, random) }
+
+    /**
+     * A dated fact asked as multiple choice. Policy: from 1800 on, the exact year; before that only
+     * the century (the era for ancient dates), except for dates everyone knows ([MEMORABLE_YEARS]).
+     * Approximate dates and date ranges are never asked as an exact year: from 1800 on they are asked as a decade.
+     */
+    fun generateDated(fact: KbFact, random: Random = Random.Default): List<GeneratedQuestion> {
+        val year = fact.year ?: return emptyList()
+        val subject = kb.entitiesById[fact.subjectId] ?: return emptyList()
+        if (isPlaceholderName(subject)) return emptyList()
+        val phrased = phraser.questions(fact).firstOrNull { it.direction == PhrasedQuestion.DIRECTION_DATE } ?: return emptyList()
+        // The precise year of an artwork or a building is trivia only for specialists: never ask it. The
+        // famous ones get their decade instead, the others nothing from 1800 on (before, the century).
+        val artOrBuilding = subject.type in setOf("painting", "sculpture", "building-or-site") && fact.predicate in ART_DATES && subject.id != "la-voie-maritime-du-saint-laurent"
+        val famousWork = subject.id in FAMOUS_WORKS
+        // Lesser-known Canadian dates: the decade is enough; people and mandates only matter to specialists.
+        if (subject.id in NOT_ASKED_DATES) return emptyList()
+        val decadeOnly = subject.id in DECADE_ONLY_DATES
+        val isRange = fact.approximate || (fact.yearEnd ?: 0) != 0
+        val exactAllowed = !artOrBuilding && !decadeOnly && !isRange && (year >= 1800 || year in MEMORABLE_YEARS)
+        // An approximate date or a range from 1800 on is asked as a decade, if it stays inside one.
+        val decadeAllowed = (isRange || artOrBuilding || decadeOnly) && (!artOrBuilding || famousWork) && year >= 1800 && ((fact.yearEnd ?: 0) == 0 || fact.yearEnd!! / 10 == year / 10)
+        val prompt: String
+        val answer: String
+        val wrong: List<String>
+        val accepted: List<String>
+        val form: String
+        var centuryOrder: List<Int> = emptyList()
+        if (exactAllowed) {
+            prompt = phrased.question; form = "year"; answer = year.toString(); accepted = listOf(answer)
+            val steps = listOf(1, 2, 3, 5, 8, 10, 15, 20, 30).shuffled(random)
+            val candidates = steps.flatMap { listOf(year + it, year - it) }.filter { it in 1..THIS_YEAR && it != year }.distinct()
+            // Spread: a near one, the others farther; never two options a year apart from each other.
+            val picked = mutableListOf<Int>()
+            for (c in candidates.shuffled(random).sortedBy { kotlin.math.abs(it - year) / 6 }) {
+                if (picked.size == choiceCount - 1) break
+                if (picked.none { kotlin.math.abs(it - c) < 2 }) picked += c
+            }
+            wrong = picked.map { it.toString() }
+        } else if (decadeAllowed) {
+            val decade = year / 10 * 10
+            val rewritten = decadePrompt(phrased.question) ?: return emptyList()
+            prompt = rewritten; form = "decade"; answer = "Années $decade"
+            accepted = listOf(answer, "${decade}s", decade.toString(), "Les années $decade", "$decade-${decade + 9}").distinct()
+            wrong = listOf(-30, -20, -10, 10, 20, 30).map { decade + it }.filter { it in 1800..THIS_YEAR }
+                .shuffled(random).take(choiceCount - 1).map { "Années $it" }
+        } else {
+            if (artOrBuilding && year >= 1800) return emptyList()
+            val century = centuryIndex(year)
+            val text = centuryText(century)
+            val rewritten = centuryPrompt(phrased.question) ?: return emptyList()
+            prompt = rewritten; form = "century"; answer = text
+            accepted = listOf(text, text.removeSuffix(" siècle"), arabicCentury(century), arabicCentury(century).removeSuffix(" siècle")).distinct()
+            // Only nearby centuries (two either side), so the wrong options are plausible; farther ones only if too few.
+            val near = listOf(-2, -1, 1, 2).map { shiftCentury(century, it) }.filter { it <= THIS_CENTURY }
+            val far = listOf(-3, 3).map { shiftCentury(century, it) }.filter { it <= THIS_CENTURY }
+            val chosen = (near.shuffled(random) + far.shuffled(random)).take(choiceCount - 1)
+            centuryOrder = (chosen + century).sorted()
+            wrong = chosen.map(::centuryText)
+        }
+        if (wrong.size < choiceCount - 1) return emptyList()
+        // A title that already holds the year ("Exposition universelle de 1889") would give the answer away.
+        if (containsName(prompt, listOf(answer))) return emptyList()
+        // For a decade or a century, any year of that span written in the title gives it away too.
+        val span = when (form) {
+            "decade" -> year / 10 * 10..year / 10 * 10 + 9
+            "century" -> if (year > 0) (centuryIndex(year) - 1) * 100 + 1..centuryIndex(year) * 100 else IntRange.EMPTY
+            else -> IntRange.EMPTY
+        }
+        if (!span.isEmpty() && Regex("""\d{3,4}""").findAll(prompt).any { it.value.toInt() in span }) return emptyList()
+        // Options read in chronological order.
+        val all = when (form) {
+            "century" -> centuryOrder.map(::centuryText)
+            "decade" -> (wrong + answer).sortedBy { it.removePrefix("Années ").toInt() }
+            else -> (wrong + answer).sortedBy { it.toInt() }
+        }
+        return listOf(
+            GeneratedQuestion(
+                id = "gen:date:${fact.predicate}:${fact.subjectId}:$form", prompt = prompt, answer = answer, acceptableAnswers = accepted,
+                options = all, correctIndex = all.indexOf(answer), direction = PhrasedQuestion.DIRECTION_DATE, fact = fact,
+                angle = "${fact.predicate} date ($form)", subjectIds = listOf(subject.id), categoryIds = subject.categoryIds,
+                showsSubjectTitle = true
+            )
+        )
+    }
+
+    /** "En quelle année a eu lieu X ?" becomes "À quel siècle a eu lieu X ?"; null when the wording has no such form. */
+    private fun centuryPrompt(prompt: String): String? = when {
+        prompt.startsWith("En quelle année ") -> "À quel siècle " + prompt.removePrefix("En quelle année ")
+        prompt.startsWith("De quand date ") -> "De quel siècle date " + prompt.removePrefix("De quand date ")
+        prompt.startsWith("Quand ") -> "À quel siècle " + prompt.removePrefix("Quand ")
+        prompt.startsWith("Quelle est l’année de ") -> "Quel est le siècle de " + prompt.removePrefix("Quelle est l’année de ")
+        else -> null
+    }
+
+    /** "En quelle année a eu lieu X ?" becomes "Dans quelle décennie a eu lieu X ?". */
+    private fun decadePrompt(prompt: String): String? = when {
+        prompt.startsWith("En quelle année ") -> "Dans quelle décennie " + prompt.removePrefix("En quelle année ")
+        prompt.startsWith("De quand date ") -> "De quelle décennie date " + prompt.removePrefix("De quand date ")
+        prompt.startsWith("Quand ") -> "Dans quelle décennie " + prompt.removePrefix("Quand ")
+        prompt.startsWith("Quelle est l’année de ") -> "Quelle est la décennie de " + prompt.removePrefix("Quelle est l’année de ")
+        else -> null
+    }
+
+    /** Signed century: 18 for 1701-1800, -5 for 500 to 401 BC. */
+    private fun centuryIndex(year: Int) = if (year > 0) (year - 1) / 100 + 1 else -((-year) / 100 + 1)
+
+    private fun shiftCentury(index: Int, by: Int): Int {
+        val n = index + by
+        return when {
+            index > 0 && n <= 0 -> n - 1
+            index < 0 && n >= 0 -> n + 1
+            else -> n
+        }
+    }
+
+    private fun roman(n: Int): String {
+        var left = n
+        val sb = StringBuilder()
+        for ((value, symbol) in ROMAN) while (left >= value) { sb.append(symbol); left -= value }
+        return sb.toString()
+    }
+
+    private fun centuryText(index: Int): String {
+        val n = kotlin.math.abs(index)
+        return (if (n == 1) "Ier" else roman(n) + "e") + " siècle" + if (index < 0) " av. J.-C." else ""
+    }
+
+    private fun arabicCentury(index: Int): String =
+        kotlin.math.abs(index).toString() + "e siècle" + if (index < 0) " av. J.-C." else ""
 
     /**
      * Questions that ask the same thing about the same entity share their right answers (two
@@ -209,27 +478,76 @@ class QuestionGenerator(
      * the two or three co-creators or countries of one thing, a harder question asking for all of
      * them is added, and the easier form says that one is enough.
      */
-    private fun acceptEveryRightAnswer(questions: List<GeneratedQuestion>): List<GeneratedQuestion> {
+    private fun acceptEveryRightAnswer(questions: List<GeneratedQuestion>, random: Random): List<GeneratedQuestion> {
         fun reverse(q: GeneratedQuestion) = q.direction == PhrasedQuestion.DIRECTION_SUBJECT
         fun asked(q: GeneratedQuestion) = if (reverse(q)) q.fact!!.targetId!! else q.fact!!.subjectId
         fun answerId(q: GeneratedQuestion) = if (reverse(q)) q.fact!!.subjectId else q.fact!!.targetId!!
         return questions.groupBy { Triple(asked(it), it.prompt, it.imagePath) }.values.flatMap { group ->
             val answers = group.distinctBy(::answerId)
+            if (phraser.oddOnly(group.first().fact!!)) {
+                // The known answers are only some of the right ones: never ask for one of them.
+                val wording = phraser.oddQuestion(group.first().fact!!, reverse(group.first()))
+                val odd = if (wording != null && answers.size >= 3 && group.first().imagePath == null)
+                    oddOneOut(group.first(), answers.map(::answerId), wording, ::asked, random) else null
+                return@flatMap listOfNotNull(odd)
+            }
             if (answers.size < 2) return@flatMap group
             val any = answers.flatMap { it.acceptableAnswers }.distinct()
             val first = answers.first()
+            val oddWording = phraser.oddQuestion(first.fact!!, reverse(first))
             val together = !reverse(first) && answers.size <= 3 && first.fact!!.predicate in ASKED_TOGETHER &&
                 answers.map { phraser.effectiveType(kb.entitiesById.getValue(answerId(it))) }.distinct().size == 1
+            // Naming one of several known answers is too easy: with a wording for it, ask which of
+            // these is NOT one of them instead (three right options, one intruder), and keep only
+            // the "name them all" form for two or three co-creators.
+            if (oddWording != null) {
+                val all = if (together) listOf(allRequired(first, answers)) else emptyList()
+                val odd = if (answers.size >= 3 && first.imagePath == null) oddOneOut(first, answers.map(::answerId), oddWording, ::asked, random) else null
+                return@flatMap all + listOfNotNull(odd)
+            }
             if (!together) return@flatMap group.map { it.copy(acceptableAnswers = any) }
-            group.map { it.copy(acceptableAnswers = any, prompt = "${it.prompt} (une réponse suffit)") } + first.copy(
-                id = "${first.id}:all", angle = "${first.angle} (toutes)",
-                prompt = "${first.prompt} (${answers.size} réponses)",
-                answer = answers.joinToString(" et ") { it.answer }, acceptableAnswers = emptyList(),
-                options = emptyList(), correctIndex = null, reveal = null,
-                subjectIds = answers.flatMap { it.subjectIds }.distinct(),
-                answersNeeded = answers.size, requiredAnswers = answers.map { it.acceptableAnswers }
-            )
+            group.map { it.copy(acceptableAnswers = any, prompt = "${it.prompt} (une réponse suffit)") } + allRequired(first, answers)
         }
+    }
+
+    /** The harder form of a question with two or three right answers: all of them are needed. */
+    private fun allRequired(first: GeneratedQuestion, answers: List<GeneratedQuestion>) = first.copy(
+        id = "${first.id}:all", angle = "${first.angle} (toutes)",
+        prompt = "${first.prompt} (${answers.size} réponses)",
+        answer = answers.joinToString(" et ") { it.answer }, acceptableAnswers = emptyList(),
+        options = emptyList(), correctIndex = null, reveal = null,
+        subjectIds = answers.flatMap { it.subjectIds }.distinct(),
+        answersNeeded = answers.size, requiredAnswers = answers.map { it.acceptableAnswers }
+    )
+
+    /**
+     * "Which of these is not …": three of the known right answers and one entity that is linked to
+     * neither the asked thing nor any of them; the intruder is the answer.
+     */
+    private fun oddOneOut(
+        first: GeneratedQuestion, answerIds: List<String>, prompt: String, askedId: (GeneratedQuestion) -> String, random: Random
+    ): GeneratedQuestion? {
+        val asked = kb.entitiesById[askedId(first)] ?: return null
+        val right = answerIds.distinct().mapNotNull { kb.entitiesById[it] }.shuffled(random).take(choiceCount - 1)
+        if (right.size < choiceCount - 1) return null
+        val taken = right.map { normalize(plainName(it)) }.toSet()
+        // The intruder must be known to stand in this relation elsewhere (a museum with a known other city, a
+        // painting with a known other painter); an entity with no known links could still be a right answer.
+        val fact = first.fact!!
+        val answerIsTarget = first.direction != PhrasedQuestion.DIRECTION_SUBJECT
+        val intruder = distractors(right.first(), asked, random, fact, limit = 80).firstOrNull {
+            normalize(plainName(it)) !in taken && playsSameRole(it, fact, asked, answerIsTarget)
+        } ?: return null
+        val shown = plainName(intruder)
+        val options = (right.map { plainName(it) } + shown).shuffled(random)
+        return first.copy(
+            id = "gen:odd:${first.fact!!.predicate}:${askedId(first)}:${first.direction}:${first.fact.role.orEmpty()}",
+            angle = "${first.angle} (intrus)", prompt = prompt, answer = shown,
+            acceptableAnswers = acceptedAnswers(intruder, shown, shown), options = options, correctIndex = options.indexOf(shown),
+            subjectIds = (listOf(asked.id) + right.map { it.id } + intruder.id).distinct(),
+            categoryIds = (asked.categoryIds + intruder.categoryIds).distinct(), imagePath = null,
+            showsSubjectTitle = mentionsAny(prompt, namesOf(asked)), reveal = null, answersNeeded = 1, requiredAnswers = emptyList()
+        )
     }
 
     /**
@@ -239,7 +557,9 @@ class QuestionGenerator(
      */
     fun plainName(e: KbEntity): String {
         val name = e.displayName
-        val french = if (phraser.effectiveType(e) in TITLED_TYPES) name.replace(SUFFIX, "").ifEmpty { name } else name
+        val trimmed = if (phraser.effectiveType(e) in TITLED_TYPES) name.replace(SUFFIX, "").ifEmpty { name } else name
+        // "mont Rainier", "océan Pacifique" read better as options with a capital.
+        val french = if (phraser.effectiveType(e) in LOWERCASE_NOUN_TYPES) trimmed.replaceFirstChar { it.uppercase() } else trimmed
         // A work originally in another language is shown as "Original (Français)".
         val original = e.originalTitle?.takeIf { it.isNotBlank() && !it.equals(french, ignoreCase = true) }
         return if (original == null) french else "$original ($french)"
@@ -276,7 +596,41 @@ class QuestionGenerator(
 
     private companion object {
         const val PLACEHOLDER_TYPE = "question-anchor"
-        val ASKED_TOGETHER = setOf("created_by", "located_in")
+        const val RIDDLE_CLUES = 4
+        const val MIN_CLUES = 3
+        const val HARD = 0
+        const val MEDIUM = 1
+        const val EASY = 2
+        val HARD_CLUES = setOf("in_style", "part_of_franchise", "borders", "genre")
+        val EASY_CLUES = setOf("capital_of", "nicknamed")
+        val ART_NOUNS = mapOf("painting" to "un tableau", "sculpture" to "une sculpture")
+        val ART_DATES = setOf("artwork.creation", "building.completed", "construction.start", "inauguration", "design.competition")
+
+        /** Artworks and buildings whose year a general audience can plausibly know. */
+        val FAMOUS_WORKS = setOf(
+            "the-scream", "la-persistance-de-la-memoire", "guernica", "the-starry-night", "liberty-leading-the-people",
+            "impression-sunrise", "sunflowers", "the-great-wave-off-kanagawa", "the-raft-of-the-medusa", "the-kiss",
+            "the-coronation-of-napoleon", "nighthawks", "la-sagrada-familia", "brooklyn-bridge", "empire-state-building",
+            "la-statue-de-la-liberte", "christ-the-redeemer"
+        )
+
+        /** Dated facts whose exact year is too specialized, but whose decade is a fair question. */
+        val DECADE_ONLY_DATES = setOf(
+            "la-politique-nationale", "laffaire-personne", "la-loi-du-service-militaire", "le-statut-de-westminster",
+            "la-voie-maritime-du-saint-laurent", "laffaire-king-byng", "la-commission-laurendeau-dunton",
+            "the-maple-leaf-forever", "lile-du-prince-edouard"
+        )
+
+        /** Dated facts not worth a question: a birth year or a short mandate is a specialist's detail. */
+        val NOT_ASKED_DATES = setOf("kim-campbell", "elsie-macgill")
+
+        const val THIS_YEAR = 2026
+        const val THIS_CENTURY = 21
+        /** Dates asked as an exact year even though they are before 1800: dates a general audience knows. */
+        val MEMORABLE_YEARS = setOf(476, 800, 1066, 1453, 1492, 1515, 1789)
+        val ROMAN = listOf(1000 to "M", 900 to "CM", 500 to "D", 400 to "CD", 100 to "C", 90 to "XC", 50 to "L", 40 to "XL", 10 to "X", 9 to "IX", 5 to "V", 4 to "IV", 1 to "I")
+        val ASKED_TOGETHER = setOf("created_by", "located_in", "set_in")
+        val LOWERCASE_NOUN_TYPES = setOf("landscape", "island", "river", "sea", "place", "mountain-range", "genre", "animal", "invention", "event", "policy")
         val TITLED_TYPES = setOf("painting", "sculpture", "building-or-site", "museum", "landscape")
         val NOT_WORD = Regex("""[^\p{L}\p{N}'’]+""")
         val SUFFIX = Regex("""\s*\([^)]*\)\s*$""")

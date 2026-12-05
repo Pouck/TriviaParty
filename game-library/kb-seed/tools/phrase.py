@@ -2,7 +2,7 @@ import json, re, collections
 D='/home/claude/seed_clean/'
 ents=json.load(open(D+'entities.json')); ex=json.load(open(D+'extracted/extracted_relations.json')); P=json.load(open(D+'extracted/phrasing.json'))
 E={e['id']:e for e in ents}; E.update({e['id']:e for e in ex['newEntities']})
-WORKS={'painting','sculpture','book','song','document','speech','comic-album','film'}
+WORKS={'painting','sculpture','book','song','document','speech','comic-album','film','musical-work','musical','video-game','album'}
 LEAD=re.compile(r"^(Les\s+|Le\s+|La\s+|L’|L')"); VOW=set('AEIOUÉÈÊÀÂÎÔÛHaeiouéèêàâîôû')
 ROLE_ART={'cuisinier':'le','médecin':'le','archéologue':'l’','musicien':'le','capitaine':'le','timonier':'le','épéiste':'l’','charpentier naval':'le','tireur d’élite':'le','navigatrice':'la'}
 def etype(e):
@@ -40,9 +40,11 @@ def np(e,with_kind=True):
     if etype(e) in WORKS:
         k=kind_of(e) if with_kind else None
         return join(*kinded(k,title(e))) if k else title(e)
+    if named_with_article(e): return e.get('labelFr') or e['label']
     a,b=parts(e)
-    if e['type']=='style' and b!='Renaissance': b=b[0].lower()+b[1:]
+    if (e['type']=='style' and b!='Renaissance') or e['type'] in ('genre','animal'): b=b[0].lower()+b[1:]
     return b if a=='' else (a+b if a=='l’' else f'{a} {b}')
+def named_with_article(e): return e['type']=='city' and bool(LEAD.match(e.get('labelFr') or e['label']))
 def bare(e): return parts(e)[1] if etype(e) not in WORKS else f"« {e.get('labelFr') or e['label']} »"
 def de(e,with_kind=True):
     k=kind_of(e) if with_kind else None
@@ -50,12 +52,14 @@ def de(e,with_kind=True):
     if k: a,b=kinded(k,title(e))
     else:
         a,b=parts(e)
-        if e['type']=='style' and b!='Renaissance': b=b[0].lower()+b[1:]
+        if (e['type']=='style' and b!='Renaissance') or e['type'] in ('genre','animal'): b=b[0].lower()+b[1:]
+    if a=='la' and named_with_article(e): return f'de La {b}'
     return {'le':f'du {b}','les':f'des {b}','la':f'de la {b}','l’':f'de l’{b}'}.get(a) or (f'd’{b}' if b[0] in VOW else f'de {b}')
 def loc(e):
     a,b=parts(e); t=e['type']
     if b.startswith('Île'): return f'à l’{b}'
-    if b.startswith('État'): return f'dans l’{b}'
+    if b.startswith('État '): return f'dans l’{b}'
+    if t=='continent': return f'en {b}'
     if t in ('country','province','region'):
         if b=='Israël': return 'en Israël'
         return {'la':f'en {b}','l’':f'en {b}','le':f'au {b}','les':f'aux {b}'}.get(a,f'à {b}')
@@ -80,6 +84,7 @@ def fmt(tpl,s,t,role):
             e=s if name=='a_s' else t
             if not e: return ''
             a,b=parts(e)
+            if a=='la' and named_with_article(e): return f'à La {b}'
             return {'le':f'au {b}','les':f'aux {b}','la':f'à la {b}','l’':f'à l’{b}'}.get(a,f'à {b}')
         return values[name]
     return re.sub(r'\{(\w+)\}',fill,tpl)
@@ -97,7 +102,7 @@ EFF_PRED={'created_by','located_in','housed_in','in_style','depicts','commission
 def questions(r):
     s=E[r['subjectId']]
     if 'year' in r:
-        tpl=P['dated'].get(r['predicate'])
+        tpl=P['dated'].get(r['predicate']+'@'+s['type']) or P['dated'].get(r['predicate'])
         if not tpl: return []
         y=(f"{-r['year']} av. J.-C." if r['year']<0 else str(r['year']))+(f"–{r['yearEnd']}" if r.get('yearEnd') else '')
         return [('année','dated',cap(fmt(tpl,s,None,None)),y)]

@@ -2887,7 +2887,7 @@
   "basis": "stated"
  },
  {
-  "subjectId": "titanic",
+  "subjectId": "naufrage-du-titanic",
   "predicate": "related_to",
   "targetId": "terre-neuve",
   "role": "coule au large de",
@@ -2895,7 +2895,7 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Titanic"
  },
  {
-  "subjectId": "titanic",
+  "subjectId": "naufrage-du-titanic",
   "predicate": "event.date",
   "year": 1912,
   "basis": "stated",
@@ -2926,13 +2926,6 @@
   "targetId": "robert-baldwin",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Louis-Hippolyte_La_Fontaine"
- },
- {
-  "subjectId": "lord-durham",
-  "predicate": "event.date",
-  "year": 1839,
-  "basis": "stated",
-  "sourceUrl": "https://fr.wikipedia.org/wiki/John_George_Lambton"
  },
  {
   "subjectId": "la-politique-nationale",
@@ -4831,5 +4824,2766 @@
   "subjectId": "giza-pyramid-complex",
   "predicate": "located_in",
   "targetId": "legypte"
+ },
+ {
+  "subjectId": "saint-petersbourg",
+  "predicate": "located_in",
+  "targetId": "la-russie"
+ },
+ {
+  "subjectId": "dublin",
+  "predicate": "located_in",
+  "targetId": "irlande"
+ },
+ {
+  "subjectId": "perth",
+  "predicate": "located_in",
+  "targetId": "laustralie"
+ },
+ {
+  "subjectId": "kinshasa",
+  "predicate": "located_in",
+  "targetId": "republique-democratique-du-congo"
+ },
+ {
+  "subjectId": "bagdad",
+  "predicate": "located_in",
+  "targetId": "irak"
+ },
+ {
+  "subjectId": "palerme",
+  "predicate": "located_in",
+  "targetId": "italie"
+ },
+ {
+  "subjectId": "honolulu",
+  "predicate": "located_in",
+  "targetId": "etats-unis"
+ },
+ {
+  "subjectId": "naples",
+  "predicate": "located_in",
+  "targetId": "italie"
+ },
+ {
+  "subjectId": "le-cap",
+  "predicate": "located_in",
+  "targetId": "afrique-du-sud"
+ },
+ {
+  "subjectId": "seattle",
+  "predicate": "located_in",
+  "targetId": "etats-unis"
+ },
+ {
+  "subjectId": "santiago-du-chili",
+  "predicate": "located_in",
+  "targetId": "chili"
+ },
+ {
+  "subjectId": "rome",
+  "predicate": "located_in",
+  "targetId": "italie"
+ },
+ {
+  "subjectId": "vienne",
+  "predicate": "located_in",
+  "targetId": "autriche"
+ },
+ {
+  "subjectId": "rio-de-janeiro",
+  "predicate": "located_in",
+  "targetId": "bresil"
+ },
+ {
+  "subjectId": "rabat",
+  "predicate": "located_in",
+  "targetId": "maroc"
+ },
+ {
+  "subjectId": "canberra",
+  "predicate": "located_in",
+  "targetId": "laustralie"
+ },
+ {
+  "subjectId": "iqaluit",
+  "predicate": "located_in",
+  "targetId": "le-nunavut"
+ },
+ {
+  "subjectId": "victoria",
+  "predicate": "located_in",
+  "targetId": "la-colombie-britannique"
+ },
+ {
+  "subjectId": "le-grand-sudbury",
+  "predicate": "located_in",
+  "targetId": "ontario"
+ },
+ {
+  "subjectId": "paris",
+  "predicate": "on_river",
+  "targetId": "seine"
+ },
+ {
+  "subjectId": "rome",
+  "predicate": "on_river",
+  "targetId": "tibre"
+ },
+ {
+  "subjectId": "london",
+  "predicate": "on_river",
+  "targetId": "tamise"
+ },
+ {
+  "subjectId": "vienne",
+  "predicate": "on_river",
+  "targetId": "danube"
+ },
+ {
+  "subjectId": "budapest",
+  "predicate": "on_river",
+  "targetId": "danube"
+ },
+ {
+  "subjectId": "saint-petersbourg",
+  "predicate": "on_river",
+  "targetId": "neva"
+ },
+ {
+  "subjectId": "dublin",
+  "predicate": "on_river",
+  "targetId": "liffey"
+ },
+ {
+  "subjectId": "perth",
+  "predicate": "on_river",
+  "targetId": "swan"
+ },
+ {
+  "subjectId": "shanghai",
+  "predicate": "on_river",
+  "targetId": "huangpu"
+ },
+ {
+  "subjectId": "lisbonne",
+  "predicate": "on_river",
+  "targetId": "tage"
+ },
+ {
+  "subjectId": "kinshasa",
+  "predicate": "on_river",
+  "targetId": "congo"
+ },
+ {
+  "subjectId": "bagdad",
+  "predicate": "on_river",
+  "targetId": "tigre"
+ },
+ {
+  "subjectId": "iqaluit",
+  "predicate": "capital_of",
+  "targetId": "le-nunavut"
+ },
+ {
+  "subjectId": "victoria",
+  "predicate": "capital_of",
+  "targetId": "la-colombie-britannique"
+ },
+ {
+  "subjectId": "rabat",
+  "predicate": "capital_of",
+  "targetId": "maroc"
+ },
+ {
+  "subjectId": "canberra",
+  "predicate": "capital_of",
+  "targetId": "laustralie"
+ },
+ {
+  "subjectId": "tokyo",
+  "predicate": "located_in",
+  "targetId": "honshu"
+ },
+ {
+  "subjectId": "honolulu",
+  "predicate": "located_in",
+  "targetId": "oahu"
+ },
+ {
+  "subjectId": "palerme",
+  "predicate": "located_in",
+  "targetId": "sicile"
+ },
+ {
+  "subjectId": "cabot-trail",
+  "predicate": "located_in",
+  "targetId": "lile-du-cap-breton"
+ },
+ {
+  "subjectId": "mont-thor",
+  "predicate": "located_in",
+  "targetId": "lile-de-baffin"
+ },
+ {
+  "subjectId": "cabot-trail",
+  "predicate": "located_in",
+  "targetId": "canada"
+ },
+ {
+  "subjectId": "mont-thor",
+  "predicate": "located_in",
+  "targetId": "canada"
+ },
+ {
+  "subjectId": "le-mackenzie",
+  "predicate": "located_in",
+  "targetId": "les-territoires-du-nord-ouest"
+ },
+ {
+  "subjectId": "le-grand-lac-de-lours",
+  "predicate": "located_in",
+  "targetId": "les-territoires-du-nord-ouest"
+ },
+ {
+  "subjectId": "le-bouclier-canadien",
+  "predicate": "located_in",
+  "targetId": "canada"
+ },
+ {
+  "subjectId": "mont-rainier",
+  "predicate": "located_in",
+  "targetId": "etat-de-washington"
+ },
+ {
+  "subjectId": "corcovado",
+  "predicate": "located_in",
+  "targetId": "rio-de-janeiro"
+ },
+ {
+  "subjectId": "vesuve",
+  "predicate": "located_in",
+  "targetId": "italie"
+ },
+ {
+  "subjectId": "apennins",
+  "predicate": "located_in",
+  "targetId": "italie"
+ },
+ {
+  "subjectId": "pyrenees",
+  "predicate": "located_in",
+  "targetId": "la-france"
+ },
+ {
+  "subjectId": "pyrenees",
+  "predicate": "located_in",
+  "targetId": "espagne"
+ },
+ {
+  "subjectId": "pyrenees",
+  "predicate": "located_in",
+  "targetId": "andorre"
+ },
+ {
+  "subjectId": "oural",
+  "predicate": "located_in",
+  "targetId": "la-russie"
+ },
+ {
+  "subjectId": "oural",
+  "predicate": "located_in",
+  "targetId": "kazakhstan"
+ },
+ {
+  "subjectId": "lac-victoria",
+  "predicate": "located_in",
+  "targetId": "tanzanie"
+ },
+ {
+  "subjectId": "lac-victoria",
+  "predicate": "located_in",
+  "targetId": "ouganda"
+ },
+ {
+  "subjectId": "lac-victoria",
+  "predicate": "located_in",
+  "targetId": "kenya"
+ },
+ {
+  "subjectId": "tupungato",
+  "predicate": "located_in",
+  "targetId": "chili"
+ },
+ {
+  "subjectId": "tupungato",
+  "predicate": "located_in",
+  "targetId": "argentine"
+ },
+ {
+  "subjectId": "mount-everest",
+  "predicate": "located_in",
+  "targetId": "lhimalaya"
+ },
+ {
+  "subjectId": "forest",
+  "predicate": "located_in",
+  "targetId": "lamerique-du-sud"
+ },
+ {
+  "subjectId": "montagne-de-la-table",
+  "predicate": "located_in",
+  "targetId": "afrique-du-sud"
+ },
+ {
+  "subjectId": "sri-lanka",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "vesuve",
+  "predicate": "near",
+  "targetId": "naples"
+ },
+ {
+  "subjectId": "montagne-de-la-table",
+  "predicate": "near",
+  "targetId": "le-cap"
+ },
+ {
+  "subjectId": "mont-rainier",
+  "predicate": "near",
+  "targetId": "seattle"
+ },
+ {
+  "subjectId": "tupungato",
+  "predicate": "near",
+  "targetId": "santiago-du-chili"
+ },
+ {
+  "subjectId": "allemagne",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "autriche",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "belgique",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "danemark",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "espagne",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "grece",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "hongrie",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "italie",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "la-france",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "norvege",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "pays-bas",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "pologne",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "portugal",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "royaume-uni",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "suede",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "tchequie",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "ukraine",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "irlande",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "andorre",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "la-russie",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "turquie",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "cambodge",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "emirats-arabes-unis",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "israel",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "la-chine",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "le-japon",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "linde",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "malaisie",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "pakistan",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "taiwan",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "viet-nam",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "irak",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "kazakhstan",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "la-russie",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "turquie",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "afrique-du-sud",
+  "predicate": "located_in",
+  "targetId": "afrique"
+ },
+ {
+  "subjectId": "legypte",
+  "predicate": "located_in",
+  "targetId": "afrique"
+ },
+ {
+  "subjectId": "mali",
+  "predicate": "located_in",
+  "targetId": "afrique"
+ },
+ {
+  "subjectId": "maroc",
+  "predicate": "located_in",
+  "targetId": "afrique"
+ },
+ {
+  "subjectId": "tanzanie",
+  "predicate": "located_in",
+  "targetId": "afrique"
+ },
+ {
+  "subjectId": "ouganda",
+  "predicate": "located_in",
+  "targetId": "afrique"
+ },
+ {
+  "subjectId": "kenya",
+  "predicate": "located_in",
+  "targetId": "afrique"
+ },
+ {
+  "subjectId": "republique-democratique-du-congo",
+  "predicate": "located_in",
+  "targetId": "afrique"
+ },
+ {
+  "subjectId": "canada",
+  "predicate": "located_in",
+  "targetId": "lamerique-du-nord"
+ },
+ {
+  "subjectId": "cuba",
+  "predicate": "located_in",
+  "targetId": "lamerique-du-nord"
+ },
+ {
+  "subjectId": "etats-unis",
+  "predicate": "located_in",
+  "targetId": "lamerique-du-nord"
+ },
+ {
+  "subjectId": "mexique",
+  "predicate": "located_in",
+  "targetId": "lamerique-du-nord"
+ },
+ {
+  "subjectId": "argentine",
+  "predicate": "located_in",
+  "targetId": "lamerique-du-sud"
+ },
+ {
+  "subjectId": "le-perou",
+  "predicate": "located_in",
+  "targetId": "lamerique-du-sud"
+ },
+ {
+  "subjectId": "chili",
+  "predicate": "located_in",
+  "targetId": "lamerique-du-sud"
+ },
+ {
+  "subjectId": "bresil",
+  "predicate": "located_in",
+  "targetId": "lamerique-du-sud"
+ },
+ {
+  "subjectId": "laustralie",
+  "predicate": "located_in",
+  "targetId": "oceanie"
+ },
+ {
+  "subjectId": "locean-arctique",
+  "predicate": "borders",
+  "targetId": "canada"
+ },
+ {
+  "subjectId": "locean-atlantique",
+  "predicate": "borders",
+  "targetId": "canada"
+ },
+ {
+  "subjectId": "locean-pacifique",
+  "predicate": "borders",
+  "targetId": "canada"
+ },
+ {
+  "subjectId": "la-mediterranee",
+  "predicate": "borders",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "la-mediterranee",
+  "predicate": "borders",
+  "targetId": "afrique"
+ },
+ {
+  "subjectId": "la-mediterranee",
+  "predicate": "borders",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "mer-du-nord",
+  "predicate": "borders",
+  "targetId": "royaume-uni"
+ },
+ {
+  "subjectId": "mer-du-nord",
+  "predicate": "borders",
+  "targetId": "norvege"
+ },
+ {
+  "subjectId": "mer-du-nord",
+  "predicate": "borders",
+  "targetId": "danemark"
+ },
+ {
+  "subjectId": "mer-du-nord",
+  "predicate": "borders",
+  "targetId": "allemagne"
+ },
+ {
+  "subjectId": "mer-du-nord",
+  "predicate": "borders",
+  "targetId": "pays-bas"
+ },
+ {
+  "subjectId": "mer-du-nord",
+  "predicate": "borders",
+  "targetId": "belgique"
+ },
+ {
+  "subjectId": "mer-du-nord",
+  "predicate": "borders",
+  "targetId": "la-france"
+ },
+ {
+  "subjectId": "mer-du-nord",
+  "predicate": "borders",
+  "targetId": "suede"
+ },
+ {
+  "subjectId": "legypte",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "locean-atlantique",
+  "predicate": "borders",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "locean-atlantique",
+  "predicate": "borders",
+  "targetId": "afrique"
+ },
+ {
+  "subjectId": "locean-atlantique",
+  "predicate": "borders",
+  "targetId": "lamerique-du-nord"
+ },
+ {
+  "subjectId": "locean-atlantique",
+  "predicate": "borders",
+  "targetId": "lamerique-du-sud"
+ },
+ {
+  "subjectId": "locean-pacifique",
+  "predicate": "borders",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "locean-pacifique",
+  "predicate": "borders",
+  "targetId": "lamerique-du-nord"
+ },
+ {
+  "subjectId": "locean-pacifique",
+  "predicate": "borders",
+  "targetId": "lamerique-du-sud"
+ },
+ {
+  "subjectId": "locean-pacifique",
+  "predicate": "borders",
+  "targetId": "oceanie"
+ },
+ {
+  "subjectId": "locean-arctique",
+  "predicate": "borders",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "locean-arctique",
+  "predicate": "borders",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "locean-arctique",
+  "predicate": "borders",
+  "targetId": "lamerique-du-nord"
+ },
+ {
+  "subjectId": "union-sovietique",
+  "predicate": "located_in",
+  "targetId": "europe"
+ },
+ {
+  "subjectId": "union-sovietique",
+  "predicate": "located_in",
+  "targetId": "asie"
+ },
+ {
+  "subjectId": "the-great-gatsby",
+  "predicate": "created_by",
+  "targetId": "f-scott-fitzgerald",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "le-vieil-homme-et-la-mer",
+  "predicate": "created_by",
+  "targetId": "ernest-hemingway",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "the-grapes-of-wrath",
+  "predicate": "created_by",
+  "targetId": "john-steinbeck",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "beloved",
+  "predicate": "created_by",
+  "targetId": "toni-morrison",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "orgueil-et-prejuges",
+  "predicate": "created_by",
+  "targetId": "jane-austen",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "animal-farm",
+  "predicate": "created_by",
+  "targetId": "george-orwell",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "frankenstein",
+  "predicate": "created_by",
+  "targetId": "mary-shelley",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "candide",
+  "predicate": "created_by",
+  "targetId": "voltaire",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "germinal",
+  "predicate": "created_by",
+  "targetId": "emile-zola",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "lhomme-rapaille",
+  "predicate": "created_by",
+  "targetId": "gaston-miron",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "dune-roman",
+  "predicate": "created_by",
+  "targetId": "frank-herbert",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "vingt-mille-lieues-sous-les-mers",
+  "predicate": "created_by",
+  "targetId": "jules-verne",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "les-aventures-de-tom-sawyer",
+  "predicate": "created_by",
+  "targetId": "mark-twain",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "tom-sawyer",
+  "predicate": "created_by",
+  "targetId": "mark-twain"
+ },
+ {
+  "subjectId": "capitaine-nemo",
+  "predicate": "created_by",
+  "targetId": "jules-verne"
+ },
+ {
+  "subjectId": "sherlock-holmes",
+  "predicate": "created_by",
+  "targetId": "arthur-conan-doyle"
+ },
+ {
+  "subjectId": "mario",
+  "predicate": "created_by",
+  "targetId": "shigeru-miyamoto"
+ },
+ {
+  "subjectId": "clair-de-lune",
+  "predicate": "created_by",
+  "targetId": "claude-debussy",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "concertos-brandebourgeois",
+  "predicate": "created_by",
+  "targetId": "jean-sebastien-bach",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "bolero",
+  "predicate": "created_by",
+  "targetId": "maurice-ravel",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "cats",
+  "predicate": "created_by",
+  "targetId": "andrew-lloyd-webber",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "the-phantom-of-the-opera",
+  "predicate": "created_by",
+  "targetId": "andrew-lloyd-webber",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "mamma-mia",
+  "predicate": "created_by",
+  "targetId": "abba",
+  "role": "chansons"
+ },
+ {
+  "subjectId": "bohemian-rhapsody",
+  "predicate": "created_by",
+  "targetId": "queen",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "blinding-lights",
+  "predicate": "created_by",
+  "targetId": "the-weeknd",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "la-manifestation",
+  "predicate": "created_by",
+  "targetId": "les-cowboys-fringants",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "pour-un-instant",
+  "predicate": "created_by",
+  "targetId": "harmonium",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "rocket-man",
+  "predicate": "created_by",
+  "targetId": "elton-john",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "mick-jagger",
+  "predicate": "member_of",
+  "targetId": "rolling-stones",
+  "role": "chanteur principal"
+ },
+ {
+  "subjectId": "star-lord",
+  "predicate": "member_of",
+  "targetId": "les-gardiens-de-la-galaxie"
+ },
+ {
+  "subjectId": "gamora",
+  "predicate": "member_of",
+  "targetId": "les-gardiens-de-la-galaxie"
+ },
+ {
+  "subjectId": "rocket-raccoon",
+  "predicate": "member_of",
+  "targetId": "les-gardiens-de-la-galaxie"
+ },
+ {
+  "subjectId": "groot",
+  "predicate": "member_of",
+  "targetId": "les-gardiens-de-la-galaxie"
+ },
+ {
+  "subjectId": "parasite",
+  "predicate": "created_by",
+  "targetId": "bong-joon-ho",
+  "role": "réalisateur"
+ },
+ {
+  "subjectId": "le-fabuleux-destin-damelie-poulain",
+  "predicate": "created_by",
+  "targetId": "jean-pierre-jeunet",
+  "role": "réalisateur"
+ },
+ {
+  "subjectId": "le-bon-la-brute-et-le-truand",
+  "predicate": "created_by",
+  "targetId": "sergio-leone",
+  "role": "réalisateur"
+ },
+ {
+  "subjectId": "titanic",
+  "predicate": "created_by",
+  "targetId": "james-cameron",
+  "role": "réalisateur"
+ },
+ {
+  "subjectId": "2001-lodyssee-de-lespace",
+  "predicate": "created_by",
+  "targetId": "stanley-kubrick",
+  "role": "réalisateur"
+ },
+ {
+  "subjectId": "role-lefort-grande-vadrouille",
+  "predicate": "played_by",
+  "targetId": "louis-de-funes"
+ },
+ {
+  "subjectId": "role-philippe-intouchables",
+  "predicate": "played_by",
+  "targetId": "francois-cluzet"
+ },
+ {
+  "subjectId": "role-godefroy-visiteurs",
+  "predicate": "played_by",
+  "targetId": "jean-reno"
+ },
+ {
+  "subjectId": "role-gandalf-seigneur-des-anneaux",
+  "predicate": "played_by",
+  "targetId": "ian-mckellen"
+ },
+ {
+  "subjectId": "role-furiosa-mad-max",
+  "predicate": "played_by",
+  "targetId": "charlize-theron"
+ },
+ {
+  "subjectId": "obelix",
+  "predicate": "created_by",
+  "targetId": "rene-goscinny",
+  "role": "créateur(s) de la série"
+ },
+ {
+  "subjectId": "obelix",
+  "predicate": "created_by",
+  "targetId": "albert-uderzo",
+  "role": "créateur(s) de la série"
+ },
+ {
+  "subjectId": "idefix",
+  "predicate": "created_by",
+  "targetId": "rene-goscinny",
+  "role": "créateur(s) de la série"
+ },
+ {
+  "subjectId": "idefix",
+  "predicate": "created_by",
+  "targetId": "albert-uderzo",
+  "role": "créateur(s) de la série"
+ },
+ {
+  "subjectId": "panoramix",
+  "predicate": "created_by",
+  "targetId": "rene-goscinny",
+  "role": "créateur(s) de la série"
+ },
+ {
+  "subjectId": "panoramix",
+  "predicate": "created_by",
+  "targetId": "albert-uderzo",
+  "role": "créateur(s) de la série"
+ },
+ {
+  "subjectId": "falbala",
+  "predicate": "created_by",
+  "targetId": "rene-goscinny",
+  "role": "créateur(s) de la série"
+ },
+ {
+  "subjectId": "falbala",
+  "predicate": "created_by",
+  "targetId": "albert-uderzo",
+  "role": "créateur(s) de la série"
+ },
+ {
+  "subjectId": "iznogoud-fictional-character",
+  "predicate": "created_by",
+  "targetId": "rene-goscinny",
+  "role": "créateur(s) de la série"
+ },
+ {
+  "subjectId": "iznogoud-fictional-character",
+  "predicate": "created_by",
+  "targetId": "jean-tabary",
+  "role": "créateur(s) de la série"
+ },
+ {
+  "subjectId": "les-quatre-saisons",
+  "predicate": "created_by",
+  "targetId": "antonio-vivaldi",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "le-lac-des-cygnes",
+  "predicate": "created_by",
+  "targetId": "tchaikovski",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "requiem-de-mozart",
+  "predicate": "created_by",
+  "targetId": "mozart",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "ode-a-la-joie",
+  "predicate": "created_by",
+  "targetId": "ludwig-van-beethoven",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "lettre-a-elise",
+  "predicate": "created_by",
+  "targetId": "ludwig-van-beethoven",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "la-flute-enchantee",
+  "predicate": "created_by",
+  "targetId": "mozart",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "une-petite-musique-de-nuit",
+  "predicate": "created_by",
+  "targetId": "mozart",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "don-giovanni",
+  "predicate": "created_by",
+  "targetId": "mozart",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "casse-noisette",
+  "predicate": "created_by",
+  "targetId": "tchaikovski",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "carmen",
+  "predicate": "created_by",
+  "targetId": "georges-bizet",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "la-traviata",
+  "predicate": "created_by",
+  "targetId": "giuseppe-verdi",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "nabucco",
+  "predicate": "created_by",
+  "targetId": "giuseppe-verdi",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "tosca",
+  "predicate": "created_by",
+  "targetId": "giacomo-puccini",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "madame-butterfly",
+  "predicate": "created_by",
+  "targetId": "giacomo-puccini",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "le-barbier-de-seville",
+  "predicate": "created_by",
+  "targetId": "gioachino-rossini",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "le-carnaval-des-animaux",
+  "predicate": "created_by",
+  "targetId": "camille-saint-saens",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "tableaux-dune-exposition",
+  "predicate": "created_by",
+  "targetId": "modeste-moussorgski",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "symphonie-du-nouveau-monde",
+  "predicate": "created_by",
+  "targetId": "antonin-dvorak",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "la-moldau",
+  "predicate": "created_by",
+  "targetId": "bedrich-smetana",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "peer-gynt",
+  "predicate": "created_by",
+  "targetId": "edvard-grieg",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "le-sacre-du-printemps",
+  "predicate": "created_by",
+  "targetId": "igor-stravinsky",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "gymnopedies",
+  "predicate": "created_by",
+  "targetId": "erik-satie",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "toccata-et-fugue-en-re-mineur",
+  "predicate": "created_by",
+  "targetId": "jean-sebastien-bach",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "orphee-aux-enfers",
+  "predicate": "created_by",
+  "targetId": "jacques-offenbach",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "le-beau-danube-bleu",
+  "predicate": "created_by",
+  "targetId": "johann-strauss-fils",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "canon-en-re",
+  "predicate": "created_by",
+  "targetId": "johann-pachelbel",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "le-messie",
+  "predicate": "created_by",
+  "targetId": "georg-friedrich-haendel",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "catch-22",
+  "predicate": "created_by",
+  "targetId": "joseph-heller",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "walden",
+  "predicate": "created_by",
+  "targetId": "henry-david-thoreau",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "the-sound-and-the-fury",
+  "predicate": "created_by",
+  "targetId": "william-faulkner",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "a-tale-of-two-cities",
+  "predicate": "created_by",
+  "targetId": "charles-dickens",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "a-christmas-carol",
+  "predicate": "created_by",
+  "targetId": "charles-dickens",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "wuthering-heights",
+  "predicate": "created_by",
+  "targetId": "emily-bronte",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "dracula",
+  "predicate": "created_by",
+  "targetId": "bram-stoker",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "lord-of-the-flies",
+  "predicate": "created_by",
+  "targetId": "william-golding",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "paradise-lost",
+  "predicate": "created_by",
+  "targetId": "john-milton",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "brave-new-world",
+  "predicate": "created_by",
+  "targetId": "aldous-huxley",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "persuasion",
+  "predicate": "created_by",
+  "targetId": "jane-austen",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "emma-roman",
+  "predicate": "created_by",
+  "targetId": "jane-austen",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "the-canterbury-tales",
+  "predicate": "created_by",
+  "targetId": "geoffrey-chaucer",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "le-portrait-de-dorian-gray",
+  "predicate": "created_by",
+  "targetId": "oscar-wilde",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "1984-roman",
+  "predicate": "created_by",
+  "targetId": "george-orwell",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "alice-au-pays-des-merveilles",
+  "predicate": "created_by",
+  "targetId": "lewis-carroll",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "la-reine-margot",
+  "predicate": "created_by",
+  "targetId": "alexandre-dumas",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "les-trois-mousquetaires",
+  "predicate": "created_by",
+  "targetId": "alexandre-dumas",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "le-rouge-et-le-noir",
+  "predicate": "created_by",
+  "targetId": "stendhal",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "la-comedie-humaine",
+  "predicate": "created_by",
+  "targetId": "honore-de-balzac",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "le-pere-goriot",
+  "predicate": "created_by",
+  "targetId": "honore-de-balzac",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "tartuffe",
+  "predicate": "created_by",
+  "targetId": "moliere",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "madame-bovary",
+  "predicate": "created_by",
+  "targetId": "gustave-flaubert",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "la-peste-camus",
+  "predicate": "created_by",
+  "targetId": "albert-camus",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "les-miserables",
+  "predicate": "created_by",
+  "targetId": "victor-hugo",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "notre-dame-de-paris-roman",
+  "predicate": "created_by",
+  "targetId": "victor-hugo",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "maria-chapdelaine",
+  "predicate": "created_by",
+  "targetId": "louis-hemon",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "bonheur-doccasion",
+  "predicate": "created_by",
+  "targetId": "gabrielle-roy",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "le-fantome-de-lopera",
+  "predicate": "created_by",
+  "targetId": "gaston-leroux",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "le-seigneur-des-anneaux",
+  "predicate": "created_by",
+  "targetId": "jrr-tolkien",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "ebenezer-scrooge",
+  "predicate": "appears_in",
+  "targetId": "a-christmas-carol"
+ },
+ {
+  "subjectId": "dorian-gray",
+  "predicate": "appears_in",
+  "targetId": "le-portrait-de-dorian-gray"
+ },
+ {
+  "subjectId": "winston-smith",
+  "predicate": "appears_in",
+  "targetId": "1984-roman"
+ },
+ {
+  "subjectId": "alice",
+  "predicate": "appears_in",
+  "targetId": "alice-au-pays-des-merveilles"
+ },
+ {
+  "subjectId": "dartagnan",
+  "predicate": "appears_in",
+  "targetId": "les-trois-mousquetaires"
+ },
+ {
+  "subjectId": "erik",
+  "predicate": "appears_in",
+  "targetId": "le-fantome-de-lopera"
+ },
+ {
+  "subjectId": "erik",
+  "predicate": "appears_in",
+  "targetId": "the-phantom-of-the-opera"
+ },
+ {
+  "subjectId": "eugene-de-rastignac",
+  "predicate": "appears_in",
+  "targetId": "le-pere-goriot"
+ },
+ {
+  "subjectId": "charles-bovary",
+  "predicate": "appears_in",
+  "targetId": "madame-bovary"
+ },
+ {
+  "subjectId": "bernard-rieux",
+  "predicate": "appears_in",
+  "targetId": "la-peste-camus"
+ },
+ {
+  "subjectId": "roland",
+  "predicate": "appears_in",
+  "targetId": "la-chanson-de-roland"
+ },
+ {
+  "subjectId": "jean-valjean",
+  "predicate": "appears_in",
+  "targetId": "les-miserables"
+ },
+ {
+  "subjectId": "quasimodo",
+  "predicate": "appears_in",
+  "targetId": "notre-dame-de-paris-roman"
+ },
+ {
+  "subjectId": "emma-woodhouse",
+  "predicate": "appears_in",
+  "targetId": "emma-roman"
+ },
+ {
+  "subjectId": "emma-bovary",
+  "predicate": "appears_in",
+  "targetId": "madame-bovary"
+ },
+ {
+  "subjectId": "frodon",
+  "predicate": "appears_in",
+  "targetId": "le-seigneur-des-anneaux"
+ },
+ {
+  "subjectId": "gollum",
+  "predicate": "appears_in",
+  "targetId": "le-seigneur-des-anneaux"
+ },
+ {
+  "subjectId": "harry-potter",
+  "predicate": "created_by",
+  "targetId": "jk-rowling"
+ },
+ {
+  "subjectId": "harry-potter",
+  "predicate": "set_in",
+  "targetId": "poudlard"
+ },
+ {
+  "subjectId": "le-seigneur-des-anneaux",
+  "predicate": "set_in",
+  "targetId": "mordor"
+ },
+ {
+  "subjectId": "jean-valjean",
+  "predicate": "created_by",
+  "targetId": "victor-hugo"
+ },
+ {
+  "subjectId": "quasimodo",
+  "predicate": "created_by",
+  "targetId": "victor-hugo"
+ },
+ {
+  "subjectId": "ebenezer-scrooge",
+  "predicate": "created_by",
+  "targetId": "charles-dickens"
+ },
+ {
+  "subjectId": "alice",
+  "predicate": "created_by",
+  "targetId": "lewis-carroll"
+ },
+ {
+  "subjectId": "dartagnan",
+  "predicate": "created_by",
+  "targetId": "alexandre-dumas"
+ },
+ {
+  "subjectId": "pinocchio",
+  "predicate": "created_by",
+  "targetId": "carlo-collodi"
+ },
+ {
+  "subjectId": "a-tale-of-two-cities",
+  "predicate": "set_in",
+  "targetId": "london"
+ },
+ {
+  "subjectId": "a-tale-of-two-cities",
+  "predicate": "set_in",
+  "targetId": "paris"
+ },
+ {
+  "subjectId": "dracula",
+  "predicate": "set_in",
+  "targetId": "les-carpates"
+ },
+ {
+  "subjectId": "bon-cop-bad-cop",
+  "predicate": "set_in",
+  "targetId": "le-quebec"
+ },
+ {
+  "subjectId": "bon-cop-bad-cop",
+  "predicate": "set_in",
+  "targetId": "ontario"
+ },
+ {
+  "subjectId": "bachir-lazhar",
+  "predicate": "appears_in",
+  "targetId": "monsieur-lazhar"
+ },
+ {
+  "subjectId": "bachir-lazhar",
+  "predicate": "born_in",
+  "targetId": "lalgerie"
+ },
+ {
+  "subjectId": "gladiator-film",
+  "predicate": "created_by",
+  "targetId": "ridley-scott",
+  "role": "réalisateur"
+ },
+ {
+  "subjectId": "gladiator-film",
+  "predicate": "set_in",
+  "targetId": "lempire-romain"
+ },
+ {
+  "subjectId": "le-parrain",
+  "predicate": "created_by",
+  "targetId": "francis-ford-coppola",
+  "role": "réalisateur"
+ },
+ {
+  "subjectId": "corleone",
+  "predicate": "appears_in",
+  "targetId": "le-parrain"
+ },
+ {
+  "subjectId": "bruce-wayne",
+  "predicate": "same_person_as",
+  "targetId": "batman"
+ },
+ {
+  "subjectId": "clark-kent",
+  "predicate": "same_person_as",
+  "targetId": "superman"
+ },
+ {
+  "subjectId": "peter-parker",
+  "predicate": "same_person_as",
+  "targetId": "spider-man"
+ },
+ {
+  "subjectId": "tony-stark",
+  "predicate": "same_person_as",
+  "targetId": "iron-man"
+ },
+ {
+  "subjectId": "batman",
+  "predicate": "set_in",
+  "targetId": "gotham-city"
+ },
+ {
+  "subjectId": "superman",
+  "predicate": "born_in",
+  "targetId": "krypton"
+ },
+ {
+  "subjectId": "black-panther",
+  "predicate": "set_in",
+  "targetId": "le-wakanda"
+ },
+ {
+  "subjectId": "mjolnir",
+  "predicate": "belongs_to",
+  "targetId": "thor"
+ },
+ {
+  "subjectId": "le-death-note",
+  "predicate": "belongs_to",
+  "targetId": "light-yagami"
+ },
+ {
+  "subjectId": "porco-rosso",
+  "predicate": "created_by",
+  "targetId": "hayao-miyazaki",
+  "role": "réalisateur"
+ },
+ {
+  "subjectId": "le-chateau-ambulant",
+  "predicate": "created_by",
+  "targetId": "hayao-miyazaki",
+  "role": "réalisateur"
+ },
+ {
+  "subjectId": "kiki-la-petite-sorciere",
+  "predicate": "created_by",
+  "targetId": "hayao-miyazaki",
+  "role": "réalisateur"
+ },
+ {
+  "subjectId": "le-voyage-de-chihiro",
+  "predicate": "created_by",
+  "targetId": "hayao-miyazaki",
+  "role": "réalisateur"
+ },
+ {
+  "subjectId": "chihiro",
+  "predicate": "appears_in",
+  "targetId": "le-voyage-de-chihiro"
+ },
+ {
+  "subjectId": "haku",
+  "predicate": "appears_in",
+  "targetId": "le-voyage-de-chihiro"
+ },
+ {
+  "subjectId": "simba",
+  "predicate": "appears_in",
+  "targetId": "le-roi-lion"
+ },
+ {
+  "subjectId": "pumbaa",
+  "predicate": "appears_in",
+  "targetId": "le-roi-lion"
+ },
+ {
+  "subjectId": "timon",
+  "predicate": "appears_in",
+  "targetId": "le-roi-lion"
+ },
+ {
+  "subjectId": "pumbaa",
+  "predicate": "companion_of",
+  "targetId": "timon"
+ },
+ {
+  "subjectId": "judy-hopps",
+  "predicate": "appears_in",
+  "targetId": "zootopia"
+ },
+ {
+  "subjectId": "nick-wilde",
+  "predicate": "appears_in",
+  "targetId": "zootopia"
+ },
+ {
+  "subjectId": "e-t",
+  "predicate": "friend_of",
+  "targetId": "elliott"
+ },
+ {
+  "subjectId": "avatar",
+  "predicate": "created_by",
+  "targetId": "james-cameron",
+  "role": "réalisateur"
+ },
+ {
+  "subjectId": "avatar",
+  "predicate": "set_in",
+  "targetId": "pandora"
+ },
+ {
+  "subjectId": "the-legend-of-zelda",
+  "predicate": "genre",
+  "targetId": "genre-action-aventure"
+ },
+ {
+  "subjectId": "cyberpunk-2077",
+  "predicate": "genre",
+  "targetId": "genre-jeu-de-role"
+ },
+ {
+  "subjectId": "fortnite",
+  "predicate": "genre",
+  "targetId": "genre-battle-royale"
+ },
+ {
+  "subjectId": "mario-kart",
+  "predicate": "genre",
+  "targetId": "genre-course"
+ },
+ {
+  "subjectId": "tetris",
+  "predicate": "genre",
+  "targetId": "genre-puzzle"
+ },
+ {
+  "subjectId": "the-legend-of-zelda",
+  "predicate": "named_after",
+  "targetId": "zelda"
+ },
+ {
+  "subjectId": "link",
+  "predicate": "appears_in",
+  "targetId": "the-legend-of-zelda"
+ },
+ {
+  "subjectId": "zelda",
+  "predicate": "appears_in",
+  "targetId": "the-legend-of-zelda"
+ },
+ {
+  "subjectId": "luigi",
+  "predicate": "sibling_of",
+  "targetId": "mario",
+  "role": "frère"
+ },
+ {
+  "subjectId": "the-legend-of-zelda",
+  "predicate": "set_in",
+  "targetId": "hyrule"
+ },
+ {
+  "subjectId": "cyberpunk-2077",
+  "predicate": "set_in",
+  "targetId": "night-city"
+ },
+ {
+  "subjectId": "ode-a-la-joie",
+  "predicate": "part_of",
+  "targetId": "symphonie-no-9-beethoven"
+ },
+ {
+  "subjectId": "libere-delivre",
+  "predicate": "part_of",
+  "targetId": "la-reine-des-neiges"
+ },
+ {
+  "subjectId": "gandalf",
+  "predicate": "appears_in",
+  "targetId": "le-seigneur-des-anneaux"
+ },
+ {
+  "subjectId": "gandalf",
+  "predicate": "created_by",
+  "targetId": "jrr-tolkien"
+ },
+ {
+  "subjectId": "aragorn",
+  "predicate": "appears_in",
+  "targetId": "le-seigneur-des-anneaux"
+ },
+ {
+  "subjectId": "aragorn",
+  "predicate": "created_by",
+  "targetId": "jrr-tolkien"
+ },
+ {
+  "subjectId": "legolas",
+  "predicate": "appears_in",
+  "targetId": "le-seigneur-des-anneaux"
+ },
+ {
+  "subjectId": "legolas",
+  "predicate": "created_by",
+  "targetId": "jrr-tolkien"
+ },
+ {
+  "subjectId": "sam-gamegie",
+  "predicate": "appears_in",
+  "targetId": "le-seigneur-des-anneaux"
+ },
+ {
+  "subjectId": "sam-gamegie",
+  "predicate": "created_by",
+  "targetId": "jrr-tolkien"
+ },
+ {
+  "subjectId": "gimli",
+  "predicate": "appears_in",
+  "targetId": "le-seigneur-des-anneaux"
+ },
+ {
+  "subjectId": "gimli",
+  "predicate": "created_by",
+  "targetId": "jrr-tolkien"
+ },
+ {
+  "subjectId": "boromir",
+  "predicate": "appears_in",
+  "targetId": "le-seigneur-des-anneaux"
+ },
+ {
+  "subjectId": "boromir",
+  "predicate": "created_by",
+  "targetId": "jrr-tolkien"
+ },
+ {
+  "subjectId": "bilbo-sacquet",
+  "predicate": "appears_in",
+  "targetId": "le-seigneur-des-anneaux"
+ },
+ {
+  "subjectId": "bilbo-sacquet",
+  "predicate": "created_by",
+  "targetId": "jrr-tolkien"
+ },
+ {
+  "subjectId": "frodon",
+  "predicate": "created_by",
+  "targetId": "jrr-tolkien"
+ },
+ {
+  "subjectId": "gollum",
+  "predicate": "created_by",
+  "targetId": "jrr-tolkien"
+ },
+ {
+  "subjectId": "dorian-gray",
+  "predicate": "created_by",
+  "targetId": "oscar-wilde"
+ },
+ {
+  "subjectId": "emma-bovary",
+  "predicate": "created_by",
+  "targetId": "gustave-flaubert"
+ },
+ {
+  "subjectId": "charles-bovary",
+  "predicate": "created_by",
+  "targetId": "gustave-flaubert"
+ },
+ {
+  "subjectId": "emma-woodhouse",
+  "predicate": "created_by",
+  "targetId": "jane-austen"
+ },
+ {
+  "subjectId": "winston-smith",
+  "predicate": "created_by",
+  "targetId": "george-orwell"
+ },
+ {
+  "subjectId": "eugene-de-rastignac",
+  "predicate": "created_by",
+  "targetId": "honore-de-balzac"
+ },
+ {
+  "subjectId": "bernard-rieux",
+  "predicate": "created_by",
+  "targetId": "albert-camus"
+ },
+ {
+  "subjectId": "erik",
+  "predicate": "created_by",
+  "targetId": "gaston-leroux"
+ },
+ {
+  "subjectId": "chihiro",
+  "predicate": "created_by",
+  "targetId": "hayao-miyazaki"
+ },
+ {
+  "subjectId": "haku",
+  "predicate": "created_by",
+  "targetId": "hayao-miyazaki"
+ },
+ {
+  "subjectId": "zelda",
+  "predicate": "created_by",
+  "targetId": "shigeru-miyamoto"
+ },
+ {
+  "subjectId": "link",
+  "predicate": "created_by",
+  "targetId": "shigeru-miyamoto"
+ },
+ {
+  "subjectId": "luigi",
+  "predicate": "created_by",
+  "targetId": "shigeru-miyamoto"
+ },
+ {
+  "subjectId": "jupiter",
+  "predicate": "equivalent_of",
+  "targetId": "zeus"
+ },
+ {
+  "subjectId": "venus",
+  "predicate": "equivalent_of",
+  "targetId": "aphrodite"
+ },
+ {
+  "subjectId": "minerve",
+  "predicate": "equivalent_of",
+  "targetId": "athena"
+ },
+ {
+  "subjectId": "vesta",
+  "predicate": "equivalent_of",
+  "targetId": "hestia"
+ },
+ {
+  "subjectId": "mars",
+  "predicate": "equivalent_of",
+  "targetId": "ares"
+ },
+ {
+  "subjectId": "neptune",
+  "predicate": "equivalent_of",
+  "targetId": "poseidon"
+ },
+ {
+  "subjectId": "hercule",
+  "predicate": "equivalent_of",
+  "targetId": "heracles"
+ },
+ {
+  "subjectId": "thesee",
+  "predicate": "killed",
+  "targetId": "minotaure"
+ },
+ {
+  "subjectId": "cerbere",
+  "predicate": "companion_of",
+  "targetId": "hades",
+  "role": "chien"
+ },
+ {
+  "subjectId": "pegase",
+  "predicate": "companion_of",
+  "targetId": "bellerophon",
+  "role": "cheval"
+ },
+ {
+  "subjectId": "ulysse",
+  "predicate": "parent_of",
+  "targetId": "telemaque"
+ },
+ {
+  "subjectId": "jason",
+  "predicate": "leader_of",
+  "targetId": "argonautes",
+  "role": "chef"
+ },
+ {
+  "subjectId": "ulysse",
+  "predicate": "leader_of",
+  "targetId": "ithaque",
+  "role": "roi"
+ },
+ {
+  "subjectId": "lodyssee",
+  "predicate": "created_by",
+  "targetId": "homere",
+  "role": "poète"
+ },
+ {
+  "subjectId": "liliade",
+  "predicate": "created_by",
+  "targetId": "homere",
+  "role": "poète"
+ },
+ {
+  "subjectId": "le-petit-chaperon-rouge",
+  "predicate": "created_by",
+  "targetId": "charles-perrault",
+  "role": "conteur"
+ },
+ {
+  "subjectId": "peau-dane",
+  "predicate": "created_by",
+  "targetId": "charles-perrault",
+  "role": "conteur"
+ },
+ {
+  "subjectId": "le-chat-botte",
+  "predicate": "created_by",
+  "targetId": "charles-perrault",
+  "role": "conteur"
+ },
+ {
+  "subjectId": "barbe-bleue",
+  "predicate": "created_by",
+  "targetId": "charles-perrault",
+  "role": "conteur"
+ },
+ {
+  "subjectId": "la-belle-au-bois-dormant",
+  "predicate": "created_by",
+  "targetId": "charles-perrault",
+  "role": "conteur"
+ },
+ {
+  "subjectId": "cendrillon",
+  "predicate": "created_by",
+  "targetId": "charles-perrault",
+  "role": "conteur"
+ },
+ {
+  "subjectId": "petit-jean",
+  "predicate": "companion_of",
+  "targetId": "robin-des-bois"
+ },
+ {
+  "subjectId": "frere-tuck",
+  "predicate": "companion_of",
+  "targetId": "robin-des-bois"
+ },
+ {
+  "subjectId": "will-scarlet",
+  "predicate": "companion_of",
+  "targetId": "robin-des-bois"
+ },
+ {
+  "subjectId": "guenievre",
+  "predicate": "spouse_of",
+  "targetId": "arthur"
+ },
+ {
+  "subjectId": "lancelot",
+  "predicate": "parent_of",
+  "targetId": "galahad"
+ },
+ {
+  "subjectId": "camelot",
+  "predicate": "seat_of",
+  "targetId": "arthur"
+ },
+ {
+  "subjectId": "perceval-ou-le-conte-du-graal",
+  "predicate": "created_by",
+  "targetId": "chretien-de-troyes",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "perceval",
+  "predicate": "appears_in",
+  "targetId": "perceval-ou-le-conte-du-graal"
+ },
+ {
+  "subjectId": "ys",
+  "predicate": "located_in",
+  "targetId": "la-bretagne"
+ },
+ {
+  "subjectId": "broceliande",
+  "predicate": "located_in",
+  "targetId": "la-bretagne"
+ },
+ {
+  "subjectId": "rapport-durham",
+  "predicate": "created_by",
+  "targetId": "lord-durham",
+  "role": "auteur"
+ },
+ {
+  "subjectId": "ledit-de-nantes",
+  "predicate": "created_by",
+  "targetId": "henri-iv",
+  "role": "promulgué par"
+ },
+ {
+  "subjectId": "onu",
+  "predicate": "successor_of",
+  "targetId": "la-societe-des-nations"
+ },
+ {
+  "subjectId": "bataille-de-marignan",
+  "predicate": "won_by",
+  "targetId": "francois-ier"
+ },
+ {
+  "subjectId": "chateau-de-chenonceau",
+  "predicate": "on_river",
+  "targetId": "le-cher"
+ },
+ {
+  "subjectId": "gaule",
+  "predicate": "equivalent_of",
+  "targetId": "la-france"
+ },
+ {
+  "subjectId": "prise-de-la-bastille",
+  "predicate": "part_of",
+  "targetId": "la-revolution-francaise"
+ },
+ {
+  "subjectId": "le-comite-de-salut-public",
+  "predicate": "part_of",
+  "targetId": "la-revolution-francaise"
+ },
+ {
+  "subjectId": "rapport-durham",
+  "predicate": "publication",
+  "year": 1839
+ },
+ {
+  "subjectId": "freddie-mercury",
+  "predicate": "member_of",
+  "targetId": "queen",
+  "role": "chanteur principal"
+ },
+ {
+  "subjectId": "what-a-wonderful-world",
+  "predicate": "created_by",
+  "targetId": "louis-armstrong",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "my-heart-will-go-on",
+  "predicate": "created_by",
+  "targetId": "celine-dion",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "mon-pays",
+  "predicate": "created_by",
+  "targetId": "gilles-vigneault",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "billie-jean",
+  "predicate": "created_by",
+  "targetId": "michael-jackson",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "no-woman-no-cry",
+  "predicate": "created_by",
+  "targetId": "bob-marley",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "ne-me-quitte-pas",
+  "predicate": "created_by",
+  "targetId": "jacques-brel",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "les-copains-dabord",
+  "predicate": "created_by",
+  "targetId": "georges-brassens",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "hallelujah",
+  "predicate": "created_by",
+  "targetId": "leonard-cohen",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "lindberg",
+  "predicate": "created_by",
+  "targetId": "robert-charlebois",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "heartbreak-hotel",
+  "predicate": "created_by",
+  "targetId": "elvis-presley",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "la-vie-en-rose",
+  "predicate": "created_by",
+  "targetId": "edith-piaf",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "non-je-ne-regrette-rien",
+  "predicate": "created_by",
+  "targetId": "edith-piaf",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "like-a-prayer",
+  "predicate": "created_by",
+  "targetId": "madonna",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "born-in-the-usa",
+  "predicate": "created_by",
+  "targetId": "bruce-springsteen",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "respect",
+  "predicate": "created_by",
+  "targetId": "aretha-franklin",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "redemption-song",
+  "predicate": "created_by",
+  "targetId": "bob-marley",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "suzanne",
+  "predicate": "created_by",
+  "targetId": "leonard-cohen",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "hound-dog",
+  "predicate": "created_by",
+  "targetId": "elvis-presley",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "summertime",
+  "predicate": "created_by",
+  "targetId": "ella-fitzgerald",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "lindberg",
+  "predicate": "created_by",
+  "targetId": "louise-forestier",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "la-boheme-aznavour",
+  "predicate": "created_by",
+  "targetId": "charles-aznavour",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "kind-of-blue",
+  "predicate": "created_by",
+  "targetId": "miles-davis",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "dark-side-of-the-moon",
+  "predicate": "created_by",
+  "targetId": "pink-floyd",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "abbey-road",
+  "predicate": "created_by",
+  "targetId": "les-beatles",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "star-wars-film",
+  "predicate": "created_by",
+  "targetId": "john-williams",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "les-dents-de-la-mer",
+  "predicate": "created_by",
+  "targetId": "john-williams",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "le-bon-la-brute-et-le-truand",
+  "predicate": "created_by",
+  "targetId": "ennio-morricone",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "il-etait-une-fois-dans-louest",
+  "predicate": "created_by",
+  "targetId": "ennio-morricone",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "le-voyage-de-chihiro",
+  "predicate": "created_by",
+  "targetId": "joe-hisaishi",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "le-chateau-ambulant",
+  "predicate": "created_by",
+  "targetId": "joe-hisaishi",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "kiki-la-petite-sorciere",
+  "predicate": "created_by",
+  "targetId": "joe-hisaishi",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "edith-piaf",
+  "predicate": "nicknamed",
+  "targetId": "surnom-la-mome"
+ },
+ {
+  "subjectId": "elvis-presley",
+  "predicate": "nicknamed",
+  "targetId": "surnom-le-king"
+ },
+ {
+  "subjectId": "louis-armstrong",
+  "predicate": "nicknamed",
+  "targetId": "surnom-satchmo"
+ },
+ {
+  "subjectId": "ella-fitzgerald",
+  "predicate": "nicknamed",
+  "targetId": "surnom-lady-ella"
+ },
+ {
+  "subjectId": "michael-jackson",
+  "predicate": "nicknamed",
+  "targetId": "surnom-roi-de-la-pop"
+ },
+ {
+  "subjectId": "madonna",
+  "predicate": "nicknamed",
+  "targetId": "surnom-reine-de-la-pop"
+ },
+ {
+  "subjectId": "bruce-springsteen",
+  "predicate": "nicknamed",
+  "targetId": "surnom-le-boss"
+ },
+ {
+  "subjectId": "aretha-franklin",
+  "predicate": "nicknamed",
+  "targetId": "surnom-reine-de-la-soul"
+ },
+ {
+  "subjectId": "johnny-hallyday",
+  "predicate": "nicknamed",
+  "targetId": "surnom-idole-des-jeunes"
+ },
+ {
+  "subjectId": "duke-ellington",
+  "predicate": "nicknamed",
+  "targetId": "surnom-duke"
+ },
+ {
+  "subjectId": "louis-xiv",
+  "predicate": "nicknamed",
+  "targetId": "surnom-roi-soleil"
+ },
+ {
+  "subjectId": "napoleon",
+  "predicate": "nicknamed",
+  "targetId": "surnom-petit-caporal"
+ },
+ {
+  "subjectId": "les-belles-soeurs",
+  "predicate": "created_by",
+  "targetId": "michel-tremblay",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "le-vaisseau-dor",
+  "predicate": "created_by",
+  "targetId": "emile-nelligan",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "pieds-nus-dans-laube",
+  "predicate": "created_by",
+  "targetId": "felix-leclerc",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "kamouraska",
+  "predicate": "created_by",
+  "targetId": "anne-hebert",
+  "role": "écrivain"
+ },
+ {
+  "subjectId": "hamlet",
+  "predicate": "created_by",
+  "targetId": "william-shakespeare",
+  "role": "auteur"
+ },
+ {
+  "subjectId": "le-petit-poucet",
+  "predicate": "created_by",
+  "targetId": "charles-perrault",
+  "role": "conteur"
+ },
+ {
+  "subjectId": "boucle-dor",
+  "predicate": "appears_in",
+  "targetId": "les-trois-ours"
+ },
+ {
+  "subjectId": "jack",
+  "predicate": "appears_in",
+  "targetId": "jack-et-le-haricot-magique"
+ },
+ {
+  "subjectId": "excalibur",
+  "predicate": "belongs_to",
+  "targetId": "arthur"
+ },
+ {
+  "subjectId": "merlin",
+  "predicate": "companion_of",
+  "targetId": "arthur",
+  "role": "enchanteur"
+ },
+ {
+  "subjectId": "penelope",
+  "predicate": "appears_in",
+  "targetId": "lodyssee"
+ },
+ {
+  "subjectId": "circe",
+  "predicate": "appears_in",
+  "targetId": "lodyssee"
+ },
+ {
+  "subjectId": "cyclope",
+  "predicate": "appears_in",
+  "targetId": "lodyssee"
+ },
+ {
+  "subjectId": "penelope",
+  "predicate": "spouse_of",
+  "targetId": "ulysse"
+ },
+ {
+  "subjectId": "la-tarasque",
+  "predicate": "located_in",
+  "targetId": "tarascon"
+ },
+ {
+  "subjectId": "la-bete-du-gevaudan",
+  "predicate": "located_in",
+  "targetId": "gevaudan"
+ },
+ {
+  "subjectId": "les-korrigans",
+  "predicate": "located_in",
+  "targetId": "la-bretagne"
+ },
+ {
+  "subjectId": "nevermind",
+  "predicate": "created_by",
+  "targetId": "nirvana",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "rumours",
+  "predicate": "created_by",
+  "targetId": "fleetwood-mac",
+  "role": "interprète"
+ },
+ {
+  "subjectId": "durandal",
+  "predicate": "belongs_to",
+  "targetId": "roland"
+ },
+ {
+  "subjectId": "egide",
+  "predicate": "belongs_to",
+  "targetId": "athena"
+ },
+ {
+  "subjectId": "trident-de-poseidon",
+  "predicate": "belongs_to",
+  "targetId": "poseidon"
+ },
+ {
+  "subjectId": "les-dents-de-la-mer",
+  "predicate": "depicts",
+  "targetId": "le-requin"
+ },
+ {
+  "subjectId": "maman",
+  "predicate": "depicts",
+  "targetId": "laraignee"
+ },
+ {
+  "subjectId": "puppy",
+  "predicate": "depicts",
+  "targetId": "chien"
+ },
+ {
+  "subjectId": "le-petit-chaperon-rouge",
+  "predicate": "depicts",
+  "targetId": "wolf"
+ },
+ {
+  "subjectId": "arnolfini-portrait",
+  "predicate": "depicts",
+  "targetId": "chien"
+ },
+ {
+  "subjectId": "guernica",
+  "predicate": "depicts",
+  "targetId": "taureau"
+ },
+ {
+  "subjectId": "guernica",
+  "predicate": "depicts",
+  "targetId": "horse-in-tall-grass"
+ },
+ {
+  "subjectId": "napoleon-crossing-the-alps",
+  "predicate": "depicts",
+  "targetId": "horse-in-tall-grass"
+ },
+ {
+  "subjectId": "napoleon-crossing-the-alps",
+  "predicate": "depicts",
+  "targetId": "alps"
+ },
+ {
+  "subjectId": "the-nightmare",
+  "predicate": "depicts",
+  "targetId": "horse-in-tall-grass"
+ },
+ {
+  "subjectId": "american-gothic",
+  "predicate": "depicts",
+  "targetId": "iowa"
+ },
+ {
+  "subjectId": "cafe-terrace-at-night",
+  "predicate": "depicts",
+  "targetId": "arles"
+ },
+ {
+  "subjectId": "water-lilies",
+  "predicate": "depicts",
+  "targetId": "giverny"
+ },
+ {
+  "subjectId": "the-hay-wain",
+  "predicate": "depicts",
+  "targetId": "suffolk"
+ },
+ {
+  "subjectId": "the-hay-wain",
+  "predicate": "depicts",
+  "targetId": "horse-in-tall-grass"
+ },
+ {
+  "subjectId": "madame-butterfly",
+  "predicate": "set_in",
+  "targetId": "nagasaki"
+ },
+ {
+  "subjectId": "carmen",
+  "predicate": "set_in",
+  "targetId": "seville"
+ },
+ {
+  "subjectId": "maria-chapdelaine",
+  "predicate": "set_in",
+  "targetId": "lac-saint-jean"
+ },
+ {
+  "subjectId": "bacchus",
+  "predicate": "equivalent_of",
+  "targetId": "dionysos"
+ },
+ {
+  "subjectId": "diane",
+  "predicate": "equivalent_of",
+  "targetId": "artemis"
+ },
+ {
+  "subjectId": "junon",
+  "predicate": "equivalent_of",
+  "targetId": "hera"
+ },
+ {
+  "subjectId": "vulcain",
+  "predicate": "equivalent_of",
+  "targetId": "hephaistos"
+ },
+ {
+  "subjectId": "mercury",
+  "predicate": "equivalent_of",
+  "targetId": "hermes"
+ },
+ {
+  "subjectId": "dark-vador",
+  "predicate": "appears_in",
+  "targetId": "star-wars-film"
+ },
+ {
+  "subjectId": "marty-mcfly",
+  "predicate": "appears_in",
+  "targetId": "back-to-the-future"
+ },
+ {
+  "subjectId": "neo",
+  "predicate": "appears_in",
+  "targetId": "the-matrix"
+ },
+ {
+  "subjectId": "jack-sparrow",
+  "predicate": "appears_in",
+  "targetId": "pirates-des-caraibes-la-malediction-du-black-pearl"
+ },
+ {
+  "subjectId": "vito-corleone",
+  "predicate": "appears_in",
+  "targetId": "le-parrain"
+ },
+ {
+  "subjectId": "jack-dawson",
+  "predicate": "appears_in",
+  "targetId": "titanic"
+ },
+ {
+  "subjectId": "maximus",
+  "predicate": "appears_in",
+  "targetId": "gladiator-film"
+ },
+ {
+  "subjectId": "george-washington",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président"
+ },
+ {
+  "subjectId": "abraham-lincoln",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président"
+ },
+ {
+  "subjectId": "theodore-roosevelt",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président"
+ },
+ {
+  "subjectId": "thomas-jefferson",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président"
+ },
+ {
+  "subjectId": "john-a-macdonald",
+  "predicate": "leader_of",
+  "targetId": "canada",
+  "role": "premier ministre"
+ },
+ {
+  "subjectId": "wilfrid-laurier",
+  "predicate": "leader_of",
+  "targetId": "canada",
+  "role": "premier ministre"
+ },
+ {
+  "subjectId": "william-lyon-mackenzie-king",
+  "predicate": "leader_of",
+  "targetId": "canada",
+  "role": "premier ministre"
+ },
+ {
+  "subjectId": "pierre-trudeau",
+  "predicate": "leader_of",
+  "targetId": "canada",
+  "role": "premier ministre"
+ },
+ {
+  "subjectId": "lester-b-pearson",
+  "predicate": "leader_of",
+  "targetId": "canada",
+  "role": "premier ministre"
+ },
+ {
+  "subjectId": "kim-campbell",
+  "predicate": "leader_of",
+  "targetId": "canada",
+  "role": "première ministre"
+ },
+ {
+  "subjectId": "francois-ier",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "roi"
+ },
+ {
+  "subjectId": "henri-ii",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "roi"
+ },
+ {
+  "subjectId": "francois-ii",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "roi"
+ },
+ {
+  "subjectId": "charles-ix",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "roi"
+ },
+ {
+  "subjectId": "henri-iii",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "roi"
+ },
+ {
+  "subjectId": "henri-iv",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "roi"
+ },
+ {
+  "subjectId": "louis-xiii",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "roi"
+ },
+ {
+  "subjectId": "charles-de-gaulle",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "président"
+ },
+ {
+  "subjectId": "la-reine-victoria",
+  "predicate": "leader_of",
+  "targetId": "royaume-uni",
+  "role": "reine"
+ },
+ {
+  "subjectId": "salvador-allende",
+  "predicate": "leader_of",
+  "targetId": "chili",
+  "role": "président"
  }
 ]

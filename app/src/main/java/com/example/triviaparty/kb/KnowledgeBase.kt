@@ -10,7 +10,11 @@ class KnowledgeBase(
     val entities: List<KbEntity>,
     val facts: List<KbFact>,
     val questions: List<KbQuestion>,
-    val media: List<KbMedia>
+    val media: List<KbMedia>,
+    val definitions: List<KbDefinition> = emptyList(),
+    val titleGroups: List<KbTitleGroup> = emptyList(),
+    val riddles: List<KbRiddle> = emptyList(),
+    val circles: List<KbCircle> = emptyList()
 ) {
     val entitiesById: Map<String, KbEntity> = entities.associateBy { it.id }
     val categoriesById: Map<String, KbCategory> = categories.associateBy { it.id }
@@ -20,6 +24,11 @@ class KnowledgeBase(
     /** Relations pointing at an entity (reverse lookup: who links to me). */
     val relationsByTarget: Map<String, List<KbFact>> =
         facts.filter { it.isRelation }.groupBy { it.targetId!! }
+
+    private val circleById: Map<String, String> = circles.flatMap { c -> c.members.map { it to c.id } }.toMap()
+
+    /** The [KbCircle] of an entity, if it has one. */
+    fun circleOf(id: String): String? = circleById[id]
 
     private val nameCounts: Map<String, Int> = entities.filter { it.type != "question-anchor" }
         .groupingBy { nameKey(it) }.eachCount()
@@ -68,6 +77,10 @@ class KnowledgeBase(
             if (m.subjectId !in entitiesById) problems += "media ${m.path}: unknown subject ${m.subjectId}"
             m.questionIds.filter { it !in questionsById }.forEach { problems += "media ${m.path}: unknown question $it" }
         }
+        definitions.filter { it.id !in entitiesById }.forEach { problems += "definition of unknown entity ${it.id}" }
+        riddles.filter { it.id !in entitiesById }.forEach { problems += "riddle of unknown entity ${it.id}" }
+        circles.forEach { c -> c.members.filter { it !in entitiesById }.forEach { problems += "circle ${c.id}: unknown $it" } }
+        titleGroups.forEach { g -> (g.members + g.intruders).filter { it !in entitiesById }.forEach { problems += "title group ${g.id}: unknown $it" } }
         return problems
     }
 
@@ -99,7 +112,8 @@ class KnowledgeBase(
                 val n = names[e.id] ?: return@map e
                 e.copy(
                     type = n.type?.takeIf { it.isNotBlank() } ?: e.type,
-                    article = n.article?.takeIf { it.isNotBlank() } ?: e.article,
+                    // "-" in names.json means "no article" (a blank value means "unchanged").
+                    article = n.article?.takeIf { it.isNotBlank() }?.let { if (it == "-") "" else it } ?: e.article,
                     kind = n.kind ?: e.kind,
                     labelFr = n.labelFr?.takeIf { it.isNotBlank() } ?: e.labelFr,
                     originalTitle = n.originalTitle?.takeIf { it.isNotBlank() } ?: e.originalTitle,
@@ -123,9 +137,35 @@ class KnowledgeBase(
                     .map { q -> q.copy(subjectIds = q.subjectIds.filter { it !in dropped }.map(::target).distinct()) },
                 media = json.decodeFromString(ListSerializer(KbMedia.serializer()), read("media.json"))
                     .map { m -> m.copy(subjectId = target(mediaSubjects[m.path] ?: m.subjectId)) }
-                    .filter { it.subjectId !in dropped }
+                    .filter { it.subjectId !in dropped },
+                definitions = definitions(read).filter { it.id !in dropped }.map { it.copy(id = target(it.id)) },
+                titleGroups = titleGroups(read).map { g ->
+                    g.copy(members = g.members.filter { it !in dropped }.map(::target), intruders = g.intruders.filter { it !in dropped }.map(::target))
+                },
+                riddles = riddles(read).filter { it.id !in dropped }.map { it.copy(id = target(it.id), exclude = it.exclude.map(::target)) },
+                circles = circles(read).map { c -> c.copy(members = c.members.filter { it !in dropped }.map(::target)) }
             )
         }
+
+        /** Clues describing common things (definitions.json, optional). */
+        private fun definitions(read: (String) -> String): List<KbDefinition> =
+            runCatching { json.decodeFromString(ListSerializer(KbDefinition.serializer()), read("definitions.json")) }
+                .getOrDefault(emptyList())
+
+        /** Finer groups of people and characters (circles.json, optional). */
+        private fun circles(read: (String) -> String): List<KbCircle> =
+            runCatching { json.decodeFromString(ListSerializer(KbCircle.serializer()), read("circles.json")) }
+                .getOrDefault(emptyList())
+
+        /** "Qui suis-je ?" clues (riddles.json, optional). */
+        private fun riddles(read: (String) -> String): List<KbRiddle> =
+            runCatching { json.decodeFromString(ListSerializer(KbRiddle.serializer()), read("riddles.json")) }
+                .getOrDefault(emptyList())
+
+        /** Titles sharing something (title_groups.json, optional). */
+        private fun titleGroups(read: (String) -> String): List<KbTitleGroup> =
+            runCatching { json.decodeFromString(ListSerializer(KbTitleGroup.serializer()), read("title_groups.json")) }
+                .getOrDefault(emptyList())
 
         /** What makes two fact rows the same statement (role and source aside). */
         private fun factKey(f: KbFact) = listOf(f.subjectId, f.predicate, f.targetId, f.value, f.year)
