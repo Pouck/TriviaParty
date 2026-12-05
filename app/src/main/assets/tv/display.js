@@ -26,12 +26,15 @@
       if (!window.TriviaReceiver.parseState(message)) return;
       render(message);
       status.textContent = "Connecté à la partie sur le réseau local";
+      status.className = "";
     };
     socket.onerror = function () {
       status.textContent = "Hôte inaccessible. Nouvelle tentative…";
+      status.className = "alert";
     };
     socket.onclose = function () {
       status.textContent = "Connexion perdue. Nouvelle tentative…";
+      status.className = "alert";
       retry();
     };
     window.addEventListener("beforeunload", function () {

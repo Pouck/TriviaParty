@@ -18,8 +18,6 @@ test('reviewed clip numbers above 99 play their selected recording',()=>{
 test('progressive questions announce the total clue count without revealing future clues', () => {
  for (const renderer of [receiver,currentReceiver]) {
   const doc=documentStub(),render=renderer.makeRenderer(doc);
-  render(state({phase:'CATEGORY_INTRO',clueCount:4,question:null}));
-  assert.equal(descendants(doc.getElementById('scene')).find(e=>e.className==='clue-count').textContent,'4 indices pour cette question');
   render(state({phase:'QUESTION_ACTIVE',clueCount:4,question:{id:'clue-count',prompt:'Qui suis-je ?\n\n1. Premier indice',options:[],answer:null}}));
   assert.equal(descendants(doc.getElementById('scene')).find(e=>e.className==='clue-count').textContent,'4 indices au total');
  }
@@ -31,7 +29,7 @@ test('point countdown uses one fixed glass and readiness and written review pres
   render(state({question:q,pointsCountdown:true,secondsPerFlip:15,secondsRemaining:15,flip:0,points:15}));
   const scene=doc.getElementById('scene').firstChild;
   render(state({question:q,pointsCountdown:true,secondsPerFlip:15,secondsRemaining:12,flip:0,points:12}));
-  assert.match(doc.getElementById('timer').textContent,/12 pts/);assert.doesNotMatch(doc.getElementById('timer').textContent,/12 s/);
+  assert.equal(doc.getElementById('timer').textContent,'12');
   const glass=descendants(doc.getElementById('timer')).find(e=>e.className.startsWith('hourglass'));
   assert.equal(glass.className,'hourglass turn-even');assert.equal(doc.getElementById('scene').firstChild,scene);
   render(state({question:q,questionReading:true,playersReadyReading:true,readyCount:1,connectedCount:3}));assert.match(doc.getElementById('timer').textContent,/Prêts : 1\/3/);
@@ -115,34 +113,46 @@ test('TV never echoes phone buzzer audio, including late connection and new buzz
   } finally {global.Audio=previous;}
 });
 
-test('recorded reaction and result symbol appear once, expire, and clear on a new question', () => {
-  const previous={Audio:global.Audio,setTimeout:global.setTimeout,clearTimeout:global.clearTimeout};
-  const played=[],timers=new Map();let sequence=0,stops=0,latest;
-  global.Audio=class { constructor(url){this.src=url;latest=this;} play(){played.push(this.src);return Promise.resolve();} pause(){stops++;} };
-  global.setTimeout=(callback,delay)=>{assert.equal(delay,2200);timers.set(++sequence,callback);return sequence;};
-  global.clearTimeout=id=>timers.delete(id);
+test('recorded reaction plays once and an unsafe clip name falls back', () => {
+  const previous=global.Audio;
+  const played=[];let latest;
+  global.Audio=class { constructor(url){this.src=url;latest=this;} play(){played.push(this.src);return Promise.resolve();} pause(){} };
   try {
     for(const renderer of [receiver,currentReceiver]) {
       const doc=documentStub(),render=renderer.makeRenderer(doc);
       const base=state({joinUrl:'http://192.168.1.5:8080/play',answerSoundId:0,question:{id:'first',prompt:'Question',options:[],answer:null}});
-      render(base);const scene=doc.getElementById('scene').firstChild,feedback=doc.getElementById('answer-feedback');
-      assert.equal(feedback.style.display,'none');
+      render(base);const scene=doc.getElementById('scene').firstChild;
       const bad={...base,answerSoundId:1,answerSound:'bad',answerSoundClip:'bad-04.mp3'};
-      render(bad);assert.equal(feedback.firstChild.className,'brush-mark');assert.equal(feedback.className,'answer-feedback bad');assert.equal(feedback.style.display,'flex');
-      assert.equal(played.at(-1),'http://192.168.1.5:8080/tv/sounds/bad-ping.wav');latest.onended();
+      render(bad);assert.equal(played.at(-1),'http://192.168.1.5:8080/tv/sounds/bad-ping.wav');latest.onended();
       const count=played.length;render({...bad,secondsRemaining:3});assert.equal(played.length,count);assert.equal(doc.getElementById('scene').firstChild,scene);
-      timers.get(sequence)();assert.equal(feedback.style.display,'none');
-      render({...bad,answerSoundId:2,answerSound:'good',answerSoundClip:'good-03.wav'});
-      assert.equal(played.at(-1),'http://192.168.1.5:8080/tv/sounds/good-ping.wav');latest.onended();
-      assert.equal(feedback.firstChild.className,'brush-mark');assert.equal(feedback.style.display,'flex');
-      render({...base,question:{...base.question,id:'next'},answerSoundId:2});assert.equal(feedback.style.display,'none');
       render({...base,question:{...base.question,id:'next'},answerSoundId:3,answerSound:'good',answerSoundClip:'../secret.wav'});
       latest.onended();
       assert.equal(played.at(-1),'http://192.168.1.5:8080/tv/sounds/good.wav');
-      render({...base,roomId:'another',answerSoundId:20,answerSound:'good'});assert.equal(feedback.style.display,'none');
     }
-    assert.ok(played.includes('http://192.168.1.5:8080/tv/sounds/bad-04.mp3'));assert.ok(stops>0);
-  } finally {Object.assign(global,previous);}
+    assert.ok(played.includes('http://192.168.1.5:8080/tv/sounds/bad-04.mp3'));
+  } finally {global.Audio=previous;}
+});
+
+test('a judged oral answer colours the team tile for the rest of that question only', () => {
+  const doc=documentStub(),render=currentReceiver.makeRenderer(doc),teams=[{name:'A',score:0},{name:'B',score:0}];
+  const question={id:'oral',prompt:'Question',options:[],answer:null};
+  render(state({question,teams,answerSoundId:0}));
+  render(state({question,teams,answerSoundId:0,answeringTeam:'B',answerSecondsRemaining:5}));
+  render(state({question,teams,answerSoundId:1,answerSound:'bad'}));
+  const cards=()=>doc.getElementById('scores').children.map(card=>card.className);
+  assert.deepEqual(cards(),['team','team incorrect-team']);
+  render(state({question:{...question,id:'next'},teams,answerSoundId:1,answerSound:'bad'}));
+  assert.deepEqual(cards(),['team','team']);
+});
+
+test('teams keep their places and show the points gained during the question', () => {
+  const doc=documentStub(),render=currentReceiver.makeRenderer(doc);
+  const question={id:'gain',prompt:'Question',options:['A','B'],answer:null};
+  render(state({question,teams:[{name:'Low',score:10},{name:'High',score:40}]}));
+  render(state({phase:'REVEAL_ANSWER',question:{...question,answer:'A',correctOptionIndex:0},teams:[{name:'Low',score:25},{name:'High',score:35}]}));
+  const cards=doc.getElementById('scores').children;
+  assert.match(cards[0].textContent,/^Low25\+15/);assert.match(cards[1].textContent,/^High35−5/);
+  assert.equal(cards[0].className,'team correct-team');assert.equal(cards[1].className,'team incorrect-team');
 });
 
 test('answer sounds play once per new cue and never replay an old cue on initial connection', () => {
@@ -182,11 +192,10 @@ test('TV lobby shows the local join QR and URL; live questions name the answerin
   render(state({ answeringTeam: 'Les amis', answerSecondsRemaining: 7, answerTimeSeconds: 10,
     teams: [{name: 'Les amis', score: 10}, {name: 'Autre', score: -5}] }));
   assert.match(doc.getElementById('answer-overlay').textContent, /Les amis/);
-  assert.match(doc.getElementById('answering').textContent, /À LA PAROLE/);
+  assert.match(doc.getElementById('answer-overlay').textContent, /À vous !/);
   assert.match(doc.getElementById('scores').textContent, /Les amis.*Autre/);
   const timer = doc.getElementById('timer');
-  assert.match(timer.textContent, /Pause/);
-  assert.doesNotMatch(timer.textContent, /Réponse/);
+  assert.equal(timer.textContent, '100');
   const upper = descendants(timer).find(child => child.className === 'sand-upper');
   assert.equal(parseFloat(upper.style.height), 42);
   render(state({ timerPaused: true, secondsRemaining: 3, secondsPerFlip: 5 }));
@@ -214,7 +223,7 @@ test('progressive clue snapshots update at point drops and stay stable during an
   }
 });
 
-test('current TV shows wager phases and every team in score order including ties', () => {
+test('current TV shows wager phases and ranks every team including ties', () => {
   const doc = documentStub();
   const render = currentReceiver.makeRenderer(doc);
   const teams = [100, 80, 60, 60, 40].map((score, i) => ({ name: 'Team ' + i, score, connected: true }));
@@ -223,9 +232,7 @@ test('current TV shows wager phases and every team in score order including ties
   assert.equal(scores.style.display, '');
   assert.equal(scores.children.filter(el => el.className === 'team').length, 5);
   assert.match(scores.textContent, /Team 0.*Team 1.*Team 2.*Team 3.*Team 4/);
-  assert.match(scores.textContent, /3\. Team 2/);
-  assert.match(scores.textContent, /3\. Team 3/);
-  assert.match(scores.textContent, /5\. Team 4/);
+  assert.deepEqual(scores.children.map(card => descendants(card).find(el => el.className.startsWith('rank')).textContent), ['1','2','3','3','5']);
   assert.ok(currentReceiver.parseState(state({ phase: 'WAGER_OPEN' })));
   render(state({ phase: 'WAGER_OPEN', question: null }));
   assert.match(doc.getElementById('scene').textContent, /mise/);
@@ -349,7 +356,7 @@ test('timer ticks preserve scene nodes and team names remain literal text', () =
   const firstNode = doc.getElementById('scene').firstChild;
   render({ ...game, secondsRemaining: 9 });
   assert.equal(doc.getElementById('scene').firstChild, firstNode);
-  assert.match(doc.getElementById('timer').textContent, /9 s/);
+  assert.equal(doc.getElementById('timer').textContent, '100');
   assert.equal(doc.getElementById('scores').style.display, '');
   render({ ...game, phase: 'CATEGORY_SELECT', question: null, categories: ['History'] });
   assert.equal(doc.getElementById('scores').style.display, '');
@@ -424,6 +431,20 @@ test('renders category type and question count during the category introduction'
   assert.match(sceneText, /Carte · Classement/);
 });
 
+test('category intro describes a picture round in one line of facts, without a clue count or teams', () => {
+  const doc = documentStub(), render = currentReceiver.makeRenderer(doc);
+  render(state({ phase: 'CATEGORY_INTRO', category: 'Architecture — Monuments — Qui suis-je ?', categoryQuestionCount: 5,
+    categoryQuestionTypes: ['Qui suis-je ?'], categoryAnswerMode: 'WRITTEN', pictureReveal: true, question: null }));
+  const scene = doc.getElementById('scene');
+  assert.deepEqual(scene.children.map(el => el.className), ['intro-subject', 'intro-title', 'intro-facts']);
+  assert.deepEqual(scene.children[2].children.map(el => el.textContent), ['5 questions', 'L’image se dévoile peu à peu', 'Au buzzer']);
+  assert.equal(doc.getElementById('stage').className, 'intro bare');
+  render(state({ phase: 'CATEGORY_INTRO', category: 'Histoire', categoryQuestionCount: 1,
+    categoryQuestionTypes: ['Qui suis-je ?'], categoryAnswerMode: 'BUZZER', clueCount: 4, question: null }));
+  assert.deepEqual(scene.children.map(el => el.className), ['intro-title', 'intro-facts']);
+  assert.deepEqual(scene.children[1].children.map(el => el.textContent), ['1 question', 'Des indices un à un', 'Au buzzer']);
+});
+
 test('chronology removes bullets and moves existing event rows into answer order only once', () => {
   const doc = documentStub(), render = currentReceiver.makeRenderer(doc);
   const question = { id: 'chrono', prompt: 'Du plus ancien au plus récent ?\n• Fondation de Québec\n• Premier voyage de Cartier\n• Arrivée de Cabot', options: [], answer: null };
@@ -441,7 +462,7 @@ test('chronology removes bullets and moves existing event rows into answer order
   assert.equal(descendants(doc.getElementById('scene')).find(el => el.className === 'answer answer-slot').textContent, '');
 });
 
-test('clues are unnumbered, question timer stays frozen and only overlay counts the answer', () => {
+test('clues are unnumbered, question timer stays frozen and the team name drains', () => {
   const doc = documentStub(), render = currentReceiver.makeRenderer(doc);
   const game = state({ secondsPerFlip: 20, secondsRemaining: 12, answerTimeSeconds: 10,
     question: { id: 'clues', prompt: 'Qui suis-je ?\n\n1. Premier indice\n2. Deuxième indice', options: [], answer: null } });
@@ -454,10 +475,11 @@ test('clues are unnumbered, question timer stays frozen and only overlay counts 
   const before = sand.style.height;
   render({ ...game, answeringTeam: 'A', answerSecondsRemaining: 7 });
   assert.equal(sand.style.height, before);
-  assert.match(doc.getElementById('timer').textContent, /12 s/);
-  assert.match(doc.getElementById('answer-overlay').textContent, /7 s/);
+  assert.equal(doc.getElementById('timer').textContent, '100');
+  const fill = descendants(doc.getElementById('answer-overlay')).find(el => el.className === 'drain-fill');
+  assert.match(fill.style.clipPath, /^inset\(48% /);
 });
-test('wagers sort by outcome and final podium gives tied teams the same medal', () => {
+test('wagers sort by outcome and the final standings mark tied leaders alike', () => {
   const doc = documentStub(), render = currentReceiver.makeRenderer(doc);
   render(state({ phase: 'WAGER_RESULTS', question: null, wagerResults: [
     { teamName: 'Loss', amount: 10, delta: -10, correct: false },
@@ -467,7 +489,13 @@ test('wagers sort by outcome and final podium gives tied teams the same medal', 
   assert.equal(descendants(doc.getElementById('scene')).filter(el => /^wager-(gain|loss|zero)$/.test(el.className)).length, 3);
   render(state({ phase: 'GAME_ENDED', question: null, teams: [{ name: 'A', score: 20 }, { name: 'B', score: 20 }, { name: 'C', score: 10 }] }));
   const podium = descendants(doc.getElementById('scene')).find(el => el.className === 'final-podium');
-  assert.deepEqual(podium.children.map(el => el.className), ['podium-1', 'podium-1', 'podium-3']);
+  assert.deepEqual(podium.children.map(el => el.className), ['podium-line win', 'podium-line win', 'podium-line']);
+  assert.deepEqual(podium.children.map(el => el.children[0].textContent), ['1', '1', '3']);
+  render(state({ phase: 'GAME_ENDED', question: null, teams: [{ name: 'A', score: 0 }, { name: 'B', score: 0 }] }));
+  const empty = descendants(doc.getElementById('scene')).find(el => el.className === 'final-podium');
+  assert.deepEqual(empty.children.map(el => el.className), ['podium-line', 'podium-line']);
+  assert.deepEqual(empty.children.map(el => el.children[0].textContent), ['–', '–']);
+  assert.match(doc.getElementById('scene').textContent, /Aucun point cette fois/);
 });
 
 test('short chronology labels reorder on reveal, including a TV reconnect at reveal', () => {
@@ -530,7 +558,6 @@ test('validated response and large name remain visible across repeated result sn
   assert.match(doc.getElementById('answer-overlay').textContent,/Player One/);
   assert.match(doc.getElementById('answer-overlay').textContent,/Written answer/);
   assert.equal(doc.getElementById('answer-overlay').className,'review-correct');
-  assert.match(doc.getElementById('answering').textContent,/Réponse acceptée/);
   render({...review,answeringTeam:'Player Two',submittedAnswer:'Another answer',submittedAnswerResult:null});
   assert.doesNotMatch(doc.getElementById('answer-overlay').textContent,/Player One|Written answer/);
   assert.match(doc.getElementById('answer-overlay').textContent,/Player Two|Another answer/);
@@ -539,7 +566,7 @@ test('validated response and large name remain visible across repeated result sn
 test('category intro always has a type and refreshes when category metadata changes',()=> {
  const doc=documentStub(),render=currentReceiver.makeRenderer(doc);
  render(state({phase:'CATEGORY_INTRO',category:'Legacy',categoryQuestionTypes:[],categoryAnswerMode:'BUZZER'}));
- assert.match(doc.getElementById('scene').textContent,/Buzzer/);
+ assert.match(doc.getElementById('scene').textContent,/Au buzzer/);
  render(state({phase:'CATEGORY_INTRO',category:'Chronology',categoryQuestionTypes:['Chronologie'],categoryAnswerMode:'SIMULTANEOUS'}));
  assert.match(doc.getElementById('scene').textContent,/Chronologie/);
  assert.doesNotMatch(doc.getElementById('scene').textContent,/Legacy/);
@@ -643,13 +670,13 @@ test('category titles break at separators and keep repeated formats out of headi
   const doc=documentStub(),render=renderer.makeRenderer(doc);
   render(state({phase:'CATEGORY_INTRO',category:'Manga - Grands classiques - QCM',categoryQuestionTypes:['Choix multiples'],categoryAnswerMode:'SIMULTANEOUS'}));
   const scene=doc.getElementById('scene');
-  assert.deepEqual(scene.firstChild.children.map(line=>line.textContent),['Manga','Grands classiques']);
+  assert.deepEqual(scene.children.slice(0,2).map(line=>line.textContent),['Manga','Grands classiques']);
   assert.equal((scene.textContent.match(/Choix multiples/g)||[]).length,1);
   assert.equal(doc.getElementById('category').textContent,'Manga · Grands classiques');
   render(state({phase:'CATEGORY_INTRO',category:'Culture - Qui suis-je ? - Buzzer',categoryQuestionTypes:['Qui suis-je ?','Buzzer'],categoryAnswerMode:'BUZZER'}));
   assert.equal(doc.getElementById('scene').firstChild.textContent,'Culture');
-  assert.equal((scene.textContent.match(/Buzzer/g)||[]).length,1);
-  assert.equal((scene.textContent.match(/Qui suis-je/g)||[]).length,1);
+  assert.equal((scene.textContent.match(/buzzer/gi)||[]).length,1);
+  assert.equal((scene.textContent.match(/indices un à un/g)||[]).length,1);
   render(state({phase:'CATEGORY_INTRO',category:'Histoire — Chronologie',categoryQuestionTypes:['Chronologie'],categoryAnswerMode:'SIMULTANEOUS'}));
   assert.equal(scene.firstChild.textContent,'Histoire');
   assert.equal((scene.textContent.match(/Chronologie/g)||[]).length,1);
@@ -662,12 +689,10 @@ test('compound written and oral formats appear only in the last two category row
   for(const category of ['Légendes de France — Régions et créatures — Qui suis-je écrit','Légendes de France — Régions et créatures qui suis-je écrit','Légendes de France — Régions et créatures — Qui suis-je ? — réponse écrite']) {
    render(state({phase:'CATEGORY_INTRO',category,categoryQuestionTypes:['Qui suis-je ? — réponse écrite'],categoryAnswerMode:'WRITTEN'}));
    const scene=doc.getElementById('scene');
-   assert.deepEqual(scene.firstChild.children.map(line=>line.textContent),['Légendes de France','Régions et créatures']);
+   assert.deepEqual(scene.children.slice(0,2).map(line=>line.textContent),['Légendes de France','Régions et créatures']);
    assert.equal(doc.getElementById('category').textContent,'Légendes de France · Régions et créatures');
-   assert.equal((scene.textContent.match(/Qui suis-je/g)||[]).length,1);
    assert.equal((scene.textContent.match(/Réponses écrites/g)||[]).length,1);
-   assert.equal(scene.children.at(-2).textContent,'Qui suis-je ?');
-   assert.equal(scene.children.at(-1).textContent,'Réponses écrites');
+   assert.deepEqual(scene.children.at(-1).children.slice(1).map(fact=>fact.textContent),['Des indices un à un','Réponses écrites']);
   }
  }
 });
@@ -692,7 +717,7 @@ test('numbered category editions stay on the preceding title line',()=>{
   const doc=documentStub(),render=renderer.makeRenderer(doc);
   for(const category of ['Culture - Grands classiques - 2 - QCM','Culture - Grands classiques 2 - QCM','Culture — Grands classiques — 12 — QCM']) {
    render(state({phase:'CATEGORY_INTRO',category,categoryQuestionTypes:['Choix multiples'],categoryAnswerMode:'SIMULTANEOUS'}));
-   const lines=doc.getElementById('scene').firstChild.children.map(line=>line.textContent);
+   const lines=doc.getElementById('scene').children.slice(0,2).map(line=>line.textContent);
    assert.deepEqual(lines,['Culture',category.includes('12')?'Grands classiques\u00a012':'Grands classiques\u00a02']);
    assert.ok(!lines.some(line=>/^\d+$/.test(line)));
   }

@@ -67,7 +67,8 @@ data class TvState(
     val connectedCount: Int = 0,
     val playersReadyReading: Boolean = false,
     val clueCount: Int = 0,
-    val inRoundMusicMode: String? = null
+    val inRoundMusicMode: String? = null,
+    val pictureReveal: Boolean = false
 ) {
     fun encode(): String = json.encodeToString(this)
 
@@ -84,6 +85,12 @@ data class TvState(
             val reviewSubmission = if(session.state==GameState.ANSWER_REVIEW)
                 session.validatedWrittenTeamId?.let {session.submissions[it]} ?: session.pendingWrittenAnswers().firstOrNull() else null
             val config = session.timingConfig
+            // Before a question starts, its picture still lacks the session's reveal effect (applied at start).
+            val guess = session.currentQuestion as? Question.GuessWho
+            val pictureReveal = guess != null && !guess.imageUrl.isNullOrBlank() &&
+                (guess.imageRevealMode != com.example.triviaparty.model.ImageRevealMode.NONE ||
+                    session.state in setOf(GameState.CATEGORY_INTRO, GameState.WAGER_OPEN) &&
+                    session.sessionImageRevealMode in com.example.triviaparty.model.ImageRevealMode.entries.map { it.name } - "NONE")
             return TvState(
                 roomId = session.roomId,
                 phase = session.state,
@@ -107,7 +114,9 @@ data class TvState(
                 readyCount=session.teams.count { it.isConnected && it.id in session.readyTeamIds },
                 connectedCount=session.teams.count { it.isConnected },
                 playersReadyReading=session.questionReading && session.currentQuestion?.isChronologyQuestion()==true,
-                clueCount=(session.currentQuestion as? Question.GuessWho)?.let { if (it.imageRevealMode == com.example.triviaparty.model.ImageRevealMode.NONE) it.clues.size else it.imageRevealSteps } ?: 0,
+                // Text clues only: a picture reveals continuously and has none to count.
+                clueCount=if (pictureReveal) 0 else guess?.clues?.size ?: 0,
+                pictureReveal=pictureReveal,
                 inRoundMusicMode=when {
                     session.state != GameState.QUESTION_ACTIVE || session.questionReading -> null
                     session.currentQuestion is Question.GuessWho && session.currentQuestion.imageRevealMode != com.example.triviaparty.model.ImageRevealMode.NONE -> "IMAGE_GUESS_WHO"

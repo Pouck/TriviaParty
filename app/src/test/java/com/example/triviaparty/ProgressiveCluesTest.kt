@@ -61,6 +61,18 @@ class ProgressiveCluesTest {
         assertEquals(question.activePrompt(2), question.activePrompt(Int.MAX_VALUE))
     }
 
+    @Test fun pictureRoundsAreAnnouncedAsSuchWithoutAClueCount() {
+        val picture = Question.GuessWho("picture", "Test", clues = emptyList(), imageUrl = "https://example.invalid/a.jpg",
+            imageRevealMode = com.example.triviaparty.model.ImageRevealMode.PIXELATE, imageRevealSteps = 6,
+            acceptableAnswers = listOf("Solution privée"))
+        for (phase in listOf(GameState.CATEGORY_INTRO, GameState.QUESTION_ACTIVE)) {
+            val tv = TvState.from(GameSession("1234", state = phase, currentQuestion = picture))
+            assertTrue(tv.pictureReveal)
+            assertEquals(0, tv.clueCount)
+        }
+        assertFalse(TvState.from(GameSession("1234", state = GameState.CATEGORY_INTRO, currentQuestion = question)).pictureReveal)
+    }
+
     @Test fun demoImportsAndInvalidClueCountsOrCategoryModesAreRejected() {
         val root = Files.createTempDirectory("progressive-import-").toFile()
         try {
