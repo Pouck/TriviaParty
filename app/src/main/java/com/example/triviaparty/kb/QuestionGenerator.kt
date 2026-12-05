@@ -319,6 +319,21 @@ class QuestionGenerator(
     private fun groupOf(id: String): String? = riddlesById[id]?.firstNotNullOfOrNull { it.group } ?: groups[id]
 
     /**
+     * An original picture puzzle (rebus, visual charade, drawn expression), as written: its picture,
+     * prompt and accepted answers. Nothing about it can be built from facts.
+     */
+    fun puzzle(question: KbQuestion): GeneratedQuestion? {
+        val shown = KnowledgeBase.puzzlePresentation(question) ?: return null
+        val answer = question.answers.firstOrNull() ?: return null
+        return GeneratedQuestion(
+            id = "gen:puzzle:${question.id}", prompt = shown.prompt?.takeIf { it.isNotBlank() } ?: question.prompt,
+            answer = answer, acceptableAnswers = (question.answers + shown.acceptableAnswers).distinct(),
+            options = emptyList(), correctIndex = null, direction = PhrasedQuestion.DIRECTION_PUZZLE, fact = null,
+            angle = "puzzle", subjectIds = question.subjectIds, categoryIds = question.categoryIds, imagePath = shown.imageUrl
+        )
+    }
+
+    /**
      * "Who led this country at that time?". Wrong options are others who held the same office there
      * at another time, nearest first (any office there for a "ruler"); where there are too few, other
      * leaders in the answer's circle.
@@ -377,6 +392,7 @@ class QuestionGenerator(
             kb.definitions.flatMap { define(it, random) } +
             kb.titleGroups.mapNotNull { titleIntruder(it, random) } +
             kb.terms.mapNotNull { term(it, random) } +
+            kb.questions.filter { it.id in kb.puzzles }.mapNotNull { puzzle(it) } +
             kb.entities.flatMap { riddles(it, random) }
 
     /**

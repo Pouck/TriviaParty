@@ -66,6 +66,7 @@ data class PhrasedQuestion(val direction: String, val question: String, val answ
         const val DIRECTION_TITLES = "titres (intrus)"
         const val DIRECTION_RIDDLE = "qui suis-je" // several clues, hardest first
         const val DIRECTION_TERM = "période"
+        const val DIRECTION_PUZZLE = "puzzle"
         const val DIRECTION_IDENTIFY = "identification (image)" // "what is this?", image shown, name asked
         const val DIRECTION_DATE = "année"
         const val DIRECTION_MANUAL = "—"          // needs a hand-written question

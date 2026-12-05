@@ -15,7 +15,9 @@ class KnowledgeBase(
     val titleGroups: List<KbTitleGroup> = emptyList(),
     val riddles: List<KbRiddle> = emptyList(),
     val circles: List<KbCircle> = emptyList(),
-    val terms: List<KbTerm> = emptyList()
+    val terms: List<KbTerm> = emptyList(),
+    /** Ids of original questions that are picture puzzles (puzzles.json): replayed as written. */
+    val puzzles: List<String> = emptyList()
 ) {
     val entitiesById: Map<String, KbEntity> = entities.associateBy { it.id }
     val categoriesById: Map<String, KbCategory> = categories.associateBy { it.id }
@@ -82,6 +84,7 @@ class KnowledgeBase(
         riddles.filter { it.id !in entitiesById }.forEach { problems += "riddle of unknown entity ${it.id}" }
         circles.forEach { c -> c.members.filter { it !in entitiesById }.forEach { problems += "circle ${c.id}: unknown $it" } }
         terms.flatMap { listOf(it.leader, it.country) }.distinct().filter { it !in entitiesById }.forEach { problems += "term: unknown $it" }
+        puzzles.filter { id -> questions.none { it.id == id && puzzlePresentation(it) != null } }.forEach { problems += "puzzle: no picture for $it" }
         titleGroups.forEach { g -> (g.members + g.intruders).filter { it !in entitiesById }.forEach { problems += "title group ${g.id}: unknown $it" } }
         return problems
     }
@@ -131,15 +134,20 @@ class KnowledgeBase(
                 .groupBy { if (it.isRelation) factKey(it) else it }
                 .values.map { same -> same.firstOrNull { !it.role.isNullOrBlank() } ?: same.first() }
 
+            val questions = json.decodeFromString(ListSerializer(KbQuestion.serializer()), read("questions.json"))
+                .map { q -> q.copy(subjectIds = q.subjectIds.filter { it !in dropped }.map(::target).distinct()) }
+            val puzzles = puzzles(read)
+            // A rebus drawn for "Arc-en-ciel" is not a picture of any rainbow, or of the character of that name.
+            val puzzleImages = questions.filter { it.id in puzzles }.mapNotNull { puzzlePresentation(it)?.imageUrl }.toSet()
+
             return KnowledgeBase(
                 categories = json.decodeFromString(ListSerializer(KbCategory.serializer()), read("categories.json")),
                 entities = entities,
                 facts = facts,
-                questions = json.decodeFromString(ListSerializer(KbQuestion.serializer()), read("questions.json"))
-                    .map { q -> q.copy(subjectIds = q.subjectIds.filter { it !in dropped }.map(::target).distinct()) },
+                questions = questions,
                 media = json.decodeFromString(ListSerializer(KbMedia.serializer()), read("media.json"))
                     .map { m -> m.copy(subjectId = target(mediaSubjects[m.path] ?: m.subjectId)) }
-                    .filter { it.subjectId !in dropped },
+                    .filter { it.subjectId !in dropped && it.path !in puzzleImages },
                 definitions = definitions(read).filter { it.id !in dropped }.map { it.copy(id = target(it.id)) },
                 titleGroups = titleGroups(read).map { g ->
                     g.copy(members = g.members.filter { it !in dropped }.map(::target), intruders = g.intruders.filter { it !in dropped }.map(::target))
@@ -147,13 +155,23 @@ class KnowledgeBase(
                 riddles = riddles(read).filter { it.id !in dropped }.map { it.copy(id = target(it.id), exclude = it.exclude.map(::target)) },
                 circles = circles(read).map { c -> c.copy(members = c.members.filter { it !in dropped }.map(::target)) },
                 terms = terms(read).filter { it.leader !in dropped && it.country !in dropped }
-                    .map { it.copy(leader = target(it.leader), country = target(it.country)) }
+                    .map { it.copy(leader = target(it.leader), country = target(it.country)) },
+                puzzles = puzzles
             )
         }
 
         /** Clues describing common things (definitions.json, optional). */
         private fun definitions(read: (String) -> String): List<KbDefinition> =
             runCatching { json.decodeFromString(ListSerializer(KbDefinition.serializer()), read("definitions.json")) }
+                .getOrDefault(emptyList())
+
+        /** The presentation of a puzzle question that carries its picture. */
+        fun puzzlePresentation(question: KbQuestion): KbPresentation? =
+            question.presentations.firstOrNull { it.kind == "textAnswer" && !it.imageUrl.isNullOrBlank() }
+
+        /** Picture puzzles kept from the original questions (puzzles.json, optional). */
+        private fun puzzles(read: (String) -> String): List<String> =
+            runCatching { json.decodeFromString(ListSerializer(String.serializer()), read("puzzles.json")) }
                 .getOrDefault(emptyList())
 
         /** Years in office and period questions (terms.json, optional). */

@@ -300,6 +300,19 @@ class QuestionGeneratorTest {
     }
 
     @Test
+    fun picturePuzzlesAreReplayedAndNeverUsedAsPictures() {
+        val all = generator.generateAll(Random(2))
+        val puzzles = all.filter { it.direction == PhrasedQuestion.DIRECTION_PUZZLE }
+        assertEquals(kb.puzzles.size, puzzles.size)
+        val images = puzzles.map { it.imagePath!! }.toSet()
+        assertTrue(all.none { it.direction != PhrasedQuestion.DIRECTION_PUZZLE && it.imagePath in images })
+        assertTrue(kb.media.none { it.path in images })
+        val capital = puzzles.single { it.id == "gen:puzzle:geographie-beyrouth" }
+        assertEquals("Quelle capitale se cache dans cette charade visuelle ?", capital.prompt)
+        assertTrue("Beyrouth" in capital.acceptableAnswers)
+    }
+
+    @Test
     fun countriesWithSeveralLeadersAreAskedByPeriod() {
         val all = generator.generateAll(Random(5))
         val countries = kb.terms.map { it.country }.toSet()

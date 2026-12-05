@@ -390,3 +390,7 @@ Boris Johnson. All years and wordings are unverified.
 
 British monarchs added so reigns are asked among monarchs: George III, Edward VII, George V, George VI and Charles III (the last four for
 Canada too), in a `monarques-britanniques` circle with Victoria and Elizabeth II. Unverified.
+
+Picture puzzles: `puzzles.json` lists the 113 original rebuses, visual charades and drawn expressions. They are replayed as written
+(same picture, prompt and accepted answers, typed answer). Their pictures are removed from the entities' media: a rebus for
+"Arc-en-ciel" had been shown as the Yakari character of that name.
