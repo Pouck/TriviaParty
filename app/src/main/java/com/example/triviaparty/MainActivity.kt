@@ -158,6 +158,15 @@ fun TriviaPartyApp() {
         })
     }
     val gameClient = remember { GameClient() }
+    // The keep-alive service lets the process outlive this screen. A server left running would still
+    // hold the port when a reopened app creates a new one, which crashed it on starting a game.
+    DisposableEffect(gameServer) {
+        onDispose {
+            gameClient.disconnect()
+            gameServer.stop()
+            com.example.triviaparty.network.HostKeepAliveService.stop(appContext)
+        }
+    }
     val context = LocalContext.current
     val googleCast = remember { GoogleCastController(context, gameServer.gameSession) }
     val lifecycleOwner = LocalLifecycleOwner.current
