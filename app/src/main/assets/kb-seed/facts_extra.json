@@ -7585,5 +7585,113 @@
   "predicate": "leader_of",
   "targetId": "chili",
   "role": "président"
+ },
+ {
+  "subjectId": "georges-pompidou",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "président"
+ },
+ {
+  "subjectId": "valery-giscard-destaing",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "président"
+ },
+ {
+  "subjectId": "francois-mitterrand",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "président"
+ },
+ {
+  "subjectId": "jacques-chirac",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "président"
+ },
+ {
+  "subjectId": "nicolas-sarkozy",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "président"
+ },
+ {
+  "subjectId": "francois-hollande",
+  "predicate": "leader_of",
+  "targetId": "la-france",
+  "role": "président"
+ },
+ {
+  "subjectId": "neville-chamberlain",
+  "predicate": "leader_of",
+  "targetId": "royaume-uni",
+  "role": "premier ministre"
+ },
+ {
+  "subjectId": "tony-blair",
+  "predicate": "leader_of",
+  "targetId": "royaume-uni",
+  "role": "premier ministre"
+ },
+ {
+  "subjectId": "boris-johnson",
+  "predicate": "leader_of",
+  "targetId": "royaume-uni",
+  "role": "premier ministre"
+ },
+ {
+  "subjectId": "george-iii",
+  "predicate": "leader_of",
+  "targetId": "royaume-uni",
+  "role": "roi"
+ },
+ {
+  "subjectId": "edouard-vii",
+  "predicate": "leader_of",
+  "targetId": "royaume-uni",
+  "role": "roi"
+ },
+ {
+  "subjectId": "edouard-vii",
+  "predicate": "leader_of",
+  "targetId": "canada",
+  "role": "roi"
+ },
+ {
+  "subjectId": "george-v",
+  "predicate": "leader_of",
+  "targetId": "royaume-uni",
+  "role": "roi"
+ },
+ {
+  "subjectId": "george-v",
+  "predicate": "leader_of",
+  "targetId": "canada",
+  "role": "roi"
+ },
+ {
+  "subjectId": "george-vi",
+  "predicate": "leader_of",
+  "targetId": "royaume-uni",
+  "role": "roi"
+ },
+ {
+  "subjectId": "george-vi",
+  "predicate": "leader_of",
+  "targetId": "canada",
+  "role": "roi"
+ },
+ {
+  "subjectId": "charles-iii",
+  "predicate": "leader_of",
+  "targetId": "royaume-uni",
+  "role": "roi"
+ },
+ {
+  "subjectId": "charles-iii",
+  "predicate": "leader_of",
+  "targetId": "canada",
+  "role": "roi"
  }
 ]

@@ -7102,5 +7102,161 @@
   ],
   "verified": false,
   "article": ""
+ },
+ {
+  "id": "georges-pompidou",
+  "type": "political-figure",
+  "label": "Georges Pompidou",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "valery-giscard-destaing",
+  "type": "political-figure",
+  "label": "Valéry Giscard d’Estaing",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "francois-mitterrand",
+  "type": "political-figure",
+  "label": "François Mitterrand",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "jacques-chirac",
+  "type": "political-figure",
+  "label": "Jacques Chirac",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "nicolas-sarkozy",
+  "type": "political-figure",
+  "label": "Nicolas Sarkozy",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "francois-hollande",
+  "type": "political-figure",
+  "label": "François Hollande",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "neville-chamberlain",
+  "type": "political-figure",
+  "label": "Neville Chamberlain",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "tony-blair",
+  "type": "political-figure",
+  "label": "Tony Blair",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "boris-johnson",
+  "type": "political-figure",
+  "label": "Boris Johnson",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "george-iii",
+  "type": "political-figure",
+  "label": "George III",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "edouard-vii",
+  "type": "political-figure",
+  "label": "Édouard VII",
+  "aliases": [
+   "Edward VII"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "george-v",
+  "type": "political-figure",
+  "label": "George V",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "george-vi",
+  "type": "political-figure",
+  "label": "George VI",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "charles-iii",
+  "type": "political-figure",
+  "label": "Charles III",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": ""
  }
 ]

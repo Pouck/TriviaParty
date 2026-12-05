@@ -1,0 +1,890 @@
+[
+ {
+  "leader": "george-washington",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    1789,
+    1797
+   ]
+  ],
+  "asked": [
+   1790,
+   1793
+  ],
+  "prompt": "Qui était président des États-Unis au début des années 1790 ?"
+ },
+ {
+  "leader": "thomas-jefferson",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    1801,
+    1809
+   ]
+  ],
+  "asked": [
+   1803,
+   1803
+  ],
+  "prompt": "Qui était président des États-Unis au moment de l’achat de la Louisiane (1803) ?"
+ },
+ {
+  "leader": "abraham-lincoln",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    1861,
+    1865
+   ]
+  ],
+  "asked": [
+   1861,
+   1864
+  ],
+  "prompt": "Qui était président des États-Unis pendant la guerre de Sécession ?"
+ },
+ {
+  "leader": "theodore-roosevelt",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    1901,
+    1909
+   ]
+  ],
+  "asked": [
+   1902,
+   1906
+  ],
+  "prompt": "Qui était président des États-Unis au tout début du XXe siècle ?"
+ },
+ {
+  "leader": "franklin-d-roosevelt",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    1933,
+    1945
+   ]
+  ],
+  "asked": [
+   1941,
+   1944
+  ],
+  "prompt": "Qui était président des États-Unis pendant la plus grande partie de la Seconde Guerre mondiale ?"
+ },
+ {
+  "leader": "john-f-kennedy",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    1961,
+    1963
+   ]
+  ],
+  "asked": [
+   1961,
+   1963
+  ],
+  "prompt": "Qui était président des États-Unis au début des années 1960 ?"
+ },
+ {
+  "leader": "barack-obama",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    2009,
+    2017
+   ]
+  ],
+  "asked": [
+   2010,
+   2013
+  ],
+  "prompt": "Qui était président des États-Unis au début des années 2010 ?"
+ },
+ {
+  "leader": "john-a-macdonald",
+  "country": "canada",
+  "office": "prime-minister",
+  "spans": [
+   [
+    1867,
+    1873
+   ],
+   [
+    1878,
+    1891
+   ]
+  ],
+  "asked": [
+   1867,
+   1867
+  ],
+  "prompt": "Qui était à la tête du gouvernement du Canada à la naissance de la Confédération (1867) ?"
+ },
+ {
+  "leader": "wilfrid-laurier",
+  "country": "canada",
+  "office": "prime-minister",
+  "spans": [
+   [
+    1896,
+    1911
+   ]
+  ],
+  "asked": [
+   1901,
+   1905
+  ],
+  "prompt": "Qui était à la tête du gouvernement du Canada au tout début du XXe siècle ?"
+ },
+ {
+  "leader": "robert-borden",
+  "country": "canada",
+  "office": "prime-minister",
+  "spans": [
+   [
+    1911,
+    1920
+   ]
+  ],
+  "asked": [
+   1914,
+   1918
+  ],
+  "prompt": "Qui était à la tête du gouvernement du Canada pendant la Première Guerre mondiale ?"
+ },
+ {
+  "leader": "william-lyon-mackenzie-king",
+  "country": "canada",
+  "office": "prime-minister",
+  "spans": [
+   [
+    1921,
+    1930
+   ],
+   [
+    1935,
+    1948
+   ]
+  ],
+  "asked": [
+   1939,
+   1945
+  ],
+  "prompt": "Qui était à la tête du gouvernement du Canada pendant la Seconde Guerre mondiale ?"
+ },
+ {
+  "leader": "lester-b-pearson",
+  "country": "canada",
+  "office": "prime-minister",
+  "spans": [
+   [
+    1963,
+    1968
+   ]
+  ],
+  "asked": [
+   1965,
+   1965
+  ],
+  "prompt": "Qui était à la tête du gouvernement du Canada lors de l’adoption du drapeau à la feuille d’érable (1965) ?"
+ },
+ {
+  "leader": "pierre-trudeau",
+  "country": "canada",
+  "office": "prime-minister",
+  "spans": [
+   [
+    1968,
+    1979
+   ],
+   [
+    1980,
+    1984
+   ]
+  ],
+  "asked": [
+   1974,
+   1976
+  ],
+  "prompt": "Qui était à la tête du gouvernement du Canada au milieu des années 1970 ?"
+ },
+ {
+  "leader": "kim-campbell",
+  "country": "canada",
+  "office": "prime-minister",
+  "spans": [
+   [
+    1993,
+    1993
+   ]
+  ],
+  "asked": [
+   1993,
+   1993
+  ],
+  "prompt": "Qui était à la tête du gouvernement du Canada pendant quelques mois seulement, en 1993 ?"
+ },
+ {
+  "leader": "jean-chretien",
+  "country": "canada",
+  "office": "prime-minister",
+  "spans": [
+   [
+    1993,
+    2003
+   ]
+  ],
+  "asked": [
+   1997,
+   1999
+  ],
+  "prompt": "Qui était à la tête du gouvernement du Canada à la fin des années 1990 ?"
+ },
+ {
+  "leader": "justin-trudeau",
+  "country": "canada",
+  "office": "prime-minister",
+  "spans": [
+   [
+    2015,
+    2025
+   ]
+  ],
+  "asked": [
+   2016,
+   2019
+  ],
+  "prompt": "Qui était à la tête du gouvernement du Canada à la fin des années 2010 ?"
+ },
+ {
+  "leader": "la-reine-victoria",
+  "country": "canada",
+  "office": "monarch",
+  "spans": [
+   [
+    1837,
+    1901
+   ]
+  ],
+  "asked": [
+   1867,
+   1867
+  ],
+  "prompt": "Qui régnait sur le Canada à la naissance de la Confédération (1867) ?"
+ },
+ {
+  "leader": "elizabeth-ii",
+  "country": "canada",
+  "office": "monarch",
+  "spans": [
+   [
+    1952,
+    2022
+   ]
+  ],
+  "asked": [
+   1980,
+   1989
+  ],
+  "prompt": "Qui régnait sur le Canada dans les années 1980 ?"
+ },
+ {
+  "leader": "francois-ier",
+  "country": "la-france",
+  "office": "king",
+  "spans": [
+   [
+    1515,
+    1547
+   ]
+  ],
+  "asked": [
+   1520,
+   1540
+  ],
+  "prompt": "Quel roi régnait sur la France dans les années 1520 et 1530 ?"
+ },
+ {
+  "leader": "henri-ii",
+  "country": "la-france",
+  "office": "king",
+  "spans": [
+   [
+    1547,
+    1559
+   ]
+  ],
+  "asked": [
+   1550,
+   1558
+  ],
+  "prompt": "Quel roi régnait sur la France dans les années 1550 ?"
+ },
+ {
+  "leader": "francois-ii",
+  "country": "la-france",
+  "office": "king",
+  "spans": [
+   [
+    1559,
+    1560
+   ]
+  ],
+  "asked": [
+   1559,
+   1560
+  ],
+  "prompt": "Quel roi régnait sur la France pendant à peine plus d’un an, vers 1560 ?"
+ },
+ {
+  "leader": "charles-ix",
+  "country": "la-france",
+  "office": "king",
+  "spans": [
+   [
+    1560,
+    1574
+   ]
+  ],
+  "asked": [
+   1572,
+   1572
+  ],
+  "prompt": "Quel roi régnait sur la France lors du massacre de la Saint-Barthélemy (1572) ?"
+ },
+ {
+  "leader": "henri-iii",
+  "country": "la-france",
+  "office": "king",
+  "spans": [
+   [
+    1574,
+    1589
+   ]
+  ],
+  "asked": [
+   1580,
+   1588
+  ],
+  "prompt": "Quel roi régnait sur la France dans les années 1580 ?"
+ },
+ {
+  "leader": "henri-iv",
+  "country": "la-france",
+  "office": "king",
+  "spans": [
+   [
+    1589,
+    1610
+   ]
+  ],
+  "asked": [
+   1598,
+   1598
+  ],
+  "prompt": "Quel roi régnait sur la France au moment de l’édit de Nantes (1598) ?"
+ },
+ {
+  "leader": "louis-xiii",
+  "country": "la-france",
+  "office": "king",
+  "spans": [
+   [
+    1610,
+    1643
+   ]
+  ],
+  "asked": [
+   1620,
+   1629
+  ],
+  "prompt": "Quel roi régnait sur la France dans les années 1620 ?"
+ },
+ {
+  "leader": "louis-xiv",
+  "country": "la-france",
+  "office": "king",
+  "spans": [
+   [
+    1643,
+    1715
+   ]
+  ],
+  "asked": [
+   1680,
+   1699
+  ],
+  "prompt": "Quel roi régnait sur la France à la fin du XVIIe siècle ?"
+ },
+ {
+  "leader": "louis-xvi",
+  "country": "la-france",
+  "office": "king",
+  "spans": [
+   [
+    1774,
+    1792
+   ]
+  ],
+  "asked": [
+   1789,
+   1789
+  ],
+  "prompt": "Quel roi régnait sur la France au moment de la prise de la Bastille (1789) ?"
+ },
+ {
+  "leader": "napoleon",
+  "country": "la-france",
+  "office": "ruler",
+  "spans": [
+   [
+    1804,
+    1815
+   ]
+  ],
+  "asked": [
+   1808,
+   1812
+  ],
+  "prompt": "Qui dirigeait la France vers 1810 ?"
+ },
+ {
+  "leader": "charles-de-gaulle",
+  "country": "la-france",
+  "office": "president",
+  "spans": [
+   [
+    1944,
+    1946
+   ],
+   [
+    1959,
+    1969
+   ]
+  ],
+  "asked": [
+   1964,
+   1966
+  ],
+  "prompt": "Qui était président de la République française au milieu des années 1960 ?"
+ },
+ {
+  "leader": "georges-pompidou",
+  "country": "la-france",
+  "office": "president",
+  "spans": [
+   [
+    1969,
+    1974
+   ]
+  ],
+  "asked": [
+   1970,
+   1973
+  ],
+  "prompt": "Qui était président de la République française au début des années 1970 ?"
+ },
+ {
+  "leader": "valery-giscard-destaing",
+  "country": "la-france",
+  "office": "president",
+  "spans": [
+   [
+    1974,
+    1981
+   ]
+  ],
+  "asked": [
+   1977,
+   1979
+  ],
+  "prompt": "Qui était président de la République française à la fin des années 1970 ?"
+ },
+ {
+  "leader": "francois-mitterrand",
+  "country": "la-france",
+  "office": "president",
+  "spans": [
+   [
+    1981,
+    1995
+   ]
+  ],
+  "asked": [
+   1982,
+   1989
+  ],
+  "prompt": "Qui était président de la République française dans les années 1980 ?"
+ },
+ {
+  "leader": "jacques-chirac",
+  "country": "la-france",
+  "office": "president",
+  "spans": [
+   [
+    1995,
+    2007
+   ]
+  ],
+  "asked": [
+   2000,
+   2003
+  ],
+  "prompt": "Qui était président de la République française au tout début des années 2000 ?"
+ },
+ {
+  "leader": "nicolas-sarkozy",
+  "country": "la-france",
+  "office": "president",
+  "spans": [
+   [
+    2007,
+    2012
+   ]
+  ],
+  "asked": [
+   2009,
+   2011
+  ],
+  "prompt": "Qui était président de la République française vers 2010 ?"
+ },
+ {
+  "leader": "francois-hollande",
+  "country": "la-france",
+  "office": "president",
+  "spans": [
+   [
+    2012,
+    2017
+   ]
+  ],
+  "asked": [
+   2014,
+   2016
+  ],
+  "prompt": "Qui était président de la République française au milieu des années 2010 ?"
+ },
+ {
+  "leader": "emmanuel-macron",
+  "country": "la-france",
+  "office": "president",
+  "spans": [
+   [
+    2017,
+    9999
+   ]
+  ],
+  "asked": [
+   2020,
+   2023
+  ],
+  "prompt": "Qui était président de la République française au début des années 2020 ?"
+ },
+ {
+  "leader": "neville-chamberlain",
+  "country": "royaume-uni",
+  "office": "prime-minister",
+  "spans": [
+   [
+    1937,
+    1940
+   ]
+  ],
+  "asked": [
+   1938,
+   1939
+  ],
+  "prompt": "Qui était à la tête du gouvernement britannique à la fin des années 1930 ?"
+ },
+ {
+  "leader": "winston-churchill",
+  "country": "royaume-uni",
+  "office": "prime-minister",
+  "spans": [
+   [
+    1940,
+    1945
+   ],
+   [
+    1951,
+    1955
+   ]
+  ],
+  "asked": [
+   1941,
+   1944
+  ],
+  "prompt": "Qui était à la tête du gouvernement britannique pendant la plus grande partie de la Seconde Guerre mondiale ?"
+ },
+ {
+  "leader": "margaret-thatcher",
+  "country": "royaume-uni",
+  "office": "prime-minister",
+  "spans": [
+   [
+    1979,
+    1990
+   ]
+  ],
+  "asked": [
+   1980,
+   1989
+  ],
+  "prompt": "Qui était à la tête du gouvernement britannique dans les années 1980 ?"
+ },
+ {
+  "leader": "tony-blair",
+  "country": "royaume-uni",
+  "office": "prime-minister",
+  "spans": [
+   [
+    1997,
+    2007
+   ]
+  ],
+  "asked": [
+   2000,
+   2003
+  ],
+  "prompt": "Qui était à la tête du gouvernement britannique au début des années 2000 ?"
+ },
+ {
+  "leader": "boris-johnson",
+  "country": "royaume-uni",
+  "office": "prime-minister",
+  "spans": [
+   [
+    2019,
+    2022
+   ]
+  ],
+  "asked": [
+   2020,
+   2020
+  ],
+  "prompt": "Qui était à la tête du gouvernement britannique au début de la pandémie de Covid-19 ?"
+ },
+ {
+  "leader": "la-reine-victoria",
+  "country": "royaume-uni",
+  "office": "monarch",
+  "spans": [
+   [
+    1837,
+    1901
+   ]
+  ],
+  "asked": [
+   1880,
+   1899
+  ],
+  "prompt": "Qui régnait sur le Royaume-Uni à la fin du XIXe siècle ?"
+ },
+ {
+  "leader": "elizabeth-ii",
+  "country": "royaume-uni",
+  "office": "monarch",
+  "spans": [
+   [
+    1952,
+    2022
+   ]
+  ],
+  "asked": [
+   1980,
+   1989
+  ],
+  "prompt": "Qui régnait sur le Royaume-Uni dans les années 1980 ?"
+ },
+ {
+  "leader": "jawaharlal-nehru",
+  "country": "linde",
+  "office": "prime-minister",
+  "spans": [
+   [
+    1947,
+    1964
+   ]
+  ],
+  "asked": [
+   1950,
+   1959
+  ],
+  "prompt": "Qui était à la tête du gouvernement de l’Inde dans les années 1950 ?"
+ },
+ {
+  "leader": "indira-gandhi",
+  "country": "linde",
+  "office": "prime-minister",
+  "spans": [
+   [
+    1966,
+    1977
+   ],
+   [
+    1980,
+    1984
+   ]
+  ],
+  "asked": [
+   1970,
+   1976
+  ],
+  "prompt": "Qui était à la tête du gouvernement de l’Inde au début des années 1970 ?"
+ },
+ {
+  "leader": "george-iii",
+  "country": "royaume-uni",
+  "office": "monarch",
+  "spans": [
+   [
+    1760,
+    1820
+   ]
+  ],
+  "asked": [
+   1775,
+   1783
+  ],
+  "prompt": "Qui régnait sur la Grande-Bretagne pendant la guerre d’indépendance des États-Unis ?"
+ },
+ {
+  "leader": "edouard-vii",
+  "country": "royaume-uni",
+  "office": "monarch",
+  "spans": [
+   [
+    1901,
+    1910
+   ]
+  ],
+  "asked": [
+   1902,
+   1909
+  ],
+  "prompt": "Qui régnait sur le Royaume-Uni au tout début du XXe siècle ?"
+ },
+ {
+  "leader": "george-v",
+  "country": "royaume-uni",
+  "office": "monarch",
+  "spans": [
+   [
+    1910,
+    1936
+   ]
+  ],
+  "asked": [
+   1914,
+   1918
+  ],
+  "prompt": "Qui régnait sur le Royaume-Uni pendant la Première Guerre mondiale ?"
+ },
+ {
+  "leader": "george-vi",
+  "country": "royaume-uni",
+  "office": "monarch",
+  "spans": [
+   [
+    1936,
+    1952
+   ]
+  ],
+  "asked": [
+   1939,
+   1945
+  ],
+  "prompt": "Qui régnait sur le Royaume-Uni pendant la Seconde Guerre mondiale ?"
+ },
+ {
+  "leader": "charles-iii",
+  "country": "royaume-uni",
+  "office": "monarch",
+  "spans": [
+   [
+    2022,
+    9999
+   ]
+  ],
+  "asked": [
+   2022,
+   2022
+  ],
+  "prompt": "Qui est monté sur le trône britannique en 2022 ?"
+ },
+ {
+  "leader": "edouard-vii",
+  "country": "canada",
+  "office": "monarch",
+  "spans": [
+   [
+    1901,
+    1910
+   ]
+  ],
+  "asked": [
+   1905,
+   1905
+  ],
+  "prompt": "Qui régnait sur le Canada à la création de l’Alberta et de la Saskatchewan (1905) ?"
+ },
+ {
+  "leader": "george-v",
+  "country": "canada",
+  "office": "monarch",
+  "spans": [
+   [
+    1910,
+    1936
+   ]
+  ],
+  "asked": [
+   1914,
+   1918
+  ],
+  "prompt": "Qui régnait sur le Canada pendant la Première Guerre mondiale ?"
+ },
+ {
+  "leader": "george-vi",
+  "country": "canada",
+  "office": "monarch",
+  "spans": [
+   [
+    1936,
+    1952
+   ]
+  ],
+  "asked": [
+   1939,
+   1945
+  ],
+  "prompt": "Qui régnait sur le Canada pendant la Seconde Guerre mondiale ?"
+ },
+ {
+  "leader": "charles-iii",
+  "country": "canada",
+  "office": "monarch",
+  "spans": [
+   [
+    2022,
+    9999
+   ]
+  ],
+  "asked": [
+   2022,
+   2022
+  ],
+  "prompt": "Qui est monté sur le trône du Canada en 2022 ?"
+ }
+]

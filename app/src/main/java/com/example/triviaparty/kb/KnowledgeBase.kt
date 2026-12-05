@@ -14,7 +14,8 @@ class KnowledgeBase(
     val definitions: List<KbDefinition> = emptyList(),
     val titleGroups: List<KbTitleGroup> = emptyList(),
     val riddles: List<KbRiddle> = emptyList(),
-    val circles: List<KbCircle> = emptyList()
+    val circles: List<KbCircle> = emptyList(),
+    val terms: List<KbTerm> = emptyList()
 ) {
     val entitiesById: Map<String, KbEntity> = entities.associateBy { it.id }
     val categoriesById: Map<String, KbCategory> = categories.associateBy { it.id }
@@ -80,6 +81,7 @@ class KnowledgeBase(
         definitions.filter { it.id !in entitiesById }.forEach { problems += "definition of unknown entity ${it.id}" }
         riddles.filter { it.id !in entitiesById }.forEach { problems += "riddle of unknown entity ${it.id}" }
         circles.forEach { c -> c.members.filter { it !in entitiesById }.forEach { problems += "circle ${c.id}: unknown $it" } }
+        terms.flatMap { listOf(it.leader, it.country) }.distinct().filter { it !in entitiesById }.forEach { problems += "term: unknown $it" }
         titleGroups.forEach { g -> (g.members + g.intruders).filter { it !in entitiesById }.forEach { problems += "title group ${g.id}: unknown $it" } }
         return problems
     }
@@ -143,13 +145,20 @@ class KnowledgeBase(
                     g.copy(members = g.members.filter { it !in dropped }.map(::target), intruders = g.intruders.filter { it !in dropped }.map(::target))
                 },
                 riddles = riddles(read).filter { it.id !in dropped }.map { it.copy(id = target(it.id), exclude = it.exclude.map(::target)) },
-                circles = circles(read).map { c -> c.copy(members = c.members.filter { it !in dropped }.map(::target)) }
+                circles = circles(read).map { c -> c.copy(members = c.members.filter { it !in dropped }.map(::target)) },
+                terms = terms(read).filter { it.leader !in dropped && it.country !in dropped }
+                    .map { it.copy(leader = target(it.leader), country = target(it.country)) }
             )
         }
 
         /** Clues describing common things (definitions.json, optional). */
         private fun definitions(read: (String) -> String): List<KbDefinition> =
             runCatching { json.decodeFromString(ListSerializer(KbDefinition.serializer()), read("definitions.json")) }
+                .getOrDefault(emptyList())
+
+        /** Years in office and period questions (terms.json, optional). */
+        private fun terms(read: (String) -> String): List<KbTerm> =
+            runCatching { json.decodeFromString(ListSerializer(KbTerm.serializer()), read("terms.json")) }
                 .getOrDefault(emptyList())
 
         /** Finer groups of people and characters (circles.json, optional). */

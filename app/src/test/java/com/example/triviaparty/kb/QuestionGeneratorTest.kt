@@ -300,6 +300,29 @@ class QuestionGeneratorTest {
     }
 
     @Test
+    fun countriesWithSeveralLeadersAreAskedByPeriod() {
+        val all = generator.generateAll(Random(5))
+        val countries = kb.terms.map { it.country }.toSet()
+        assertTrue(all.none { q ->
+            q.fact?.predicate == "leader_of" && q.direction == PhrasedQuestion.DIRECTION_SUBJECT && q.fact?.targetId in countries
+        })
+        val periods = all.filter { it.direction == PhrasedQuestion.DIRECTION_TERM }
+        assertEquals(kb.terms.size, periods.size)
+        kb.terms.forEach { term ->
+            assertTrue(term.leader, term.spans.any { it[0] <= term.asked[0] && term.asked[1] <= it[1] })
+            val q = generator.term(term, Random(9))!!
+            // No wrong option led that country during the years asked about.
+            val present = kb.terms.filter { it.country == term.country && it.leader != term.leader && it.overlaps(term.asked) }
+                .map { generator.plainName(kb.entitiesById.getValue(it.leader)) }
+            assertTrue("${q.prompt} ${q.options}", q.options.none { it in present })
+            assertEquals(4, q.options.distinct().size)
+        }
+        val kennedy = periods.single { it.prompt == "Qui était président des États-Unis au début des années 1960 ?" }
+        val presidents = kb.terms.filter { it.country == "etats-unis" }.map { generator.plainName(kb.entitiesById.getValue(it.leader)) }
+        assertTrue(kennedy.options.toString(), presidents.containsAll(kennedy.options))
+    }
+
+    @Test
     fun distractorsPreferTheSameFranchise() {
         fun character(id: String) = KbEntity(id, "fictional-character", id)
         val ids = listOf("hero", "same1", "same2", "same3", "far1", "far2", "far3")

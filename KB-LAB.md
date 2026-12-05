@@ -380,3 +380,13 @@ Tighter circles: film characters grew from 5 to 16 (11 added); animation is spli
 politics into `presidents-americains`, `dirigeants-europe`, `dirigeants-asie`, `droits-civiques`, `amerique-latine` (Che Guevara, Zapata,
 Allende added) and `souverains-asie` (Genghis Khan, Akbar added). Missing `leader_of` facts were added (US presidents, Canadian prime
 ministers, French kings, de Gaulle, Victoria, Allende), so a real leader is never offered as a wrong answer. All unverified.
+
+Leaders by period: "who led the United States?" left only foreign leaders as wrong options, since every other president is also right.
+`terms.json` gives each leader of France, Canada, the United States, the United Kingdom and India their years in office and one
+hand-written period question ("... au début des années 1960 ?"); the bare question is no longer generated for those countries. Wrong
+options held the same office in that country outside the period asked, nearest in time first; where there are too few (India),
+other leaders from the answer's circle. Added: Pompidou, Giscard d'Estaing, Mitterrand, Chirac, Sarkozy, Hollande, Chamberlain, Blair,
+Boris Johnson. All years and wordings are unverified.
+
+British monarchs added so reigns are asked among monarchs: George III, Edward VII, George V, George VI and Charles III (the last four for
+Canada too), in a `monarques-britanniques` circle with Victoria and Elizabeth II. Unverified.

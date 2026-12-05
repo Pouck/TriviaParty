@@ -401,14 +401,21 @@
   "id": "dirigeants-europe",
   "members": [
    "angela-merkel",
+   "boris-johnson",
    "charles-de-gaulle",
-   "elizabeth-ii",
    "emmanuel-macron",
+   "francois-hollande",
+   "francois-mitterrand",
+   "georges-pompidou",
    "giuseppe-garibaldi",
-   "la-reine-victoria",
+   "jacques-chirac",
    "lech-walesa",
    "margaret-thatcher",
    "mikhail-gorbatchev",
+   "neville-chamberlain",
+   "nicolas-sarkozy",
+   "tony-blair",
+   "valery-giscard-destaing",
    "volodymyr-zelenskyy",
    "winston-churchill"
   ]
@@ -687,6 +694,18 @@
    "vodka",
    "yamcha",
    "yuji-itadori"
+  ]
+ },
+ {
+  "id": "monarques-britanniques",
+  "members": [
+   "charles-iii",
+   "edouard-vii",
+   "elizabeth-ii",
+   "george-iii",
+   "george-v",
+   "george-vi",
+   "la-reine-victoria"
   ]
  },
  {

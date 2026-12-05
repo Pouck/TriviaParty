@@ -97,6 +97,24 @@ data class KbDefinition(
 data class KbCircle(val id: String, val members: List<String>)
 
 /**
+ * When someone led a country (terms.json), with one question about a period that picks them out.
+ * A country with several known leaders cannot be asked "who led it": every other leader is right
+ * too. [spans] are the years in office (9999 while still there), [asked] the years the [prompt]
+ * covers; only leaders absent during those years can be wrong options.
+ */
+@Serializable
+data class KbTerm(
+    val leader: String,
+    val country: String,
+    val office: String,
+    val spans: List<List<Int>>,
+    val asked: List<Int>,
+    val prompt: String
+) {
+    fun overlaps(years: List<Int>): Boolean = spans.any { it[0] <= years[1] && it[1] >= years[0] }
+}
+
+/**
  * Clues for "Qui suis-je ?" (riddles.json), in the first person. [hard], [medium] and [easy] join
  * the thing's pool, from which a question draws a few, hardest first. [fixed] is instead a complete
  * list in its own order (copied from the original questions). [group] and [exclude] steer the wrong

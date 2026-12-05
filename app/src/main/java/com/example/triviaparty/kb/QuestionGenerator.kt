@@ -60,6 +60,8 @@ class QuestionGenerator(
         .filter { phraser.effectiveType(it) != PLACEHOLDER_TYPE }
         .groupBy { phraser.effectiveType(it) }
 
+    private val termCountries: Set<String> = kb.terms.map { it.country }.toSet()
+
     private fun franchises(id: String): Set<String> =
         kb.factsBySubject[id].orEmpty().filter { it.predicate == "part_of_franchise" }.mapNotNull { it.targetId }.toSet()
 
@@ -140,6 +142,9 @@ class QuestionGenerator(
                 PhrasedQuestion.DIRECTION_SUBJECT -> subject to target
                 else -> return@mapNotNull null // dates and hand-written questions are not generated here
             }
+            // "Who led this country?" has many right answers there; [term] asks about a period instead.
+            if (fact.predicate == "leader_of" && phrased.direction == PhrasedQuestion.DIRECTION_SUBJECT &&
+                fact.targetId in termCountries) return@mapNotNull null
             val shown = plainName(answerEntity)
             // A prompt that already contains the answer ("... la Pyramide du Soleil (Teotihuacan) ?") is dropped.
             if (containsName(phrased.question, listOf(shown, answerEntity.displayName))) return@mapNotNull null
@@ -313,6 +318,37 @@ class QuestionGenerator(
 
     private fun groupOf(id: String): String? = riddlesById[id]?.firstNotNullOfOrNull { it.group } ?: groups[id]
 
+    /**
+     * "Who led this country at that time?". Wrong options are others who held the same office there
+     * at another time, nearest first (any office there for a "ruler"); where there are too few, other
+     * leaders in the answer's circle.
+     */
+    fun term(term: KbTerm, random: Random = Random.Default): GeneratedQuestion? {
+        val answer = kb.entitiesById[term.leader] ?: return null
+        val country = kb.entitiesById[term.country] ?: return null
+        val shown = plainName(answer)
+        val here = kb.terms.filter { it.country == term.country }
+        val present = here.filter { it.overlaps(term.asked) }.map { it.leader }.toSet()
+        fun distance(other: KbTerm) = other.spans.minOf { maxOf(it[0] - term.asked[1], term.asked[0] - it[1]) }
+        val near = here.filter { (term.office == ANY_OFFICE || it.office == term.office) && it.leader !in present }
+            .sortedBy(::distance).take(NEARBY_LEADERS)
+            .mapNotNull { kb.entitiesById[it.leader] }.shuffled(random).take(choiceCount - 1).toMutableList()
+        if (near.size < choiceCount - 1) {
+            // Anyone ever linked to the country is left out here, so none of these can be right.
+            val fact = kb.factsBySubject[answer.id].orEmpty().firstOrNull { it.predicate == "leader_of" && it.targetId == country.id }
+            near += distractors(answer, country, random, fact, limit = choiceCount - 1 - near.size)
+        }
+        if (near.size < choiceCount - 1) return null
+        val options = (near.map { plainName(it) } + shown).shuffled(random)
+        return GeneratedQuestion(
+            id = "gen:term:${term.country}:${term.leader}:${term.office}", prompt = term.prompt, answer = shown,
+            acceptableAnswers = acceptedAnswers(answer, shown, shown), options = options, correctIndex = options.indexOf(shown),
+            direction = PhrasedQuestion.DIRECTION_TERM, fact = null, angle = "leader_of période",
+            subjectIds = listOf(answer.id, country.id), categoryIds = (answer.categoryIds + country.categoryIds).distinct(),
+            showsSubjectTitle = true
+        )
+    }
+
     /** Three works whose titles share something, and one whose title does not: that one is asked. */
     fun titleIntruder(group: KbTitleGroup, random: Random = Random.Default): GeneratedQuestion? {
         val members = group.members.mapNotNull { kb.entitiesById[it] }.shuffled(random).take(choiceCount - 1)
@@ -340,6 +376,7 @@ class QuestionGenerator(
             kb.entities.mapNotNull { identify(it, random) } +
             kb.definitions.flatMap { define(it, random) } +
             kb.titleGroups.mapNotNull { titleIntruder(it, random) } +
+            kb.terms.mapNotNull { term(it, random) } +
             kb.entities.flatMap { riddles(it, random) }
 
     /**
@@ -597,6 +634,8 @@ class QuestionGenerator(
     private companion object {
         const val PLACEHOLDER_TYPE = "question-anchor"
         const val RIDDLE_CLUES = 4
+        const val NEARBY_LEADERS = 5
+        const val ANY_OFFICE = "ruler"
         const val MIN_CLUES = 3
         const val HARD = 0
         const val MEDIUM = 1
