@@ -163,6 +163,8 @@ header { position: absolute; left: 52px; top: 34px; max-width: 520px; z-index: 5
 #scene > .options.many li { padding: 10px 16px; font-size: 28px; }
 .join-qr { width: 380px; height: 380px; background: #fff; }
 .join-url { overflow-wrap: anywhere; }
+/* The lobby has no corner details, so it uses the top of the screen; the QR code needs the height. */
+#stage.lobby #scene { padding-top: 70px; padding-bottom: 184px; gap: 22px; }
 
 /* Final standings: fixed places for the heading, the result and the rows. */
 #scene.final-scene { display: block; padding: 0; }

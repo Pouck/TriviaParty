@@ -659,9 +659,13 @@
     }
     function fitStage() {
       var stage = doc.getElementById('stage');
-      if (!stage || !stage.style || !root.innerWidth || !root.innerHeight) return;
-      var scale = Math.min(root.innerWidth / 1920, root.innerHeight / 1080);
-      stage.style.transform = 'translate(' + (root.innerWidth - 1920 * scale) / 2 + 'px,' + (root.innerHeight - 1080 * scale) / 2 + 'px) scale(' + scale + ')';
+      // TV browsers can widen innerWidth to fit the unscaled 1920 px stage; the root element
+      // keeps the size of the screen.
+      var page = doc.documentElement;
+      var width = page && page.clientWidth || root.innerWidth, height = page && page.clientHeight || root.innerHeight;
+      if (!stage || !stage.style || !width || !height) return;
+      var scale = Math.min(width / 1920, height / 1080);
+      stage.style.transform = 'translate(' + (width - 1920 * scale) / 2 + 'px,' + (height - 1080 * scale) / 2 + 'px) scale(' + scale + ')';
     }
     fitStage();
     if (root.addEventListener) root.addEventListener('resize', fitStage);

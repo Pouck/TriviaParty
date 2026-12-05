@@ -3,9 +3,16 @@ package com.example.triviaparty.util
 import com.google.zxing.BarcodeFormat
 import com.google.zxing.EncodeHintType
 import com.google.zxing.qrcode.QRCodeWriter
+import kotlin.io.encoding.Base64
 
 /** Local, scannable QR with its quiet zone; no external QR service. */
 object JoinQrSvg {
+    /**
+     * The same image carried inside the TV state. The hosted Cast receiver is an HTTPS page, which
+     * browsers may forbid from loading anything off the phone's local address.
+     */
+    fun dataUri(url: String): String = "data:image/svg+xml;base64," + Base64.encode(render(url).encodeToByteArray())
+
     fun render(url: String): String {
         val matrix = QRCodeWriter().encode(url, BarcodeFormat.QR_CODE, 0, 0,
             mapOf(EncodeHintType.MARGIN to 4))

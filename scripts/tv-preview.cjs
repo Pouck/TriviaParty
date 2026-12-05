@@ -50,7 +50,7 @@ server.listen(0,'127.0.0.1',async()=>{
     const {sessionId}=await send('Target.attachToTarget',{targetId,flatten:true});
     const run=async x=>{const r=await send('Runtime.evaluate',{expression:x,returnByValue:true},sessionId);if(r.exceptionDetails)throw new Error(r.exceptionDetails.exception.description);return r.result.value;};
     const wait=ms=>new Promise(r=>setTimeout(r,ms));
-    const size=(width,height)=>send('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:false},sessionId);
+    const size=(width,height,deviceScaleFactor=1,mobile=false)=>send('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor,mobile},sessionId);
     await send('Runtime.enable',{},sessionId);await send('Page.enable',{},sessionId);await size(1920,1080);
     const open=async()=>{await send('Page.navigate',{url:origin+'/tv?screen=1'},sessionId);await wait(350);// As display.js leaves it once connected, so the "waiting for the host" notice stays away.
       await run("const c=document.getElementById('connection');c.textContent='Connecté à la partie sur le réseau local';c.className='';window.draw=TriviaReceiver.makeRenderer(document);1");};
@@ -107,7 +107,9 @@ server.listen(0,'127.0.0.1',async()=>{
       if(!got.every(g=>g.join()===got[0].join()))problems.push('floor '+count+' MOVED '+got[0].filter((v,i)=>v!==got[2][i]).slice(0,4).join(' | '));
     }
     const others={
-      lobby:base(4,null,{phase:'LOBBY',joinUrl:'http://192.168.1.5:8080/play'}),
+      lobby:base(4,null,{phase:'LOBBY',joinUrl:'http://192.168.1.5:8080/play',joinQrUrl:'data:image/svg+xml;base64,'+Buffer.from(map).toString('base64')}),
+      lobbyvoted:base(12,null,{phase:'LOBBY',joinUrl:'http://192.168.1.5:8080/play',joinQrUrl:'data:image/svg+xml;base64,'+Buffer.from(map).toString('base64'),
+        subjectVote:{candidates:[],selected:['Géographie du monde','Histoire de France','Cinéma des années 80'],totals:{},round:1,slots:3,hostTieBreak:false,completed:true,ballots:12}}),
       intro:base(4,null,{phase:'CATEGORY_INTRO',category:'Architecture — Monuments et sites célèbres — Qui suis-je ?',pictureReveal:true,categoryQuestionTypes:['Qui suis-je ?'],categoryAnswerMode:'BUZZER'}),
       wager:base(4,null,{phase:'WAGER_OPEN'}),
       wagers:base(8,null,{phase:'WAGER_RESULTS',wagerResults:teams(8).map((t,i)=>({teamName:t.name,amount:15,correct:i%2===0,delta:i%2===0?15:-15}))}),
@@ -128,6 +130,12 @@ server.listen(0,'127.0.0.1',async()=>{
     }
     // Scaled display, as on a 720p Cast receiver.
     if(wanted('scaled720')){await size(1280,720);await open();await show(base(4,{id:'s',answer:null,...cases.mc.q}));await shot('scaled720');}
+    // TV browsers behave like mobile ones: unscaled content widens their innerWidth.
+    if(wanted('tvdevice')){
+      await size(960,540,2,true);await open();await show(others.lobby);await shot('tvdevice');
+      const box=await run("(()=>{const r=document.getElementById('stage').getBoundingClientRect();return [r.left,r.top,r.right,r.bottom].map(Math.round).join()})()");
+      if(box!=='0,0,960,540')problems.push('tvdevice: stage does not fit the screen: '+box);
+    }
     if(!shots)problems.push('no screen matches: '+filters.join(' '));
     console.log(shots+' screenshots in '+output);
     console.log(pairs+' question/reveal pairs; '+problems.length+' problems');if(problems.length)console.log(problems.join('\n'));

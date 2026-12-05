@@ -96,7 +96,9 @@ data class TvState(
                 phase = session.state,
                 questionReading = session.questionReading,
                 joinUrl = "http://${session.hostIpAddress}:$port/play",
-                joinQrUrl = "http://${session.hostIpAddress}:$port/tv/join-qr.svg",
+                // Only the lobby shows it, and it is too large to resend with every other snapshot.
+                joinQrUrl = if (session.state == GameState.LOBBY)
+                    com.example.triviaparty.util.JoinQrSvg.dataUri("http://${session.hostIpAddress}:$port/play") else "",
                 secondsPerFlip = session.timingConfig.secondsPerFlip,
                 imageRevealDurationSeconds = (session.currentQuestion as? Question.GuessWho)
                     ?.takeIf { it.imageRevealMode != com.example.triviaparty.model.ImageRevealMode.NONE }
