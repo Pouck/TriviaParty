@@ -15,26 +15,15 @@ Use PowerShell in the project terminal and ADB for Android device operations. Do
 
 ## Device and app install
 
-From the project root, discover the Pixel and reuse its current serial. Do not ask the user to reconnect before checking:
+From the project root, use the shared scripts. Do not ask the user to reconnect before running the first one:
 
 ```powershell
-& H:/Android/Sdk/platform-tools/adb.exe devices -l
+./scripts/phone-connect.ps1             # outputs the serial; -PairCode <6 digits> to pair
+./scripts/build.ps1                     # debug APK; -Test also runs the tests
+./scripts/install.ps1 -Build            # build, install and launch
 ```
 
-When source has changed, build the debug APK:
-
-```powershell
-.\gradlew.bat :app:assembleDebug --offline
-```
-
-Install and launch:
-
-```powershell
-& H:/Android/Sdk/platform-tools/adb.exe -s <serial> install -r --no-streaming app/build/outputs/apk/debug/app-debug.apk
-& H:/Android/Sdk/platform-tools/adb.exe -s <serial> shell am start -n com.example.triviaparty/.MainActivity
-```
-
-Treat `Success` from `adb install` as confirmation. Check the APK path and timestamp if there is any doubt about which build is present. Never use `adb install` on a game ZIP.
+Installing closes the running app. Never use `adb install` on a game ZIP. Never uninstall the app to get around a signature mismatch without the user's agreement.
 
 ## Game ZIP transfer and import
 
@@ -50,24 +39,15 @@ Use the phone itself for this app-only selection step; do not open Android Studi
 
 ## Debug TV and player
 
-With the host game/server active on the Pixel, forward local port 18080 to the app's port 8080:
+With a game hosted on the Pixel, forward the port and open both pages on the computer:
 
 ```powershell
-& H:/Android/Sdk/platform-tools/adb.exe -s <serial> forward tcp:18080 tcp:8080
-```
-
-Open on the computer:
-
-- `http://127.0.0.1:18080/tv` — debug TV/monitor
-- `http://127.0.0.1:18080/play` — debug player
-
-Reuse an existing mapping. Inspect forwards first if necessary:
-
-```powershell
-& H:/Android/Sdk/platform-tools/adb.exe forward --list
+./scripts/debug-pages.ps1               # -Page tv|play, -NoOpen
 ```
 
 The app must have a running host game; forwarding alone does not start it. After app/asset changes, refresh the browser pages. The TV may require one click on **Activer le son** after reload because browsers restrict autoplay.
+
+To check TV layout without a phone, run `node scripts/tv-preview.cjs` (screenshots in `build/tv-preview/`).
 
 ## ADB access and efficient reporting
 
