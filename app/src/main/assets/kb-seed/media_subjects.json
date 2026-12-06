@@ -138,5 +138,39 @@
  {
   "path": "media/24aed2d248d8df83941ef7da.jpg",
   "subjectId": "pyramides-de-gizeh"
+ },
+ {
+  "path": "media/e3df25c2d318d12876e16fe2.jpg",
+  "subjectId": "hedgehog"
+ },
+ {
+  "path": "media/kilauea.jpg",
+  "subjectId": "eruption-du-kilauea",
+  "excluded": "peu représentative d’une éruption"
+ },
+ {
+  "path": "media/glacier-calving.jpg",
+  "subjectId": "velage-du-glacier-columbia",
+  "excluded": "peu représentative"
+ },
+ {
+  "path": "media/wildfire.jpg",
+  "subjectId": "feu-de-foret-dans-le-parc-national-olympic",
+  "excluded": "peu représentative"
+ },
+ {
+  "path": "media/hurricane-beryl.jpg",
+  "subjectId": "louragan-beryl-vu-depuis-la-station-spatiale-internationale",
+  "excluded": "pas la meilleure image"
+ },
+ {
+  "path": "media/d70aac5cfcdea26202b4938f.jpg",
+  "subjectId": "palace-of-versailles",
+  "excluded": "pas une bonne image"
+ },
+ {
+  "path": "media/johan-pirlouit.jpg",
+  "subjectId": "johan-et-pirlouit-fictional-character-pair",
+  "excluded": "partie gauche distrayante : à recadrer ou remplacer"
  }
 ]

@@ -394,3 +394,40 @@ Canada too), in a `monarques-britanniques` circle with Victoria and Elizabeth II
 Picture puzzles: `puzzles.json` lists the 113 original rebuses, visual charades and drawn expressions. They are replayed as written
 (same picture, prompt and accepted answers, typed answer). Their pictures are removed from the entities' media: a rebus for
 "Arc-en-ciel" had been shown as the Yakari character of that name.
+
+## Review of the orphans (December 2026)
+
+`game-library/kb-seed/review/revue_orphelines_reponses.csv` holds the answers. A question marked
+"drop" is no longer wanted (the coverage report counts it as retired); every other one is to be kept.
+
+Most orphans were not missing topics. Coverage matches on the answer, and the answer was either a
+placeholder entity never given a type ("Pulp Fiction"), a duplicate of a typed one, a detail about a
+thing the base knows ("Bronze" for Donatello's David), or a thing whose relations never single it
+out (Frodo). Such content now lives as "Qui suis-je ?" clues about the thing itself, and the riddle
+row lists the originals it takes over in `covers`. These clues are written from general knowledge and
+are not verified.
+
+Wishes from the same review, not built yet:
+
+- Pictures: some need replacing (volcano, glacier calving, forest fire, hurricane, Versailles) or
+  cropping (Johan et Pirlouit); a few are superfluous (Apollo 11, The Bell Jar).
+- Maps: one map per continent or country with every state tagged, giving multiple choice, "point to
+  it", the converse, neighbour questions ("north of X, east of Y") and map-backed "Qui suis-je ?".
+- True or false, for special rounds (animals put on trial in medieval France and similar).
+- Ordering (largest countries), buzzer questions on coins (Canadian and American).
+
+## Picture reveals
+
+Nothing about how a picture is uncovered is stored with it. A picture is linked to the entry it
+shows (`media_subjects.json`), and that entry's type and categories are the only source of its hint.
+`generator.pictureRound(count, random)` builds a round at game time: it draws a category (the type's
+plural name such as "Animaux", or any category the entry belongs to) among those with at least
+`count + 3` pictured things of one type and at most 120, takes `count` of them, shows the category
+as the only clue and draws one effect (`RevealEffect.ALL`: pixels, blur, tiles, shuffled tiles) for
+the whole round. A category that holds the very same things as another is the same clue. Wrong
+choices come from the round's own pool first, and a category that names the answer is not used for it.
+`GeneratedQuestion.revealOnly` marks pictures that make a trivial question shown whole (animals,
+dishes, instruments, natural phenomena, fictional characters). A picture of a monument or a city
+also gives the ordinary relation questions ("Dans quelle ville se trouve ce monument ?"). Pictures
+not to be shown until replaced or cropped carry `excluded` in `media_subjects.json` (volcano, glacier
+calving, forest fire, hurricane, Versailles, Johan et Pirlouit). The game does not play these yet.

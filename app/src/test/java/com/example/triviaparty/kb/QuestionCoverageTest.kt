@@ -11,8 +11,10 @@ import kotlin.random.Random
  * question).
  *
  * Levels, best first:
+ *  - retired: marked "drop" in the review of the orphans, so not wanted any more;
  *  - image: the same picture gives an identification question with the same answer;
  *  - same clue: a generated question has the same answer and is about something the original names;
+ *  - folded: the question's content became clues of a "Qui suis-je ?" (riddles.json "covers");
  *  - same answer: the answer can be asked, but through a different clue;
  *  - none: split by reason.
  * "Same clue" is a name match, so it is an upper bound: extra details of the original wording
@@ -23,6 +25,13 @@ class QuestionCoverageTest {
     private val out = File("build/reports/kb-coverage")
 
     private fun load() = KnowledgeBase.fromSeed { File(seedDir, it).readText(Charsets.UTF_8) }
+
+    private val review = File("../game-library/kb-seed/review/revue_orphelines_reponses.csv")
+
+    /** Original questions the review of the orphans marked "drop". */
+    private fun retired(): Set<String> = if (!review.exists()) emptySet() else review.readLines(Charsets.UTF_8)
+        .map { line -> line.trim().removeSurrounding("\"").split("\";\"") }
+        .filter { it.size >= 6 && it[5] == "drop" }.map { it[2] }.toSet()
 
     private fun words(text: String) = " " + AnswerMatcher.key(text.replace(Regex("""[^\p{L}\p{N}'’]+"""), " ")) + " "
 
@@ -37,6 +46,9 @@ class QuestionCoverageTest {
         }
         val imagesByQuestion = kb.media.flatMap { m -> m.questionIds.map { it to m.path } }.groupBy({ it.first }, { it.second })
 
+        val dropped = retired()
+        val riddled = pool.filter { it.direction == PhrasedQuestion.DIRECTION_RIDDLE }.flatMap { it.subjectIds }.toSet()
+        val folded = kb.riddles.filter { it.id in riddled }.flatMap { it.covers }.toSet()
         val rows = kb.questions.map { q ->
             val keys = q.answers.map(AnswerMatcher::key).filter { it.isNotEmpty() }.distinct()
             val sameAnswer = keys.flatMap { byAnswer[it].orEmpty() }.distinct()
@@ -50,10 +62,12 @@ class QuestionCoverageTest {
             }
             val entities = keys.flatMap { entityByName[it].orEmpty() }.distinct()
             val level = when {
+                q.id in dropped -> "0 retired in review"
                 image != null -> "1 image"
                 sameAnswer.any { it.direction == PhrasedQuestion.DIRECTION_DEFINITION && it.prompt == q.prompt } -> "2 written clue"
                 sameAnswer.any { g -> g.direction == PhrasedQuestion.DIRECTION_RIDDLE && q.presentations.any { it.clues == g.clues } } -> "2 written clue"
                 clue != null -> "2 same clue"
+                q.id in folded -> "2 folded into a riddle"
                 sameAnswer.isNotEmpty() -> "3 same answer, other clue"
                 q.answers.any { a -> a.trim().matches(Regex("""(en )?-?\d[\d  .,]*( av\. J\.-C\.)?""")) } -> "4 none: answer is a date or number"
                 entities.isEmpty() -> "5 none: answer is not a typed entity"

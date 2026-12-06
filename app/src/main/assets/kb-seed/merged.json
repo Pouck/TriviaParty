@@ -74,5 +74,21 @@
  {
   "from": "lacropole-dathenes",
   "into": "acropole"
+ },
+ {
+  "from": "antietam",
+  "into": "bataille-dantietam"
+ },
+ {
+  "from": "marignan",
+  "into": "bataille-de-marignan"
+ },
+ {
+  "from": "un-chat-bus",
+  "into": "le-chat-bus"
+ },
+ {
+  "from": "des-cheminees-de-fee",
+  "into": "les-cheminees-de-fee"
  }
 ]

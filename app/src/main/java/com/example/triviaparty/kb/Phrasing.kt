@@ -214,9 +214,31 @@ class Phraser(
         "building-or-site", "museum", "landscape", "place" -> "Quel est ce lieu ?"
         "fictional-character" -> "Quel est ce personnage ?"
         "animal" -> "Quel est cet animal ?"
+        "city" -> "Quelle est cette ville ?"
+        "country" -> "Quel est ce pays ?"
+        "natural-phenomenon" -> "Quel est ce phénomène ?"
+        "fictional-character-pair" -> "Qui sont ces personnages ?"
         "musical-instrument" -> "Quel est cet instrument ?"
         "dish" -> "Quel est ce plat ou cet aliment ?"
         "person", "political-figure" -> "Qui est cette personne ?"
+        else -> null
+    }
+
+    /** Plural name of what a picture of this type shows, usable as a visible category ("Animaux"). */
+    fun typeHint(type: String): String? = when (type) {
+        "painting" -> "Tableaux célèbres"
+        "sculpture" -> "Sculptures"
+        "building-or-site", "museum" -> "Monuments et édifices"
+        "landscape", "place" -> "Paysages et sites célèbres"
+        "city" -> "Villes du monde"
+        "animal" -> "Animaux"
+        "natural-phenomenon" -> "Phénomènes naturels"
+        "political-figure" -> "Personnalités politiques"
+        "person" -> "Personnalités"
+        "musical-instrument" -> "Instruments de musique"
+        "dish" -> "Plats et aliments"
+        "fictional-character" -> "Personnages de fiction"
+        "fictional-character-pair" -> "Duos de personnages"
         else -> null
     }
 

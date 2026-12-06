@@ -779,7 +779,9 @@
   "removeAliases": [
    "Pékin",
    "Beijing"
-  ]
+  ],
+  "labelFr": "Cité interdite",
+  "article": "la"
  },
  {
   "id": "hobbes",
@@ -877,7 +879,10 @@
   "article": "les",
   "type": "landscape",
   "aliases": [
-   "[les] [montagnes] Rocheuses"
+   "[les] [montagnes] Rocheuses",
+   "Les Rocheuses",
+   "Montagnes Rocheuses",
+   "Rocheuses"
   ]
  },
  {
@@ -1274,7 +1279,8 @@
  {
   "id": "18e-amendement",
   "aliases": [
-   "18e amendement"
+   "18e amendement",
+   "Dix-huitième amendement"
   ],
   "labelFr": "18e amendement de la Constitution des États-Unis",
   "article": "le"
@@ -1562,7 +1568,8 @@
   "article": "le",
   "labelFr": "Mont-Saint-Michel",
   "aliases": [
-   "Le Mont-Saint-Michel"
+   "Le Mont-Saint-Michel",
+   "Mont-Saint-Michel"
   ]
  },
  {
@@ -2023,7 +2030,8 @@
  {
   "id": "le-bouclier-canadien",
   "type": "landscape",
-  "article": "le"
+  "article": "le",
+  "labelFr": "Bouclier canadien"
  },
  {
   "id": "le-grand-lac-de-lours",
@@ -2036,7 +2044,8 @@
   "labelFr": "océan Arctique",
   "article": "l’",
   "aliases": [
-   "L’océan Arctique"
+   "L’océan Arctique",
+   "Arctique"
   ]
  },
  {
@@ -2424,7 +2433,10 @@
  {
   "id": "la-comedie-humaine",
   "type": "book",
-  "kind": "un ensemble de romans"
+  "kind": "un ensemble de romans",
+  "aliases": [
+   "Comédie humaine"
+  ]
  },
  {
   "id": "tartuffe",
@@ -2814,7 +2826,10 @@
  },
  {
   "id": "petit-jean",
-  "type": "fictional-character"
+  "type": "fictional-character",
+  "aliases": [
+   "Little John"
+  ]
  },
  {
   "id": "arthur",
@@ -2839,7 +2854,11 @@
  },
  {
   "id": "perceval",
-  "type": "fictional-character"
+  "type": "fictional-character",
+  "aliases": [
+   "Percival",
+   "Parsifal"
+  ]
  },
  {
   "id": "camelot",
@@ -2863,7 +2882,10 @@
  {
   "id": "broceliande",
   "type": "place",
-  "kind": "une forêt"
+  "kind": "une forêt",
+  "aliases": [
+   "Forêt de Brocéliande"
+  ]
  },
  {
   "id": "lord-durham",
@@ -2921,7 +2943,7 @@
  },
  {
   "id": "terre-neuve-aujourdhui-terre-neuve-et-labrador",
-  "type": "province",
+  "type": "region",
   "labelFr": "Terre-Neuve-et-Labrador",
   "aliases": [
    "Terre-Neuve",
@@ -4663,6 +4685,341 @@
   "labelFr": "Moitié",
   "aliases": [
    "La moitié"
+  ]
+ },
+ {
+  "id": "laocoon",
+  "type": "mythological-figure",
+  "labelFr": "Laocoon",
+  "article": "-"
+ },
+ {
+  "id": "shrek",
+  "type": "film",
+  "labelFr": "Shrek",
+  "article": "-"
+ },
+ {
+  "id": "toy-story",
+  "type": "film",
+  "labelFr": "Toy Story",
+  "article": "-"
+ },
+ {
+  "id": "snow-white-and-the-seven-dwarfs",
+  "type": "film",
+  "labelFr": "Blanche-Neige et les Sept Nains",
+  "article": "-",
+  "aliases": [
+   "Blanche-Neige",
+   "Snow White and the Seven Dwarfs",
+   "Snow White"
+  ]
+ },
+ {
+  "id": "wallace-et-gromit-le-mystere-du-lapin-garou",
+  "type": "film",
+  "labelFr": "Wallace et Gromit : Le Mystère du lapin-garou",
+  "article": "-",
+  "aliases": [
+   "Le Mystère du lapin-garou",
+   "Wallace et Gromit"
+  ]
+ },
+ {
+  "id": "pulp-fiction",
+  "type": "film",
+  "labelFr": "Pulp Fiction",
+  "article": "-",
+  "aliases": [
+   "Fiction pulpeuse"
+  ]
+ },
+ {
+  "id": "les-invasions-barbares",
+  "type": "film",
+  "labelFr": "Les Invasions barbares",
+  "article": "-"
+ },
+ {
+  "id": "the-sound-of-music",
+  "type": "musical",
+  "labelFr": "La Mélodie du bonheur",
+  "article": "-",
+  "aliases": [
+   "The Sound of Music",
+   "Sound of Music"
+  ]
+ },
+ {
+  "id": "tom-pouce",
+  "type": "fictional-character",
+  "labelFr": "Tom Pouce",
+  "article": "-",
+  "aliases": [
+   "Tom Thumb"
+  ]
+ },
+ {
+  "id": "edward-rochester",
+  "type": "fictional-character",
+  "labelFr": "Edward Rochester",
+  "article": "-",
+  "aliases": [
+   "Rochester",
+   "M. Rochester"
+  ]
+ },
+ {
+  "id": "mathilde-loisel",
+  "type": "fictional-character",
+  "labelFr": "Mathilde Loisel",
+  "article": "-",
+  "aliases": [
+   "Mme Loisel"
+  ]
+ },
+ {
+  "id": "radeau",
+  "type": "object",
+  "labelFr": "Radeau",
+  "article": "le"
+ },
+ {
+  "id": "cartable",
+  "type": "object",
+  "labelFr": "Cartable",
+  "article": "le"
+ },
+ {
+  "id": "chapeau",
+  "type": "object",
+  "labelFr": "Chapeau",
+  "article": "le"
+ },
+ {
+  "id": "pinceau",
+  "type": "object",
+  "labelFr": "Pinceau",
+  "article": "le"
+ },
+ {
+  "id": "les-felix",
+  "type": "award",
+  "labelFr": "Félix",
+  "article": "les",
+  "aliases": [
+   "Les Félix",
+   "Prix Félix"
+  ]
+ },
+ {
+  "id": "flash",
+  "type": "fictional-character",
+  "labelFr": "Flash",
+  "article": "-",
+  "aliases": [
+   "The Flash",
+   "Barry Allen"
+  ]
+ },
+ {
+  "id": "john-diefenbaker",
+  "type": "political-figure",
+  "labelFr": "John Diefenbaker",
+  "article": "-",
+  "aliases": [
+   "Diefenbaker"
+  ]
+ },
+ {
+  "id": "ambroise-pare",
+  "type": "person",
+  "labelFr": "Ambroise Paré",
+  "article": "-",
+  "aliases": [
+   "Paré"
+  ]
+ },
+ {
+  "id": "jean-cabot",
+  "type": "person",
+  "labelFr": "Jean Cabot",
+  "article": "-",
+  "aliases": [
+   "John Cabot",
+   "Giovanni Caboto",
+   "Cabot"
+  ]
+ },
+ {
+  "id": "ibn-battuta",
+  "type": "person",
+  "labelFr": "Ibn Battûta",
+  "article": "-",
+  "aliases": [
+   "Ibn Battuta"
+  ]
+ },
+ {
+  "id": "iouri-gagarine",
+  "type": "person",
+  "labelFr": "Iouri Gagarine",
+  "article": "-",
+  "aliases": [
+   "Gagarine",
+   "Yuri Gagarin"
+  ]
+ },
+ {
+  "id": "la-gendarmerie-royale-du-canada",
+  "type": "organization",
+  "labelFr": "Gendarmerie royale du Canada",
+  "article": "la",
+  "aliases": [
+   "GRC",
+   "La GRC",
+   "Police montée",
+   "RCMP"
+  ]
+ },
+ {
+  "id": "le-bluenose",
+  "type": "ship",
+  "labelFr": "Bluenose",
+  "article": "le",
+  "aliases": [
+   "Bluenose"
+  ]
+ },
+ {
+  "id": "le-canadien-pacifique",
+  "type": "company",
+  "labelFr": "Canadien Pacifique",
+  "article": "le",
+  "aliases": [
+   "CP",
+   "Canadian Pacific"
+  ]
+ },
+ {
+  "id": "la-compagnie-de-la-baie-dhudson",
+  "type": "company",
+  "labelFr": "Compagnie de la Baie d’Hudson",
+  "article": "la",
+  "aliases": [
+   "La Baie",
+   "HBC"
+  ]
+ },
+ {
+  "id": "lacte-de-quebec",
+  "type": "law",
+  "labelFr": "Acte de Québec",
+  "article": "l’"
+ },
+ {
+  "id": "le-statut-de-westminster",
+  "type": "law",
+  "labelFr": "Statut de Westminster",
+  "article": "le"
+ },
+ {
+  "id": "laccord-du-lac-meech",
+  "type": "document",
+  "labelFr": "Accord du lac Meech",
+  "article": "l’",
+  "aliases": [
+   "Lac Meech"
+  ]
+ },
+ {
+  "id": "laccord-de-libre-echange-canadaetats-unis",
+  "type": "document",
+  "labelFr": "Accord de libre-échange Canada–États-Unis",
+  "article": "l’",
+  "aliases": [
+   "ALE",
+   "Libre-échange Canada–États-Unis"
+  ]
+ },
+ {
+  "id": "laffaire-king-byng",
+  "type": "event",
+  "labelFr": "Affaire King-Byng",
+  "article": "l’",
+  "aliases": [
+   "Crise King-Byng"
+  ]
+ },
+ {
+  "id": "laffaire-personne",
+  "type": "event",
+  "labelFr": "Affaire « personne »",
+  "article": "l’",
+  "aliases": [
+   "Affaire personne",
+   "Edwards c. Canada"
+  ]
+ },
+ {
+  "id": "la-grande-depression",
+  "type": "event",
+  "labelFr": "Grande Dépression",
+  "article": "la",
+  "aliases": [
+   "La crise de 1929",
+   "Crise des années 1930"
+  ]
+ },
+ {
+  "id": "la-bastille",
+  "type": "building-or-site",
+  "labelFr": "Bastille",
+  "article": "la"
+ },
+ {
+  "id": "la-venalite-des-offices",
+  "type": "policy",
+  "labelFr": "Vénalité des offices",
+  "article": "la",
+  "aliases": [
+   "Vénalité des charges"
+  ]
+ },
+ {
+  "id": "les-lois-somptuaires",
+  "type": "policy",
+  "labelFr": "Lois somptuaires",
+  "article": "les"
+ },
+ {
+  "id": "le-nouveau-brunswick",
+  "type": "region",
+  "labelFr": "Nouveau-Brunswick",
+  "article": "le",
+  "aliases": [
+   "New Brunswick"
+  ]
+ },
+ {
+  "id": "lile-du-prince-edouard",
+  "labelFr": "Île-du-Prince-Édouard",
+  "article": "l’"
+ },
+ {
+  "id": "centre-pompidou",
+  "aliases": [
+   "Beaubourg"
+  ]
+ },
+ {
+  "id": "les-cordes",
+  "type": "instrument-family",
+  "labelFr": "Cordes",
+  "article": "les",
+  "aliases": [
+   "Instruments à cordes"
   ]
  }
 ]

@@ -128,7 +128,9 @@ data class KbRiddle(
     val easy: List<String> = emptyList(),
     val fixed: List<String> = emptyList(),
     val group: String? = null,
-    val exclude: List<String> = emptyList()
+    val exclude: List<String> = emptyList(),
+    /** Original question ids whose content these clues take over, though the answer or angle differs. */
+    val covers: List<String> = emptyList()
 )
 
 /**
@@ -153,6 +155,16 @@ data class KbFact(
     val isRelation: Boolean get() = targetId != null
     val isDated: Boolean get() = year != null
 }
+
+/** The ways the game can uncover a picture. */
+object RevealEffect {
+    /** The ways the game can uncover a picture; one is drawn per round, never per picture. */
+    val ALL = listOf("PIXELATE", "BLUR", "UNCOVER", "SHUFFLE")
+    const val STEPS = 6
+}
+
+/** Pictures sharing one visible [hint] (a category) and the single effect they share in a game. */
+data class PictureRound(val hint: String, val effect: String, val steps: Int, val questions: List<GeneratedQuestion>)
 
 @Serializable
 data class KbPresentation(
@@ -186,6 +198,6 @@ data class KbQuestion(
 @Serializable
 data class KbMedia(val path: String, val subjectId: String, val questionIds: List<String> = emptyList())
 
-/** Overlay row (media_subjects.json): the image at [path] actually shows [subjectId]. */
+/** Overlay row (media_subjects.json): the image at [path] actually shows [subjectId]. [excluded] (with the reason) keeps a picture out of every question until it is replaced or cropped. */
 @Serializable
-data class KbMediaSubject(val path: String, val subjectId: String)
+data class KbMediaSubject(val path: String, val subjectId: String, val excluded: String? = null)

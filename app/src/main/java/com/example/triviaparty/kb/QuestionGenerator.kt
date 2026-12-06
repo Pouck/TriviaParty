@@ -36,7 +36,11 @@ data class GeneratedQuestion(
     /** For a question asking for several things: the accepted spellings of each one. */
     val requiredAnswers: List<List<String>> = emptyList(),
     /** For "Qui suis-je ?": the clues, hardest first, to show or reveal one by one. */
-    val clues: List<String> = emptyList()
+    val clues: List<String> = emptyList(),
+    /** For a picture uncovered step by step in a round: the category shown with it, as its only clue. */
+    val pictureHint: String? = null,
+    /** True when showing this picture whole makes the question trivial: ask it uncovered or not at all. */
+    val revealOnly: Boolean = false,
 ) {
     val isMultipleChoice: Boolean get() = options.isNotEmpty()
 }
@@ -181,25 +185,93 @@ class QuestionGenerator(
     }
 
     /**
-     * "What is this?" with the entity's image shown and its name asked. The title is the answer
-     * (and among the options), so only the prompt must not give it away.
+     * "What is this?" with the entity's first picture. The title is the answer (and among the
+     * options), so only the prompt must not give it away.
      */
     fun identify(entity: KbEntity, random: Random = Random.Default): GeneratedQuestion? {
         val image = kb.media.firstOrNull { it.subjectId == entity.id }?.path ?: return null
+        return picture("gen:identify:${entity.id}", entity, image, null, emptySet(), random)
+    }
+
+    /** One question per picture; how it is shown (whole, or uncovered under a hint) is up to the game. */
+    private fun pictureQuestions(random: Random): List<GeneratedQuestion> =
+        kb.media.groupBy { it.subjectId }.flatMap { (id, list) ->
+            val entity = kb.entitiesById[id] ?: return@flatMap emptyList()
+            list.mapIndexedNotNull { index, m ->
+                picture("gen:identify:$id${if (index == 0) "" else ":$index"}", entity, m.path, null, emptySet(), random)
+            }
+        }
+
+    /**
+     * Plain things whose picture makes a trivial question when shown whole: a harp, an octopus,
+     * a famous cartoon character. They are only worth asking uncovered step by step.
+     */
+    private fun isRevealOnly(entity: KbEntity) = phraser.effectiveType(entity) in REVEAL_ONLY_TYPES
+
+    /** Categories an entity can be shown under: what it is, then every category it belongs to. */
+    private fun hintsOf(entity: KbEntity): List<String> =
+        (listOfNotNull(phraser.typeHint(phraser.effectiveType(entity))) + entity.categoryIds.mapNotNull { kb.categoriesById[it]?.label })
+            .filter { it.isNotBlank() && !containsName(it, listOf(plainName(entity), entity.displayName)) }
+            .distinct()
+
+    /** How many pictured things each category could be shown with (for review and tests). */
+    fun pictureHints(): Map<String, Int> {
+        val pictured = kb.media.map { it.subjectId }.distinct().mapNotNull { kb.entitiesById[it] }
+            .filter { !isPlaceholderName(it) && phraser.identifyQuestion(it) != null }
+        return pictured.flatMap { hintsOf(it) }.groupingBy { it }.eachCount()
+    }
+
+    /**
+     * Wrong answers: same type as the answer, those under the same [hint] first so the visible
+     * category does not rule them out.
+     */
+    private fun picture(id: String, entity: KbEntity, image: String, hint: String?, pool: Set<String>, random: Random): GeneratedQuestion? {
         val prompt = phraser.identifyQuestion(entity) ?: return null
         if (isPlaceholderName(entity) || mentionsAny(prompt, namesOf(entity))) return null
         val shown = plainName(entity)
-        val wrong = distractors(entity, entity, random)
+        val wrong = distractors(entity, entity, random, limit = Int.MAX_VALUE)
+            .sortedByDescending { it.id in pool }
+            .take(choiceCount - 1)
         val all = if (wrong.size == choiceCount - 1) (wrong.map { plainName(it) } + shown).shuffled(random) else emptyList()
         return GeneratedQuestion(
-            id = "gen:identify:${entity.id}", prompt = prompt, answer = shown,
+            id = id, prompt = prompt, answer = shown,
             acceptableAnswers = acceptedAnswers(entity, shown, entity.displayName),
             options = all, correctIndex = if (all.isEmpty()) null else all.indexOf(shown),
             direction = PhrasedQuestion.DIRECTION_IDENTIFY, fact = null, angle = "identify",
             subjectIds = listOf(entity.id), categoryIds = entity.categoryIds, imagePath = image,
             showsSubjectTitle = true,
-            reveal = entity.revealName?.takeIf { !it.equals(shown, ignoreCase = true) }
+            reveal = entity.revealName?.takeIf { !it.equals(shown, ignoreCase = true) },
+            pictureHint = hint, revealOnly = isRevealOnly(entity)
         )
+    }
+
+    /**
+     * A round of [count] pictures built for a game: a category is drawn among those that have enough
+     * pictured things (and not so many that it says nothing), then one picture of [count] of them. The
+     * category is the only clue shown, and one effect is drawn for the whole round. Nothing about
+     * either is stored with a picture. [hint] forces the category.
+     */
+    fun pictureRound(count: Int, random: Random, hint: String? = null, maxPool: Int = 120): PictureRound? {
+        val pictured = kb.media.map { it.subjectId }.distinct().mapNotNull { kb.entitiesById[it] }
+            .filter { !isPlaceholderName(it) && phraser.identifyQuestion(it) != null }
+        // A round asks about one kind of thing ("Qui est cette personne ?" five times), so each category
+        // is split by type. A category that holds exactly the same things as one already listed is the same clue.
+        val pools = LinkedHashMap<Pair<String, String>, MutableList<KbEntity>>()
+        pictured.forEach { e -> hintsOf(e).forEach { pools.getOrPut(it to phraser.effectiveType(e)) { mutableListOf() } += e } }
+        val seen = HashSet<Set<String>>()
+        val eligible = pools.entries.sortedBy { it.key.first }
+            .filter { (key, list) -> list.size in (count + 3)..maxPool && (hint == null || key.first == hint) }
+            .filter { (_, list) -> seen.add(list.map { it.id }.toSet()) }
+        if (eligible.isEmpty()) return null
+        val (key, entities) = eligible.random(random)
+        val label = key.first
+        val pool = entities.map { it.id }.toSet()
+        val questions = entities.shuffled(random).take(count).mapNotNull { e ->
+            val m = kb.media.filter { it.subjectId == e.id }.random(random)
+            picture("gen:identify:${e.id}:${m.path}", e, m.path, label, pool, random)
+        }
+        if (questions.size < count) return null
+        return PictureRound(label, RevealEffect.ALL.random(random), RevealEffect.STEPS, questions)
     }
 
     private val groups: Map<String, String> = kb.definitions.mapNotNull { d -> d.group?.let { d.id to it } }.toMap()
@@ -388,7 +460,7 @@ class QuestionGenerator(
     fun generateAll(random: Random = Random.Default): List<GeneratedQuestion> =
         acceptEveryRightAnswer(kb.facts.filter { it.isRelation }.flatMap { generate(it, random) }, random) +
             kb.facts.filter { it.isDated }.flatMap { generateDated(it, random) } +
-            kb.entities.mapNotNull { identify(it, random) } +
+            pictureQuestions(random) +
             kb.definitions.flatMap { define(it, random) } +
             kb.titleGroups.mapNotNull { titleIntruder(it, random) } +
             kb.terms.mapNotNull { term(it, random) } +
@@ -649,6 +721,7 @@ class QuestionGenerator(
 
     private companion object {
         const val PLACEHOLDER_TYPE = "question-anchor"
+        val REVEAL_ONLY_TYPES = setOf("animal", "dish", "musical-instrument", "natural-phenomenon", "fictional-character")
         const val RIDDLE_CLUES = 4
         const val NEARBY_LEADERS = 5
         const val ANY_OFFICE = "ruler"

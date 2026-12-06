@@ -7258,5 +7258,222 @@
   ],
   "verified": false,
   "article": ""
+ },
+ {
+  "id": "l-etranger-camus",
+  "type": "book",
+  "label": "L’Étranger",
+  "aliases": [
+   "L’Étranger",
+   "Étranger"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "le-deuxieme-sexe",
+  "type": "book",
+  "label": "Le Deuxième Sexe",
+  "aliases": [
+   "Deuxième Sexe"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "table-ronde",
+  "type": "object",
+  "label": "Table ronde",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "le-chat-bus",
+  "type": "fictional-character",
+  "label": "Chat-bus",
+  "aliases": [
+   "Chatbus"
+  ],
+  "categoryIds": [
+   "cinema",
+   "culture.animation"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "acte-constitutionnel-de-1791",
+  "type": "law",
+  "label": "Acte constitutionnel de 1791",
+  "aliases": [
+   "Acte constitutionnel"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "proclamation-royale-de-1763",
+  "type": "document",
+  "label": "Proclamation royale de 1763",
+  "aliases": [
+   "Proclamation royale"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "le-tiers-etat",
+  "type": "people-group",
+  "label": "Tiers état",
+  "aliases": [
+   "Tiers-état"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "epee-batarde",
+  "type": "weapon",
+  "label": "Épée bâtarde",
+  "aliases": [
+   "Épée à une main et demie"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "baie-de-fundy",
+  "type": "sea",
+  "label": "Baie de Fundy",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "pointe-pelee",
+  "type": "place",
+  "label": "Pointe Pelée",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "ile-manitoulin",
+  "type": "island",
+  "label": "Île Manitoulin",
+  "aliases": [
+   "Manitoulin"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "ile-de-vancouver",
+  "type": "island",
+  "label": "Île de Vancouver",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "les-cheminees-de-fee",
+  "type": "landscape",
+  "label": "Cheminées de fée",
+  "aliases": [
+   "Hoodoos",
+   "Demoiselles coiffées"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "harold-griffith",
+  "type": "person",
+  "label": "Harold Griffith",
+  "aliases": [
+   "Griffith"
+  ],
+  "categoryIds": [
+   "science"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "james-till",
+  "type": "person",
+  "label": "James Till",
+  "aliases": [
+   "Till"
+  ],
+  "categoryIds": [
+   "science"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "the-scarlet-letter",
+  "type": "book",
+  "label": "La Lettre écarlate",
+  "aliases": [
+   "The Scarlet Letter",
+   "Lettre écarlate"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "the-crucible",
+  "type": "book",
+  "label": "Les Sorcières de Salem",
+  "aliases": [
+   "The Crucible"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "article": ""
  }
 ]

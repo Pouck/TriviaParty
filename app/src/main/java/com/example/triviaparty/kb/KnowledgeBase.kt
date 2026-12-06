@@ -82,6 +82,9 @@ class KnowledgeBase(
         }
         definitions.filter { it.id !in entitiesById }.forEach { problems += "definition of unknown entity ${it.id}" }
         riddles.filter { it.id !in entitiesById }.forEach { problems += "riddle of unknown entity ${it.id}" }
+        val questionIds = questions.map { it.id }.toSet()
+        val paths = media.map { it.path }.toSet()
+        riddles.flatMap { it.covers }.filter { it !in questionIds }.forEach { problems += "riddle covers unknown question $it" }
         circles.forEach { c -> c.members.filter { it !in entitiesById }.forEach { problems += "circle ${c.id}: unknown $it" } }
         terms.flatMap { listOf(it.leader, it.country) }.distinct().filter { it !in entitiesById }.forEach { problems += "term: unknown $it" }
         puzzles.filter { id -> questions.none { it.id == id && puzzlePresentation(it) != null } }.forEach { problems += "puzzle: no picture for $it" }
@@ -140,6 +143,8 @@ class KnowledgeBase(
             // A rebus drawn for "Arc-en-ciel" is not a picture of any rainbow, or of the character of that name.
             val puzzleImages = questions.filter { it.id in puzzles }.mapNotNull { puzzlePresentation(it)?.imageUrl }.toSet()
 
+            val excluded = mediaOverlay(read).filter { it.excluded != null }.map { it.path }.toSet()
+
             return KnowledgeBase(
                 categories = json.decodeFromString(ListSerializer(KbCategory.serializer()), read("categories.json")),
                 entities = entities,
@@ -147,7 +152,7 @@ class KnowledgeBase(
                 questions = questions,
                 media = json.decodeFromString(ListSerializer(KbMedia.serializer()), read("media.json"))
                     .map { m -> m.copy(subjectId = target(mediaSubjects[m.path] ?: m.subjectId)) }
-                    .filter { it.subjectId !in dropped && it.path !in puzzleImages },
+                    .filter { it.subjectId !in dropped && it.path !in puzzleImages && it.path !in excluded },
                 definitions = definitions(read).filter { it.id !in dropped }.map { it.copy(id = target(it.id)) },
                 titleGroups = titleGroups(read).map { g ->
                     g.copy(members = g.members.filter { it !in dropped }.map(::target), intruders = g.intruders.filter { it !in dropped }.map(::target))
@@ -164,6 +169,7 @@ class KnowledgeBase(
         private fun definitions(read: (String) -> String): List<KbDefinition> =
             runCatching { json.decodeFromString(ListSerializer(KbDefinition.serializer()), read("definitions.json")) }
                 .getOrDefault(emptyList())
+
 
         /** The presentation of a puzzle question that carries its picture. */
         fun puzzlePresentation(question: KbQuestion): KbPresentation? =
@@ -211,9 +217,12 @@ class KnowledgeBase(
          * Images that were attached to the answer of a question instead of the thing photographed
          * (media_subjects.json, optional): path -> the entity the image actually shows.
          */
-        private fun mediaSubjects(read: (String) -> String): Map<String, String> =
+        private fun mediaOverlay(read: (String) -> String): List<KbMediaSubject> =
             runCatching { json.decodeFromString(ListSerializer(KbMediaSubject.serializer()), read("media_subjects.json")) }
-                .getOrDefault(emptyList()).associate { it.path to it.subjectId }
+                .getOrDefault(emptyList())
+
+        private fun mediaSubjects(read: (String) -> String): Map<String, String> =
+            mediaOverlay(read).associate { it.path to it.subjectId }
 
         /** Entities added on top of the seed (entities_extra.json, optional), e.g. creators the facts refer to. */
         private fun extraEntities(read: (String) -> String): List<KbEntity> =

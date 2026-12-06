@@ -1477,15 +1477,6 @@
   ]
  },
  {
-  "id": "mars",
-  "fixed": [
-   "Mon rôle romain associe la guerre à la protection de la communauté et, dans certains rites, des champs.",
-   "Dans la légende romaine, je suis le père des jumeaux Romulus et Rémus.",
-   "Mes prêtres, les Saliens, portent des boucliers sacrés dont un aurait été envoyé du ciel.",
-   "Je suis le dieu romain de la guerre, et le mois de mars porte mon nom."
-  ]
- },
- {
   "id": "neptune",
   "fixed": [
    "Mes tempêtes menacent les marins.",
@@ -2954,15 +2945,6 @@
   ]
  },
  {
-  "id": "james-bond",
-  "fixed": [
-   "Mes aventures cinématographiques commencent avec Dr. No, en 1962.",
-   "M dirige mes missions et Q me fournit des équipements spéciaux.",
-   "Sean Connery, Roger Moore et Daniel Craig font partie des acteurs qui m’ont incarné.",
-   "Je suis l’agent secret britannique connu sous le numéro 007."
-  ]
- },
- {
   "id": "back-to-the-future",
   "fixed": [
    "Mon histoire met en péril l’existence d’un adolescent lorsqu’il rencontre ses parents encore jeunes.",
@@ -3344,15 +3326,6 @@
    "Je peux être noir, au lait ou blanc.",
    "Le cacao est essentiel aux versions noires et au lait.",
    "Je me vends souvent en tablettes."
-  ]
- },
- {
-  "id": "green-lantern",
-  "fixed": [
-   "Je fais partie d’un corps de protecteurs de l’espace.",
-   "Mon pouvoir dépend de ma volonté.",
-   "Mon anneau crée des formes de lumière verte.",
-   "Mon nom signifie « lanterne verte »."
   ]
  },
  {
@@ -4382,6 +4355,1843 @@
   ],
   "easy": [
    "L’Australie est mon plus grand pays."
+  ]
+ },
+ {
+  "id": "le-david-en-bronze-de-donatello",
+  "hard": [
+   "J’ai été fondu à Florence au XVe siècle.",
+   "On voit en moi l’un des premiers grands nus debout depuis l’Antiquité."
+  ],
+  "medium": [
+   "Je suis en bronze et je porte un chapeau orné de laurier.",
+   "Mon auteur est Donatello."
+  ],
+  "easy": [
+   "Je pose un pied sur la tête de Goliath."
+  ],
+  "covers": [
+   "arts-bronze"
+  ]
+ },
+ {
+  "id": "the-starry-night",
+  "hard": [
+   "J’ai été peinte en 1889 à Saint-Rémy-de-Provence.",
+   "Mon auteur m’a peinte pendant son séjour dans un asile."
+  ],
+  "medium": [
+   "On me voit au MoMA, à New York.",
+   "Un grand cyprès sombre se dresse à mon premier plan."
+  ],
+  "easy": [
+   "Mon ciel tourbillonnant est l’une des images les plus célèbres de Van Gogh."
+  ],
+  "group": "tableau",
+  "covers": [
+   "arts-le-moma-a-new-york"
+  ]
+ },
+ {
+  "id": "laocoon",
+  "hard": [
+   "J’ai été prêtre à Troie.",
+   "Un groupe de marbre qui me représente a été retrouvé à Rome en 1506."
+  ],
+  "medium": [
+   "Je me suis méfié du cheval de bois laissé par les Grecs.",
+   "La sculpture me montre avec mes deux fils."
+  ],
+  "easy": [
+   "Des serpents venus de la mer m’étouffent."
+  ],
+  "covers": [
+   "arts-laocoon"
+  ]
+ },
+ {
+  "id": "le-chateau-ambulant",
+  "hard": [
+   "Je suis adapté d’un roman de Diana Wynne Jones.",
+   "Une jeune chapelière y est transformée en vieille femme."
+  ],
+  "medium": [
+   "Un démon du feu nommé Calcifer me fait avancer.",
+   "Mon magicien s’appelle Hauru."
+  ],
+  "easy": [
+   "Dans ce film du studio Ghibli, ma demeure marche sur des pattes."
+  ],
+  "group": "film-anim",
+  "covers": [
+   "cinema-le-chateau-ambulant"
+  ]
+ },
+ {
+  "id": "porco-rosso",
+  "hard": [
+   "Mon histoire se déroule sur l’Adriatique, entre les deux guerres.",
+   "Mon héros préfère rester un cochon plutôt que servir les fascistes."
+  ],
+  "medium": [
+   "Je vole dans un hydravion rouge.",
+   "Mon héros affronte des pirates de l’air."
+  ],
+  "easy": [
+   "Je suis le film de Miyazaki dont le pilote a une tête de cochon."
+  ],
+  "group": "film-anim",
+  "covers": [
+   "cinema-porco-rosso"
+  ]
+ },
+ {
+  "id": "kiki-la-petite-sorciere",
+  "hard": [
+   "Je suis adapté d’un roman d’Eiko Kadono.",
+   "Mon héroïne quitte sa famille à treize ans pour son année d’apprentissage."
+  ],
+  "medium": [
+   "Un chat noir nommé Jiji accompagne mon héroïne.",
+   "Mon héroïne s’installe chez une boulangère dans une ville au bord de la mer."
+  ],
+  "easy": [
+   "Je raconte les débuts d’une jeune sorcière qui livre des colis sur son balai."
+  ],
+  "group": "film-anim",
+  "covers": [
+   "cinema-kiki-la-petite-sorciere"
+  ]
+ },
+ {
+  "id": "shrek",
+  "hard": [
+   "Je suis inspiré d’un album illustré de William Steig.",
+   "J’ai remporté le premier Oscar du meilleur long métrage d’animation, en 2002."
+  ],
+  "medium": [
+   "Lord Farquaad envoie mon héros délivrer une princesse.",
+   "Un âne bavard accompagne mon héros."
+  ],
+  "easy": [
+   "Mon héros est un ogre vert qui vit dans un marais."
+  ],
+  "group": "film-anim",
+  "covers": [
+   "cinema-shrek"
+  ]
+ },
+ {
+  "id": "toy-story",
+  "hard": [
+   "Je sors en 1995 et je suis le premier long métrage entièrement réalisé en images de synthèse.",
+   "Mon méchant voisin s’appelle Sid."
+  ],
+  "medium": [
+   "Un cow-boy craint d’être remplacé par un ranger de l’espace.",
+   "Je suis le premier long métrage des studios Pixar."
+  ],
+  "easy": [
+   "Woody et Buzz l’Éclair sont mes héros."
+  ],
+  "group": "film-anim",
+  "covers": [
+   "cinema-toy-story"
+  ]
+ },
+ {
+  "id": "snow-white-and-the-seven-dwarfs",
+  "hard": [
+   "Je sors en 1937.",
+   "On m’a surnommé la « folie de Disney » avant mon succès."
+  ],
+  "medium": [
+   "Je suis le premier long métrage d’animation des studios Disney.",
+   "Une reine y interroge un miroir magique."
+  ],
+  "easy": [
+   "Mon héroïne croque une pomme empoisonnée."
+  ],
+  "group": "film-anim",
+  "covers": [
+   "cinema-snow-white-and-the-seven-dwarfs"
+  ]
+ },
+ {
+  "id": "wallace-et-gromit-le-mystere-du-lapin-garou",
+  "hard": [
+   "J’ai remporté en 2006 l’Oscar du meilleur long métrage d’animation.",
+   "Un concours de légumes géants est au cœur de mon intrigue."
+  ],
+  "medium": [
+   "Mes personnages sont des marionnettes de pâte à modeler filmées image par image.",
+   "Mes héros dirigent une entreprise qui protège les potagers des nuisibles."
+  ],
+  "easy": [
+   "Un inventeur amateur de fromage et son chien y traquent un lapin monstrueux."
+  ],
+  "group": "film-anim",
+  "covers": [
+   "cinema-wallace-et-gromit-le-mystere-du-lapin"
+  ]
+ },
+ {
+  "id": "pulp-fiction",
+  "hard": [
+   "J’ai reçu la Palme d’or à Cannes en 1994.",
+   "Mes chapitres sont racontés dans le désordre."
+  ],
+  "medium": [
+   "Une mystérieuse mallette passe entre les mains de mes tueurs à gages.",
+   "John Travolta et Uma Thurman y dansent le twist."
+  ],
+  "easy": [
+   "Je suis un film de Quentin Tarantino au titre évoquant les romans de gare."
+  ],
+  "group": "film",
+  "covers": [
+   "cinema-pulp-fiction"
+  ]
+ },
+ {
+  "id": "les-invasions-barbares",
+  "hard": [
+   "Je retrouve les personnages d’un film sorti en 1986.",
+   "Marie-Josée Croze a été primée à Cannes pour son rôle chez moi."
+  ],
+  "medium": [
+   "Un fils revient à Montréal auprès de son père gravement malade.",
+   "J’ai remporté en 2004 l’Oscar du meilleur film en langue étrangère."
+  ],
+  "easy": [
+   "Denys Arcand m’a réalisé, après « Le Déclin de l’empire américain »."
+  ],
+  "group": "film",
+  "covers": [
+   "cinema-les-invasions-barbares"
+  ]
+ },
+ {
+  "id": "frodon",
+  "hard": [
+   "J’ai hérité de ma cotte de mailles en mithril d’un vieux parent.",
+   "J’ai été blessé par une lame maudite au sommet d’une colline."
+  ],
+  "medium": [
+   "Mon jardinier et ami Sam m’accompagne jusqu’au bout.",
+   "Elijah Wood m’incarne au cinéma."
+  ],
+  "easy": [
+   "Je suis le hobbit chargé de détruire l’Anneau unique au Mordor."
+  ],
+  "group": "hobbit",
+  "covers": [
+   "cinema-frodon",
+   "litterature-frodon-sacquet"
+  ]
+ },
+ {
+  "id": "gollum",
+  "hard": [
+   "Je m’appelais autrefois Sméagol.",
+   "J’ai affronté Bilbon dans un duel de devinettes."
+  ],
+  "medium": [
+   "Andy Serkis m’a donné vie grâce à la capture de mouvement.",
+   "Je mange du poisson cru au fond des cavernes."
+  ],
+  "easy": [
+   "Je répète sans cesse « mon précieux »."
+  ],
+  "covers": [
+   "cinema-gollum"
+  ]
+ },
+ {
+  "id": "zelda",
+  "hard": [
+   "Je me déguise parfois en guerrier sheikah.",
+   "Mon prénom aurait été inspiré par l’épouse d’un écrivain américain."
+  ],
+  "medium": [
+   "Je détiens souvent la Triforce de la Sagesse.",
+   "Ganon cherche régulièrement à m’enlever."
+  ],
+  "easy": [
+   "Je suis la princesse d’Hyrule que Link vient secourir."
+  ],
+  "covers": [
+   "jeux-video-zelda"
+  ]
+ },
+ {
+  "id": "a-tale-of-two-cities",
+  "hard": [
+   "Je parais en feuilleton en 1859.",
+   "Sydney Carton se sacrifie à la fin de mon récit."
+  ],
+  "medium": [
+   "Ma première phrase oppose le meilleur et le pire des temps.",
+   "Mon intrigue se partage entre Londres et Paris pendant la Révolution française."
+  ],
+  "easy": [
+   "Charles Dickens m’a écrit et mon titre annonce deux villes."
+  ],
+  "group": "roman",
+  "covers": [
+   "litterature-londres-et-paris"
+  ]
+ },
+ {
+  "id": "la-reine-margot",
+  "hard": [
+   "La Mole et Coconnas comptent parmi mes personnages.",
+   "Patrice Chéreau m’a porté à l’écran avec Isabelle Adjani."
+  ],
+  "medium": [
+   "Je m’ouvre sur le mariage de Marguerite de Valois avec Henri de Navarre.",
+   "La nuit de la Saint-Barthélemy ensanglante mes pages."
+  ],
+  "easy": [
+   "Je suis un roman d’Alexandre Dumas au titre royal."
+  ],
+  "group": "roman",
+  "covers": [
+   "litterature-la-reine-margot"
+  ]
+ },
+ {
+  "id": "persuasion",
+  "hard": [
+   "Je parais après la mort de mon autrice.",
+   "Une chute sur la jetée de Lyme Regis bouleverse mon intrigue."
+  ],
+  "medium": [
+   "Anne Elliot y retrouve le capitaine Wentworth, huit ans après une rupture.",
+   "Mon autrice est Jane Austen."
+  ],
+  "easy": [
+   "Mon titre désigne l’art de convaincre quelqu’un."
+  ],
+  "group": "roman",
+  "covers": [
+   "litterature-persuasion"
+  ]
+ },
+ {
+  "id": "la-comedie-humaine",
+  "hard": [
+   "Mon titre fait écho à l’œuvre de Dante.",
+   "J’ai popularisé le retour des mêmes personnages d’un livre à l’autre."
+  ],
+  "medium": [
+   "« Eugénie Grandet » et « Illusions perdues » font partie de moi.",
+   "Je réunis des dizaines de romans qui peignent la société française."
+  ],
+  "easy": [
+   "Honoré de Balzac m’a donné mon titre."
+  ],
+  "covers": [
+   "litterature-la-comedie-humaine"
+  ]
+ },
+ {
+  "id": "the-sound-of-music",
+  "hard": [
+   "J’ai d’abord été un spectacle de Broadway créé en 1959.",
+   "Rodgers et Hammerstein ont écrit mes chansons."
+  ],
+  "medium": [
+   "Une jeune gouvernante autrichienne apprend à chanter à sept enfants.",
+   "Julie Andrews tient la vedette de mon adaptation au cinéma."
+  ],
+  "easy": [
+   "« Do-ré-mi » est l’une de mes chansons les plus connues."
+  ],
+  "covers": [
+   "musique-the-sound-of-music"
+  ]
+ },
+ {
+  "id": "the-phantom-of-the-opera",
+  "hard": [
+   "J’ai été créée à Londres en 1986.",
+   "Michael Crawford et Sarah Brightman ont tenu mes premiers rôles."
+  ],
+  "medium": [
+   "Un lustre qui s’écrase est l’un de mes moments les plus attendus.",
+   "Je suis tirée d’un roman de Gaston Leroux."
+  ],
+  "easy": [
+   "Andrew Lloyd Webber m’a composée, et un homme masqué hante mon théâtre."
+  ],
+  "covers": [
+   "musique-the-phantom-of-the-opera"
+  ]
+ },
+ {
+  "id": "fahrenheit-451",
+  "hard": [
+   "Montag est mon personnage principal.",
+   "À la fin, des exilés apprennent des livres par cœur."
+  ],
+  "medium": [
+   "Dans mon monde, les pompiers brûlent les livres au lieu d’éteindre les feux.",
+   "Ray Bradbury m’a écrit."
+  ],
+  "easy": [
+   "Mon titre désigne la température à laquelle le papier s’enflamme."
+  ],
+  "group": "roman",
+  "covers": [
+   "litterature-bruler-les-livres-interdits-et-les"
+  ]
+ },
+ {
+  "id": "germinal",
+  "hard": [
+   "Mon titre vient d’un mois du calendrier républicain.",
+   "Je suis le treizième roman d’un grand cycle familial."
+  ],
+  "medium": [
+   "Étienne Lantier y mène une grève.",
+   "Mon histoire se passe dans les mines de charbon du nord de la France."
+  ],
+  "easy": [
+   "Émile Zola m’a écrit."
+  ],
+  "group": "roman",
+  "covers": [
+   "litterature-les-mines-de-charbon"
+  ]
+ },
+ {
+  "id": "l-etranger-camus",
+  "hard": [
+   "Je parais en 1942.",
+   "Un meurtre sur une plage écrasée de soleil fait basculer mon récit."
+  ],
+  "medium": [
+   "Mon narrateur s’appelle Meursault.",
+   "Ma première phrase annonce la mort d’une mère."
+  ],
+  "easy": [
+   "Albert Camus m’a écrit."
+  ],
+  "group": "roman",
+  "covers": [
+   "litterature-la-mort-de-sa-mere"
+  ]
+ },
+ {
+  "id": "le-deuxieme-sexe",
+  "hard": [
+   "Je parais en 1949 en deux volumes.",
+   "Le Vatican m’a mis à l’Index."
+  ],
+  "medium": [
+   "J’affirme qu’on ne naît pas femme : on le devient.",
+   "Je suis un essai fondateur de la pensée féministe."
+  ],
+  "easy": [
+   "Simone de Beauvoir m’a écrit."
+  ],
+  "covers": [
+   "litterature-la-philosophie-feministe"
+  ]
+ },
+ {
+  "id": "frankenstein",
+  "hard": [
+   "Mon récit est encadré par les lettres d’un explorateur parti vers le pôle Nord.",
+   "Mon autrice m’a imaginé lors d’un été pluvieux près du lac Léman."
+  ],
+  "medium": [
+   "Je porte en sous-titre « le Prométhée moderne ».",
+   "Mary Shelley m’a écrit."
+  ],
+  "easy": [
+   "Un savant y donne la vie à une créature assemblée."
+  ],
+  "covers": [
+   "litterature-le-pole-nord"
+  ]
+ },
+ {
+  "id": "perceval",
+  "hard": [
+   "J’ai été élevé par ma mère loin des armes, dans une forêt.",
+   "Devant un cortège étrange, je n’ai pas osé poser de question."
+  ],
+  "medium": [
+   "Chrétien de Troyes fait de moi le héros du « Conte du Graal ».",
+   "Wagner a tiré de moi un opéra sous le nom de Parsifal."
+  ],
+  "easy": [
+   "Je suis un chevalier de la Table ronde parti en quête du Graal."
+  ],
+  "group": "arthurien",
+  "covers": [
+   "contes-et-legendes-perceval"
+  ]
+ },
+ {
+  "id": "petit-jean",
+  "hard": [
+   "J’ai rencontré mon chef lors d’un duel au bâton sur une passerelle.",
+   "Mon surnom est une plaisanterie."
+  ],
+  "medium": [
+   "Je vis dans la forêt de Sherwood.",
+   "Je suis le plus grand et l’un des plus forts de ma bande."
+  ],
+  "easy": [
+   "Je suis le fidèle compagnon de Robin des Bois dont le nom commence par « Petit »."
+  ],
+  "covers": [
+   "contes-et-legendes-petit-jean"
+  ]
+ },
+ {
+  "id": "peau-dane",
+  "hard": [
+   "Ma marraine est la fée des Lilas.",
+   "Je demande des robes couleur du temps, de la lune et du soleil."
+  ],
+  "medium": [
+   "Jacques Demy m’a portée à l’écran avec Catherine Deneuve.",
+   "Un prince trouve ma bague dans un gâteau."
+  ],
+  "easy": [
+   "Pour fuir mon père, une princesse se cache sous la dépouille d’un animal."
+  ],
+  "covers": [
+   "contes-et-legendes-peau-dane"
+  ]
+ },
+ {
+  "id": "tom-pouce",
+  "hard": [
+   "La légende me fait servir à la cour du roi Arthur.",
+   "Une vache m’a un jour avalé."
+  ],
+  "medium": [
+   "Mes aventures appartiennent aux contes anglais.",
+   "Mon nom contient une ancienne unité de mesure."
+  ],
+  "easy": [
+   "Je ne suis pas plus grand que le doigt d’un homme."
+  ],
+  "covers": [
+   "contes-et-legendes-tom-pouce"
+  ]
+ },
+ {
+  "id": "table-ronde",
+  "hard": [
+   "Selon la légende, Merlin est à l’origine de ma création.",
+   "L’un de mes sièges, dit périlleux, ne peut accueillir qu’un élu."
+  ],
+  "medium": [
+   "Ma forme évite qu’un convive ait la place d’honneur.",
+   "Lancelot et Gauvain ont leur place autour de moi."
+  ],
+  "easy": [
+   "Les chevaliers du roi Arthur se réunissent autour de moi."
+  ],
+  "covers": [
+   "contes-et-legendes-ronde"
+  ]
+ },
+ {
+  "id": "broceliande",
+  "hard": [
+   "On m’identifie souvent à la forêt de Paimpont.",
+   "On montre chez moi un Val sans retour."
+  ],
+  "medium": [
+   "La fée Viviane y aurait enfermé Merlin.",
+   "Je me trouve en Bretagne selon la tradition."
+  ],
+  "easy": [
+   "Je suis la forêt enchantée des légendes arthuriennes."
+  ],
+  "covers": [
+   "contes-et-legendes-broceliande"
+  ]
+ },
+ {
+  "id": "ulysse",
+  "hard": [
+   "Pour tromper un géant, je me suis fait appeler « Personne ».",
+   "J’ai simulé la folie pour ne pas partir à la guerre."
+  ],
+  "medium": [
+   "Je me suis fait attacher au mât pour écouter les Sirènes.",
+   "J’ai imaginé un grand cheval de bois."
+  ],
+  "easy": [
+   "Mon long retour vers Ithaque est raconté dans l’« Odyssée »."
+  ],
+  "covers": [
+   "mythologie-personne",
+   "mythologie-attache-au-mat"
+  ]
+ },
+ {
+  "id": "edward-rochester",
+  "hard": [
+   "Je me suis un jour déguisé en diseuse de bonne aventure.",
+   "Un incendie me coûte la vue et une main."
+  ],
+  "medium": [
+   "Je suis le maître de Thornfield Hall.",
+   "Un secret est enfermé au dernier étage de ma maison."
+  ],
+  "easy": [
+   "Jane Eyre, gouvernante chez moi, finit par m’épouser."
+  ],
+  "covers": [
+   "litterature-edward-rochester"
+  ]
+ },
+ {
+  "id": "mathilde-loisel",
+  "hard": [
+   "Mon mari est un petit employé du ministère de l’Instruction publique.",
+   "Pendant dix ans, je rembourse une dette écrasante."
+  ],
+  "medium": [
+   "J’emprunte un bijou à mon amie Mme Forestier pour aller à un bal.",
+   "Maupassant m’a créée."
+  ],
+  "easy": [
+   "Je perds une parure… qui était fausse."
+  ],
+  "covers": [
+   "litterature-mathilde-loisel"
+  ]
+ },
+ {
+  "id": "jean-valjean",
+  "hard": [
+   "J’ai porté le matricule 24601.",
+   "Sous le nom de M. Madeleine, je deviens maire."
+  ],
+  "medium": [
+   "J’ai été envoyé au bagne pour avoir volé un pain.",
+   "L’inspecteur Javert me poursuit pendant des années."
+  ],
+  "easy": [
+   "Je suis le héros des « Misérables » qui recueille Cosette."
+  ],
+  "covers": [
+   "litterature-le-vol-dun-pain-pour-nourrir-la-famille"
+  ]
+ },
+ {
+  "id": "ponyo",
+  "hard": [
+   "Mon père, Fujimoto, vit sous la mer.",
+   "Mon vrai nom de naissance est Brunehilde."
+  ],
+  "medium": [
+   "Je suis d’abord un petit poisson à visage humain.",
+   "Un garçon nommé Sosuke me recueille dans un seau."
+  ],
+  "easy": [
+   "Je suis l’héroïne de Miyazaki qui veut devenir une petite fille."
+  ],
+  "covers": [
+   "cinema-un-poisson"
+  ]
+ },
+ {
+  "id": "le-chat-bus",
+  "hard": [
+   "J’ai douze pattes.",
+   "Des souris aux yeux lumineux me servent de feux."
+  ],
+  "medium": [
+   "Ma destination s’affiche au-dessus de ma tête.",
+   "J’aide à retrouver la petite Mei."
+  ],
+  "easy": [
+   "Je suis le véhicule vivant, mi-félin mi-autocar, de « Mon voisin Totoro »."
+  ],
+  "covers": [
+   "cinema-un-chat-bus"
+  ]
+ },
+ {
+  "id": "les-korrigans",
+  "hard": [
+   "On dit que nous gardons des trésors sous les dolmens.",
+   "La nuit, nous entraînons les voyageurs dans nos rondes."
+  ],
+  "medium": [
+   "Nous sommes de petits êtres du petit peuple.",
+   "Les légendes bretonnes nous craignent pour nos farces."
+  ],
+  "easy": [
+   "Les contes de Bretagne nous imaginent comme des lutins."
+  ],
+  "covers": [
+   "contes-et-legendes-un-petit-etre-feerique"
+  ]
+ },
+ {
+  "id": "radeau",
+  "hard": [
+   "La Méduse a rendu célèbre l’un des miens.",
+   "Je n’ai ni coque ni quille."
+  ],
+  "medium": [
+   "Les naufragés me fabriquent avec ce qu’ils trouvent.",
+   "Je suis fait de troncs liés ensemble."
+  ],
+  "easy": [
+   "Mon premier est un rongeur, mon second la partie arrière du corps, et mon tout flotte."
+  ],
+  "group": "objet",
+  "covers": [
+   "logique-et-enigmes-radeau"
+  ]
+ },
+ {
+  "id": "cartable",
+  "hard": [
+   "J’ai souvent des soufflets et un fermoir.",
+   "On me prépare parfois la veille."
+  ],
+  "medium": [
+   "J’ai des bretelles ou une poignée.",
+   "On me remplit de cahiers et de manuels."
+  ],
+  "easy": [
+   "Mon premier transporte des passagers, mon second sert à manger, et mon tout part à l’école."
+  ],
+  "group": "objet",
+  "covers": [
+   "logique-et-enigmes-cartable"
+  ]
+ },
+ {
+  "id": "chapeau",
+  "hard": [
+   "On fabrique certains des miens en feutre, d’autres en paille.",
+   "On me tire pour saluer un exploit."
+  ],
+  "medium": [
+   "Le magicien en sort un lapin.",
+   "J’ai souvent un bord et une calotte."
+  ],
+  "easy": [
+   "Mon premier miaule, mon second recouvre le corps, et mon tout se porte sur la tête."
+  ],
+  "group": "objet",
+  "covers": [
+   "logique-et-enigmes-chapeau"
+  ]
+ },
+ {
+  "id": "pinceau",
+  "hard": [
+   "Ma virole serre mes poils contre mon manche.",
+   "Les calligraphes chinois me tiennent bien droit."
+  ],
+  "medium": [
+   "On me rince après usage.",
+   "Mes poils boivent la couleur."
+  ],
+  "easy": [
+   "Mon premier se tartine, mon second porte l’eau, et mon tout sert à peindre."
+  ],
+  "group": "objet",
+  "covers": [
+   "logique-et-enigmes-pinceau"
+  ]
+ },
+ {
+  "id": "les-felix",
+  "hard": [
+   "Nous sommes remis depuis 1979.",
+   "Notre nom rend hommage à un chansonnier québécois."
+  ],
+  "medium": [
+   "Le gala de l’ADISQ nous distribue chaque année.",
+   "Les artistes de la musique au Québec rêvent de nous recevoir."
+  ],
+  "easy": [
+   "Nous portons le prénom de l’auteur du « P’tit Bonheur »."
+  ],
+  "covers": [
+   "musique-les-felix"
+  ]
+ },
+ {
+  "id": "la-bottine-souriante",
+  "hard": [
+   "Nous sommes nés dans la région de Lanaudière dans les années 1970.",
+   "Nous avons ajouté une section de cuivres à nos reels."
+  ],
+  "medium": [
+   "Nous faisons revivre les chansons à répondre.",
+   "La podorythmie, au son des pieds, rythme nos concerts."
+  ],
+  "easy": [
+   "Notre nom évoque une chaussure de bonne humeur, et notre musique est traditionnelle du Québec."
+  ],
+  "covers": [
+   "musique-la-bottine-souriante"
+  ]
+ },
+ {
+  "id": "charles-trenet",
+  "hard": [
+   "Je suis né à Narbonne en 1913.",
+   "J’ai d’abord chanté en duo avec Johnny Hess."
+  ],
+  "medium": [
+   "On me surnomme le Fou chantant.",
+   "J’ai écrit « Douce France » et « Y’a d’la joie »."
+  ],
+  "easy": [
+   "Ma chanson « La Mer » a fait le tour du monde."
+  ],
+  "covers": [
+   "musique-charles-trenet-1",
+   "musique-charles-trenet-2"
+  ]
+ },
+ {
+  "id": "flash",
+  "hard": [
+   "Mon alter ego le plus connu travaille dans la police scientifique.",
+   "J’ai été frappé par la foudre au milieu de produits chimiques."
+  ],
+  "medium": [
+   "Je puise mon pouvoir dans la Force véloce.",
+   "Je porte un costume rouge orné d’un éclair."
+  ],
+  "easy": [
+   "Je suis le héros de DC le plus rapide."
+  ],
+  "covers": [
+   "super-heros-flash"
+  ]
+ },
+ {
+  "id": "sherlock-holmes",
+  "hard": [
+   "Je pratique la boxe et le violon.",
+   "Mon frère s’appelle Mycroft."
+  ],
+  "medium": [
+   "J’habite au 221B Baker Street.",
+   "Le professeur Moriarty est mon grand ennemi."
+  ],
+  "easy": [
+   "Détective, je raisonne aux côtés du docteur Watson."
+  ],
+  "covers": [
+   "litterature-sherlock-holmes"
+  ]
+ },
+ {
+  "id": "green-lantern",
+  "hard": [
+   "Hal Jordan et John Stewart ont tous deux porté mon titre.",
+   "Les Gardiens de l’univers, sur la planète Oa, me confient ma mission."
+  ],
+  "medium": [
+   "Mon anneau doit être rechargé à une batterie en forme de lampe.",
+   "Je prête un serment « dans le jour le plus clair, dans la nuit la plus noire »."
+  ],
+  "easy": [
+   "Mon anneau fabrique tout ce que ma volonté imagine, en lumière verte."
+  ],
+  "covers": [
+   "super-heros-green-lantern"
+  ]
+ },
+ {
+  "id": "james-bond",
+  "hard": [
+   "Mon créateur a emprunté mon nom à un spécialiste des oiseaux.",
+   "Je suis orphelin depuis un accident de montagne survenu à mes parents."
+  ],
+  "medium": [
+   "Q me fournit des gadgets et M me donne mes missions.",
+   "Je commande ma vodka martini au shaker plutôt qu’à la cuillère."
+  ],
+  "easy": [
+   "Mon matricule est 007."
+  ],
+  "covers": [
+   "cinema-james-bond"
+  ]
+ },
+ {
+  "id": "mars",
+  "hard": [
+   "Mes prêtres, les Saliens, dansent avec des boucliers sacrés.",
+   "Un champ où s’exerçaient les soldats de Rome porte mon nom."
+  ],
+  "medium": [
+   "On dit que je suis le père de Romulus et Rémus.",
+   "Les Grecs me rapprochent d’Arès."
+  ],
+  "easy": [
+   "Dieu romain de la guerre, j’ai donné mon nom à un mois et à une planète."
+  ],
+  "covers": [
+   "mythologie-mars"
+  ]
+ },
+ {
+  "id": "bataille-dantietam",
+  "hard": [
+   "On me nomme aussi d’après la ville de Sharpsburg.",
+   "Je reste la journée la plus sanglante de l’histoire militaire américaine."
+  ],
+  "medium": [
+   "J’ai eu lieu dans le Maryland en septembre 1862.",
+   "McClellan y arrête l’offensive du général Lee."
+  ],
+  "easy": [
+   "Après moi, Lincoln annonce son projet d’émancipation des esclaves."
+  ],
+  "group": "bataille",
+  "covers": [
+   "histoire-antietam"
+  ]
+ },
+ {
+  "id": "bataille-de-marignan",
+  "hard": [
+   "Je me déroule près de Milan.",
+   "On raconte que le vainqueur y fut armé chevalier par Bayard."
+  ],
+  "medium": [
+   "Les mercenaires suisses y sont battus.",
+   "François Ier me remporte au début de son règne."
+  ],
+  "easy": [
+   "Ma date, 1515, est la plus récitée des écoliers français."
+  ],
+  "group": "bataille",
+  "covers": [
+   "histoire-marignan"
+  ]
+ },
+ {
+  "id": "kim-campbell",
+  "hard": [
+   "Je suis née en Colombie-Britannique en 1947.",
+   "J’ai été la première femme ministre de la Justice du Canada."
+  ],
+  "medium": [
+   "J’ai succédé à Brian Mulroney en 1993.",
+   "Mon gouvernement n’a duré que quelques mois."
+  ],
+  "easy": [
+   "Je suis la seule femme à avoir été première ministre du Canada."
+  ],
+  "covers": [
+   "histoire-premiere-ministre"
+  ]
+ },
+ {
+  "id": "john-diefenbaker",
+  "hard": [
+   "J’ai fait adopter la Déclaration canadienne des droits en 1960.",
+   "J’ai annulé le programme de l’avion Avro Arrow."
+  ],
+  "medium": [
+   "Je viens de la Saskatchewan et je dirige les progressistes-conservateurs.",
+   "Pendant la crise des missiles de Cuba, j’ai tardé à mettre nos forces en alerte."
+  ],
+  "easy": [
+   "Premier ministre du Canada de 1957 à 1963, on m’appelait « Dief »."
+  ],
+  "covers": [
+   "histoire-john-diefenbaker"
+  ]
+ },
+ {
+  "id": "ambroise-pare",
+  "hard": [
+   "J’ai commencé comme barbier-chirurgien.",
+   "J’ai servi quatre rois de France."
+  ],
+  "medium": [
+   "J’ai préféré la ligature des artères à la cautérisation au fer rouge.",
+   "On me cite : « Je le pansai, Dieu le guérit. »"
+  ],
+  "easy": [
+   "Je suis un grand chirurgien français de la Renaissance."
+  ],
+  "covers": [
+   "histoire-ambroise-pare"
+  ]
+ },
+ {
+  "id": "jean-cabot",
+  "hard": [
+   "Je suis né en Italie et j’ai navigué pour le roi d’Angleterre.",
+   "J’ai disparu lors d’une expédition l’année suivant mon exploit."
+  ],
+  "medium": [
+   "Mon navire s’appelle le Matthew.",
+   "Je suis parti de Bristol."
+  ],
+  "easy": [
+   "En 1497, j’ai atteint l’Amérique du Nord, près de Terre-Neuve."
+  ],
+  "group": "explorateur",
+  "covers": [
+   "histoire-jean-cabot"
+  ]
+ },
+ {
+  "id": "ibn-battuta",
+  "hard": [
+   "Je suis parti de Tanger pour un pèlerinage et je ne suis rentré que vingt-quatre ans plus tard.",
+   "J’ai été juge à Delhi et aux Maldives."
+  ],
+  "medium": [
+   "Mon récit de voyage s’appelle la « Rihla ».",
+   "J’ai parcouru l’Afrique, le Moyen-Orient, l’Inde et la Chine."
+  ],
+  "easy": [
+   "Je suis le grand voyageur marocain du XIVe siècle."
+  ],
+  "group": "explorateur",
+  "covers": [
+   "histoire-ibn-battuta"
+  ]
+ },
+ {
+  "id": "fernand-de-magellan",
+  "hard": [
+   "Portugais, j’ai navigué pour la couronne d’Espagne.",
+   "J’ai été tué aux Philippines avant la fin du voyage."
+  ],
+  "medium": [
+   "J’ai nommé un océan « Pacifique ».",
+   "Un détroit au sud de l’Amérique porte mon nom."
+  ],
+  "easy": [
+   "Mon expédition, achevée par Elcano, a fait le premier tour du monde."
+  ],
+  "group": "explorateur",
+  "covers": [
+   "histoire-fernand-de-magellan"
+  ]
+ },
+ {
+  "id": "christophe-colomb",
+  "hard": [
+   "Je suis né à Gênes.",
+   "J’ai effectué quatre voyages et je croyais approcher l’Asie."
+  ],
+  "medium": [
+   "La reine Isabelle de Castille a soutenu mon projet.",
+   "La Santa María était mon navire amiral."
+  ],
+  "easy": [
+   "En 1492, j’ai atteint les Caraïbes."
+  ],
+  "group": "explorateur",
+  "covers": [
+   "histoire-christophe-colomb"
+  ]
+ },
+ {
+  "id": "iouri-gagarine",
+  "hard": [
+   "Mon vol a duré moins de deux heures.",
+   "J’ai lancé « Poïekhali ! », « C’est parti ! », au décollage."
+  ],
+  "medium": [
+   "Mon vaisseau s’appelait Vostok 1.",
+   "Je suis né en Union soviétique."
+  ],
+  "easy": [
+   "En 1961, je suis devenu le premier être humain dans l’espace."
+  ],
+  "covers": [
+   "histoire-iouri-gagarine"
+  ]
+ },
+ {
+  "id": "la-gendarmerie-royale-du-canada",
+  "hard": [
+   "Mon ancêtre, la Police à cheval du Nord-Ouest, naît en 1873.",
+   "Ma devise est « Maintiens le droit »."
+  ],
+  "medium": [
+   "Mon carrousel à cheval s’appelle le Carrousel musical.",
+   "Mes membres portent en grande tenue une tunique rouge et un chapeau à larges bords."
+  ],
+  "easy": [
+   "Je suis le corps de police fédéral du Canada."
+  ],
+  "covers": [
+   "histoire-la-gendarmerie-royale-du-canada"
+  ]
+ },
+ {
+  "id": "le-bluenose",
+  "hard": [
+   "J’ai été lancé à Lunenburg en 1921.",
+   "J’ai fait naufrage au large d’Haïti en 1946."
+  ],
+  "medium": [
+   "Je pêchais la morue et je gagnais les courses de voiliers.",
+   "Ma réplique porte un numéro II."
+  ],
+  "easy": [
+   "Goélette célèbre, je figure sur la pièce canadienne de dix cents."
+  ],
+  "covers": [
+   "histoire-le-bluenose"
+  ]
+ },
+ {
+  "id": "le-canadien-pacifique",
+  "hard": [
+   "Des milliers de travailleurs chinois ont contribué à me construire.",
+   "La Colombie-Britannique a fait de moi une condition de son entrée dans la Confédération."
+  ],
+  "medium": [
+   "Mon dernier crampon est posé à Craigellachie en 1885.",
+   "Le château Frontenac fait partie des hôtels que j’ai fait bâtir."
+  ],
+  "easy": [
+   "Je suis le premier chemin de fer transcontinental canadien."
+  ],
+  "covers": [
+   "histoire-le-canadien-pacifique"
+  ]
+ },
+ {
+  "id": "la-compagnie-de-la-baie-dhudson",
+  "hard": [
+   "Ma charte royale date de 1670.",
+   "En 1870, j’ai cédé la Terre de Rupert au Canada."
+  ],
+  "medium": [
+   "J’ai longtemps échangé des marchandises contre des peaux de castor.",
+   "Mes couvertures à rayures sont célèbres."
+  ],
+  "easy": [
+   "Née de la traite des fourrures, je porte le nom d’une grande baie."
+  ],
+  "covers": [
+   "histoire-la-compagnie-de-la-baie-dhudson"
+  ]
+ },
+ {
+  "id": "lacte-de-quebec",
+  "hard": [
+   "J’agrandis la province jusqu’à la vallée de l’Ohio.",
+   "Les colons des Treize Colonies me comptent parmi les lois « intolérables »."
+  ],
+  "medium": [
+   "Je rétablis le droit civil français.",
+   "Je protège la pratique du catholicisme."
+  ],
+  "easy": [
+   "Loi britannique de 1774, je porte le nom d’une province."
+  ],
+  "group": "loi",
+  "covers": [
+   "histoire-lacte-de-quebec"
+  ]
+ },
+ {
+  "id": "acte-constitutionnel-de-1791",
+  "hard": [
+   "Je crée des chambres d’assemblée élues.",
+   "Je réserve des terres au clergé protestant."
+  ],
+  "medium": [
+   "Je divise la province de Québec en deux.",
+   "Le Haut-Canada et le Bas-Canada naissent de moi."
+  ],
+  "easy": [
+   "Loi britannique votée deux ans après la prise de la Bastille."
+  ],
+  "group": "loi",
+  "covers": [
+   "histoire-la-division-de-la-province-de-quebec-en"
+  ]
+ },
+ {
+  "id": "proclamation-royale-de-1763",
+  "hard": [
+   "Je suis signée au nom de George III.",
+   "Je trace une limite à la colonisation vers l’ouest."
+  ],
+  "medium": [
+   "On m’appelle parfois la grande charte des droits autochtones.",
+   "J’encadre les cessions de terres autochtones."
+  ],
+  "easy": [
+   "Je suis publiée l’année du traité qui met fin à la guerre de Sept Ans."
+  ],
+  "group": "loi",
+  "covers": [
+   "histoire-elle-reconnait-des-droits-territoriaux"
+  ]
+ },
+ {
+  "id": "le-statut-de-westminster",
+  "hard": [
+   "Je découle des conférences impériales des années 1920.",
+   "Je concerne aussi l’Australie et la Nouvelle-Zélande."
+  ],
+  "medium": [
+   "J’accorde aux dominions leur autonomie législative.",
+   "Je suis adopté par le Parlement britannique en 1931."
+  ],
+  "easy": [
+   "Mon nom est celui du palais où siège ce parlement."
+  ],
+  "group": "loi",
+  "covers": [
+   "histoire-le-statut-de-westminster"
+  ]
+ },
+ {
+  "id": "laccord-du-lac-meech",
+  "hard": [
+   "Elijah Harper, au Manitoba, a contribué à me bloquer.",
+   "Je meurt faute de ratification en 1990."
+  ],
+  "medium": [
+   "Brian Mulroney et les premiers ministres provinciaux me concluent en 1987.",
+   "Je veux reconnaître le Québec comme société distincte."
+  ],
+  "easy": [
+   "Mon nom est celui d’un lac du parc de la Gatineau."
+  ],
+  "group": "loi",
+  "covers": [
+   "histoire-laccord-du-lac-meech"
+  ]
+ },
+ {
+  "id": "laccord-de-libre-echange-canadaetats-unis",
+  "hard": [
+   "L’élection fédérale de 1988 s’est largement jouée sur moi.",
+   "Je suis remplacé quelques années plus tard par un accord à trois."
+  ],
+  "medium": [
+   "Brian Mulroney et Ronald Reagan me signent.",
+   "J’élimine progressivement des droits de douane entre deux voisins."
+  ],
+  "easy": [
+   "J’entre en vigueur en 1989, avant l’ALENA."
+  ],
+  "group": "loi",
+  "covers": [
+   "histoire-laccord-de-libre-echange-canadaetats"
+  ]
+ },
+ {
+  "id": "laffaire-king-byng",
+  "hard": [
+   "J’ai éclaté en 1926.",
+   "Arthur Meighen forme à cause de moi un gouvernement très bref."
+  ],
+  "medium": [
+   "Un gouverneur général refuse de dissoudre le Parlement.",
+   "Mackenzie King fait de moi un thème de campagne."
+  ],
+  "easy": [
+   "Je porte les noms d’un premier ministre et d’un gouverneur général."
+  ],
+  "group": "affaire",
+  "covers": [
+   "histoire-laffaire-king-byng"
+  ]
+ },
+ {
+  "id": "laffaire-personne",
+  "hard": [
+   "Le Comité judiciaire du Conseil privé me tranche en 1929.",
+   "La Cour suprême du Canada avait d’abord répondu non."
+  ],
+  "medium": [
+   "Emily Murphy et quatre autres Albertaines me portent.",
+   "Je reconnais que les femmes peuvent siéger au Sénat."
+  ],
+  "easy": [
+   "On me nomme d’après le mot dont il fallait préciser le sens."
+  ],
+  "group": "affaire",
+  "covers": [
+   "histoire-laffaire-personne"
+  ]
+ },
+ {
+  "id": "la-grande-depression",
+  "hard": [
+   "Dans les Prairies, la sécheresse m’a aggravée.",
+   "Le New Deal a été une réponse à mes effets."
+  ],
+  "medium": [
+   "Un krach boursier m’annonce en 1929.",
+   "Le chômage devient massif pendant que je dure."
+  ],
+  "easy": [
+   "Je suis la grande crise économique des années 1930."
+  ],
+  "covers": [
+   "histoire-la-grande-depression"
+  ]
+ },
+ {
+  "id": "18e-amendement",
+  "hard": [
+   "Je suis ratifié en 1919.",
+   "Je suis le seul de mon genre à avoir été entièrement abrogé."
+  ],
+  "medium": [
+   "Al Capone a profité de l’interdit que j’ai créé.",
+   "Le 21e amendement m’annule en 1933."
+  ],
+  "easy": [
+   "J’ai instauré la prohibition de l’alcool aux États-Unis."
+  ],
+  "group": "loi",
+  "covers": [
+   "histoire-la-fabrication-et-la-vente-de-boissons"
+  ]
+ },
+ {
+  "id": "conference-de-berlin",
+  "hard": [
+   "Bismarck me préside.",
+   "Aucun représentant africain ne participe à mes travaux."
+  ],
+  "medium": [
+   "J’exige qu’on occupe réellement un territoire pour le revendiquer.",
+   "Je me tiens de 1884 à 1885."
+  ],
+  "easy": [
+   "Les puissances européennes y fixent les règles du partage de l’Afrique."
+  ],
+  "group": "affaire",
+  "covers": [
+   "histoire-occuper-effectivement-le-territoire"
+  ]
+ },
+ {
+  "id": "la-bastille",
+  "hard": [
+   "J’ai été bâtie au XIVe siècle pour défendre une porte de Paris.",
+   "Le marquis de Sade fut l’un de mes pensionnaires."
+  ],
+  "medium": [
+   "On pouvait m’habiter sur une simple lettre de cachet.",
+   "Une colonne surmontée d’un génie ailé marque aujourd’hui ma place."
+  ],
+  "easy": [
+   "Prison-forteresse, je suis prise le 14 juillet 1789."
+  ],
+  "covers": [
+   "histoire-la-bastille"
+  ]
+ },
+ {
+  "id": "la-venalite-des-offices",
+  "hard": [
+   "La paulette, une taxe annuelle, m’a rendue héréditaire.",
+   "La Révolution m’abolit en 1789."
+  ],
+  "medium": [
+   "Je renflouais les caisses du roi.",
+   "Grâce à moi, une charge de juge s’achetait."
+  ],
+  "easy": [
+   "Mon nom dit que des fonctions publiques étaient à vendre."
+  ],
+  "covers": [
+   "histoire-la-venalite-des-offices"
+  ]
+ },
+ {
+  "id": "les-lois-somptuaires",
+  "hard": [
+   "La Rome antique me connaissait déjà.",
+   "On me contournait souvent, malgré les amendes."
+  ],
+  "medium": [
+   "Je réservais la pourpre ou la fourrure à certains rangs.",
+   "Je voulais freiner les dépenses de luxe."
+  ],
+  "easy": [
+   "Je disais qui avait le droit de porter quels vêtements."
+  ],
+  "covers": [
+   "histoire-les-lois-somptuaires"
+  ]
+ },
+ {
+  "id": "le-tiers-etat",
+  "hard": [
+   "Un abbé a écrit un célèbre pamphlet qui demande : qu’est-ce que je suis ?",
+   "En 1789, mes députés prêtent le serment du Jeu de paume."
+  ],
+  "medium": [
+   "Je réunis paysans, artisans et bourgeois non nobles.",
+   "Je viens après le clergé et la noblesse."
+  ],
+  "easy": [
+   "Mon nom contient un rang : le troisième."
+  ],
+  "covers": [
+   "histoire-les-paysans-les-artisans-et-les"
+  ]
+ },
+ {
+  "id": "epee-batarde",
+  "hard": [
+   "Je me répands à la fin du Moyen Âge.",
+   "Ma fusée est assez longue pour une seconde main."
+  ],
+  "medium": [
+   "On me dit aussi « à une main et demie ».",
+   "Je suis une arme entre deux familles de lames."
+  ],
+  "easy": [
+   "Mon surnom désigne d’ordinaire un enfant né hors mariage."
+  ],
+  "group": "objet",
+  "covers": [
+   "histoire-une-epee-pouvant-etre-maniee-a-une-ou"
+  ]
+ },
+ {
+  "id": "locean-arctique",
+  "hard": [
+   "Je suis le plus petit et le moins profond de ma famille.",
+   "La mer de Beaufort est l’une de mes mers."
+  ],
+  "medium": [
+   "Une grande partie de ma surface est couverte de banquise.",
+   "Je borde le Nord du Canada."
+  ],
+  "easy": [
+   "Le pôle Nord se trouve au milieu de mes eaux."
+  ],
+  "covers": [
+   "geographie-locean-arctique"
+  ]
+ },
+ {
+  "id": "le-nouveau-brunswick",
+  "hard": [
+   "Je suis la seule province officiellement bilingue du Canada.",
+   "L’isthme de Chignectou me relie à la Nouvelle-Écosse."
+  ],
+  "medium": [
+   "Fredericton est ma capitale.",
+   "Les Acadiens forment une part importante de ma population."
+  ],
+  "easy": [
+   "Province maritime voisine du Québec et du Maine, mon nom commence par « Nouveau »."
+  ],
+  "group": "canada",
+  "covers": [
+   "geographie-le-nouveau-brunswick"
+  ]
+ },
+ {
+  "id": "terre-neuve-aujourdhui-terre-neuve-et-labrador",
+  "hard": [
+   "J’ai été un dominion avant de renoncer à me gouverner seule.",
+   "Mon fuseau horaire est décalé d’une demi-heure."
+  ],
+  "medium": [
+   "St. John’s est ma capitale.",
+   "Le Titanic a sombré au large de mes côtes."
+  ],
+  "easy": [
+   "J’ai été la dernière province à entrer dans la Confédération, en 1949."
+  ],
+  "group": "canada",
+  "covers": [
+   "histoire-terre-neuve-aujourdhui-terre-neuve-et",
+   "histoire-terre-neuve"
+  ]
+ },
+ {
+  "id": "lile-du-prince-edouard",
+  "hard": [
+   "J’ai accueilli en 1864 la conférence qui prépara la Confédération.",
+   "Une dette ferroviaire m’a poussée à la rejoindre en 1873."
+  ],
+  "medium": [
+   "Charlottetown est ma capitale.",
+   "Le pont de la Confédération me relie au continent."
+  ],
+  "easy": [
+   "Plus petite province canadienne, je suis la patrie d’« Anne aux pignons verts »."
+  ],
+  "group": "canada",
+  "covers": [
+   "geographie-lile-du-prince-edouard",
+   "histoire-lile-du-prince-edouard"
+  ]
+ },
+ {
+  "id": "le-bouclier-canadien",
+  "hard": [
+   "Mes roches comptent parmi les plus vieilles du monde.",
+   "Les glaciers m’ont raboté et laissé d’innombrables lacs."
+  ],
+  "medium": [
+   "J’entoure la baie d’Hudson.",
+   "Je regorge de mines et de forêts."
+  ],
+  "easy": [
+   "Je couvre près de la moitié du Canada et mon nom évoque une arme défensive."
+  ],
+  "covers": [
+   "geographie-le-bouclier-canadien"
+  ]
+ },
+ {
+  "id": "le-mont-saint-michel",
+  "hard": [
+   "Selon la tradition, un archange a demandé à l’évêque d’Avranches de bâtir sur moi.",
+   "J’ai aussi servi de prison."
+  ],
+  "medium": [
+   "Les plus grandes marées d’Europe continentale m’entourent.",
+   "La Merveille est le nom d’un de mes ensembles gothiques."
+  ],
+  "easy": [
+   "Abbaye perchée sur un îlot, je me dresse entre Normandie et Bretagne."
+  ],
+  "covers": [
+   "architecture-le-mont-saint-michel"
+  ]
+ },
+ {
+  "id": "borobudur",
+  "hard": [
+   "La cendre volcanique et la végétation m’ont longtemps caché.",
+   "L’UNESCO a participé à ma grande restauration."
+  ],
+  "medium": [
+   "Mes terrasses portent des dizaines de stoupas ajourés.",
+   "On me gravit en suivant des reliefs qui mènent vers l’éveil."
+  ],
+  "easy": [
+   "Immense temple bouddhiste, je me trouve sur l’île de Java."
+  ],
+  "covers": [
+   "architecture-le-bouddhisme"
+  ]
+ },
+ {
+  "id": "le-nil",
+  "hard": [
+   "Mes deux branches principales se rejoignent à Khartoum.",
+   "Ma crue annuelle rythmait les saisons des paysans."
+  ],
+  "medium": [
+   "Le haut barrage d’Assouan me retient.",
+   "Je traverse Le Caire avant de former un delta."
+  ],
+  "easy": [
+   "Les anciens Égyptiens vivaient sur mes rives."
+  ],
+  "group": "fleuve",
+  "covers": [
+   "geographie-nil",
+   "geographie-le-nil"
+  ]
+ },
+ {
+  "id": "montagnes-rocheuses",
+  "hard": [
+   "Le mont Elbert est mon point culminant.",
+   "La ligne de partage des eaux du continent suit mes crêtes."
+  ],
+  "medium": [
+   "Banff et Jasper sont deux parcs nationaux établis chez moi.",
+   "Je me dresse à l’ouest de Denver."
+  ],
+  "easy": [
+   "Grande chaîne de l’ouest de l’Amérique du Nord, mon nom évoque la pierre."
+  ],
+  "covers": [
+   "geographie-montagnes-rocheuses",
+   "geographie-les-rocheuses"
+  ]
+ },
+ {
+  "id": "carcassonne",
+  "hard": [
+   "J’ai été assiégée en 1209 pendant la croisade contre les Albigeois.",
+   "Viollet-le-Duc a dirigé ma restauration."
+  ],
+  "medium": [
+   "Ma cité est entourée d’une double enceinte et de dizaines de tours.",
+   "Un jeu de tuiles porte mon nom."
+  ],
+  "easy": [
+   "Ville fortifiée du sud de la France, je suis voisine du canal du Midi."
+  ],
+  "covers": [
+   "histoire-carcassonne"
+  ]
+ },
+ {
+  "id": "baie-de-fundy",
+  "hard": [
+   "Les rochers en pots de fleurs de Hopewell se découvrent chez moi.",
+   "La rivière Saint-Jean se jette dans mes eaux."
+  ],
+  "medium": [
+   "Je sépare le Nouveau-Brunswick de la Nouvelle-Écosse.",
+   "La mer peut y monter de plus de quinze mètres."
+  ],
+  "easy": [
+   "Je détiens le record mondial des marées."
+  ],
+  "covers": [
+   "geographie-la-plus-grande-amplitude-de-maree-au"
+  ]
+ },
+ {
+  "id": "pointe-pelee",
+  "hard": [
+   "Je suis protégée par un parc national depuis 1918.",
+   "Les papillons monarques se rassemblent chez moi à l’automne."
+  ],
+  "medium": [
+   "Langue de sable, je m’avance dans le lac Érié.",
+   "Les ornithologues m’envahissent pendant la migration du printemps."
+  ],
+  "easy": [
+   "Je suis le point le plus au sud du Canada continental."
+  ],
+  "covers": [
+   "geographie-elle-est-le-point-le-plus-au-sud-du"
+  ]
+ },
+ {
+  "id": "ile-manitoulin",
+  "hard": [
+   "Je possède moi-même des lacs qui contiennent des îles.",
+   "Les Anichinabés m’habitent depuis des millénaires."
+  ],
+  "medium": [
+   "Je me trouve dans le lac Huron, en Ontario.",
+   "Un pont tournant me relie à la rive nord."
+  ],
+  "easy": [
+   "Je suis la plus grande île du monde située dans un lac."
+  ],
+  "covers": [
+   "geographie-cest-la-plus-grande-ile-situee-dans-un"
+  ]
+ },
+ {
+  "id": "ile-de-vancouver",
+  "hard": [
+   "Le sentier de la côte Ouest longe mon rivage.",
+   "Tofino est l’un de mes ports."
+  ],
+  "medium": [
+   "Une forêt pluviale d’épinettes de Sitka et de thuyas géants couvre ma côte ouest.",
+   "La capitale de la Colombie-Britannique se trouve à ma pointe sud."
+  ],
+  "easy": [
+   "Grande île du Pacifique canadien, je partage mon nom avec une métropole située en face."
+  ],
+  "covers": [
+   "geographie-sur-la-cote-ouest-de-lile-de-vancouver"
+  ]
+ },
+ {
+  "id": "les-cheminees-de-fee",
+  "hard": [
+   "Une couche dure me protège de la pluie.",
+   "On m’appelle aussi demoiselles coiffées."
+  ],
+  "medium": [
+   "On nous admire dans les badlands de l’Alberta.",
+   "Nous sommes de hautes colonnes sculptées par l’érosion."
+  ],
+  "easy": [
+   "Notre nom attribue nos conduits à de petits êtres magiques."
+  ],
+  "covers": [
+   "geographie-des-cheminees-de-fee"
+  ]
+ },
+ {
+  "id": "pantheon-rome",
+  "hard": [
+   "Raphaël est enterré chez moi.",
+   "Ma façade porte encore le nom d’Agrippa."
+  ],
+  "medium": [
+   "Une ouverture ronde au sommet de ma coupole laisse entrer la pluie.",
+   "Temple antique, je suis devenu une église."
+  ],
+  "easy": [
+   "À Rome, mon nom signifie « tous les dieux »."
+  ],
+  "covers": [
+   "architecture-un-oculus-circulaire"
+  ]
+ },
+ {
+  "id": "centre-pompidou",
+  "hard": [
+   "Renzo Piano et Richard Rogers m’ont conçu.",
+   "J’ouvre en 1977 près des Halles."
+  ],
+  "medium": [
+   "Mes tuyaux colorés et mes escalators sont à l’extérieur.",
+   "J’abrite le Musée national d’art moderne."
+  ],
+  "easy": [
+   "À Paris, je porte le nom d’un président de la République."
+  ],
+  "covers": [
+   "architecture-ses-reseaux-techniques-et-circulations"
+  ]
+ },
+ {
+  "id": "forbidden-city-building-or-site",
+  "hard": [
+   "On dit que je compte près de neuf mille pièces.",
+   "Vingt-quatre empereurs ont régné depuis mes salles."
+  ],
+  "medium": [
+   "Les dynasties Ming et Qing m’ont habitée.",
+   "Mes toits sont couverts de tuiles jaunes."
+  ],
+  "easy": [
+   "Ancien palais impérial, je me trouve au cœur de Pékin."
+  ],
+  "covers": [
+   "architecture-ming-et-qing"
+  ]
+ },
+ {
+  "id": "le-canadarm",
+  "hard": [
+   "Je suis utilisé pour la première fois dans l’espace en 1981.",
+   "J’ai servi à réparer le télescope Hubble."
+  ],
+  "medium": [
+   "Je voyageais à bord de la navette spatiale.",
+   "Je compte une épaule, un coude et un poignet."
+  ],
+  "easy": [
+   "Mon nom réunit celui d’un pays et un membre en anglais."
+  ],
+  "covers": [
+   "sciences-le-programme-de-la-navette-spatiale"
+  ]
+ },
+ {
+  "id": "harold-griffith",
+  "hard": [
+   "J’exerçais à l’Hôpital homéopathique de Montréal.",
+   "J’ai travaillé en 1942 avec Enid Johnson."
+  ],
+  "medium": [
+   "J’ai utilisé en salle d’opération un poison de flèche.",
+   "Grâce au curare, j’ai obtenu le relâchement des muscles pendant l’anesthésie."
+  ],
+  "easy": [
+   "Je suis un anesthésiste montréalais pionnier."
+  ],
+  "covers": [
+   "sciences-la-relaxation-musculaire-pendant"
+  ]
+ },
+ {
+  "id": "james-till",
+  "hard": [
+   "Biophysicien, je suis né en Saskatchewan.",
+   "J’ai reçu le prix Lasker avec mon collègue."
+  ],
+  "medium": [
+   "J’ai travaillé à Toronto avec Ernest McCulloch.",
+   "Nos expériences sur des souris ont démontré l’existence des cellules souches du sang."
+  ],
+  "easy": [
+   "Mon nom de famille se prononce comme la préposition anglaise signifiant « jusqu’à »."
+  ],
+  "covers": [
+   "sciences-les-cellules-souches-sanguines"
+  ]
+ },
+ {
+  "id": "les-cordes",
+  "hard": [
+   "Dans l’orchestre, mon pupitre est le plus nombreux.",
+   "Une âme de bois se cache dans plusieurs de mes membres."
+  ],
+  "medium": [
+   "On me frotte, on me pince ou on me frappe.",
+   "Le violon et le violoncelle m’appartiennent."
+  ],
+  "easy": [
+   "Famille d’instruments, mon nom désigne aussi de gros fils tressés."
+  ],
+  "covers": [
+   "musique-les-cordes"
+  ]
+ },
+ {
+  "id": "the-scarlet-letter",
+  "hard": [
+   "Je parais en 1850.",
+   "La petite Pearl grandit dans mes pages."
+  ],
+  "medium": [
+   "Mon histoire se déroule chez les puritains du Massachusetts au XVIIe siècle.",
+   "Hester Prynne est mon héroïne."
+  ],
+  "easy": [
+   "Nathaniel Hawthorne m’a écrite, et une lettre brodée y marque l’adultère."
+  ],
+  "group": "roman",
+  "covers": [
+   "litterature-les-puritains-du-massachusetts-au-xviie"
+  ]
+ },
+ {
+  "id": "the-crucible",
+  "hard": [
+   "Je suis créée à Broadway en 1953.",
+   "John Proctor refuse chez moi de sacrifier son nom."
+  ],
+  "medium": [
+   "Mon procès de 1692 vise en réalité la chasse aux communistes de mon époque.",
+   "Arthur Miller m’a écrite."
+  ],
+  "easy": [
+   "Pièce de théâtre, je mets en scène une chasse aux sorcières au Massachusetts."
+  ],
+  "group": "roman",
+  "covers": [
+   "litterature-le-maccarthysme-et-la-chasse-aux"
   ]
  }
 ]

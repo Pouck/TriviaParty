@@ -313,6 +313,37 @@ class QuestionGeneratorTest {
     }
 
     @Test
+    fun aPictureRoundDrawsItsCategoryAndItsEffectAtBuildTime() {
+        val all = generator.generateAll(Random(2))
+        val pictures = all.filter { it.direction == PhrasedQuestion.DIRECTION_IDENTIFY }
+        assertTrue("pictures ${pictures.size}", pictures.size > 500)
+        // Nothing is stored with a picture: the category and the effect only exist in a round.
+        assertTrue(pictures.all { it.pictureHint == null })
+        assertTrue(kb.media.none { it.path.endsWith("kilauea.jpg") || it.path.endsWith("johan-pirlouit.jpg") })
+        // Plain things are only worth asking uncovered; paintings are not.
+        assertTrue(pictures.single { it.subjectIds == listOf("hedgehog") }.revealOnly)
+        assertTrue(pictures.any { it.imagePath != null && !it.revealOnly && it.prompt.contains("tableau") })
+        val rounds = (1..40).map { generator.pictureRound(5, Random(it)) }
+        assertTrue(rounds.all { it != null && it.questions.size == 5 && it.effect in RevealEffect.ALL })
+        // One category and one effect for the whole round; both vary between rounds.
+        assertTrue(rounds.all { r -> r!!.questions.all { it.pictureHint == r.hint } })
+        assertTrue(rounds.all { r -> r!!.questions.map { it.subjectIds.single() }.distinct().size == 5 })
+        assertTrue(rounds.map { it!!.effect }.toSet().size > 1)
+        assertTrue(rounds.map { it!!.hint }.toSet().size > 5)
+        // The visible category never names the answer, and the wrong options come from under it.
+        assertTrue(rounds.all { r -> r!!.questions.none { q -> r.hint.contains(q.answer, ignoreCase = true) } })
+        assertEquals(null, generator.pictureRound(5, Random(1), hint = "Pas une catégorie"))
+        assertTrue(generator.pictureHints().getValue("Animaux") >= 40)
+    }
+
+    @Test
+    fun aMonumentPictureAlsoAsksWhereItIs() {
+        val path = kb.media.first { it.subjectId == "eiffel-tower" }.path
+        val asked = generator.generateAll(Random(2)).filter { it.imagePath == path }.map { it.prompt }
+        assertTrue(asked.toString(), asked.any { it.startsWith("Dans quelle ville") || it.startsWith("Dans quel pays") })
+    }
+
+    @Test
     fun countriesWithSeveralLeadersAreAskedByPeriod() {
         val all = generator.generateAll(Random(5))
         val countries = kb.terms.map { it.country }.toSet()
