@@ -85,7 +85,9 @@ class QuestionWordingTest {
         assertEquals(2, both.answersNeeded)
         assertEquals(2, both.requiredAnswers.size)
         assertTrue(both.prompt, both.prompt.endsWith("(2 réponses)"))
-        assertTrue(both.options.isEmpty())
+        // Whole sets are offered: both builders against other pairs of builders.
+        assertEquals(4, both.options.distinct().size)
+        assertEquals(both.answer, both.options[both.correctIndex!!])
     }
 
     @Test

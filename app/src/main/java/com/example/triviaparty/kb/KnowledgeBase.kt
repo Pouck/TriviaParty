@@ -20,7 +20,8 @@ class KnowledgeBase(
     val puzzles: List<String> = emptyList(),
     /** Optional files that exist but could not be read, found while loading (reported by [validate]). */
     val loadProblems: List<String> = emptyList(),
-    val maps: List<KbMap> = emptyList()
+    val maps: List<KbMap> = emptyList(),
+    val traits: List<KbTrait> = emptyList()
 ) {
     val entitiesById: Map<String, KbEntity> = entities.associateBy { it.id }
     val categoriesById: Map<String, KbCategory> = categories.associateBy { it.id }
@@ -30,6 +31,9 @@ class KnowledgeBase(
     /** Relations pointing at an entity (reverse lookup: who links to me). */
     val relationsByTarget: Map<String, List<KbFact>> =
         facts.filter { it.isRelation }.groupBy { it.targetId!! }
+
+    /** What a wrong answer has to share with the right one, by entity id. */
+    val traitsById: Map<String, KbTrait> = traits.associateBy { it.id }
 
     private val circleById: Map<String, String> = circles.flatMap { c -> c.members.map { it to c.id } }.toMap()
 
@@ -173,9 +177,17 @@ class KnowledgeBase(
                     .map { it.copy(leader = target(it.leader), country = target(it.country)) },
                 puzzles = puzzles,
                 loadProblems = loadProblems,
-                maps = maps(read, loadProblems)
+                maps = maps(read, loadProblems),
+                traits = traits(read, loadProblems).filter { it.id !in dropped }.map { it.copy(id = target(it.id)) }.distinctBy { it.id }
             )
         }
+
+        /** Traits of people, characters and places (traits.json and traits_geo.json, optional); a row of the second adds to the first. */
+        private fun traits(read: (String) -> String, problems: MutableList<String>): List<KbTrait> =
+            (optionalList(read, "traits.json", KbTrait.serializer(), problems) + optionalList(read, "traits_geo.json", KbTrait.serializer(), problems))
+                .groupBy { it.id }.values.map { rows ->
+                    rows.reduce { a, b -> KbTrait(a.id, a.gender ?: b.gender, a.year ?: b.year, a.role ?: b.role, a.country ?: b.country, a.region ?: b.region) }
+                }
 
         /** Clues describing common things (definitions.json, optional). */
         private fun definitions(read: (String) -> String): List<KbDefinition> =

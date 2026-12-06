@@ -10,6 +10,9 @@ data class PhrasingWhen(
     val subjectType: List<String>? = null,
     val targetType: List<String>? = null,
     val role: List<String>? = null,
+    /** "f" or "m": the word follows the gender of the people in the relation ("conjoint", "conjointe"). */
+    val subjectGender: List<String>? = null,
+    val targetGender: List<String>? = null,
     /** True: only for a subject with its own [KbEntity.kind] (a fresco, a print). */
     val ownKind: Boolean? = null
 )
@@ -85,6 +88,8 @@ class Phraser(
     private val sharesName: (KbEntity) -> Boolean = { false },
     private val entity: (String) -> KbEntity?
 ) {
+    /** Gender of an entity ("f" or "m"), when the data knows it; the reference Python never does. */
+    var gender: (String) -> String? = { null }
 
     fun questions(fact: KbFact): List<PhrasedQuestion> {
         val subject = entity(fact.subjectId) ?: return emptyList()
@@ -128,12 +133,15 @@ class Phraser(
     }
 
     /** The "Qui suis-je ?" clue a relation gives about its target or its subject; null when there is none. */
-    fun riddleClue(fact: KbFact, answerIsTarget: Boolean): String? {
+    fun riddleClue(fact: KbFact, answerIsTarget: Boolean, variant: Int = 0): String? {
         val subject = entity(fact.subjectId) ?: return null
         val target = fact.targetId?.let(entity) ?: return null
         val rule = pick(rules.riddles[fact.predicate] ?: return null, subject, target, fact.role,
             fact.predicate in EFFECTIVE_TYPE_PREDICATES) ?: return null
-        val template = (if (answerIsTarget) rule.target else rule.subject)?.takeIf { it.isNotBlank() } ?: return null
+        val written = (if (answerIsTarget) rule.target else rule.subject)?.takeIf { it.isNotBlank() } ?: return null
+        // Several ways to say it, separated by "||": successive clues of one kind do not repeat each other.
+        val ways = written.split("||")
+        val template = ways[variant % ways.size]
         return capitalize(format(template, subject, target, fact.role))
     }
 
@@ -262,6 +270,8 @@ class Phraser(
                 if (targetType !in w.targetType) continue
             }
             if (w.role != null && cleanRole(role) !in w.role) continue
+            if (w.subjectGender != null && gender(s.id) !in w.subjectGender) continue
+            if (w.targetGender != null && (t == null || gender(t.id) !in w.targetGender)) continue
             if (w.ownKind == true && s.kind.isNullOrBlank()) continue
             return rule
         }

@@ -445,3 +445,26 @@ Four question shapes per region (`QuestionGenerator.mapQuestions`): which one is
 letter, which neighbour lies north/south/east/west (only when one neighbour clearly is), and "Qui suis-je ?" ending on the
 first-letter clue. Only "which one is it" colours the map. Contested territories are drawn but never asked.
 Not built: tapping a region on the map (the app has no tap support yet).
+
+## Wrong answers that resemble the right one (traits)
+
+`traits.json` (written by `tools/kb/build_traits.py`) and `traits_geo.json` (written by `tools/maps/build_kb_maps.py`) give an
+entity a **gender** (people, characters, gods), an approximate **birth year**, a **role** (mythological: hero / monster / beast /
+sovereign), a **country** and a **continent** (places). `QuestionGenerator.distractors` keeps only wrong answers that share them:
+a queen is not offered among kings, a Greek monster among heroes, a river among rivers of its continent, a title in French among
+titles in French, singular with singular. Gender is never given up; the continent, the number, the language and the role are, in
+that order, when too few candidates remain (the question then falls back to a written answer rather than a wrong-looking choice).
+The nearer in birth year, the better the distractor. All tables are written by hand from general knowledge; entities not listed
+simply have no trait.
+
+Also from the sampler review: questions needing several answers offer whole sets as choices ("Danemark et Suède" against
+"Danemark et Norvège"); wrong answers to "Qui a lancé…", "Qui règne à…", "de quelle grande franchise…" come from the right kind
+(DC with Marvel, Disney, Pixar, Star Wars… are the new type `major-franchise`); the word of "conjoint/conjointe" follows the
+gender of the answer (`subjectGender`/`targetGender` conditions, ignored by the Python reference); "pays ou groupe" is split by
+target type; an answer that contains the name of what is asked about is dropped; a riddle clue about a thing whose name is part
+of the answer's name (Chihiro in "Le Voyage de Chihiro") is dropped; successive clues of one kind use different wordings
+(`||` separates variants in the riddle templates).
+
+Map data was checked against Natural Earth (`ne_50m_admin_0_countries`, `ne_50m_populated_places`): French names, continents,
+capitals and landlocked flags agree (differences are deliberate: Gitega, Astana, Guatemala, Ngerulmud; Kazakhstan has only a
+sea border on the Caspian). "Well known" flags and the regional groupings are judgment calls, not checked.

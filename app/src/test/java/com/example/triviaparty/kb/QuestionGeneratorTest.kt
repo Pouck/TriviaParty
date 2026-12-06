@@ -143,7 +143,7 @@ class QuestionGeneratorTest {
                 kb.entitiesById[f.subjectId]?.let { phraser.effectiveType(it) } == "fictional-character"
         }.mapNotNull { kb.entitiesById[it.targetId!!]?.displayName }.toSet()
         val questions = generator.generateAll(Random(12)).filter { q ->
-            q.isMultipleChoice && q.fact != null && q.fact.predicate == "created_by" &&
+            q.isMultipleChoice && q.fact != null && q.fact.predicate == "created_by" && q.answersNeeded == 1 &&
                 q.direction != PhrasedQuestion.DIRECTION_SUBJECT &&
                 kb.entitiesById[q.fact!!.subjectId]?.let { phraser.effectiveType(it) } == "fictional-character"
         }
@@ -205,7 +205,7 @@ class QuestionGeneratorTest {
         assertTrue(horse.toString(), horse.none { "Guernica" in it })
         // Topics without any hand-written clue get theirs from their relations.
         val rodin = generator.riddles(kb.entitiesById.getValue("auguste-rodin"), Random(1))
-        assertTrue(rodin.any { q -> q.clues.all { it.startsWith("On me doit") } })
+        assertTrue(rodin.any { q -> q.clues.all { c -> listOf("On me doit", "J’ai créé", "Parmi mes réalisations").any { c.startsWith(it) } } })
         assertTrue(riddles.any { it.id.startsWith("gen:riddle:john-a-macdonald:original") })
         // A relation does not repeat what a hand-written clue says.
         val malaysia = (1..20).flatMap { generator.riddles(kb.entitiesById.getValue("malaisie"), Random(it)) }.map { it.clues }

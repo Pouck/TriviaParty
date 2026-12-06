@@ -5021,5 +5021,25 @@
   "aliases": [
    "Instruments à cordes"
   ]
+ },
+ {
+  "id": "disney",
+  "type": "major-franchise"
+ },
+ {
+  "id": "marvel",
+  "type": "major-franchise"
+ },
+ {
+  "id": "pixar",
+  "type": "major-franchise"
+ },
+ {
+  "id": "dc",
+  "type": "major-franchise"
+ },
+ {
+  "id": "hades",
+  "type": "deity"
  }
 ]

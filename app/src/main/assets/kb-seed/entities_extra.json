@@ -7475,5 +7475,97 @@
   ],
   "verified": false,
   "article": ""
+ },
+ {
+  "id": "star-wars",
+  "type": "major-franchise",
+  "label": "Star Wars",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false
+ },
+ {
+  "id": "pokemon",
+  "type": "major-franchise",
+  "label": "Pokémon",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false
+ },
+ {
+  "id": "star-trek",
+  "type": "major-franchise",
+  "label": "Star Trek",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false
+ },
+ {
+  "id": "studio-ghibli",
+  "type": "major-franchise",
+  "label": "Studio Ghibli",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dreamworks",
+  "type": "major-franchise",
+  "label": "DreamWorks",
+  "aliases": [],
+  "categoryIds": [
+   "culture"
+  ],
+  "verified": false
+ },
+ {
+  "id": "la-crete",
+  "type": "island",
+  "label": "Crète",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "la-sardaigne",
+  "type": "island",
+  "label": "Sardaigne",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "rhodes",
+  "type": "island",
+  "label": "Rhodes",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
+ },
+ {
+  "id": "majorque",
+  "type": "island",
+  "label": "Majorque",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false
  }
 ]

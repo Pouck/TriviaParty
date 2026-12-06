@@ -1,0 +1,3454 @@
+[
+ {
+  "id": "aaricia",
+  "gender": "f"
+ },
+ {
+  "id": "abraham-lincoln",
+  "gender": "m",
+  "year": 1809
+ },
+ {
+  "id": "achille",
+  "gender": "m",
+  "role": "heros"
+ },
+ {
+  "id": "achille-talon-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "adrian-smith",
+  "gender": "m",
+  "year": 1944
+ },
+ {
+  "id": "agasias-ephese",
+  "gender": "m",
+  "year": -100
+ },
+ {
+  "id": "ahmad-lahauri",
+  "gender": "m",
+  "year": 1580
+ },
+ {
+  "id": "ai-haibara",
+  "gender": "f"
+ },
+ {
+  "id": "akbar",
+  "gender": "m",
+  "year": 1542
+ },
+ {
+  "id": "akira-toriyama",
+  "gender": "m",
+  "year": 1955
+ },
+ {
+  "id": "aladdin",
+  "gender": "m"
+ },
+ {
+  "id": "albert-camus",
+  "gender": "m",
+  "year": 1913
+ },
+ {
+  "id": "albert-einstein",
+  "gender": "m",
+  "year": 1879
+ },
+ {
+  "id": "albert-uderzo",
+  "gender": "m",
+  "year": 1927
+ },
+ {
+  "id": "aldous-huxley",
+  "gender": "m",
+  "year": 1894
+ },
+ {
+  "id": "alexander-muir",
+  "gender": "m",
+  "year": 1830
+ },
+ {
+  "id": "alexandre-cabanel",
+  "gender": "m",
+  "year": 1823
+ },
+ {
+  "id": "alexandre-dumas",
+  "gender": "m",
+  "year": 1802
+ },
+ {
+  "id": "alexandre-le-grand",
+  "gender": "m",
+  "year": -356
+ },
+ {
+  "id": "alfred-hitchcock",
+  "gender": "m",
+  "year": 1899
+ },
+ {
+  "id": "alice",
+  "gender": "f"
+ },
+ {
+  "id": "alix-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "ambroise-pare",
+  "gender": "m",
+  "year": 1510
+ },
+ {
+  "id": "andre-franquin",
+  "gender": "m",
+  "year": 1924
+ },
+ {
+  "id": "andre-le-notre",
+  "gender": "m",
+  "year": 1613
+ },
+ {
+  "id": "andrew-lloyd-webber",
+  "gender": "m",
+  "year": 1948
+ },
+ {
+  "id": "andy-warhol",
+  "gender": "m",
+  "year": 1928
+ },
+ {
+  "id": "angela-merkel",
+  "gender": "f",
+  "year": 1954
+ },
+ {
+  "id": "anna",
+  "gender": "f"
+ },
+ {
+  "id": "anne-hebert",
+  "gender": "f",
+  "year": 1916
+ },
+ {
+  "id": "ant-man",
+  "gender": "m"
+ },
+ {
+  "id": "anthemius-de-tralles",
+  "gender": "m",
+  "year": 474
+ },
+ {
+  "id": "antoni-gaudi",
+  "gender": "m",
+  "year": 1852
+ },
+ {
+  "id": "antonin-dvorak",
+  "gender": "m",
+  "year": 1841
+ },
+ {
+  "id": "antonin-le-pieux",
+  "gender": "m",
+  "year": 86
+ },
+ {
+  "id": "antonio-canova",
+  "gender": "m",
+  "year": 1757
+ },
+ {
+  "id": "antonio-vivaldi",
+  "gender": "m",
+  "year": 1678
+ },
+ {
+  "id": "antony-gormley",
+  "gender": "m",
+  "year": 1950
+ },
+ {
+  "id": "aoi-todo",
+  "gender": "m"
+ },
+ {
+  "id": "aphrodite",
+  "gender": "f"
+ },
+ {
+  "id": "aquaman",
+  "gender": "m",
+  "role": "souverain"
+ },
+ {
+  "id": "aragorn",
+  "gender": "m"
+ },
+ {
+  "id": "ares",
+  "gender": "m"
+ },
+ {
+  "id": "aretha-franklin",
+  "gender": "f",
+  "year": 1942
+ },
+ {
+  "id": "ariel",
+  "gender": "f"
+ },
+ {
+  "id": "aristote",
+  "gender": "m",
+  "year": -384
+ },
+ {
+  "id": "artemis",
+  "gender": "f"
+ },
+ {
+  "id": "arthur",
+  "gender": "m",
+  "role": "souverain"
+ },
+ {
+  "id": "arthur-conan-doyle",
+  "gender": "m",
+  "year": 1859
+ },
+ {
+  "id": "asterix-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "astro-boy",
+  "gender": "m"
+ },
+ {
+  "id": "athena",
+  "gender": "f"
+ },
+ {
+  "id": "atticus-finch",
+  "gender": "m"
+ },
+ {
+  "id": "auguste",
+  "gender": "m",
+  "year": -63
+ },
+ {
+  "id": "auguste-rodin",
+  "gender": "m",
+  "year": 1840
+ },
+ {
+  "id": "augustus-saint-gaudens",
+  "gender": "m",
+  "year": 1848
+ },
+ {
+  "id": "augustus-welby-pugin",
+  "gender": "m",
+  "year": 1812
+ },
+ {
+  "id": "averell-dalton",
+  "gender": "m"
+ },
+ {
+  "id": "azrael",
+  "gender": "m"
+ },
+ {
+  "id": "b-b-king",
+  "gender": "m",
+  "year": 1925
+ },
+ {
+  "id": "bacchus",
+  "gender": "m"
+ },
+ {
+  "id": "bachir-lazhar",
+  "gender": "m"
+ },
+ {
+  "id": "bane",
+  "gender": "m"
+ },
+ {
+  "id": "barack-obama",
+  "gender": "m",
+  "year": 1961
+ },
+ {
+  "id": "barbara",
+  "gender": "f",
+  "year": 1930
+ },
+ {
+  "id": "basile",
+  "gender": "m"
+ },
+ {
+  "id": "batgirl",
+  "gender": "f"
+ },
+ {
+  "id": "batman",
+  "gender": "m"
+ },
+ {
+  "id": "batwoman",
+  "gender": "f"
+ },
+ {
+  "id": "becassine",
+  "gender": "f"
+ },
+ {
+  "id": "bedrich-smetana",
+  "gender": "m",
+  "year": 1824
+ },
+ {
+  "id": "beerus",
+  "gender": "m"
+ },
+ {
+  "id": "belle",
+  "gender": "f"
+ },
+ {
+  "id": "bellerophon",
+  "gender": "m",
+  "role": "heros"
+ },
+ {
+  "id": "benazir-bhutto",
+  "gender": "f",
+  "year": 1953
+ },
+ {
+  "id": "benoit-brisefer-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "benvenuto-cellini",
+  "gender": "m",
+  "year": 1500
+ },
+ {
+  "id": "bernard-rieux",
+  "gender": "m"
+ },
+ {
+  "id": "bianca-castafiore",
+  "gender": "f"
+ },
+ {
+  "id": "bilbo-sacquet",
+  "gender": "m"
+ },
+ {
+  "id": "bill",
+  "gender": "m"
+ },
+ {
+  "id": "bill-watterson",
+  "gender": "m",
+  "year": 1958
+ },
+ {
+  "id": "billy-the-kid",
+  "gender": "m"
+ },
+ {
+  "id": "black-canary",
+  "gender": "f"
+ },
+ {
+  "id": "black-panther",
+  "gender": "m",
+  "role": "souverain"
+ },
+ {
+  "id": "blacksad-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "blueberry-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "bo-peep",
+  "gender": "f"
+ },
+ {
+  "id": "bob-de-groot",
+  "gender": "m",
+  "year": 1941
+ },
+ {
+  "id": "bob-marley",
+  "gender": "m",
+  "year": 1945
+ },
+ {
+  "id": "bong-joon-ho",
+  "gender": "m",
+  "year": 1969
+ },
+ {
+  "id": "boris-johnson",
+  "gender": "m",
+  "year": 1964
+ },
+ {
+  "id": "boromir",
+  "gender": "m"
+ },
+ {
+  "id": "boucle-dor",
+  "gender": "m"
+ },
+ {
+  "id": "boule",
+  "gender": "m"
+ },
+ {
+  "id": "bram-stoker",
+  "gender": "m",
+  "year": 1847
+ },
+ {
+  "id": "brook",
+  "gender": "m"
+ },
+ {
+  "id": "bruce-springsteen",
+  "gender": "m",
+  "year": 1949
+ },
+ {
+  "id": "bruce-wayne",
+  "gender": "m"
+ },
+ {
+  "id": "bulma",
+  "gender": "f"
+ },
+ {
+  "id": "buzz-aldrin",
+  "gender": "m",
+  "year": 1930
+ },
+ {
+  "id": "buzz-lightyear",
+  "gender": "m"
+ },
+ {
+  "id": "c-18",
+  "gender": "m"
+ },
+ {
+  "id": "c-y-lee",
+  "gender": "m",
+  "year": 1917
+ },
+ {
+  "id": "callicrates",
+  "gender": "m",
+  "year": -480
+ },
+ {
+  "id": "calvin",
+  "gender": "m"
+ },
+ {
+  "id": "camille-saint-saens",
+  "gender": "m",
+  "year": 1835
+ },
+ {
+  "id": "capitaine-haddock",
+  "gender": "m"
+ },
+ {
+  "id": "capitaine-nemo",
+  "gender": "m"
+ },
+ {
+  "id": "captain-america",
+  "gender": "m"
+ },
+ {
+  "id": "captain-marvel-carol-danvers",
+  "gender": "f"
+ },
+ {
+  "id": "caravaggio",
+  "gender": "m",
+  "year": 1571
+ },
+ {
+  "id": "carel-fabritius",
+  "gender": "m",
+  "year": 1622
+ },
+ {
+  "id": "carlo-collodi",
+  "gender": "m",
+  "year": 1826
+ },
+ {
+  "id": "catherine-de-medicis",
+  "gender": "f",
+  "year": 1519
+ },
+ {
+  "id": "caton-le-jeune",
+  "gender": "m",
+  "year": -95
+ },
+ {
+  "id": "catwoman",
+  "gender": "f"
+ },
+ {
+  "id": "celine-dion",
+  "gender": "f",
+  "year": 1968
+ },
+ {
+  "id": "cerbere",
+  "role": "monstre"
+ },
+ {
+  "id": "cesar-pelli",
+  "gender": "m",
+  "year": 1926
+ },
+ {
+  "id": "charles-aznavour",
+  "gender": "m",
+  "year": 1924
+ },
+ {
+  "id": "charles-barry",
+  "gender": "m",
+  "year": 1795
+ },
+ {
+  "id": "charles-best",
+  "gender": "m",
+  "year": 1899
+ },
+ {
+  "id": "charles-bovary",
+  "gender": "m"
+ },
+ {
+  "id": "charles-de-gaulle",
+  "gender": "m",
+  "year": 1890
+ },
+ {
+  "id": "charles-dickens",
+  "gender": "m",
+  "year": 1812
+ },
+ {
+  "id": "charles-iii",
+  "gender": "m",
+  "year": 1948
+ },
+ {
+  "id": "charles-ix",
+  "gender": "m",
+  "year": 1550
+ },
+ {
+  "id": "charles-perrault",
+  "gender": "m",
+  "year": 1628
+ },
+ {
+  "id": "charles-trenet",
+  "gender": "m",
+  "year": 1913
+ },
+ {
+  "id": "charlie-chaplin",
+  "gender": "m",
+  "year": 1889
+ },
+ {
+  "id": "charlize-theron",
+  "gender": "f",
+  "year": 1975
+ },
+ {
+  "id": "charlotte-corday",
+  "gender": "f",
+  "year": 1768
+ },
+ {
+  "id": "che-guevara",
+  "gender": "m",
+  "year": 1928
+ },
+ {
+  "id": "chichi",
+  "gender": "f"
+ },
+ {
+  "id": "chihiro",
+  "gender": "f"
+ },
+ {
+  "id": "chopin",
+  "gender": "m",
+  "year": 1810
+ },
+ {
+  "id": "chretien-de-troyes",
+  "gender": "m",
+  "year": 1135
+ },
+ {
+  "id": "christophe-arleston-et-didier-tarquin",
+  "gender": "m"
+ },
+ {
+  "id": "christophe-colomb",
+  "gender": "m",
+  "year": 1451
+ },
+ {
+  "id": "christopher-wren",
+  "gender": "m",
+  "year": 1632
+ },
+ {
+  "id": "cinderella",
+  "gender": "f"
+ },
+ {
+  "id": "circe",
+  "gender": "f"
+ },
+ {
+  "id": "clark-kent",
+  "gender": "m"
+ },
+ {
+  "id": "claude-debussy",
+  "gender": "m",
+  "year": 1862
+ },
+ {
+  "id": "claude-dubois",
+  "gender": "m",
+  "year": 1947
+ },
+ {
+  "id": "claude-monet",
+  "gender": "m",
+  "year": 1840
+ },
+ {
+  "id": "cleopatra",
+  "gender": "f",
+  "year": -69
+ },
+ {
+  "id": "conan-edogawa",
+  "gender": "m"
+ },
+ {
+  "id": "conan-le-barbare",
+  "gender": "m"
+ },
+ {
+  "id": "constantin-brancusi",
+  "gender": "m",
+  "year": 1876
+ },
+ {
+  "id": "crassus",
+  "gender": "m",
+  "year": -115
+ },
+ {
+  "id": "cyborg",
+  "gender": "m"
+ },
+ {
+  "id": "cyclope",
+  "role": "monstre"
+ },
+ {
+  "id": "daniel-burnham",
+  "gender": "m",
+  "year": 1846
+ },
+ {
+  "id": "daredevil",
+  "gender": "m"
+ },
+ {
+  "id": "dark-vador",
+  "gender": "m"
+ },
+ {
+  "id": "dartagnan",
+  "gender": "m"
+ },
+ {
+  "id": "david-childs",
+  "gender": "m"
+ },
+ {
+  "id": "deadpool",
+  "gender": "m"
+ },
+ {
+  "id": "dedale",
+  "gender": "m",
+  "role": "heros"
+ },
+ {
+  "id": "deng-xiaoping",
+  "gender": "m",
+  "year": 1904
+ },
+ {
+  "id": "derib",
+  "gender": "m",
+  "year": 1944
+ },
+ {
+  "id": "diane",
+  "gender": "f"
+ },
+ {
+  "id": "diego-velazquez",
+  "gender": "m",
+  "year": 1599
+ },
+ {
+  "id": "dingo",
+  "gender": "m"
+ },
+ {
+  "id": "diogene-de-sinope",
+  "gender": "m",
+  "year": -412
+ },
+ {
+  "id": "dionysos",
+  "gender": "m"
+ },
+ {
+  "id": "doctor-strange",
+  "gender": "m"
+ },
+ {
+  "id": "dorian-gray",
+  "gender": "m"
+ },
+ {
+  "id": "duke-ellington",
+  "gender": "m",
+  "year": 1899
+ },
+ {
+  "id": "ebenezer-scrooge",
+  "gender": "m"
+ },
+ {
+  "id": "edgar-degas",
+  "gender": "m",
+  "year": 1834
+ },
+ {
+  "id": "edith-piaf",
+  "gender": "f",
+  "year": 1915
+ },
+ {
+  "id": "edmond-dantes",
+  "gender": "m"
+ },
+ {
+  "id": "edna-mode",
+  "gender": "f"
+ },
+ {
+  "id": "edouard-manet",
+  "gender": "m",
+  "year": 1832
+ },
+ {
+  "id": "edouard-vii",
+  "gender": "m",
+  "year": 1841
+ },
+ {
+  "id": "edvard-eriksen",
+  "gender": "m",
+  "year": 1876
+ },
+ {
+  "id": "edvard-grieg",
+  "gender": "m",
+  "year": 1843
+ },
+ {
+  "id": "edvard-munch",
+  "gender": "m",
+  "year": 1863
+ },
+ {
+  "id": "edward-elric",
+  "gender": "m"
+ },
+ {
+  "id": "edward-hopper",
+  "gender": "m",
+  "year": 1882
+ },
+ {
+  "id": "edward-rochester",
+  "gender": "m"
+ },
+ {
+  "id": "eero-saarinen",
+  "gender": "m",
+  "year": 1910
+ },
+ {
+  "id": "elastigirl",
+  "gender": "f"
+ },
+ {
+  "id": "elizabeth-bennet",
+  "gender": "f"
+ },
+ {
+  "id": "elizabeth-ii",
+  "gender": "f",
+  "year": 1926
+ },
+ {
+  "id": "ella-fitzgerald",
+  "gender": "f",
+  "year": 1917
+ },
+ {
+  "id": "elliott",
+  "gender": "m"
+ },
+ {
+  "id": "elsa",
+  "gender": "f",
+  "role": "souverain"
+ },
+ {
+  "id": "elsie-macgill",
+  "gender": "f",
+  "year": 1905
+ },
+ {
+  "id": "elton-john",
+  "gender": "m",
+  "year": 1947
+ },
+ {
+  "id": "elvis-presley",
+  "gender": "m",
+  "year": 1935
+ },
+ {
+  "id": "emanuel-leutze",
+  "gender": "m",
+  "year": 1816
+ },
+ {
+  "id": "emile-nelligan",
+  "gender": "m",
+  "year": 1879
+ },
+ {
+  "id": "emile-zola",
+  "gender": "m",
+  "year": 1840
+ },
+ {
+  "id": "emiliano-zapata",
+  "gender": "m",
+  "year": 1879
+ },
+ {
+  "id": "emily-bronte",
+  "gender": "f",
+  "year": 1818
+ },
+ {
+  "id": "emma-bovary",
+  "gender": "f"
+ },
+ {
+  "id": "emma-woodhouse",
+  "gender": "f"
+ },
+ {
+  "id": "emmanuel-macron",
+  "gender": "m",
+  "year": 1977
+ },
+ {
+  "id": "enee",
+  "gender": "m",
+  "role": "heros"
+ },
+ {
+  "id": "ennio-morricone",
+  "gender": "m"
+ },
+ {
+  "id": "erik",
+  "gender": "m"
+ },
+ {
+  "id": "erik-satie",
+  "gender": "m",
+  "year": 1866
+ },
+ {
+  "id": "ernest-hemingway",
+  "gender": "m",
+  "year": 1899
+ },
+ {
+  "id": "eugene-de-rastignac",
+  "gender": "m"
+ },
+ {
+  "id": "eugene-delacroix",
+  "gender": "m",
+  "year": 1798
+ },
+ {
+  "id": "eva-peron",
+  "gender": "f",
+  "year": 1919
+ },
+ {
+  "id": "f-scott-fitzgerald",
+  "gender": "m",
+  "year": 1896
+ },
+ {
+  "id": "falbala",
+  "gender": "f"
+ },
+ {
+  "id": "fantasio",
+  "gender": "m"
+ },
+ {
+  "id": "felix-leclerc",
+  "gender": "m",
+  "year": 1914
+ },
+ {
+  "id": "fernand-de-magellan",
+  "gender": "m",
+  "year": 1480
+ },
+ {
+  "id": "fidel-castro",
+  "gender": "m",
+  "year": 1926
+ },
+ {
+  "id": "flash",
+  "gender": "m"
+ },
+ {
+  "id": "forrest-gump",
+  "gender": "m"
+ },
+ {
+  "id": "francis-ford-coppola",
+  "gender": "m",
+  "year": 1939
+ },
+ {
+  "id": "francisco-de-arruda",
+  "gender": "m",
+  "year": 1470
+ },
+ {
+  "id": "francisco-goya",
+  "gender": "m",
+  "year": 1746
+ },
+ {
+  "id": "francois-cluzet",
+  "gender": "m",
+  "year": 1955
+ },
+ {
+  "id": "francois-gilson-et-clarke",
+  "gender": "m"
+ },
+ {
+  "id": "francois-hollande",
+  "gender": "m",
+  "year": 1954
+ },
+ {
+  "id": "francois-ier",
+  "gender": "m",
+  "year": 1494
+ },
+ {
+  "id": "francois-ii",
+  "gender": "m",
+  "year": 1544
+ },
+ {
+  "id": "francois-mitterrand",
+  "gender": "m",
+  "year": 1916
+ },
+ {
+  "id": "francois-walthery-et-gos",
+  "gender": "m"
+ },
+ {
+  "id": "frank-gehry",
+  "gender": "m",
+  "year": 1929
+ },
+ {
+  "id": "frank-herbert",
+  "gender": "m",
+  "year": 1920
+ },
+ {
+  "id": "frank-lloyd-wright",
+  "gender": "m",
+  "year": 1867
+ },
+ {
+  "id": "franklin-d-roosevelt",
+  "gender": "m",
+  "year": 1882
+ },
+ {
+  "id": "franky",
+  "gender": "m"
+ },
+ {
+  "id": "franquin",
+  "gender": "m"
+ },
+ {
+  "id": "freddie-mercury",
+  "gender": "m",
+  "year": 1946
+ },
+ {
+  "id": "frederic-auguste-bartholdi",
+  "gender": "m",
+  "year": 1834
+ },
+ {
+  "id": "frederick-banting",
+  "gender": "m",
+  "year": 1891
+ },
+ {
+  "id": "frere-tuck",
+  "gender": "m"
+ },
+ {
+  "id": "frodon",
+  "gender": "m"
+ },
+ {
+  "id": "gabrielle-roy",
+  "gender": "f",
+  "year": 1909
+ },
+ {
+  "id": "galahad",
+  "gender": "m"
+ },
+ {
+  "id": "gamora",
+  "gender": "f"
+ },
+ {
+  "id": "gandalf",
+  "gender": "m"
+ },
+ {
+  "id": "gargamel",
+  "gender": "m"
+ },
+ {
+  "id": "gaston-lagaffe",
+  "gender": "m"
+ },
+ {
+  "id": "gaston-leroux",
+  "gender": "m",
+  "year": 1868
+ },
+ {
+  "id": "gaston-miron",
+  "gender": "m",
+  "year": 1928
+ },
+ {
+  "id": "gege-akutami",
+  "gender": "m",
+  "year": 1992
+ },
+ {
+  "id": "general-alcazar",
+  "gender": "m"
+ },
+ {
+  "id": "gengis-khan",
+  "gender": "m",
+  "year": 1162
+ },
+ {
+  "id": "geoffrey-chaucer",
+  "gender": "m",
+  "year": 1343
+ },
+ {
+  "id": "georg-friedrich-haendel",
+  "gender": "m",
+  "year": 1685
+ },
+ {
+  "id": "george-iii",
+  "gender": "m",
+  "year": 1738
+ },
+ {
+  "id": "george-orwell",
+  "gender": "m",
+  "year": 1903
+ },
+ {
+  "id": "george-v",
+  "gender": "m",
+  "year": 1865
+ },
+ {
+  "id": "george-vi",
+  "gender": "m",
+  "year": 1895
+ },
+ {
+  "id": "george-washington",
+  "gender": "m",
+  "year": 1732
+ },
+ {
+  "id": "georges-bizet",
+  "gender": "m",
+  "year": 1838
+ },
+ {
+  "id": "georges-brassens",
+  "gender": "m",
+  "year": 1921
+ },
+ {
+  "id": "georges-pompidou",
+  "gender": "m",
+  "year": 1911
+ },
+ {
+  "id": "georges-seurat",
+  "gender": "m",
+  "year": 1859
+ },
+ {
+  "id": "gerrit-rietveld",
+  "gender": "m",
+  "year": 1888
+ },
+ {
+  "id": "giacomo-puccini",
+  "gender": "m",
+  "year": 1858
+ },
+ {
+  "id": "gilles-vigneault",
+  "gender": "m",
+  "year": 1928
+ },
+ {
+  "id": "gimli",
+  "gender": "m"
+ },
+ {
+  "id": "gin",
+  "gender": "m"
+ },
+ {
+  "id": "gioachino-rossini",
+  "gender": "m",
+  "year": 1792
+ },
+ {
+  "id": "giovanni-strazza",
+  "gender": "m",
+  "year": 1818
+ },
+ {
+  "id": "giuseppe-garibaldi",
+  "gender": "m",
+  "year": 1807
+ },
+ {
+  "id": "giuseppe-verdi",
+  "gender": "m",
+  "year": 1813
+ },
+ {
+  "id": "gleb-simonov",
+  "gender": "m"
+ },
+ {
+  "id": "glooscap",
+  "gender": "m",
+  "role": "heros"
+ },
+ {
+  "id": "golda-meir",
+  "gender": "f",
+  "year": 1898
+ },
+ {
+  "id": "gollum",
+  "gender": "m"
+ },
+ {
+  "id": "gos",
+  "gender": "m",
+  "year": 1926
+ },
+ {
+  "id": "goten",
+  "gender": "m"
+ },
+ {
+  "id": "grant-wood",
+  "gender": "m",
+  "year": 1891
+ },
+ {
+  "id": "green-arrow",
+  "gender": "m"
+ },
+ {
+  "id": "green-lantern",
+  "gender": "m"
+ },
+ {
+  "id": "greg",
+  "gender": "m",
+  "year": 1931
+ },
+ {
+  "id": "grzegorz-rosinski",
+  "gender": "m",
+  "year": 1941
+ },
+ {
+  "id": "guenievre",
+  "gender": "f",
+  "role": "souverain"
+ },
+ {
+  "id": "gustav-klimt",
+  "gender": "m",
+  "year": 1862
+ },
+ {
+  "id": "gustave-flaubert",
+  "gender": "m",
+  "year": 1821
+ },
+ {
+  "id": "gutenberg",
+  "gender": "m",
+  "year": 1400
+ },
+ {
+  "id": "hades",
+  "gender": "m"
+ },
+ {
+  "id": "hadrien",
+  "gender": "m",
+  "year": 76
+ },
+ {
+  "id": "haku",
+  "gender": "m"
+ },
+ {
+  "id": "hamlet",
+  "gender": "m"
+ },
+ {
+  "id": "hans-holbein-the-younger",
+  "gender": "m",
+  "year": 1497
+ },
+ {
+  "id": "hans-scharoun",
+  "gender": "m",
+  "year": 1893
+ },
+ {
+  "id": "harley-quinn",
+  "gender": "f"
+ },
+ {
+  "id": "harold-griffith",
+  "gender": "m",
+  "year": 1894
+ },
+ {
+  "id": "hawkeye",
+  "gender": "m"
+ },
+ {
+  "id": "hayao-miyazaki",
+  "gender": "m",
+  "year": 1941
+ },
+ {
+  "id": "heiji-hattori",
+  "gender": "m"
+ },
+ {
+  "id": "henri-ii",
+  "gender": "m",
+  "year": 1519
+ },
+ {
+  "id": "henri-iii",
+  "gender": "m",
+  "year": 1551
+ },
+ {
+  "id": "henri-iv",
+  "gender": "m",
+  "year": 1553
+ },
+ {
+  "id": "henry-bacon",
+  "gender": "m",
+  "year": 1866
+ },
+ {
+  "id": "henry-david-thoreau",
+  "gender": "m",
+  "year": 1817
+ },
+ {
+  "id": "henry-fuseli",
+  "gender": "m",
+  "year": 1741
+ },
+ {
+  "id": "hephaistos",
+  "gender": "m"
+ },
+ {
+  "id": "hera",
+  "gender": "f"
+ },
+ {
+  "id": "heracles",
+  "gender": "m",
+  "role": "heros"
+ },
+ {
+  "id": "hercule",
+  "gender": "m",
+  "role": "heros"
+ },
+ {
+  "id": "herge",
+  "gender": "m",
+  "year": 1907
+ },
+ {
+  "id": "hermes",
+  "gender": "m"
+ },
+ {
+  "id": "hestia",
+  "gender": "f"
+ },
+ {
+  "id": "hieronymus-bosch",
+  "gender": "m",
+  "year": 1450
+ },
+ {
+  "id": "hippocrate",
+  "gender": "m",
+  "year": -460
+ },
+ {
+  "id": "hiroshi-agasa",
+  "gender": "m"
+ },
+ {
+  "id": "ho-chi-minh",
+  "gender": "m",
+  "year": 1890
+ },
+ {
+  "id": "hobbes",
+  "gender": "m"
+ },
+ {
+  "id": "holden-caulfield",
+  "gender": "m"
+ },
+ {
+  "id": "homere",
+  "gender": "m",
+  "year": -800
+ },
+ {
+  "id": "hong-xiuquan",
+  "gender": "m",
+  "year": 1814
+ },
+ {
+  "id": "honore-de-balzac",
+  "gender": "m",
+  "year": 1799
+ },
+ {
+  "id": "huckleberry-finn",
+  "gender": "m"
+ },
+ {
+  "id": "hulk",
+  "gender": "m"
+ },
+ {
+  "id": "humpty-dumpty",
+  "gender": "m"
+ },
+ {
+  "id": "ian-mckellen",
+  "gender": "m",
+  "year": 1939
+ },
+ {
+  "id": "ibn-battuta",
+  "gender": "m",
+  "year": 1304
+ },
+ {
+  "id": "ictinos",
+  "gender": "m",
+  "year": -480
+ },
+ {
+  "id": "idefix",
+  "gender": "m"
+ },
+ {
+  "id": "igor-stravinsky",
+  "gender": "m",
+  "year": 1882
+ },
+ {
+  "id": "ilya-repin",
+  "gender": "m",
+  "year": 1844
+ },
+ {
+  "id": "imre-steindl",
+  "gender": "m",
+  "year": 1839
+ },
+ {
+  "id": "indiana-jones",
+  "gender": "m"
+ },
+ {
+  "id": "indira-gandhi",
+  "gender": "f",
+  "year": 1917
+ },
+ {
+  "id": "iouri-gagarine",
+  "gender": "m",
+  "year": 1934
+ },
+ {
+  "id": "iron-man",
+  "gender": "m"
+ },
+ {
+  "id": "isidore-de-milet",
+  "gender": "m",
+  "year": 442
+ },
+ {
+  "id": "itachi-uchiha",
+  "gender": "m"
+ },
+ {
+  "id": "iznogoud-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "j-m-w-turner",
+  "gender": "m",
+  "year": 1775
+ },
+ {
+  "id": "jack",
+  "gender": "m"
+ },
+ {
+  "id": "jack-dawson",
+  "gender": "m"
+ },
+ {
+  "id": "jack-sparrow",
+  "gender": "m"
+ },
+ {
+  "id": "jacqueline-riviere",
+  "gender": "f"
+ },
+ {
+  "id": "jacques-brel",
+  "gender": "m",
+  "year": 1929
+ },
+ {
+  "id": "jacques-cartier",
+  "gender": "m",
+  "year": 1491
+ },
+ {
+  "id": "jacques-chirac",
+  "gender": "m",
+  "year": 1932
+ },
+ {
+  "id": "jacques-louis-david",
+  "gender": "m",
+  "year": 1748
+ },
+ {
+  "id": "jacques-martin",
+  "gender": "m",
+  "year": 1921
+ },
+ {
+  "id": "jacques-offenbach",
+  "gender": "m",
+  "year": 1819
+ },
+ {
+  "id": "james-bond",
+  "gender": "m"
+ },
+ {
+  "id": "james-cameron",
+  "gender": "m",
+  "year": 1954
+ },
+ {
+  "id": "james-collip",
+  "gender": "m",
+  "year": 1892
+ },
+ {
+  "id": "james-mcneill-whistler",
+  "gender": "m",
+  "year": 1834
+ },
+ {
+  "id": "james-naismith",
+  "gender": "m",
+  "year": 1861
+ },
+ {
+  "id": "james-till",
+  "gender": "m",
+  "year": 1931
+ },
+ {
+  "id": "jan-van-eyck",
+  "gender": "m",
+  "year": 1390
+ },
+ {
+  "id": "jan-van-eyck-presumably-hubert-van-eyck",
+  "gender": "m"
+ },
+ {
+  "id": "jane-austen",
+  "gender": "f",
+  "year": 1775
+ },
+ {
+  "id": "janus",
+  "gender": "m"
+ },
+ {
+  "id": "jason",
+  "gender": "m",
+  "role": "heros"
+ },
+ {
+  "id": "jawaharlal-nehru",
+  "gender": "m",
+  "year": 1889
+ },
+ {
+  "id": "jean-auguste-dominique-ingres",
+  "gender": "m",
+  "year": 1780
+ },
+ {
+  "id": "jean-cabot",
+  "gender": "m",
+  "year": 1450
+ },
+ {
+  "id": "jean-chalgrin",
+  "gender": "m",
+  "year": 1739
+ },
+ {
+  "id": "jean-chretien",
+  "gender": "m",
+  "year": 1934
+ },
+ {
+  "id": "jean-doisy",
+  "gender": "m"
+ },
+ {
+  "id": "jean-francois-millet",
+  "gender": "m",
+  "year": 1814
+ },
+ {
+  "id": "jean-honore-fragonard",
+  "gender": "m",
+  "year": 1732
+ },
+ {
+  "id": "jean-michel-charlier-et-jean-giraud",
+  "gender": "m"
+ },
+ {
+  "id": "jean-paul-marat",
+  "gender": "m",
+  "year": 1743
+ },
+ {
+  "id": "jean-pierre-jeunet",
+  "gender": "m",
+  "year": 1953
+ },
+ {
+  "id": "jean-reno",
+  "gender": "m",
+  "year": 1948
+ },
+ {
+  "id": "jean-roba",
+  "gender": "m",
+  "year": 1930
+ },
+ {
+  "id": "jean-sebastien-bach",
+  "gender": "m",
+  "year": 1685
+ },
+ {
+  "id": "jean-tabary",
+  "gender": "m",
+  "year": 1930
+ },
+ {
+  "id": "jean-valjean",
+  "gender": "m"
+ },
+ {
+  "id": "jean-van-hamme",
+  "gender": "m",
+  "year": 1939
+ },
+ {
+  "id": "jean-van-hamme-et-grzegorz-rosinski",
+  "gender": "m"
+ },
+ {
+  "id": "jean-van-hamme-et-philippe-francq",
+  "gender": "m"
+ },
+ {
+  "id": "jean-van-hamme-et-william-vance",
+  "gender": "m"
+ },
+ {
+  "id": "jeanne-darc",
+  "gender": "f",
+  "year": 1412
+ },
+ {
+  "id": "jeff-koons",
+  "gender": "m",
+  "year": 1955
+ },
+ {
+  "id": "jerome-duquesnoy",
+  "gender": "m",
+  "year": 1602
+ },
+ {
+  "id": "jessie",
+  "gender": "f"
+ },
+ {
+  "id": "jinbe",
+  "gender": "m"
+ },
+ {
+  "id": "jk-rowling",
+  "gender": "f",
+  "year": 1965
+ },
+ {
+  "id": "joachim-du-bellay",
+  "gender": "m",
+  "year": 1522
+ },
+ {
+  "id": "job",
+  "gender": "m",
+  "year": 1948
+ },
+ {
+  "id": "job-et-derib",
+  "gender": "m"
+ },
+ {
+  "id": "joe-dalton",
+  "gender": "m"
+ },
+ {
+  "id": "joe-hisaishi",
+  "gender": "m",
+  "year": 1950
+ },
+ {
+  "id": "johan",
+  "gender": "m"
+ },
+ {
+  "id": "johann-pachelbel",
+  "gender": "m",
+  "year": 1653
+ },
+ {
+  "id": "johann-strauss-fils",
+  "gender": "m",
+  "year": 1825
+ },
+ {
+  "id": "johannes-vermeer",
+  "gender": "m",
+  "year": 1632
+ },
+ {
+  "id": "john-a-macdonald",
+  "gender": "m",
+  "year": 1815
+ },
+ {
+  "id": "john-a-roebling",
+  "gender": "m",
+  "year": 1806
+ },
+ {
+  "id": "john-constable",
+  "gender": "m",
+  "year": 1776
+ },
+ {
+  "id": "john-diefenbaker",
+  "gender": "m",
+  "year": 1895
+ },
+ {
+  "id": "john-f-kennedy",
+  "gender": "m",
+  "year": 1917
+ },
+ {
+  "id": "john-macleod",
+  "gender": "m",
+  "year": 1876
+ },
+ {
+  "id": "john-milton",
+  "gender": "m",
+  "year": 1608
+ },
+ {
+  "id": "john-singer-sargent",
+  "gender": "m",
+  "year": 1856
+ },
+ {
+  "id": "john-steinbeck",
+  "gender": "m",
+  "year": 1902
+ },
+ {
+  "id": "john-william-waterhouse",
+  "gender": "m",
+  "year": 1849
+ },
+ {
+  "id": "john-williams",
+  "gender": "m",
+  "year": 1932
+ },
+ {
+  "id": "johnny-hallyday",
+  "gender": "m",
+  "year": 1943
+ },
+ {
+  "id": "joie",
+  "gender": "f"
+ },
+ {
+  "id": "jolly-jumper",
+  "gender": "m"
+ },
+ {
+  "id": "jorn-utzon",
+  "gender": "m",
+  "year": 1918
+ },
+ {
+  "id": "joseph-armand-bombardier",
+  "gender": "m",
+  "year": 1907
+ },
+ {
+  "id": "joseph-brant",
+  "gender": "m",
+  "year": 1743
+ },
+ {
+  "id": "joseph-heller",
+  "gender": "m",
+  "year": 1923
+ },
+ {
+  "id": "joseph-pinchon",
+  "gender": "m",
+  "year": 1871
+ },
+ {
+  "id": "joseph-strauss",
+  "gender": "m",
+  "year": 1870
+ },
+ {
+  "id": "jrr-tolkien",
+  "gender": "m",
+  "year": 1892
+ },
+ {
+  "id": "juan-diaz-canales-et-juanjo-guarnido",
+  "gender": "m"
+ },
+ {
+  "id": "juan-sebastian-elcano",
+  "gender": "m",
+  "year": 1476
+ },
+ {
+  "id": "judy-hopps",
+  "gender": "f"
+ },
+ {
+  "id": "jules-verne",
+  "gender": "m",
+  "year": 1828
+ },
+ {
+  "id": "julia-morgan",
+  "gender": "f",
+  "year": 1872
+ },
+ {
+  "id": "junon",
+  "gender": "f"
+ },
+ {
+  "id": "jupiter",
+  "gender": "m"
+ },
+ {
+  "id": "justin-trudeau",
+  "gender": "m",
+  "year": 1971
+ },
+ {
+  "id": "justinien",
+  "gender": "m",
+  "year": 482
+ },
+ {
+  "id": "kaito-kid",
+  "gender": "m"
+ },
+ {
+  "id": "kakashi-hatake",
+  "gender": "m"
+ },
+ {
+  "id": "katsushika-hokusai",
+  "gender": "m",
+  "year": 1760
+ },
+ {
+  "id": "kazuha-toyama",
+  "gender": "f"
+ },
+ {
+  "id": "kento-nanami",
+  "gender": "m"
+ },
+ {
+  "id": "kiki",
+  "gender": "f"
+ },
+ {
+  "id": "kim-campbell",
+  "gender": "m",
+  "year": 1947
+ },
+ {
+  "id": "kir",
+  "gender": "f"
+ },
+ {
+  "id": "kogoro-mouri",
+  "gender": "m"
+ },
+ {
+  "id": "krilin",
+  "gender": "m"
+ },
+ {
+  "id": "kriss-de-valnor",
+  "gender": "f"
+ },
+ {
+  "id": "kubilai-khan",
+  "gender": "m",
+  "year": 1215
+ },
+ {
+  "id": "la-bete-du-gevaudan",
+  "role": "monstre"
+ },
+ {
+  "id": "la-fee-marraine",
+  "gender": "f"
+ },
+ {
+  "id": "la-femme-du-ciel",
+  "gender": "f"
+ },
+ {
+  "id": "la-reine-victoria",
+  "gender": "f",
+  "year": 1819
+ },
+ {
+  "id": "la-schtroumpfette",
+  "gender": "f"
+ },
+ {
+  "id": "la-tarasque",
+  "role": "monstre"
+ },
+ {
+  "id": "lancelot",
+  "gender": "m"
+ },
+ {
+  "id": "lanfeust",
+  "gender": "m"
+ },
+ {
+  "id": "laocoon",
+  "gender": "m",
+  "role": "heros"
+ },
+ {
+  "id": "largo-winch-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "laureline",
+  "gender": "f"
+ },
+ {
+  "id": "le-bernin",
+  "gender": "m",
+  "year": 1598
+ },
+ {
+  "id": "le-grand-schtroumpf",
+  "gender": "m"
+ },
+ {
+  "id": "le-petit-poucet",
+  "gender": "m"
+ },
+ {
+  "id": "le-phenix",
+  "role": "bete"
+ },
+ {
+  "id": "le-scorpion-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "le-scrameustache-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "lech-walesa",
+  "gender": "m",
+  "year": 1943
+ },
+ {
+  "id": "legolas",
+  "gender": "m"
+ },
+ {
+  "id": "leonard-cohen",
+  "gender": "m",
+  "year": 1934
+ },
+ {
+  "id": "leonard-de-vinci",
+  "gender": "m"
+ },
+ {
+  "id": "leonard-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "leonardo-da-vinci",
+  "gender": "m",
+  "year": 1452
+ },
+ {
+  "id": "les-sirenes",
+  "role": "monstre"
+ },
+ {
+  "id": "lester-b-pearson",
+  "gender": "m",
+  "year": 1897
+ },
+ {
+  "id": "lewis-carroll",
+  "gender": "m",
+  "year": 1832
+ },
+ {
+  "id": "lex-luthor",
+  "gender": "m"
+ },
+ {
+  "id": "light-yagami",
+  "gender": "m"
+ },
+ {
+  "id": "lightning-mcqueen",
+  "gender": "m"
+ },
+ {
+  "id": "link",
+  "gender": "m"
+ },
+ {
+  "id": "loki",
+  "gender": "m"
+ },
+ {
+  "id": "lord-durham",
+  "gender": "m",
+  "year": 1792
+ },
+ {
+  "id": "louis-armstrong",
+  "gender": "m",
+  "year": 1901
+ },
+ {
+  "id": "louis-de-funes",
+  "gender": "m",
+  "year": 1914
+ },
+ {
+  "id": "louis-hemon",
+  "gender": "m",
+  "year": 1880
+ },
+ {
+  "id": "louis-hippolyte-la-fontaine",
+  "gender": "m",
+  "year": 1807
+ },
+ {
+  "id": "louis-riel",
+  "gender": "m",
+  "year": 1844
+ },
+ {
+  "id": "louis-xiii",
+  "gender": "m",
+  "year": 1601
+ },
+ {
+  "id": "louis-xiv",
+  "gender": "m",
+  "year": 1638
+ },
+ {
+  "id": "louis-xvi",
+  "gender": "m",
+  "year": 1754
+ },
+ {
+  "id": "louise-bourgeois",
+  "gender": "f",
+  "year": 1911
+ },
+ {
+  "id": "louise-forestier",
+  "gender": "f",
+  "year": 1941
+ },
+ {
+  "id": "lucien-de-gieter",
+  "gender": "m",
+  "year": 1932
+ },
+ {
+  "id": "lucky-luke-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "ludwig-van-beethoven",
+  "gender": "m",
+  "year": 1770
+ },
+ {
+  "id": "luigi",
+  "gender": "m"
+ },
+ {
+  "id": "m-indestructible",
+  "gender": "m"
+ },
+ {
+  "id": "madonna",
+  "gender": "f",
+  "year": 1958
+ },
+ {
+  "id": "mahatma-gandhi",
+  "gender": "m",
+  "year": 1869
+ },
+ {
+  "id": "majin-boo",
+  "gender": "m"
+ },
+ {
+  "id": "maki-zenin",
+  "gender": "f"
+ },
+ {
+  "id": "maleficent",
+  "gender": "f"
+ },
+ {
+  "id": "mao-zedong",
+  "gender": "m",
+  "year": 1893
+ },
+ {
+  "id": "marc-antoine",
+  "gender": "m",
+  "year": -83
+ },
+ {
+  "id": "marco-polo",
+  "gender": "m",
+  "year": 1254
+ },
+ {
+  "id": "margaret-thatcher",
+  "gender": "f",
+  "year": 1925
+ },
+ {
+  "id": "marie-antoinette",
+  "gender": "f",
+  "year": 1755
+ },
+ {
+  "id": "mario",
+  "gender": "m"
+ },
+ {
+  "id": "marius",
+  "gender": "m",
+  "year": -157
+ },
+ {
+  "id": "mark-twain",
+  "gender": "m",
+  "year": 1835
+ },
+ {
+  "id": "mars",
+  "gender": "m"
+ },
+ {
+  "id": "martin-luther-king-jr",
+  "gender": "m",
+  "year": 1929
+ },
+ {
+  "id": "marty-mcfly",
+  "gender": "m"
+ },
+ {
+  "id": "mary-poppins",
+  "gender": "f"
+ },
+ {
+  "id": "mary-shelley",
+  "gender": "f",
+  "year": 1797
+ },
+ {
+  "id": "mathilde-loisel",
+  "gender": "f"
+ },
+ {
+  "id": "mathurine",
+  "gender": "f"
+ },
+ {
+  "id": "maurice-ravel",
+  "gender": "m",
+  "year": 1875
+ },
+ {
+  "id": "maximilien-de-robespierre",
+  "gender": "m",
+  "year": 1758
+ },
+ {
+  "id": "maximus",
+  "gender": "m"
+ },
+ {
+  "id": "meduse",
+  "gender": "f",
+  "role": "monstre"
+ },
+ {
+  "id": "megumi-fushiguro",
+  "gender": "m"
+ },
+ {
+  "id": "mei",
+  "gender": "f"
+ },
+ {
+  "id": "melusine-fictional-character",
+  "gender": "f"
+ },
+ {
+  "id": "mercury",
+  "gender": "m"
+ },
+ {
+  "id": "merlin",
+  "gender": "m"
+ },
+ {
+  "id": "michael-collins",
+  "gender": "m",
+  "year": 1930
+ },
+ {
+  "id": "michael-jackson",
+  "gender": "m",
+  "year": 1958
+ },
+ {
+  "id": "michel-de-montaigne",
+  "gender": "m",
+  "year": 1533
+ },
+ {
+  "id": "michel-tremblay",
+  "gender": "m",
+  "year": 1942
+ },
+ {
+  "id": "michelangelo",
+  "gender": "m",
+  "year": 1475
+ },
+ {
+  "id": "mick-jagger",
+  "gender": "m",
+  "year": 1943
+ },
+ {
+  "id": "mickey-mouse",
+  "gender": "m"
+ },
+ {
+  "id": "miguel",
+  "gender": "m"
+ },
+ {
+  "id": "mikhail-gorbatchev",
+  "gender": "m",
+  "year": 1931
+ },
+ {
+  "id": "miles-davis",
+  "gender": "m",
+  "year": 1926
+ },
+ {
+  "id": "milou",
+  "gender": "m"
+ },
+ {
+  "id": "minerve",
+  "gender": "f"
+ },
+ {
+  "id": "minnie-mouse",
+  "gender": "f"
+ },
+ {
+  "id": "minotaure",
+  "role": "monstre"
+ },
+ {
+  "id": "miss-havisham",
+  "gender": "f"
+ },
+ {
+  "id": "moana",
+  "gender": "f"
+ },
+ {
+  "id": "modeste-moussorgski",
+  "gender": "m",
+  "year": 1839
+ },
+ {
+  "id": "moliere",
+  "gender": "m",
+  "year": 1622
+ },
+ {
+  "id": "monkey-d-luffy",
+  "gender": "m"
+ },
+ {
+  "id": "morris",
+  "gender": "m",
+  "year": 1923
+ },
+ {
+  "id": "moshe-safdie",
+  "gender": "m",
+  "year": 1938
+ },
+ {
+  "id": "mozart",
+  "gender": "m",
+  "year": 1756
+ },
+ {
+  "id": "mr-satan",
+  "gender": "m"
+ },
+ {
+  "id": "mulan",
+  "gender": "f"
+ },
+ {
+  "id": "mustafa-kemal-ataturk",
+  "gender": "m",
+  "year": 1881
+ },
+ {
+  "id": "myron",
+  "gender": "m",
+  "year": -480
+ },
+ {
+  "id": "nami",
+  "gender": "f"
+ },
+ {
+  "id": "napoleon",
+  "gender": "m",
+  "year": 1769
+ },
+ {
+  "id": "naruto-uzumaki",
+  "gender": "m"
+ },
+ {
+  "id": "natacha-fictional-character",
+  "gender": "f"
+ },
+ {
+  "id": "neil-armstrong",
+  "gender": "m",
+  "year": 1930
+ },
+ {
+  "id": "nelson-mandela",
+  "gender": "m",
+  "year": 1918
+ },
+ {
+  "id": "nemo",
+  "gender": "m"
+ },
+ {
+  "id": "neo",
+  "gender": "m"
+ },
+ {
+  "id": "neptune",
+  "gender": "m"
+ },
+ {
+  "id": "neville-chamberlain",
+  "gender": "m",
+  "year": 1869
+ },
+ {
+  "id": "nick-wilde",
+  "gender": "m"
+ },
+ {
+  "id": "nico-robin",
+  "gender": "f"
+ },
+ {
+  "id": "nicolas-sarkozy",
+  "gender": "m",
+  "year": 1955
+ },
+ {
+  "id": "nightwing",
+  "gender": "m"
+ },
+ {
+  "id": "nike",
+  "gender": "f"
+ },
+ {
+  "id": "nobara-kugisaki",
+  "gender": "f"
+ },
+ {
+  "id": "norman-foster",
+  "gender": "m",
+  "year": 1935
+ },
+ {
+  "id": "obelix",
+  "gender": "m"
+ },
+ {
+  "id": "olaf",
+  "gender": "m"
+ },
+ {
+  "id": "osamu-tezuka",
+  "gender": "m",
+  "year": 1928
+ },
+ {
+  "id": "oscar-niemeyer",
+  "gender": "m",
+  "year": 1907
+ },
+ {
+  "id": "oscar-wilde",
+  "gender": "m",
+  "year": 1854
+ },
+ {
+  "id": "pablo-picasso",
+  "gender": "m",
+  "year": 1881
+ },
+ {
+  "id": "panoramix",
+  "gender": "m"
+ },
+ {
+  "id": "papyrus-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "paul-abadie",
+  "gender": "m",
+  "year": 1812
+ },
+ {
+  "id": "paul-cezanne",
+  "gender": "m",
+  "year": 1839
+ },
+ {
+  "id": "paul-gauguin",
+  "gender": "m",
+  "year": 1848
+ },
+ {
+  "id": "paul-landowski",
+  "gender": "m",
+  "year": 1875
+ },
+ {
+  "id": "pegase",
+  "role": "bete"
+ },
+ {
+  "id": "penelope",
+  "gender": "f"
+ },
+ {
+  "id": "perceval",
+  "gender": "m"
+ },
+ {
+  "id": "pericles",
+  "gender": "m",
+  "year": -495
+ },
+ {
+  "id": "persee",
+  "gender": "m",
+  "role": "heros"
+ },
+ {
+  "id": "peter-cook",
+  "gender": "m",
+  "year": 1936
+ },
+ {
+  "id": "peter-pan",
+  "gender": "m"
+ },
+ {
+  "id": "peter-parker",
+  "gender": "m"
+ },
+ {
+  "id": "petit-jean",
+  "gender": "m"
+ },
+ {
+  "id": "petit-tonnerre",
+  "gender": "m"
+ },
+ {
+  "id": "peyo",
+  "gender": "m",
+  "year": 1928
+ },
+ {
+  "id": "philippe-ii",
+  "gender": "m",
+  "year": -382
+ },
+ {
+  "id": "piccolo",
+  "gender": "m"
+ },
+ {
+  "id": "pierre-auguste-renoir",
+  "gender": "m",
+  "year": 1841
+ },
+ {
+  "id": "pierre-christin-et-jean-claude-mezieres",
+  "gender": "m"
+ },
+ {
+  "id": "pierre-de-ronsard",
+  "gender": "m",
+  "year": 1524
+ },
+ {
+  "id": "pierre-dugua-de-mons",
+  "gender": "m",
+  "year": 1558
+ },
+ {
+  "id": "pierre-trudeau",
+  "gender": "m",
+  "year": 1919
+ },
+ {
+  "id": "pieter-brueghel-the-elder",
+  "gender": "m",
+  "year": 1525
+ },
+ {
+  "id": "pinocchio",
+  "gender": "m"
+ },
+ {
+  "id": "pirlouit",
+  "gender": "m"
+ },
+ {
+  "id": "platon",
+  "gender": "m",
+  "year": -428
+ },
+ {
+  "id": "pluto",
+  "gender": "m"
+ },
+ {
+  "id": "poison-ivy",
+  "gender": "f"
+ },
+ {
+  "id": "pompee",
+  "gender": "m",
+  "year": -106
+ },
+ {
+  "id": "ponyo",
+  "gender": "f"
+ },
+ {
+  "id": "poseidon",
+  "gender": "m"
+ },
+ {
+  "id": "postnik-yakovlev",
+  "gender": "m",
+  "year": 1520
+ },
+ {
+  "id": "professeur-tournesol",
+  "gender": "m"
+ },
+ {
+  "id": "pumbaa",
+  "gender": "m"
+ },
+ {
+  "id": "quasimodo",
+  "gender": "m"
+ },
+ {
+  "id": "raffaelle-monti",
+  "gender": "m",
+  "year": 1818
+ },
+ {
+  "id": "rahan-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "ran-mouri",
+  "gender": "f"
+ },
+ {
+  "id": "raphael",
+  "gender": "m",
+  "year": 1483
+ },
+ {
+  "id": "rascar-capac",
+  "gender": "m"
+ },
+ {
+  "id": "rei-furuya",
+  "gender": "m"
+ },
+ {
+  "id": "rembrandt",
+  "gender": "m",
+  "year": 1606
+ },
+ {
+  "id": "rembrandt-van-rijn",
+  "gender": "m"
+ },
+ {
+  "id": "remy",
+  "gender": "m"
+ },
+ {
+  "id": "rene-goscinny",
+  "gender": "m",
+  "year": 1926
+ },
+ {
+  "id": "rene-goscinny-albert-uderzo",
+  "gender": "m"
+ },
+ {
+  "id": "rene-goscinny-et-jean-tabary",
+  "gender": "m"
+ },
+ {
+  "id": "rene-levesque",
+  "gender": "m",
+  "year": 1922
+ },
+ {
+  "id": "renzo-piano",
+  "gender": "m",
+  "year": 1937
+ },
+ {
+  "id": "richard-rogers",
+  "gender": "m",
+  "year": 1933
+ },
+ {
+  "id": "ridley-scott",
+  "gender": "m",
+  "year": 1937
+ },
+ {
+  "id": "roald-amundsen",
+  "gender": "m",
+  "year": 1872
+ },
+ {
+  "id": "rob-vel",
+  "gender": "m",
+  "year": 1909
+ },
+ {
+  "id": "rob-vel-andre-franquin-and-later-series-artists",
+  "gender": "m"
+ },
+ {
+  "id": "robert-baldwin",
+  "gender": "m",
+  "year": 1804
+ },
+ {
+  "id": "robert-borden",
+  "gender": "m",
+  "year": 1854
+ },
+ {
+  "id": "robert-charlebois",
+  "gender": "m",
+  "year": 1944
+ },
+ {
+  "id": "robert-de-sorbon",
+  "gender": "m",
+  "year": 1201
+ },
+ {
+  "id": "robert-falcon-scott",
+  "gender": "m",
+  "year": 1868
+ },
+ {
+  "id": "roberto-rastapopoulos",
+  "gender": "m"
+ },
+ {
+  "id": "robin",
+  "gender": "m"
+ },
+ {
+  "id": "robin-des-bois",
+  "gender": "m"
+ },
+ {
+  "id": "rocket-raccoon",
+  "gender": "m"
+ },
+ {
+  "id": "rocky-balboa",
+  "gender": "m"
+ },
+ {
+  "id": "roger-lecureux-et-andre-cheret",
+  "gender": "m"
+ },
+ {
+  "id": "roger-leloup",
+  "gender": "m",
+  "year": 1933
+ },
+ {
+  "id": "roland",
+  "gender": "m"
+ },
+ {
+  "id": "romulus",
+  "gender": "m",
+  "role": "heros"
+ },
+ {
+  "id": "roronoa-zoro",
+  "gender": "m"
+ },
+ {
+  "id": "rosa-parks",
+  "gender": "f",
+  "year": 1913
+ },
+ {
+  "id": "rouget-de-lisle",
+  "gender": "m",
+  "year": 1760
+ },
+ {
+  "id": "ryuk",
+  "gender": "m"
+ },
+ {
+  "id": "sacagawea",
+  "gender": "f",
+  "year": 1788
+ },
+ {
+  "id": "sacha",
+  "gender": "m"
+ },
+ {
+  "id": "sadness",
+  "gender": "f"
+ },
+ {
+  "id": "sailor-moon",
+  "gender": "f"
+ },
+ {
+  "id": "sakura-haruno",
+  "gender": "f"
+ },
+ {
+  "id": "salvador-allende",
+  "gender": "m",
+  "year": 1908
+ },
+ {
+  "id": "salvador-dali",
+  "gender": "m",
+  "year": 1904
+ },
+ {
+  "id": "sam-gamegie",
+  "gender": "m"
+ },
+ {
+  "id": "samuel-de-champlain",
+  "gender": "m",
+  "year": 1574
+ },
+ {
+  "id": "sandro-botticelli",
+  "gender": "m",
+  "year": 1445
+ },
+ {
+  "id": "sanji",
+  "gender": "m"
+ },
+ {
+  "id": "santiago-calatrava",
+  "gender": "m",
+  "year": 1951
+ },
+ {
+  "id": "satoru-gojo",
+  "gender": "m"
+ },
+ {
+  "id": "satsuki",
+  "gender": "f"
+ },
+ {
+  "id": "scarlet-witch",
+  "gender": "f"
+ },
+ {
+  "id": "sedefkar-mehmed-aga",
+  "gender": "m",
+  "year": 1540
+ },
+ {
+  "id": "sedna",
+  "gender": "f"
+ },
+ {
+  "id": "sergio-leone",
+  "gender": "m",
+  "year": 1929
+ },
+ {
+  "id": "shah-jahan",
+  "gender": "m",
+  "year": 1592
+ },
+ {
+  "id": "shazam",
+  "gender": "m"
+ },
+ {
+  "id": "sheriff-woody",
+  "gender": "m"
+ },
+ {
+  "id": "sherlock-holmes",
+  "gender": "m"
+ },
+ {
+  "id": "shigeru-miyamoto",
+  "gender": "m",
+  "year": 1952
+ },
+ {
+  "id": "shinichi-kudo",
+  "gender": "m"
+ },
+ {
+  "id": "shuichi-akai",
+  "gender": "m"
+ },
+ {
+  "id": "simba",
+  "gender": "m",
+  "role": "souverain"
+ },
+ {
+  "id": "simon-bolivar",
+  "gender": "m",
+  "year": 1783
+ },
+ {
+  "id": "snow-white",
+  "gender": "f"
+ },
+ {
+  "id": "socrate",
+  "gender": "m",
+  "year": -470
+ },
+ {
+  "id": "solon",
+  "gender": "m",
+  "year": -638
+ },
+ {
+  "id": "son-gohan",
+  "gender": "m"
+ },
+ {
+  "id": "son-goku",
+  "gender": "m"
+ },
+ {
+  "id": "sonic",
+  "gender": "m"
+ },
+ {
+  "id": "sophie",
+  "gender": "f"
+ },
+ {
+  "id": "spider-man",
+  "gender": "m"
+ },
+ {
+  "id": "spip",
+  "gender": "m"
+ },
+ {
+  "id": "spirou",
+  "gender": "m"
+ },
+ {
+  "id": "stanley-kubrick",
+  "gender": "m",
+  "year": 1928
+ },
+ {
+  "id": "star-lord",
+  "gender": "m"
+ },
+ {
+  "id": "stendhal",
+  "gender": "m",
+  "year": 1783
+ },
+ {
+  "id": "stephen-desberg-et-enrico-marini",
+  "gender": "m"
+ },
+ {
+  "id": "stephen-sauvestre",
+  "gender": "m",
+  "year": 1950
+ },
+ {
+  "id": "steven-spielberg",
+  "gender": "m",
+  "year": 1946
+ },
+ {
+  "id": "sulley",
+  "gender": "m"
+ },
+ {
+  "id": "superman",
+  "gender": "m"
+ },
+ {
+  "id": "suryavarman-ii",
+  "gender": "m",
+  "year": 1090
+ },
+ {
+  "id": "sylvain",
+  "gender": "m"
+ },
+ {
+  "id": "sylvette",
+  "gender": "f"
+ },
+ {
+  "id": "tchaikovski",
+  "gender": "m",
+  "year": 1840
+ },
+ {
+  "id": "tchang",
+  "gender": "m"
+ },
+ {
+  "id": "telemaque",
+  "gender": "m",
+  "role": "heros"
+ },
+ {
+  "id": "terry-fox",
+  "gender": "m",
+  "year": 1958
+ },
+ {
+  "id": "thanos",
+  "gender": "m"
+ },
+ {
+  "id": "the-joker",
+  "gender": "m"
+ },
+ {
+  "id": "the-penguin",
+  "gender": "m"
+ },
+ {
+  "id": "the-weeknd",
+  "gender": "m",
+  "year": 1990
+ },
+ {
+  "id": "theodore-gericault",
+  "gender": "m",
+  "year": 1791
+ },
+ {
+  "id": "theodore-roosevelt",
+  "gender": "m",
+  "year": 1858
+ },
+ {
+  "id": "thesee",
+  "gender": "m",
+  "role": "heros"
+ },
+ {
+  "id": "thomas-gainsborough",
+  "gender": "m",
+  "year": 1727
+ },
+ {
+  "id": "thomas-jefferson",
+  "gender": "m",
+  "year": 1743
+ },
+ {
+  "id": "thor",
+  "gender": "m",
+  "role": "souverain"
+ },
+ {
+  "id": "thorgal-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "thucydide",
+  "gender": "m",
+  "year": -460
+ },
+ {
+  "id": "timon",
+  "gender": "m"
+ },
+ {
+  "id": "tinker-bell",
+  "gender": "f"
+ },
+ {
+  "id": "tintin-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "titian",
+  "gender": "m",
+  "year": 1488
+ },
+ {
+  "id": "titus",
+  "gender": "m",
+  "year": 39
+ },
+ {
+  "id": "toge-inumaki",
+  "gender": "m"
+ },
+ {
+  "id": "tom-pouce",
+  "gender": "m"
+ },
+ {
+  "id": "tom-sawyer",
+  "gender": "m"
+ },
+ {
+  "id": "tom-wright",
+  "gender": "m",
+  "year": 1957
+ },
+ {
+  "id": "toni-morrison",
+  "gender": "f",
+  "year": 1931
+ },
+ {
+  "id": "tony-blair",
+  "gender": "m",
+  "year": 1953
+ },
+ {
+  "id": "tony-stark",
+  "gender": "m"
+ },
+ {
+  "id": "tony-tony-chopper",
+  "gender": "m"
+ },
+ {
+  "id": "tortue-geniale",
+  "gender": "m"
+ },
+ {
+  "id": "trunks",
+  "gender": "m"
+ },
+ {
+  "id": "turk",
+  "gender": "m",
+  "year": 1946
+ },
+ {
+  "id": "turk-et-bob-de-groot",
+  "gender": "m"
+ },
+ {
+  "id": "ulysse",
+  "gender": "m",
+  "role": "heros"
+ },
+ {
+  "id": "usopp",
+  "gender": "m"
+ },
+ {
+  "id": "valerian",
+  "gender": "m"
+ },
+ {
+  "id": "valery-giscard-destaing",
+  "gender": "m",
+  "year": 1926
+ },
+ {
+  "id": "vasco-de-gama",
+  "gender": "m",
+  "year": 1469
+ },
+ {
+  "id": "vegeta",
+  "gender": "m"
+ },
+ {
+  "id": "venom",
+  "gender": "m"
+ },
+ {
+  "id": "venus",
+  "gender": "f"
+ },
+ {
+  "id": "vera-moukhina",
+  "gender": "m",
+  "year": 1889
+ },
+ {
+  "id": "vermouth",
+  "gender": "f"
+ },
+ {
+  "id": "vespasien",
+  "gender": "m",
+  "year": 9
+ },
+ {
+  "id": "vesta",
+  "gender": "f"
+ },
+ {
+  "id": "victor-hugo",
+  "gender": "m",
+  "year": 1802
+ },
+ {
+  "id": "videl",
+  "gender": "f"
+ },
+ {
+  "id": "vincent-van-gogh",
+  "gender": "m",
+  "year": 1853
+ },
+ {
+  "id": "vishnou",
+  "gender": "m"
+ },
+ {
+  "id": "vito-corleone",
+  "gender": "m"
+ },
+ {
+  "id": "vodka",
+  "gender": "m"
+ },
+ {
+  "id": "volodymyr-zelenskyy",
+  "gender": "m",
+  "year": 1978
+ },
+ {
+  "id": "voltaire",
+  "gender": "m",
+  "year": 1694
+ },
+ {
+  "id": "vulcain",
+  "gender": "m"
+ },
+ {
+  "id": "wilfrid-laurier",
+  "gender": "m",
+  "year": 1841
+ },
+ {
+  "id": "will-scarlet",
+  "gender": "m"
+ },
+ {
+  "id": "william-adolphe-bouguereau",
+  "gender": "m",
+  "year": 1825
+ },
+ {
+  "id": "william-faulkner",
+  "gender": "m",
+  "year": 1897
+ },
+ {
+  "id": "william-golding",
+  "gender": "m",
+  "year": 1911
+ },
+ {
+  "id": "william-lyon-mackenzie-king",
+  "gender": "m",
+  "year": 1874
+ },
+ {
+  "id": "william-shakespeare",
+  "gender": "m",
+  "year": 1564
+ },
+ {
+  "id": "william-van-alen",
+  "gender": "m",
+  "year": 1883
+ },
+ {
+  "id": "winston-churchill",
+  "gender": "m",
+  "year": 1874
+ },
+ {
+  "id": "winston-smith",
+  "gender": "m"
+ },
+ {
+  "id": "wolverine",
+  "gender": "m"
+ },
+ {
+  "id": "wonder-woman",
+  "gender": "f"
+ },
+ {
+  "id": "woodrow-lloyd",
+  "gender": "m",
+  "year": 1913
+ },
+ {
+  "id": "xiii-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "yakari-fictional-character",
+  "gender": "m"
+ },
+ {
+  "id": "yamcha",
+  "gender": "m"
+ },
+ {
+  "id": "yevgeny-vuchetich",
+  "gender": "m",
+  "year": 1908
+ },
+ {
+  "id": "yoann",
+  "gender": "m"
+ },
+ {
+  "id": "yoko-tsuno-fictional-character",
+  "gender": "f"
+ },
+ {
+  "id": "yuji-itadori",
+  "gender": "m"
+ },
+ {
+  "id": "zaha-hadid",
+  "gender": "f",
+  "year": 1950
+ },
+ {
+  "id": "zelda",
+  "gender": "f"
+ },
+ {
+  "id": "zeus",
+  "gender": "m"
+ }
+]

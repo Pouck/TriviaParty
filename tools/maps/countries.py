@@ -48,7 +48,7 @@ C = {
  'Rwanda': ('Rwanda', 'le', 'AF', 'E', 'Kigali', 'WL', []),
  'S. Sudan': ('Soudan du Sud', 'le', 'AF', 'E', 'Djouba', 'L', ['Sud-Soudan']),
  'Somalia': ('Somalie', 'la', 'AF', 'E', 'Mogadiscio', 'W', []),
- 'Sudan': ('Soudan', 'le', 'AF', 'E', 'Khartoum', 'W', []),
+ 'Sudan': ('Soudan', 'le', 'AF', 'N', 'Khartoum', 'W', []),
  'Tanzania': ('Tanzanie', 'la', 'AF', 'E', 'Dodoma', 'W', []),
  'Uganda': ('Ouganda', 'l’', 'AF', 'E', 'Kampala', 'WL', []),
  'Angola': ('Angola', 'l’', 'AF', 'S', 'Luanda', 'W', []),

@@ -11,6 +11,15 @@
   "created_by": [
    {
     "when": {
+     "subjectType": [
+      "policy"
+     ]
+    },
+    "target": "Qui a lancé {s} ?",
+    "subject": "Quelle politique a été lancée par {t} ?"
+   },
+   {
+    "when": {
      "role": [
       "jardins"
      ]
@@ -205,6 +214,20 @@
     "target": "Quel artiste a enregistré {s} ?",
     "subject": "Quel album a été enregistré par {t} ?",
     "oddSubject": "Lequel de ces albums n’a pas été enregistré par {t} ?"
+   },
+   {
+    "when": {
+     "subjectType": [
+      "book"
+     ],
+     "role": [
+      "conteur"
+     ]
+    },
+    "target": "Qui a écrit {s} ?",
+    "subject": "Quel conte a été écrit par {t} ?",
+    "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
+    "oddSubject": "Lequel de ces contes n’a pas été écrit par {t} ?"
    },
    {
     "when": {
@@ -840,6 +863,30 @@
   ],
   "spouse_of": [
    {
+    "when": {
+     "subjectGender": [
+      "f"
+     ],
+     "targetGender": [
+      "m"
+     ]
+    },
+    "target": "Qui est le conjoint {de_s} ?",
+    "subject": "Qui est la conjointe {de_t} ?"
+   },
+   {
+    "when": {
+     "subjectGender": [
+      "m"
+     ],
+     "targetGender": [
+      "f"
+     ]
+    },
+    "target": "Qui est la conjointe {de_s} ?",
+    "subject": "Qui est le conjoint {de_t} ?"
+   },
+   {
     "when": {},
     "target": "Qui est le conjoint {de_s} ?",
     "subject": "Qui est le conjoint {de_t} ?"
@@ -897,6 +944,45 @@
   ],
   "leader_of": [
    {
+    "when": {
+     "targetType": [
+      "region",
+      "province"
+     ]
+    },
+    "target": "{s} a été {role} de quelle région ?",
+    "subject": "Qui a été {role} {de_t} ?"
+   },
+   {
+    "when": {
+     "targetType": [
+      "people-group",
+      "civilization"
+     ]
+    },
+    "target": "{s} a été {role} de quel peuple ?",
+    "subject": "Qui a été {role} {de_t} ?"
+   },
+   {
+    "when": {
+     "targetType": [
+      "island"
+     ]
+    },
+    "target": "{s} a été {role} de quelle île ?",
+    "subject": "Qui a été {role} {de_t} ?"
+   },
+   {
+    "when": {
+     "targetType": [
+      "country",
+      "city-state"
+     ]
+    },
+    "target": "{s} a été {role} de quel pays ?",
+    "subject": "Qui a été {role} {de_t} ?"
+   },
+   {
     "when": {},
     "target": "{s} a été {role} de quel pays ou groupe ?",
     "subject": "Qui a été {role} {de_t} ?"
@@ -929,6 +1015,15 @@
   ],
   "part_of_franchise": [
    {
+    "when": {
+     "targetType": [
+      "major-franchise"
+     ]
+    },
+    "target": "De quelle grande franchise fait partie {s} ?",
+    "subject": "Quel personnage fait partie de l’univers {de_t} ?"
+   },
+   {
     "when": {},
     "target": "De quelle série fait partie {s} ?",
     "subject": "Quel personnage fait partie de l’univers {de_t} ?"
@@ -952,6 +1047,16 @@
      ]
     },
     "target": "De quel pays {s} est-elle la capitale ?",
+    "subject": "Quelle est la capitale {de_t} ?"
+   },
+   {
+    "when": {
+     "targetType": [
+      "people-group",
+      "civilization"
+     ]
+    },
+    "target": "De quel peuple {s} est-elle la capitale ?",
     "subject": "Quelle est la capitale {de_t} ?"
    },
    {
@@ -1296,6 +1401,15 @@
   ],
   "seat_of": [
    {
+    "when": {
+     "subjectType": [
+      "fictional-place"
+     ]
+    },
+    "target": "Quel souverain règne {loc_s} ?",
+    "subject": "Quel lieu est le siège de la cour {de_t} ?"
+   },
+   {
     "when": {},
     "target": "De quel souverain {s} est-il le siège ?",
     "subject": "Quel lieu est le siège de la cour {de_t} ?"
@@ -1399,8 +1513,8 @@
     "subject": "J’ai été enregistré par {t}."
    },
    {
-    "target": "On me doit {s}.",
-    "subject": "Je dois mon existence {a_t}."
+    "target": "On me doit {s}.||J’ai créé {s}.||Parmi mes réalisations figure {s}.",
+    "subject": "Je dois mon existence {a_t}.||{t} est à l’origine de ma création."
    }
   ],
   "located_in": [
@@ -1422,8 +1536,8 @@
     "subject": "Ma légende est liée {a_t}."
    },
    {
-    "target": "On peut voir {s} chez moi.",
-    "subject": "On me trouve {loc_t}."
+    "target": "On peut voir {s} chez moi.||{s} se trouve chez moi.",
+    "subject": "On me trouve {loc_t}.||Je me situe {loc_t}."
    }
   ],
   "housed_in": [
@@ -1446,8 +1560,8 @@
   ],
   "appears_in": [
    {
-    "target": "On rencontre {s} dans mes pages ou à l’écran.",
-    "subject": "On me rencontre dans {s}."
+    "target": "{s} fait partie de mes personnages.||Parmi mes personnages, on trouve {s}.",
+    "subject": "On me rencontre dans {s}.||Je suis un personnage de {s}."
    }
   ],
   "member_of": [

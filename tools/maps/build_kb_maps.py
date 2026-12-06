@@ -13,6 +13,7 @@ overwritten, never edited by hand.
 import argparse, json, os, re, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import geomap as G
+from geo_traits import PLACES, CONTINENT_ONLY
 from countries import C, ALSO, MERGE, UNASKED, CONTINENT, TRANSCONTINENTAL, REGION_GENITIVE, forms
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
@@ -166,7 +167,7 @@ def main():
         ('amerique-du-sud', 'Amérique du Sud', 'SA', G.Equirect(-85, -33, -57, 14, 11.0)),
         ('oceanie', 'Océanie', 'OC', G.Equirect(110, 210, -50, 14, 8.0, wrap=-100)),
     ]
-    all_names = set(world) - {'Antarctica'}
+    all_names = sorted(set(world) - {'Antarctica'})
     nb_world = G.neighbours({n: world[n] for n in all_names})
     maps_out = []
     os.makedirs(SEED + 'maps', exist_ok=True)
@@ -270,6 +271,32 @@ def main():
     us_ctx = {n: p for n, p in us_shapes_raw.items()}
     build_map('canada', 'Canada', 'province', ccp, ca_names, ca_polys, {**us_ctx, 'Greenland': world['Greenland']}, ca_meta,
               lambda n: {x for x in ca_nb.get(n, set()) if x in CA})
+
+    # what a wrong answer has to share with the right one: country and continent
+    rows = {}
+    def trait(i, **kw): rows.setdefault(i, {'id': i}).update(kw)
+    cont_of = lambda en: CONTINENT[C[en][2]][0]
+    for en in C:
+        if en in cid: trait(cid[en], region=cont_of(en))
+    for en, cap in capital_of.items(): trait(cap, country=cid[en], region=cont_of(en))
+    for en, st in state_id.items(): trait(st, country=cid['United States of America'], region='lamerique-du-nord')
+    for en, pr in prov_id.items(): trait(pr, country=cid['Canada'], region='lamerique-du-nord')
+    for en, (fr, prep, cap) in US.items():
+        for f in facts:
+            if f['predicate'] == 'capital_of' and f['targetId'] == state_id[en]: trait(f['subjectId'], country=cid['United States of America'], region='lamerique-du-nord')
+    for en, (fr, art, cap) in CA.items():
+        for f in facts:
+            if f['predicate'] == 'capital_of' and f['targetId'] == prov_id[en]: trait(f['subjectId'], country=cid['Canada'], region='lamerique-du-nord')
+    known = set(seed.ids) | taken
+    for en, ids in PLACES.items():
+        for i in ids.split():
+            if i not in known: print('MISSING', i); continue
+            trait(i, country=cid[en], region=cont_of(en))
+    for cont, ids in CONTINENT_ONLY.items():
+        for i in ids.split():
+            if i not in known: print('MISSING', i); continue
+            trait(i, region=CONTINENT[{'europe': 'EU', 'afrique': 'AF', 'asie': 'AS', 'amerique-du-sud': 'SA', 'amerique-du-nord': 'NA'}[cont]][0])
+    json.dump(sorted(rows.values(), key=lambda r: r['id']), open(SEED + 'traits_geo.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
 
     json.dump({'maps': maps_out}, open(SEED + 'maps.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     json.dump(new_entities, open(SEED + 'entities_geo.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)

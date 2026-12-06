@@ -62,6 +62,8 @@ class QuestionGenerator(
     private val phraser: Phraser,
     private val choiceCount: Int = 4
 ) {
+    init { phraser.gender = { id -> kb.traitsById[id]?.gender } }
+
     private val byType: Map<String, List<KbEntity>> = kb.entities
         .filter { phraser.effectiveType(it) != PLACEHOLDER_TYPE }
         .groupBy { phraser.effectiveType(it) }
@@ -109,7 +111,37 @@ class QuestionGenerator(
         if (shared.any { !isRoot(it) }) score += 2 else if (shared.isNotEmpty()) score += 1
         // Asked for a fresco, other frescoes are the believable wrong answers.
         if (!answer.kind.isNullOrBlank() && answer.kind == other.kind) score += 8
+        // The same period, the same country: a king among kings of his time, a city among cities of her country.
+        val a = kb.traitsById[answer.id]; val o = kb.traitsById[other.id]
+        if (a?.year != null && o?.year != null) score -= minOf(Math.abs(a.year - o.year) / 25, 40)
+        if (a?.country != null && a.country == o?.country) score += 5
         return score
+    }
+
+    /**
+     * Can [other] stand in for [answer] without being obviously wrong? A queen is not offered among kings,
+     * a Greek monster among heroes; a river is on the same continent, singular goes with singular and a title
+     * in French with titles in French. [level] 0 asks for all of it, 1 gives up the continent, 2 the number
+     * and the language; gender and role are never given up.
+     */
+    private fun compatible(answer: KbEntity, other: KbEntity, level: Int): Boolean {
+        val a = kb.traitsById[answer.id]; val o = kb.traitsById[other.id]
+        if (a?.gender != null && a.gender != o?.gender) return false
+        if (level < 2 && a?.role != null && a.role != o?.role) return false
+        if (level < 1 && a?.region != null && a.region != o?.region && phraser.effectiveType(answer) in PLACE_TYPES) return false
+        if (level < 2) {
+            if (phraser.effectiveType(answer) in PLURAL_PRONE && isPlural(answer) != isPlural(other)) return false
+            if (answer.originalLanguage != other.originalLanguage && (answer.originalLanguage == null || other.originalLanguage == null)) return false
+        }
+        return true
+    }
+
+    private fun isPlural(e: KbEntity): Boolean {
+        val name = plainName(e)
+        if (e.article == "les" || name.startsWith("Les ") || name.startsWith("Des ")) return true
+        val type = phraser.effectiveType(e)
+        val first = name.substringBefore(' ').lowercase()
+        return type in PLURAL_PRONE && first.length >= 5 && (first.endsWith("s") || first.endsWith("x")) && first !in SINGULAR_S
     }
 
     /** Wrong answers for [answer] when asking about [anchor]; fewer than needed means fall back. */
@@ -123,10 +155,22 @@ class QuestionGenerator(
             // Nor a namesake of anything linked: "Tintin" the series and "Tintin" the hero read the same.
             forbidden.mapNotNull { kb.entitiesById[it] }.forEach { add(normalize(plainName(it))) }
         }
+        // "Which object belongs to Athena?": an object known to belong to someone else gives itself away.
+        val owned = if (fact?.predicate == "belongs_to" && fact.targetId == anchor.id) kb.facts.filter { it.predicate == "belongs_to" }.map { it.subjectId }.toSet() else emptySet()
         val pool = byType[phraser.effectiveType(answer)].orEmpty()
-            .filter { it.id !in forbidden && normalize(plainName(it)) !in taken && !isPlaceholderName(it) }
+            .filter { it.id !in forbidden && it.id !in owned && normalize(plainName(it)) !in taken && !isPlaceholderName(it) }
             .shuffled(random)
             .sortedByDescending { closeness(answer, it, fact, anchor) }
+        var picked = emptyList<KbEntity>()
+        // The strictest similarity that still gives enough believable wrong answers.
+        for (level in 0..2) {
+            picked = pick(pool.filter { compatible(answer, it, level) }, limit)
+            if (picked.size == limit) break
+        }
+        return picked
+    }
+
+    private fun pick(pool: List<KbEntity>, limit: Int): List<KbEntity> {
         val picked = mutableListOf<KbEntity>()
         for (candidate in pool) {
             if (picked.size == limit) break
@@ -154,6 +198,9 @@ class QuestionGenerator(
             val shown = plainName(answerEntity)
             // A prompt that already contains the answer ("... la Pyramide du Soleil (Teotihuacan) ?") is dropped.
             if (containsName(phrased.question, listOf(shown, answerEntity.displayName))) return@mapNotNull null
+            // ... and so does an answer that holds the name of what is asked about ("Quel site se trouve à Gizeh ?" -> "Pyramides de Gizeh").
+            if (shown.length >= 5 && anchor.type != "question-anchor" && plainName(anchor).length >= 5 &&
+                (normalize(shown).contains(normalize(plainName(anchor))) || normalize(plainName(anchor)).contains(normalize(shown)))) return@mapNotNull null
             val acceptable = acceptedAnswers(answerEntity, shown, phrased.answer)
             val wrong = distractors(answerEntity, anchor, random, fact)
             val options: List<String>
@@ -418,14 +465,22 @@ class QuestionGenerator(
     private data class Clue(val text: String, val level: Int, val identifies: Boolean, val about: KbEntity? = null)
 
     /** The clues the relations of [entity] give, in the first person. */
+    /** True when one name contains the other as whole words ("Chihiro" in "Le Voyage de Chihiro"). */
+    private fun sharesAWord(a: String, b: String): Boolean {
+        val x = normalize(a); val y = normalize(b)
+        if (x.length < 4 || y.length < 4) return false
+        return " $x ".contains(" $y ") || " $y ".contains(" $x ")
+    }
+
     private fun factClues(entity: KbEntity): List<Clue> {
         val asSubject = kb.factsBySubject[entity.id].orEmpty().filter { it.isRelation }
         val asTarget = kb.relationsByTarget[entity.id].orEmpty()
+        val said = HashMap<String, Int>()
         return (asSubject.map { it to false } + asTarget.map { it to true }).mapNotNull { (fact, answerIsTarget) ->
             val other = kb.entitiesById[if (answerIsTarget) fact.subjectId else fact.targetId] ?: return@mapNotNull null
             if (isPlaceholderName(other) || phraser.effectiveType(other) == PLACEHOLDER_TYPE) return@mapNotNull null
             if (fact.predicate == "depicts" && answerIsTarget) return@mapNotNull shownByArtClue(other)
-            val text = phraser.riddleClue(fact, answerIsTarget) ?: return@mapNotNull null
+            val text = phraser.riddleClue(fact, answerIsTarget, said.merge("${fact.predicate}/$answerIsTarget", 1, Int::plus)!! - 1) ?: return@mapNotNull null
             // Only one thing stands in this relation with the other one: the clue alone points to the answer.
             val sharing = if (answerIsTarget) kb.factsBySubject[other.id].orEmpty() else kb.relationsByTarget[other.id].orEmpty()
             val level = when (fact.predicate) {
@@ -465,6 +520,9 @@ class QuestionGenerator(
         // What a hand-written clue already says is not said again by a relation ("Ma capitale est Oslo").
         val told = factClues(entity).filterNot { c ->
             c.about != null && written.any { containsName(it.text, listOf(plainName(c.about), c.about.displayName)) }
+        }.filterNot { c ->
+            // "Chihiro" is in "Le Voyage de Chihiro": a clue about a thing whose name is part of the answer gives it away.
+            c.about != null && names.any { sharesAWord(it, plainName(c.about)) }
         }
         val pool = clean(written + told).shuffled(random)
         val drawn = if (pool.size < MIN_CLUES || pool.none { it.identifies }) emptyList() else {
@@ -742,24 +800,50 @@ class QuestionGenerator(
             // these is NOT one of them instead (three right options, one intruder), and keep only
             // the "name them all" form for two or three co-creators.
             if (oddWording != null) {
-                val all = if (together) listOf(allRequired(first, answers)) else emptyList()
+                val all = if (together) listOf(allRequired(first, answers, random)) else emptyList()
                 val odd = if (answers.size >= 3 && first.imagePath == null) oddOneOut(first, answers.map(::answerId), oddWording, ::asked, random) else null
                 return@flatMap all + listOfNotNull(odd)
             }
             if (!together) return@flatMap group.map { it.copy(acceptableAnswers = any) }
-            group.map { it.copy(acceptableAnswers = any, prompt = "${it.prompt} (une réponse suffit)") } + allRequired(first, answers)
+            group.map { it.copy(acceptableAnswers = any, prompt = "${it.prompt} (une réponse suffit)") } + allRequired(first, answers, random)
         }
     }
 
     /** The harder form of a question with two or three right answers: all of them are needed. */
-    private fun allRequired(first: GeneratedQuestion, answers: List<GeneratedQuestion>) = first.copy(
-        id = "${first.id}:all", angle = "${first.angle} (toutes)",
-        prompt = "${first.prompt} (${answers.size} réponses)",
-        answer = answers.joinToString(" et ") { it.answer }, acceptableAnswers = emptyList(),
-        options = emptyList(), correctIndex = null, reveal = null,
-        subjectIds = answers.flatMap { it.subjectIds }.distinct(),
-        answersNeeded = answers.size, requiredAnswers = answers.map { it.acceptableAnswers }
-    )
+    private fun allRequired(first: GeneratedQuestion, answers: List<GeneratedQuestion>, random: Random): GeneratedQuestion {
+        val text = answers.joinToString(" et ") { it.answer }
+        val options = pairedOptions(first, answers, random)
+        return first.copy(
+            id = "${first.id}:all", angle = "${first.angle} (toutes)",
+            prompt = "${first.prompt} (${answers.size} réponses)",
+            answer = text, acceptableAnswers = emptyList(),
+            options = options.orEmpty(), correctIndex = options?.indexOf(text), reveal = null,
+            subjectIds = answers.flatMap { it.subjectIds }.distinct(),
+            answersNeeded = answers.size, requiredAnswers = answers.map { it.acceptableAnswers }
+        )
+    }
+
+    /**
+     * Four choices for a question that needs all its answers: each choice is a whole set ("Danemark et Suède"),
+     * the wrong ones replace one right element or all of them by believable others of the same kind.
+     */
+    private fun pairedOptions(first: GeneratedQuestion, answers: List<GeneratedQuestion>, random: Random): List<String>? {
+        fun reverse(q: GeneratedQuestion) = q.direction == PhrasedQuestion.DIRECTION_SUBJECT
+        val entities = answers.map { q -> kb.entitiesById[if (reverse(q)) q.fact!!.subjectId else q.fact!!.targetId!!] ?: return null }
+        val anchor = kb.entitiesById[if (reverse(first)) first.fact!!.targetId!! else first.fact!!.subjectId] ?: return null
+        val wrong = entities.map { e -> distractors(e, anchor, random, first.fact, limit = 12).filter { " et " !in plainName(it) }.take(4).map(::plainName) }
+        if (wrong.any { it.size < 2 }) return null
+        val right = answers.map { it.answer }
+        val sets = linkedSetOf(right)
+        var tries = 0
+        while (sets.size < choiceCount && tries++ < 40) {
+            val keep = if (tries % 3 == 0) emptyList() else listOf(random.nextInt(right.size))   // 0 = replace every element
+            val candidate = right.indices.map { i -> if (i in keep) right[i] else wrong[i].random(random) }
+            if (candidate.distinct().size == right.size) sets += candidate
+        }
+        if (sets.size < choiceCount) return null
+        return sets.map { it.joinToString(" et ") }.shuffled(random)
+    }
 
     /**
      * "Which of these is not …": three of the known right answers and one entity that is linked to
@@ -845,6 +929,11 @@ class QuestionGenerator(
         const val HARD = 0
         const val MEDIUM = 1
         const val EASY = 2
+        /** Things named in the plural without an article: "Guerres de l’opium", "Cochons". */
+        val PLURAL_PRONE = setOf("event", "animal", "animal-class", "people-group", "invention", "everyday-object", "object", "nickname", "ingredient", "dish", "civilization", "law", "policy")
+        val SINGULAR_S = setOf("paris", "corps", "pays", "temps", "bras", "repas", "cours", "souris", "fils", "tennis", "palais", "marais")
+        /** Places whose wrong answers come from the same continent; buildings are not: designers work anywhere. */
+        val PLACE_TYPES = setOf("city", "river", "landscape", "country", "island", "sea", "lake", "mountain-range", "region", "province", "desert", "valley", "museum")
         val HARD_CLUES = setOf("in_style", "part_of_franchise", "borders", "genre")
         val EASY_CLUES = setOf("capital_of", "nicknamed")
         val ART_NOUNS = mapOf("painting" to "un tableau", "sculpture" to "une sculpture")

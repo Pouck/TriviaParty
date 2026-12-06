@@ -177,6 +177,25 @@ data class KbMapRegion(
 @Serializable
 data class KbMap(val id: String, val label: String, val kind: String, val svg: String, val width: Int, val height: Int, val regions: List<KbMapRegion>)
 
+/**
+ * What a wrong answer must share with the right one (traits.json, traits_geo.json): a queen is not
+ * offered among kings, a river among rivers of the same continent. Any field may be missing.
+ */
+@Serializable
+data class KbTrait(
+    val id: String,
+    /** "f" or "m". */
+    val gender: String? = null,
+    /** Approximate birth year, negative before our era. */
+    val year: Int? = null,
+    /** "heros", "monstre" or "bete" for mythological figures. */
+    val role: String? = null,
+    /** Entity id of the country. */
+    val country: String? = null,
+    /** Entity id of the continent. */
+    val region: String? = null
+)
+
 @Serializable
 data class KbMaps(val maps: List<KbMap> = emptyList())
 
