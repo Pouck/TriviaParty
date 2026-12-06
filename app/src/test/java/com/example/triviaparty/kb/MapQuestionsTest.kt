@@ -53,7 +53,8 @@ class MapQuestionsTest {
                 }
                 "riddle" -> {
                     assertTrue(q.id, map.highlight.isEmpty())
-                    assertTrue(q.id, q.clues.size >= 4)
+                    assertTrue(q.id, q.clues.size >= 3)
+                    assertTrue(q.id, q.clues.none { it.contains("voisin") && it.contains("J’ai") })
                     assertTrue(q.id, q.clues.last().startsWith("Mon nom commence par la lettre "))
                 }
             }

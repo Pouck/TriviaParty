@@ -58,6 +58,11 @@ def norm(s):
 def slug(s): return norm(s).replace(' ', '-')
 
 
+# Well-known enough to be asked "which one is it" from the shape alone.
+US_KNOWN = {'Alaska', 'California', 'Texas', 'Florida', 'New York', 'Hawaii', 'Louisiana', 'Nevada', 'Arizona', 'Michigan', 'Colorado'}
+CA_KNOWN = {'Québec', 'Ontario', 'Alberta', 'British Columbia', 'Nunavut', 'Newfoundland and Labrador', 'Prince Edward Island', 'Manitoba'}
+
+
 def load(name, default):
     p = SEED + name
     return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else default
@@ -182,7 +187,17 @@ def main():
             m = meta[n]
             nbs = {x for x in neighbours_of(n)}
             on_map = {x: G.centroid(max((r for poly in projected[x] for r in poly[:1]), key=G.area)) for x in nbs if x in projected}
-            tw = {c: meta[x]['id'] for c, x in G.only_towards(centre, on_map).items()} if len(nbs) >= 3 else {}
+            tw = {}
+            xs_ = [q[0] for q in big]; ys_ = [q[1] for q in big]
+            squat = 0.45 <= (max(xs_) - min(xs_)) / max(1e-9, max(ys_) - min(ys_)) <= 2.2     # long thin shapes have no clear "north"
+            if len(nbs) >= 3 and squat:
+                mine = {q for poly in shapes[n] for ring in poly for q in ring}
+                for c, x in G.only_towards(centre, on_map).items():
+                    shared = [proj(*q) for q in {q for poly in shapes[x] for ring in poly for q in ring} & mine]
+                    if not shared: continue
+                    bmid = (sum(q[0] for q in shared) / len(shared), sum(q[1] for q in shared) / len(shared))
+                    # the border itself must lie that way too, not only the other country's middle
+                    if G.off(G.bearing(centre, bmid), c) <= 35: tw[c] = meta[x]['id']
             area = sum(G.area(r) for poly in polys for r in poly[:1])
             regions.append(dict(m, neighbours=sorted(meta[x]['id'] for x in nbs if x in meta), towards=tw,
                                 centre=[round(centre[0]), round(centre[1])], label=[round(v) for v in G.label_point(big)],
@@ -239,8 +254,8 @@ def main():
     us_meta = {}
     for en, (fr, prep, cap) in US.items():
         base = fr
-        det = 'l’État ' + (prep + base if prep.endswith('’') else prep + ' ' + base)
-        us_meta[en] = dict(id=state_id[en], name=fr, det=det, a='à ' + det, de='de ' + det, tier='other', landlocked=False, island=en in ('Hawaii',), subregion='')
+        det = 'l’' + base if base.startswith('État') else 'l’État ' + (prep + base if prep.endswith('’') else prep + ' ' + base)
+        us_meta[en] = dict(id=state_id[en], name=fr, det=det, a='à ' + det, de='de ' + det, tier='known' if en in US_KNOWN else 'other', landlocked=False, island=en in ('Hawaii',), subregion='')
     us_nb = G.neighbours({n: us_shapes_raw[n] for n in us_shapes_raw})
     build_map('etats-unis', 'États-Unis', 'etat', us_proj, list(US), us_polys, {'Canada': world['Canada'], 'Mexico': world['Mexico']}, us_meta,
               lambda n: {x for x in us_nb.get(n, set()) if x in US}, ctx_proj=cp)
@@ -250,7 +265,7 @@ def main():
     ca_meta = {}
     for en, (fr, art, cap) in CA.items():
         name, det, a_, de = forms(fr, art)
-        ca_meta[en] = dict(id=prov_id[en], name=name, det=det, a=a_, de=de, tier='other', landlocked=False, island=en in ('Prince Edward Island',), subregion='')
+        ca_meta[en] = dict(id=prov_id[en], name=name, det=det, a=a_, de=de, tier='known' if en in CA_KNOWN else 'other', landlocked=False, island=en in ('Prince Edward Island',), subregion='')
     ca_nb = G.neighbours(ca_shapes_raw)
     us_ctx = {n: p for n, p in us_shapes_raw.items()}
     build_map('canada', 'Canada', 'province', ccp, ca_names, ca_polys, {**us_ctx, 'Greenland': world['Greenland']}, ca_meta,

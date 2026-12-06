@@ -878,9 +878,7 @@
       "ethiopie",
       "soudan"
      ],
-     "towards": {
-      "ouest": "soudan"
-     },
+     "towards": {},
      "centre": [
       583,
       204
@@ -1175,8 +1173,7 @@
      ],
      "towards": {
       "est": "zimbabwe",
-      "sud": "afrique-du-sud",
-      "ouest": "namibie"
+      "sud": "afrique-du-sud"
      },
      "centre": [
       448,
@@ -1296,11 +1293,7 @@
       "tanzanie",
       "zambie"
      ],
-     "towards": {
-      "nord": "tanzanie",
-      "sud": "mozambique",
-      "ouest": "zambie"
-     },
+     "towards": {},
      "centre": [
       543,
       461
@@ -1487,7 +1480,6 @@
       "zambie"
      ],
      "towards": {
-      "nord": "zambie",
       "est": "mozambique"
      },
      "centre": [
@@ -2995,9 +2987,7 @@
       "thailande",
       "viet-nam"
      ],
-     "towards": {
-      "ouest": "thailande"
-     },
+     "towards": {},
      "centre": [
       507,
       345
@@ -3063,9 +3053,7 @@
       "la-russie",
       "turquie"
      ],
-     "towards": {
-      "ouest": "turquie"
-     },
+     "towards": {},
      "centre": [
       117,
       139
@@ -3340,9 +3328,7 @@
       "ouzbekistan",
       "tadjikistan"
      ],
-     "towards": {
-      "est": "la-chine"
-     },
+     "towards": {},
      "centre": [
       314,
       144
@@ -4021,9 +4007,7 @@
       "la-chine",
       "laos"
      ],
-     "towards": {
-      "sud": "cambodge"
-     },
+     "towards": {},
      "centre": [
       516,
       317
@@ -4643,9 +4627,7 @@
       "paraguay",
       "uruguay"
      ],
-     "towards": {
-      "ouest": "chili"
-     },
+     "towards": {},
      "centre": [
       203,
       541
@@ -4732,9 +4714,7 @@
       "bolivie",
       "le-perou"
      ],
-     "towards": {
-      "est": "argentine"
-     },
+     "towards": {},
      "centre": [
       140,
       547
@@ -4815,8 +4795,7 @@
      ],
      "towards": {
       "est": "suriname",
-      "sud": "bresil",
-      "ouest": "venezuela"
+      "sud": "bresil"
      },
      "centre": [
       266,
@@ -5310,7 +5289,7 @@
      "det": "l’État de l’Alaska",
      "a": "à l’État de l’Alaska",
      "de": "de l’État de l’Alaska",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -5332,7 +5311,7 @@
      "det": "l’État de l’Arizona",
      "a": "à l’État de l’Arizona",
      "de": "de l’État de l’Arizona",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -5392,7 +5371,7 @@
      "det": "l’État de la Californie",
      "a": "à l’État de la Californie",
      "de": "de l’État de la Californie",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -5418,7 +5397,7 @@
      "det": "l’État du Colorado",
      "a": "à l’État du Colorado",
      "de": "de l’État du Colorado",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -5502,7 +5481,7 @@
      "det": "l’État de la Floride",
      "a": "à l’État de la Floride",
      "de": "de l’État de la Floride",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -5524,9 +5503,9 @@
     {
      "id": "etat-de-georgie",
      "name": "État de Géorgie",
-     "det": "l’État de l’État de Géorgie",
-     "a": "à l’État de l’État de Géorgie",
-     "de": "de l’État de l’État de Géorgie",
+     "det": "l’État de Géorgie",
+     "a": "à l’État de Géorgie",
+     "de": "de l’État de Géorgie",
      "tier": "other",
      "landlocked": false,
      "island": false,
@@ -5557,7 +5536,7 @@
      "det": "l’État d’Hawaï",
      "a": "à l’État d’Hawaï",
      "de": "de l’État d’Hawaï",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": true,
      "subregion": "",
@@ -5649,8 +5628,7 @@
      ],
      "towards": {
       "nord": "michigan",
-      "sud": "kentucky",
-      "ouest": "illinois"
+      "sud": "kentucky"
      },
      "centre": [
       588,
@@ -5742,9 +5720,7 @@
       "virginie",
       "virginie-occidentale"
      ],
-     "towards": {
-      "sud": "tennessee"
-     },
+     "towards": {},
      "centre": [
       609,
       287
@@ -5761,7 +5737,7 @@
      "det": "l’État de la Louisiane",
      "a": "à l’État de la Louisiane",
      "de": "de l’État de la Louisiane",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -5870,7 +5846,7 @@
      "det": "l’État du Michigan",
      "a": "à l’État du Michigan",
      "de": "de l’État du Michigan",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -6044,7 +6020,7 @@
      "det": "l’État du Nevada",
      "a": "à l’État du Nevada",
      "de": "de l’État du Nevada",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -6159,7 +6135,7 @@
      "det": "l’État de New York",
      "a": "à l’État de New York",
      "de": "de l’État de New York",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -6197,9 +6173,7 @@
       "tennessee",
       "virginie"
      ],
-     "towards": {
-      "nord": "virginie"
-     },
+     "towards": {},
      "centre": [
       708,
       312
@@ -6257,9 +6231,7 @@
       "pennsylvanie",
       "virginie-occidentale"
      ],
-     "towards": {
-      "nord": "michigan"
-     },
+     "towards": {},
      "centre": [
       641,
       225
@@ -6478,7 +6450,7 @@
      "det": "l’État du Texas",
      "a": "à l’État du Texas",
      "de": "de l’État du Texas",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -6655,9 +6627,7 @@
       "michigan",
       "minnesota"
      ],
-     "towards": {
-      "est": "michigan"
-     },
+     "towards": {},
      "centre": [
       529,
       152
@@ -6713,7 +6683,7 @@
      "det": "l’Alberta",
      "a": "à l’Alberta",
      "de": "de l’Alberta",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -6724,8 +6694,7 @@
      ],
      "towards": {
       "nord": "les-territoires-du-nord-ouest",
-      "est": "saskatchewan",
-      "ouest": "la-colombie-britannique"
+      "est": "saskatchewan"
      },
      "centre": [
       191,
@@ -6743,7 +6712,7 @@
      "det": "la Colombie-Britannique",
      "a": "à la Colombie-Britannique",
      "de": "de la Colombie-Britannique",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -6769,7 +6738,7 @@
      "det": "le Manitoba",
      "a": "au Manitoba",
      "de": "du Manitoba",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -6824,7 +6793,7 @@
      "det": "Terre-Neuve-et-Labrador",
      "a": "à Terre-Neuve-et-Labrador",
      "de": "de Terre-Neuve-et-Labrador",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -6902,7 +6871,7 @@
      "det": "le Nunavut",
      "a": "au Nunavut",
      "de": "du Nunavut",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -6927,7 +6896,7 @@
      "det": "l’Ontario",
      "a": "à l’Ontario",
      "de": "de l’Ontario",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",
@@ -6952,7 +6921,7 @@
      "det": "l’Île-du-Prince-Édouard",
      "a": "à l’Île-du-Prince-Édouard",
      "de": "de l’Île-du-Prince-Édouard",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": true,
      "subregion": "",
@@ -6974,7 +6943,7 @@
      "det": "le Québec",
      "a": "au Québec",
      "de": "du Québec",
-     "tier": "other",
+     "tier": "known",
      "landlocked": false,
      "island": false,
      "subregion": "",

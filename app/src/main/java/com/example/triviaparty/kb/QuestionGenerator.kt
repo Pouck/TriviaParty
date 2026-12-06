@@ -288,6 +288,8 @@ class QuestionGenerator(
     /** Four shapes of question per region of every map: which one is it, which letter, which neighbour, "Qui suis-je ?". */
     fun mapQuestions(random: Random = Random.Default): List<GeneratedQuestion> = kb.maps.flatMap { mapQuestions(it, random) }
 
+    private val TERRITORIES = setOf("le-nunavut", "le-yukon", "les-territoires-du-nord-ouest")
+
     fun mapQuestions(map: KbMap, random: Random = Random.Default): List<GeneratedQuestion> {
         val regions = map.regions.filter { kb.entitiesById[it.id] != null }
         val byId = regions.associateBy { it.id }
@@ -309,6 +311,8 @@ class QuestionGenerator(
                 subjectIds = listOf(e.id), categoryIds = e.categoryIds, clues = clues, map = prompt2
             )
         }
+        val capitals: Map<String, String> = kb.facts.filter { it.predicate == "capital_of" && it.targetId != null }
+            .mapNotNull { f -> kb.entitiesById[f.subjectId]?.let { f.targetId!! to plainName(it) } }.toMap()
         val out = mutableListOf<GeneratedQuestion>()
         regions.forEach { r ->
             val e = entity(r)
@@ -322,7 +326,14 @@ class QuestionGenerator(
                 out += question("gen:map:identify:${map.id}:${r.id}", prompt, shown, accepted, optionsWith(near(r, choiceCount - 1)), r, MapPrompt(map.id, listOf(r.id)))
             }
             // 2. Which letter? Three nearby regions share the map, each in its own colour.
-            val others = near(r, choiceCount - 1)
+            // Letters sit on the regions, so the four must be big enough and far enough apart to be read.
+            fun apart(a: KbMapRegion, b: KbMapRegion) = Math.hypot((a.centre[0] - b.centre[0]).toDouble(), (a.centre[1] - b.centre[1]).toDouble()) >= 45
+            val others = mutableListOf<KbMapRegion>()
+            if (!r.tiny && r.centre.size == 2) {
+                regions.filter { it.id != r.id && !it.tiny && it.centre.size == 2 }
+                    .sortedBy { Math.hypot((it.centre[0] - r.centre[0]).toDouble(), (it.centre[1] - r.centre[1]).toDouble()) }
+                    .take(choiceCount + 4).shuffled(random).forEach { c -> if (others.size < choiceCount - 1 && apart(c, r) && others.all { apart(c, it) }) others += c }
+            }
             if (others.size == choiceCount - 1) {
                 val group = (others + r).shuffled(random)
                 val letters = group.mapIndexed { i, g -> g.id to "ABCD"[i].toString() }.toMap()
@@ -337,30 +348,40 @@ class QuestionGenerator(
                 val phrase = mapOf("nord" to "au nord", "sud" to "au sud", "est" to "à l’est", "ouest" to "à l’ouest")[cardinal] ?: return@forEach
                 val wrong = (onMap.filter { it != answerId && it !in r.towards.values }.shuffled(random).mapNotNull { byId[it] } +
                     near(r, 4, excluded = onMap.toSet())).distinctBy { it.id }.take(choiceCount - 1)
-                val noun = if (map.kind == "pays") "Quel pays voisin" else "Quel voisin"
+                val noun = when {
+                    map.kind == "pays" -> "Quel pays voisin"
+                    map.kind == "etat" -> "Quel État voisin"
+                    answerId in TERRITORIES -> "Quelle province ou quel territoire voisin"
+                    else -> "Quelle province voisine"
+                }
                 out += question("gen:map:direction:${map.id}:${r.id}:$cardinal", "$noun se trouve $phrase ${r.de} ?", plainName(entity(answer)),
                     acceptedAnswers(entity(answer), plainName(entity(answer)), entity(answer).displayName),
                     (wrong.map { plainName(entity(it)) } + plainName(entity(answer))).shuffled(random), r, MapPrompt(map.id), direction = "voisin $cardinal")
             }
-            // 4. "Qui suis-je ?" with the map as a support, ending on the easiest clue: the first letter.
-            val clues = mutableListOf<String>()
-            when {
-                map.kind != "pays" -> clues += if (map.kind == "etat") "Je suis un État américain." else "Je suis une province ou un territoire du Canada."
-                r.island -> clues += "Je suis une île, ou un archipel."
-                r.landlocked -> clues += "Je n’ai aucun accès à la mer."
-                else -> clues += "Je borde un océan ou une mer."
-            }
-            if (map.kind == "pays" && r.subregion.isNotBlank()) clues += "Je suis un pays ${r.subregion}."
-            if (r.neighbours.isNotEmpty()) clues += "J’ai ${r.neighbours.size} " + (if (map.kind == "pays") "pays voisin" else "voisin") + (if (r.neighbours.size > 1) "s." else ".")
-            if (r.neighbours.size >= 2) {
-                val named = r.neighbours.shuffled(random).take(3).mapNotNull { regionById[it]?.det }
-                if (named.size >= 2) clues += "Je partage une frontière avec " + named.dropLast(1).joinToString(", ") + " et " + named.last() + "."
-            }
-            val first = java.text.Normalizer.normalize(r.name, java.text.Normalizer.Form.NFD).first { it.isLetter() }.uppercaseChar()
-            clues += "Mon nom commence par la lettre $first."
-            if (clues.size >= 4 && clues.none { containsName(it, listOf(shown, e.displayName)) }) {
-                out += question("gen:map:riddle:${map.id}:${r.id}", "Qui suis-je ?", shown, accepted, optionsWith(near(r, choiceCount - 1)), r,
-                    MapPrompt(map.id), clues = clues, direction = "riddle")
+            // 4. "Qui suis-je ?" with the map as a support, hardest clue first and the first letter last.
+            // Land borders are listed, never counted: the data cannot say how many a country really has.
+            if (map.kind != "pays" || map.regions.size >= 20) {
+                val clues = mutableListOf<String>()
+                if (map.kind == "pays") {
+                    clues += if (r.island) "Je suis une île, ou un archipel." else if (r.landlocked) "Je n’ai aucun accès à la mer." else "Je borde un océan ou une mer."
+                    if (r.subregion.isNotBlank()) clues += "Je suis un pays ${r.subregion}."
+                }
+                capitals[r.id]?.let { clues += "Ma capitale est $it." }
+                if (r.neighbours.size >= 2) {
+                    val named = r.neighbours.shuffled(random).take(3).mapNotNull { regionById[it]?.det }
+                    if (named.size >= 2) clues += "Je partage une frontière terrestre avec " + named.dropLast(1).joinToString(", ") + " et " + named.last() + "."
+                }
+                val first = java.text.Normalizer.normalize(r.name, java.text.Normalizer.Form.NFD).first { it.isLetter() }.uppercaseChar()
+                clues += "Mon nom commence par la lettre $first."
+                // The wrong answers share the subregion and are not named in the clues, so none can be ruled out at a glance.
+                val named = r.neighbours.toSet()
+                val sameKind = regions.filter { it.id != r.id && it.id !in named && it.subregion == r.subregion && !isPlaceholderName(entity(it)) }
+                val wrong = (sameKind.shuffled(random) + near(r, 6, excluded = named).shuffled(random)).distinctBy { it.id }.take(choiceCount - 1)
+                if (clues.size >= (if (map.kind == "pays") 4 else 3) && wrong.size == choiceCount - 1 &&
+                    clues.none { containsName(it, listOf(shown, e.displayName)) }) {
+                    out += question("gen:map:riddle:${map.id}:${r.id}", "Qui suis-je ?", shown, accepted, optionsWith(wrong), r,
+                        MapPrompt(map.id), clues = clues, direction = "riddle")
+                }
             }
         }
         return out
