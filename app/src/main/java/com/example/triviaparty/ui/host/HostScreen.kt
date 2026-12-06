@@ -26,6 +26,8 @@ import com.example.triviaparty.model.GameSession
 import com.example.triviaparty.model.GameState
 import com.example.triviaparty.model.HourglassConfig
 import com.example.triviaparty.model.activePrompt
+import com.example.triviaparty.model.pendingReversal
+import com.example.triviaparty.model.reward
 import com.example.triviaparty.model.isOralBuzzerQuestion
 import com.example.triviaparty.model.Question
 import com.example.triviaparty.model.Team
@@ -238,6 +240,16 @@ fun HostScreen(
                 if (game.teams.isEmpty()) Text("Aucune équipe")
                 else Column(Modifier.heightIn(max=360.dp).verticalScroll(rememberScrollState()),
                     verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    game.pendingReversal()?.let { reversal ->
+                        fun signed(points: Int) = if (points > 0) "+$points" else points.toString()
+                        Text("Dernière validation : ${reversal.teamName}, réponse " +
+                            (if (reversal.nowCorrect) "refusée" else "acceptée") + " (${signed(reversal.oldPoints)} pts)", color = Color.White)
+                        Button(onClick = {
+                            client.sendEvent(GameEvent.HostReverseLastJudgement)
+                            showScoreDialog = false
+                        }) { Text((if (reversal.nowCorrect) "Accepter finalement" else "Refuser finalement") + " (${signed(reversal.newPoints)} pts)") }
+                        HorizontalDivider()
+                    }
                     game.teams.sortedByDescending { it.score }.forEach { team ->
                         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.SpaceBetween) {
@@ -416,9 +428,9 @@ private fun QuestionTimer(game: GameSession, modifier: Modifier = Modifier) {
     val question = game.currentQuestion ?: return
     val remaining = if (game.answerTimerRunning) game.answerTimerRemainingSeconds ?: game.answerTimeSeconds
         else (game.timingConfig.secondsPerFlip-game.elapsedSecondsInFlip).coerceAtLeast(0)
-    val points = game.timingConfig.calculateScore(question.basePoints,game.currentFlipNumber,game.elapsedSecondsInFlip)
+    val points = question.reward(game.currentFlipNumber,game.elapsedSecondsInFlip)
     Text(if (game.questionReading) "LECTURE" else
-        (if (game.answerTimerRunning) "Réponse · " else "") + "$remaining s · $points pts",
+        (if (game.answerTimerRunning) "Réponse · " else "") + "$remaining s · $points pts" + (if (game.pot > 0) " · cagnotte ${game.pot}" else ""),
         modifier=modifier,color=HostGold,fontSize=14.sp,fontWeight=FontWeight.Bold)
 }
 
@@ -429,7 +441,7 @@ private fun QuestionControls(
 ) {
     val config = game.timingConfig
     val elapsed = game.elapsedSecondsInFlip.coerceIn(0, config.secondsPerFlip.coerceAtLeast(1))
-    val points = config.calculateScore(question.basePoints, game.currentFlipNumber, elapsed)
+    val points = question.reward(game.currentFlipNumber, elapsed)
     val answering = game.answerTimerTeamId?.let { id -> game.teams.find { it.id == id } }
         ?: game.submissions.values.firstOrNull { it.isLocked && it.isCorrect != false && it.isBuzz() }
             ?.let { submission -> game.teams.find { it.id == submission.teamId } }
@@ -551,7 +563,6 @@ private fun RevealPanel(game: GameSession, categoryQuestionIndex: Int, hasMore: 
         is Question.TextAnswer -> listOfNotNull(question.acceptableAnswers.firstOrNull(), question.explanation).joinToString("\n\n")
         is Question.GuessWho -> listOfNotNull(question.acceptableAnswers.firstOrNull(), question.explanation).joinToString("\n\n")
         is Question.MapPin -> question.options.getOrNull(question.correctOptionIndex)?.label.orEmpty()
-        is Question.Wager -> question.subQuestion.options.getOrNull(question.subQuestion.correctOptionIndex).orEmpty()
         is Question.SpeedRace -> question.subQuestion.options.getOrNull(question.subQuestion.correctOptionIndex).orEmpty()
         null -> ""
     }

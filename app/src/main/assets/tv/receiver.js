@@ -872,11 +872,18 @@
       var scores = doc.getElementById("scores");
       var count = state.teams.length;
       scores.className = (count > 8 ? "n8 many" : count > 6 ? "n8" : count > 4 ? "n6" : "") + (onFloor ? " focus" : "");
-      var nextScoreKey = JSON.stringify([state.teams, state.answeringTeam, state.phase, verdictKey, verdicts]);
+      var nextScoreKey = JSON.stringify([state.teams, state.answeringTeam, state.phase, verdictKey, verdicts, state.pot || 0]);
       if (nextScoreKey === scoreKey) return;
       scoreKey = nextScoreKey;
       clear(scores); scores.style.display = "";
       var resultPhase = ['QUESTION_ACTIVE','ANSWER_REVIEW','REVEAL_ANSWER','ROUND_SUMMARY'].indexOf(state.phase) >= 0;
+      // The pot holds penalties and lost wagers for the next correct answer; its tile always takes the same place.
+      if (state.phase !== 'LOBBY') {
+        var pot = node("div", null, "pot");
+        pot.appendChild(node("span", "Cagnotte", "pot-label"));
+        pot.appendChild(node("b", state.pot || 0, "pot-value"));
+        scores.appendChild(pot);
+      }
       state.teams.forEach(function (team, index) {
         if (resultPhase && baseScores[team.name] == null) baseScores[team.name] = team.score;
         var gain = resultPhase ? team.score - baseScores[team.name] : 0;

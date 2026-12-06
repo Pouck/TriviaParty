@@ -63,7 +63,6 @@ class TriviaGameUnitTest {
                 assertTrue(question.basePoints >= 0)
                 when (question) {
                     is Question.MultipleChoice -> assertTrue(question.correctOptionIndex in question.options.indices)
-                    is Question.Wager -> assertTrue(question.subQuestion.correctOptionIndex in question.subQuestion.options.indices)
                     is Question.SpeedRace -> assertTrue(question.subQuestion.correctOptionIndex in question.subQuestion.options.indices)
                     is Question.MapPin -> {
                         assertTrue("${question.id} needs labeled map choices", question.options.isNotEmpty())

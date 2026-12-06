@@ -32,22 +32,23 @@ class WrittenAndReadyTest {
             val tv=TvState.from(s.gameSession.value).encode();assertTrue(tv.contains("Private A"));assertFalse(tv.contains("Private B"));assertFalse(tv.contains("Expected"))
             assertEquals("Private A",TvState.from(s.gameSession.value).submittedAnswer);
             judge(s,"a",false);assertEquals("Private B",TvState.from(s.gameSession.value).submittedAnswer);assertEquals(1,s.gameSession.value.pendingWrittenAnswers().size);judge(s,"a",true);assertEquals(0,s.gameSession.value.teams[0].score)
-            judge(s,"b",true);assertEquals(GameState.REVEAL_ANSWER,s.gameSession.value.state);assertNull(TvState.from(s.gameSession.value).submittedAnswer);assertEquals(15,s.gameSession.value.teams[1].score);judge(s,"b",true);assertEquals(15,s.gameSession.value.teams[1].score)
+            judge(s,"b",true);assertEquals(GameState.REVEAL_ANSWER,s.gameSession.value.state);assertNull(TvState.from(s.gameSession.value).submittedAnswer);assertEquals(20,s.gameSession.value.teams[1].score);judge(s,"b",true);assertEquals(20,s.gameSession.value.teams[1].score)
         }finally{s.stop()}
     }
     @Test fun cluesStartAutomaticallyAndWrongWrittenAnswerOpensNextTimedClue() {
         val s=GameServer();try {seed(s);val q=Question.GuessWho("clues","Test",basePoints=20,clues=listOf("One","Two","Three","Four"),acceptableAnswers=listOf("Expected"));start(s,q)
             for(id in listOf("a","b"))call(s,"handlePlayerReady",GameEvent.PlayerReady(id,q.id,0));assertFalse(s.gameSession.value.questionReading);assertFalse(TvState.from(s.gameSession.value).playersReadyReading)
             begin(s);lock(s,"a","Wrong");lock(s,"b","Also wrong");judge(s,"a",false);judge(s,"b",false)
-            assertEquals(listOf(-5,-5),s.gameSession.value.teams.map {it.score});assertEquals(GameState.QUESTION_ACTIVE,s.gameSession.value.state);assertFalse(s.gameSession.value.questionReading);assertEquals(1,s.gameSession.value.currentFlipNumber)
+            assertEquals(listOf(0,0),s.gameSession.value.teams.map {it.score});   // written answers cost nothing
+            assertEquals(GameState.QUESTION_ACTIVE,s.gameSession.value.state);assertFalse(s.gameSession.value.questionReading);assertEquals(1,s.gameSession.value.currentFlipNumber)
             repeat(8){tick(s)};assertEquals(8,s.gameSession.value.elapsedSecondsInFlip)
         }finally{s.stop()}
     }
-    @Test fun choicesLoseOnePointPerSecondAndHaveFeedbackWithoutAnswers() {
+    @Test fun choicesPayTheSameWhateverTheSpeedAndHaveFeedbackWithoutAnswers() {
         val s=GameServer();try {seed(s,2,CategoryAnswerMode.SIMULTANEOUS);val q=Question.MultipleChoice("mc","Test","Question",basePoints=15,options=listOf("A","B"),correctOptionIndex=0);start(s,q);repeat(3){tick(s)}
-            assertEquals(12,TvState.from(s.gameSession.value).points);assertEquals(0,s.gameSession.value.currentFlipNumber);assertTrue(TvState.from(s.gameSession.value).pointsCountdown)
-            call(s,"handleLockAnswer",GameEvent.LockAnswer("a",q.id,AnswerValue.MultipleChoiceSelection(0)));repeat(12){tick(s)};assertEquals(12,s.gameSession.value.teams[0].score)
-            start(s,q.copy(id="empty"));repeat(15){tick(s)};assertEquals(GameState.REVEAL_ANSWER,s.gameSession.value.state);assertEquals("bad",s.gameSession.value.answerSound);assertNotNull(s.gameSession.value.answerSoundClip)
+            assertEquals(20,TvState.from(s.gameSession.value).points);assertEquals(0,s.gameSession.value.currentFlipNumber)
+            call(s,"handleLockAnswer",GameEvent.LockAnswer("a",q.id,AnswerValue.MultipleChoiceSelection(0)));repeat(29){tick(s)};assertEquals(20,s.gameSession.value.teams[0].score)
+            start(s,q.copy(id="empty"));repeat(32){tick(s)};assertEquals(GameState.REVEAL_ANSWER,s.gameSession.value.state);assertEquals("bad",s.gameSession.value.answerSound);assertNotNull(s.gameSession.value.answerSoundClip)
         }finally{s.stop()}
     }
     @Test fun chronologyReadyIsPrivateAndStartsOnlyAfterEveryConnectedPlayer()=runBlocking {
@@ -84,9 +85,9 @@ class WrittenAndReadyTest {
             call(s,"handleWrittenJudgement",GameEvent.HostJudgeWrittenAnswer("a",q.id,true))
             assertEquals(GameState.ANSWER_REVIEW,s.gameSession.value.state);assertTrue(s.gameSession.value.pendingWrittenAnswers().isEmpty())
             val tv=TvState.from(s.gameSession.value);assertEquals("Team 0",tv.answeringTeam);assertEquals("Player answer",tv.submittedAnswer);assertEquals(true,tv.submittedAnswerResult)
-            assertNull(tv.question!!.answer);assertEquals(15,s.gameSession.value.teams[0].score)
+            assertNull(tv.question!!.answer);assertEquals(20,s.gameSession.value.teams[0].score)
             repeat(10){tick(s)};assertEquals("Player answer",TvState.from(s.gameSession.value).submittedAnswer)
-            call(s,"handleWrittenJudgement",GameEvent.HostJudgeWrittenAnswer("a",q.id,true));assertEquals(15,s.gameSession.value.teams[0].score)
+            call(s,"handleWrittenJudgement",GameEvent.HostJudgeWrittenAnswer("a",q.id,true));assertEquals(20,s.gameSession.value.teams[0].score)
             call(s,"handleContinueWrittenReview",GameEvent.HostContinueWrittenReview("wrong-question"));assertEquals(GameState.ANSWER_REVIEW,s.gameSession.value.state)
             call(s,"handleContinueWrittenReview",GameEvent.HostContinueWrittenReview(q.id));assertEquals(GameState.REVEAL_ANSWER,s.gameSession.value.state);assertNull(TvState.from(s.gameSession.value).submittedAnswer)
         }finally{s.stop()}
@@ -110,19 +111,19 @@ class WrittenAndReadyTest {
         }}finally{c.close();s.stop()}
     }
 
-    @Test fun reviewWaitsForFullDeadlineAndRewardsUseEachSubmissionTime() {
+    @Test fun reviewWaitsForFullDeadlineAndEveryCorrectAnswerPaysTheSameReward() {
         val s=GameServer();try {seed(s,3)
             val q=Question.TextAnswer("timed-written","Test","Question",basePoints=15,acceptableAnswers=listOf("Yes"));start(s,q)
             repeat(2){tick(s)};lock(s,"a","Yes")
             assertEquals(GameState.QUESTION_ACTIVE,s.gameSession.value.state);assertNull(TvState.from(s.gameSession.value).submittedAnswer)
             GameServer::class.java.getDeclaredMethod("handleHostRevealAnswer").apply {isAccessible=true}.invoke(s)
             assertEquals(GameState.QUESTION_ACTIVE,s.gameSession.value.state)
-            // The seeded 5 s flips are raised to the 15 s floor: flip 1 starts at t=15, the deadline is t=45.
+            // Every question runs the 32 s track: the review opens at t=32, and a late answer pays as much as an early one.
             repeat(13){tick(s)};lock(s,"b","Yes")
             assertEquals(GameState.QUESTION_ACTIVE,s.gameSession.value.state);assertNull(TvState.from(s.gameSession.value).submittedAnswer)
-            repeat(30){tick(s)};assertEquals(GameState.ANSWER_REVIEW,s.gameSession.value.state)
-            repeat(10){tick(s)};judge(s,"a",true);judge(s,"b",true)
-            assertEquals(listOf(15,10,0),s.gameSession.value.teams.map {it.score})
+            repeat(17){tick(s)};assertEquals(GameState.ANSWER_REVIEW,s.gameSession.value.state)
+            judge(s,"a",true);judge(s,"b",true)
+            assertEquals(listOf(20,20,0),s.gameSession.value.teams.map {it.score})
         }finally{s.stop()}
     }
     @Test fun skipRetiresEntireCategoryAndCancelsPendingAnswersAndWagers() {

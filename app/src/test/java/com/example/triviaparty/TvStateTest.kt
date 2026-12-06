@@ -89,13 +89,13 @@ class TvStateTest {
     }
 
     @Test fun wrappedQuestionAndTimerAreConverted() {
-        val wager = Question.Wager("w", "Science", "Make your wager", subQuestion = question)
+        val race = Question.SpeedRace("w", "Science", "Race", subQuestion = question)
         val state = TvState.from(game(GameState.QUESTION_ACTIVE).copy(
-            currentQuestion = wager, elapsedSecondsInFlip = 25, currentFlipNumber = 1
+            currentQuestion = race, elapsedSecondsInFlip = 25, currentFlipNumber = 1
         ))
         assertEquals(question.options, state.question!!.options)
         assertEquals(0, state.secondsRemaining)
-        assertEquals(90, state.points)
+        assertEquals(20, state.points)   // every question pays the same flat reward
     }
 
     @Test fun categoryIntroductionCarriesCategoryRulesAndQuestionCount() {

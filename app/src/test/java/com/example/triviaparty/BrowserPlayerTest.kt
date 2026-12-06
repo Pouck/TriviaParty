@@ -52,23 +52,26 @@ class BrowserPlayerTest {
                 assertEquals(setOf(aId), offered["categoryWagerLimits"]!!.jsonObject.keys)
                 val questionId = offered["categoryWagerQuestionId"]!!.jsonPrimitive.content
                 a.sendEvent(GameEvent.SubmitCategoryWager(bId, questionId, 15))
-                a.sendEvent(GameEvent.SubmitCategoryWager(aId, questionId, 50))
-                host.stateWhere { it["categoryWagers"]!!.jsonObject[aId]?.jsonPrimitive?.int == 50 }
+                a.sendEvent(GameEvent.SubmitCategoryWager(aId, questionId, 25))   // not one of the fixed stakes
+                a.sendEvent(GameEvent.SubmitCategoryWager(aId, questionId, 30))
+                host.stateWhere { it["categoryWagers"]!!.jsonObject[aId]?.jsonPrimitive?.int == 30 }
                 assertFalse(server.gameSession.value.categoryWagers.containsKey(bId))
-                b.sendEvent(GameEvent.SubmitCategoryWager(bId, questionId, 15))
-                val privateB = b.stateWhere { it["categoryWagers"]!!.jsonObject[bId]?.jsonPrimitive?.int == 15 }
+                b.sendEvent(GameEvent.SubmitCategoryWager(bId, questionId, 40))   // more than B's 0 points: borrowing is allowed
+                val privateB = b.stateWhere { it["categoryWagers"]!!.jsonObject[bId]?.jsonPrimitive?.int == 40 }
                 assertEquals(setOf(bId), privateB["categoryWagers"]!!.jsonObject.keys)
                 host.sendEvent(GameEvent.HostNextQuestion())
                 a.stateWhere { it["state"]!!.jsonPrimitive.content == "QUESTION_ACTIVE" }
                 val question = server.gameSession.value.currentQuestion as com.example.triviaparty.model.Question.MultipleChoice
-                a.sendEvent(GameEvent.SubmitCategoryWager(aId, questionId, 100))
+                a.sendEvent(GameEvent.SubmitCategoryWager(aId, questionId, 40))
                 a.sendEvent(GameEvent.LockAnswer(aId, questionId, AnswerValue.MultipleChoiceSelection(question.correctOptionIndex)))
                 host.stateWhere { it["submissions"]!!.jsonObject[aId]?.jsonObject?.get("isLocked")?.jsonPrimitive?.boolean == true }
-                assertEquals(50, server.gameSession.value.categoryWagers[aId])
+                assertEquals(30, server.gameSession.value.categoryWagers[aId])
                 b.sendEvent(GameEvent.LockAnswer(bId, questionId, AnswerValue.MultipleChoiceSelection((question.correctOptionIndex + 1) % question.options.size)))
                 host.stateWhere { it["state"]!!.jsonPrimitive.content == "REVEAL_ANSWER" }
-                assertEquals(250, server.gameSession.value.teams.first { it.id == aId }.score)
-                assertEquals(-15, server.gameSession.value.teams.first { it.id == bId }.score)
+                // A: 100 + 20 reward + 30 stake. B: 0 - 40 stake, which goes into the pot.
+                assertEquals(150, server.gameSession.value.teams.first { it.id == aId }.score)
+                assertEquals(-40, server.gameSession.value.teams.first { it.id == bId }.score)
+                assertEquals(40, server.gameSession.value.pot)
                 host.sendEvent(GameEvent.HostNextQuestion())
                 host.stateWhere { it["state"]!!.jsonPrimitive.content == "WAGER_RESULTS" }
                 host.sendEvent(GameEvent.HostNextQuestion())
@@ -178,7 +181,7 @@ class BrowserPlayerTest {
                 assertFalse(lobby.toString().contains("sessionToken"))
                 // Advance through the built-in category to its spoken-answer question.
                 // HostNextQuestion currently advances sequentially regardless of questionId.
-                for (id in listOf("q1", "q2", "q6", "q7", "q8")) {
+                for (id in listOf("q1", "q2", "q7", "q8")) {
                     host.sendEvent(GameEvent.HostNextQuestion())
                     host.stateWhere { (it["currentQuestion"] as? JsonObject)?.get("id")?.jsonPrimitive?.content == id }
                 }
@@ -271,7 +274,7 @@ class BrowserPlayerTest {
                 host.sendEvent(GameEvent.HostJudgeTextBuzz(a, true))
                 browser.stateWhere { it["state"]!!.jsonPrimitive.content == "REVEAL_ANSWER" }
                 assertFalse(server.gameSession.value.answerTimerRunning)
-                assertEquals(100, server.gameSession.value.teams.first { it.id == a }.score)
+                assertEquals(20, server.gameSession.value.teams.first { it.id == a }.score)
                 host.sendEvent(GameEvent.HostNextQuestion())
                 browser.stateWhere { (it["currentQuestion"] as? JsonObject)?.get("id")?.jsonPrimitive?.content == "q2" }
                 browser.sendEvent(GameEvent.LockAnswer(a, "q2", AnswerValue.TextSelection("BUZZ")))
@@ -283,7 +286,9 @@ class BrowserPlayerTest {
                 host.stateWhere { it["submissions"]!!.jsonObject[b]?.jsonObject?.get("isLocked")?.jsonPrimitive?.boolean == true }
                 host.sendEvent(GameEvent.HostJudgeTextBuzz(b, true))
                 browser.stateWhere { it["state"]!!.jsonPrimitive.content == "REVEAL_ANSWER" && (it["currentQuestion"] as? JsonObject)?.get("id")?.jsonPrimitive?.content == "q2" }
-                assertEquals(200, server.gameSession.value.teams.first { it.id == b }.score)
+                // B gets the flat 20 plus the 5 points A lost for its refused answer.
+                assertEquals(25, server.gameSession.value.teams.first { it.id == b }.score)
+                assertEquals(15, server.gameSession.value.teams.first { it.id == a }.score)   // 20 for q1, then -5 for the refusal
                 host.close(); browser.close(); android.close()
             }
         } finally { client.close(); server.stop() }
@@ -321,7 +326,7 @@ class BrowserPlayerTest {
                 assertFalse(locked.containsKey("buzzActiveTeamId"))
                 android.sendEvent(GameEvent.LockAnswer(b, "q1", AnswerValue.MultipleChoiceSelection(0)))
                 host.stateWhere { it["state"]!!.jsonPrimitive.content == "REVEAL_ANSWER" }
-                assertEquals(100, server.gameSession.value.teams.first { it.id == a }.score)
+                assertEquals(20, server.gameSession.value.teams.first { it.id == a }.score)
                 assertEquals(0, server.gameSession.value.teams.first { it.id == b }.score)
                 assertEquals(AnswerValue.MultipleChoiceSelection(1), server.gameSession.value.submissions[a]?.answer)
                 host.close(); browser.close(); android.close()

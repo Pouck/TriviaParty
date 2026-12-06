@@ -22,8 +22,8 @@ data class CategoryWagerProposal(
     val approvalThreshold:Int get()=eligiblePlayerIds.size/2+1
 }
 
-fun categoryWagerLimit(score: Int, maximumReward: Int): Int =
-    maxOf(score, maximumReward, 0)
+/** Stakes are fixed buttons and may exceed the score: a team can borrow against the points it hopes to win. */
+fun categoryWagerLimit(): Int = Scoring.MAX_STAKE
 
 /** Top three teams plus every team tied with the third team. */
 fun List<Team>.leadersWithTies(): List<Team> {
@@ -32,7 +32,10 @@ fun List<Team>.leadersWithTies(): List<Team> {
     return sorted.takeWhile { it.score >= cutoff }
 }
 
-/** Called after ordinary question scoring; missing or incorrect answers lose the stake. */
+/**
+ * Called after the question's reward and pot are settled. A correct answer wins the stake; a missing
+ * or incorrect one loses it, and the lost stakes go into the pot for the next correct answer.
+ */
 fun GameSession.settleCategoryWagers(): GameSession {
     if (categoryWagerSettled || categoryWagerQuestionId == null || currentQuestion?.id != categoryWagerQuestionId) return this
     val results = teams.filter { it.id in categoryWagerLimits }.map { team ->
@@ -43,5 +46,15 @@ fun GameSession.settleCategoryWagers(): GameSession {
     }
     val deltas = results.associate { it.teamId to it.delta }
     return copy(teams = teams.map { it.copy(score = it.score + (deltas[it.id] ?: 0)) },
+        pot = pot + results.filter { !it.correct }.sumOf { it.amount },
         categoryWagerResults = results, categoryWagerSettled = true)
+}
+
+/** Takes a settlement back, including the stakes it put in the pot, so the question can be judged again. */
+fun GameSession.unsettleCategoryWagers(): GameSession {
+    if (!categoryWagerSettled || currentQuestion?.id != categoryWagerQuestionId) return this
+    val taken = categoryWagerResults.associate { it.teamId to it.delta }
+    return copy(teams = teams.map { it.copy(score = it.score - (taken[it.id] ?: 0)) },
+        pot = pot - categoryWagerResults.filter { !it.correct }.sumOf { it.amount },
+        categoryWagerResults = emptyList(), categoryWagerSettled = false)
 }

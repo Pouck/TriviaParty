@@ -46,7 +46,7 @@ class InstantChoiceTvTest {
                     assertTrue(state.value.submissions.values.all { it.isCorrect==null })
                     lock.invoke(server,GameEvent.LockAnswer("c",q.id,AnswerValue.MultipleChoiceSelection(1)))
                     tv.snapshot { it["phase"]==JsonPrimitive("REVEAL_ANSWER") }
-                    assertEquals(listOf(15,0,15),state.value.teams.map { it.score })
+                    assertEquals(listOf(20,0,20),state.value.teams.map { it.score })
                 } finally {tv.close()}
             }
         } finally {client.close();server.stop()}

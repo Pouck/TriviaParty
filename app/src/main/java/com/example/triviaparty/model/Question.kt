@@ -143,18 +143,6 @@ sealed class Question {
     ) : Question()
 
     @Serializable
-    @SerialName("wager")
-    data class Wager(
-        override val id: String,
-        override val category: String,
-        override val prompt: String,
-        override val imageUrl: String? = null,
-        override val basePoints: Int = 100,
-        override val penaltyPoints: Int = 0,
-        val subQuestion: MultipleChoice
-    ) : Question()
-
-    @Serializable
     @SerialName("speedRace")
     data class SpeedRace(
         override val id: String,

@@ -416,6 +416,7 @@ class GameServer(
             is GameEvent.HostJudgeWrittenAnswer -> if(!clientSessions.containsKey(session)) handleWrittenJudgement(event)
             is GameEvent.HostJudgeTextBuzz -> handleHostJudgeTextBuzz(session, event)
             is GameEvent.HostStartTextAnswerTimer -> if (!clientSessions.containsKey(session)) startTextAnswerTimer()
+            is GameEvent.HostReverseLastJudgement -> if (!clientSessions.containsKey(session)) handleHostReverseLastJudgement()
             is GameEvent.HostAdjustScore -> handleHostAdjustScore(event)
             is GameEvent.HostSetScore -> handleHostSetScore(event)
             is GameEvent.HostApproveRejoin -> handleHostApproveRejoin(event)
@@ -590,11 +591,8 @@ class GameServer(
             return
         }
 
-        val team = currentSession.teams.find { it.id == event.teamId } ?: return
-        val acceptedAnswer = if (question is Question.Wager) {
-            val wager = event.answer as? AnswerValue.WagerSelection ?: return
-            wager.copy(wageredAmount = wager.wageredAmount.coerceIn(0, team.score.coerceAtLeast(0)))
-        } else event.answer
+        if(currentSession.teams.none { it.id == event.teamId }) return
+        val acceptedAnswer = event.answer
         if(!claimTeamAnswer(session,event.teamId))return
         val answerSession=_gameSession.value
 
@@ -685,6 +683,7 @@ class GameServer(
             categoryWagerResults = emptyList(),
             categoryWagerSettled = false,
             categoryWagerResultsShown = false,
+            pot = 0, potClaim = null, lastJudgement = null,
             currentCategory = null,
             currentCategoryAnswerMode = null,
             currentCategoryAnswerTimeSeconds = 0,
@@ -883,46 +882,30 @@ class GameServer(
         val newRoundNumber = updatedPlayedIds.size
 
         val categoryRules = currentSession.categoryRules[category]
-        val configured = categoryRules?.timingConfig ?: gameTimingConfig ?: currentSession.timingConfig.also { gameTimingConfig=it }
-        val compatibleQuestion = if (question is Question.Wager) question.subQuestion.copy(
-            id = question.id, category = question.category, prompt = question.prompt,
-            imageUrl = question.imageUrl ?: question.subQuestion.imageUrl,
-            basePoints = question.basePoints, penaltyPoints = question.penaltyPoints
-        ) else question
-        val baseQuestion = compatibleQuestion.withRandomVariant().withChronologyCards()
-        val activeQuestion = if (baseQuestion is Question.GuessWho && !baseQuestion.imageUrl.isNullOrBlank()) {
+        val baseQuestion = question.withRandomVariant().withChronologyCards()
+        val pictureOrText = if (baseQuestion is Question.GuessWho && !baseQuestion.imageUrl.isNullOrBlank()) {
             try {
                 val mode = ImageRevealMode.valueOf(currentSession.sessionImageRevealMode)
                 baseQuestion.copy(imageRevealMode = mode)
             } catch (_: Exception) { baseQuestion }
         } else baseQuestion
+        // A text-clue question has at most four clues: the reward falls by 5 with each one.
+        val activeQuestion = if (pictureOrText is Question.GuessWho && pictureOrText.imageRevealMode == ImageRevealMode.NONE &&
+            pictureOrText.clues.size > Scoring.MAX_CLUES) pictureOrText.copy(clues = pictureOrText.clues.take(Scoring.MAX_CLUES)) else pictureOrText
         val reading = activeQuestion.isChronologyQuestion()
         val categoryAnswerMode = when {
             activeQuestion is Question.GuessWho && activeQuestion.imageRevealMode != ImageRevealMode.NONE -> CategoryAnswerMode.BUZZER
             else -> QuestionBankRepository.getCategoryPackage(category)?.answerMode ?: currentSession.currentCategoryAnswerMode
         }
-        // 4.125s of Anitra plus the 9.874s Cat recording leaves a 2-second answer gap in each 16-second clue.
+        // Every question lines up with a soundtrack: a text clue is 14 s of music (4.125 s of Anitra then the
+        // 9.874 s cat theme) plus a short answering gap; anything else runs the 32 s Anitra track.
         val effectiveConfig = when {
-            activeQuestion is Question.GuessWho && activeQuestion.imageRevealMode != com.example.triviaparty.model.ImageRevealMode.NONE -> configured.copy(
-                secondsPerFlip=com.example.triviaparty.model.ImageRevealTiming.QUESTION_DURATION_SECONDS,
-                maxFlips=0,
-                pointsDecayPerFlip=null,
-                pointsDecayPerSecond=null,
-                pointsDecayOverSeconds=com.example.triviaparty.model.ImageRevealTiming.QUESTION_DURATION_SECONDS
-            )
-            activeQuestion is Question.GuessWho -> configured.copy(
-                secondsPerFlip=20,
-                maxFlips=activeQuestion.clues.size-1,
-                pointsDecayPerSecond=null,
-                pointsDecayOverSeconds=null
-            )
-            activeQuestion.isChronologyQuestion() -> configured.copy(
-                secondsPerFlip=maxOf(configured.secondsPerFlip, (45 + configured.maxFlips) / (configured.maxFlips + 1))
-            )
-            activeQuestion is Question.MultipleChoice || activeQuestion is Question.SpeedRace || activeQuestion is Question.MapPin && activeQuestion.options.isNotEmpty() ->
-                configured.copy(secondsPerFlip=activeQuestion.basePoints.coerceAtLeast(1),maxFlips=0,pointsDecayPerFlip=null,pointsDecayPerSecond=1)
-            else -> configured
-        }.withMinimumQuestionTime() // never shorter than the shortest soundtrack
+            activeQuestion is Question.GuessWho && activeQuestion.imageRevealMode != ImageRevealMode.NONE ->
+                HourglassConfig(secondsPerFlip = Scoring.QUESTION_SECONDS, maxFlips = 0)
+            activeQuestion is Question.GuessWho ->
+                HourglassConfig(secondsPerFlip = Scoring.CLUE_SECONDS, maxFlips = activeQuestion.clues.size - 1)
+            else -> HourglassConfig(secondsPerFlip = Scoring.QUESTION_SECONDS, maxFlips = 0)
+        }
         isTimerPaused = false
 
         _gameSession.value = currentSession.copy(
@@ -943,6 +926,7 @@ class GameServer(
             categoryWagerResults = emptyList(),
             categoryWagerSettled = false,
             categoryWagerResultsShown = false,
+            potClaim = null,
             currentFlipNumber = 0,
             elapsedSecondsInFlip = 0,
             submissions = emptyMap(),
@@ -1067,10 +1051,12 @@ class GameServer(
         val question=current.currentQuestion ?: return
         if(current.state!=GameState.ANSWER_REVIEW || current.currentCategoryAnswerMode!=CategoryAnswerMode.WRITTEN || question.id!=event.questionId || current.validatedWrittenTeamId!=null) return
         val submission=current.pendingWrittenAnswers().firstOrNull { it.teamId==event.teamId } ?: return
-        val reward=if(event.correct) current.timingConfig.calculateScore(question.basePoints,submission.flipNumberWhenLocked,submission.elapsedSecondsInFlipWhenLocked)
-            else -(if(question is Question.GuessWho) question.wrongAnswerPenalty() else question.penaltyPoints)
+        // Written answers cost nothing when refused; the pot is shared once the whole review is done.
+        val reward=if(event.correct) question.reward(submission.flipNumberWhenLocked,submission.elapsedSecondsInFlipWhenLocked)
+            else -judgedWrongPenalty(written=true)
         _gameSession.value=current.copy(teams=current.teams.map { if(it.id==event.teamId) it.copy(score=it.score+reward) else it },
-            submissions=current.submissions+(event.teamId to submission.copy(isCorrect=event.correct)),validatedWrittenTeamId=event.teamId)
+            submissions=current.submissions+(event.teamId to submission.copy(isCorrect=event.correct)),validatedWrittenTeamId=event.teamId,
+            lastJudgement=LastJudgement(event.teamId,question.id,event.correct,reward,written=true))
         if(event.playSound) triggerAnswerSound(if(event.correct) "good" else "bad",true)
         broadcastState()
     }
@@ -1091,7 +1077,7 @@ class GameServer(
             _gameSession.value=current.copy(state=GameState.QUESTION_ACTIVE,currentFlipNumber=current.currentFlipNumber+1,
                 elapsedSecondsInFlip=0,questionReading=false,readyTeamIds=emptyList(),submissions=emptyMap(),answeringPlayerIds=emptyMap(),textBuzzedTeamIds=emptyList(),buzzQueue=emptyList())
             startTimer(current.timingConfig)
-        } else _gameSession.value=current.copy(state=GameState.REVEAL_ANSWER).settleCategoryWagers()
+        } else _gameSession.value=current.copy(state=GameState.REVEAL_ANSWER).let { it.claimPot(it.correctTeamIds()) }.settleCategoryWagers()
         broadcastState()
     }
 
@@ -1174,22 +1160,9 @@ class GameServer(
             val sub = updatedSubmissions[team.id]
             if (sub != null && sub.isLocked && sub.questionId == question.id) {
                 if (question.isOralBuzzerQuestion() || (sub.answer as? AnswerValue.TextSelection)?.text == "BUZZ") return@map team
-                val isCorrect = evaluateAnswer(question, sub.answer)
-                val pointsAwarded = if (isCorrect) {
-                    val basePoints = getEffectiveBasePoints(question, sub.answer)
-                    session.timingConfig.calculateScore(
-                        basePoints,
-                        sub.flipNumberWhenLocked,
-                        sub.elapsedSecondsInFlipWhenLocked
-                    )
-                } else {
-                    if (question is Question.Wager) {
-                        -(sub.answer as? AnswerValue.WagerSelection)?.wageredAmount.orZero()
-                    } else {
-                        -question.penaltyPoints
-                    }
-                }
-                team.copy(score = team.score + pointsAwarded)
+                // Nobody loses points for a wrong choice or written answer; only a refused buzzer answer costs.
+                if (evaluateAnswer(question, sub.answer)) team.copy(score = team.score + question.reward(sub.flipNumberWhenLocked, sub.elapsedSecondsInFlipWhenLocked))
+                else team
             } else {
                 team
             }
@@ -1202,17 +1175,8 @@ class GameServer(
             answerTimerTeamId = null,
             answerTimerRemainingSeconds = null,
             answerTimerRunning = false
-        ).settleCategoryWagers()
+        ).let { it.claimPot(it.correctTeamIds()) }.settleCategoryWagers()
         broadcastState()
-    }
-
-    private fun getEffectiveBasePoints(question: Question, answer: AnswerValue): Int {
-        return when (question) {
-            is Question.Wager -> {
-                (answer as? AnswerValue.WagerSelection)?.wageredAmount?.coerceAtLeast(0) ?: 0
-            }
-            else -> question.basePoints
-        }
     }
 
     private fun evaluateAnswer(question: Question, answer: AnswerValue): Boolean {
@@ -1249,9 +1213,6 @@ class GameServer(
                     }
                     null -> false
                 }
-            }
-            is Question.Wager -> {
-                question.choiceVerdict(answer) == true
             }
             is Question.SpeedRace -> {
                 question.choiceVerdict(answer) == true
@@ -1314,10 +1275,9 @@ class GameServer(
         val session = _gameSession.value
         if (session.state != GameState.CATEGORY_INTRO) return
         val question = session.currentQuestion ?: return
-        val maximum = maximumCategoryReward(session)
         _gameSession.value = session.copy(state = GameState.WAGER_OPEN,
             categoryWagerQuestionId = question.id,
-            categoryWagerLimits = session.teams.associate { it.id to categoryWagerLimit(it.score, maximum) },
+            categoryWagerLimits = session.teams.associate { it.id to categoryWagerLimit() },
             categoryWagers = emptyMap(),categoryWagerProposals=emptyMap())
         broadcastState()
     }
@@ -1334,8 +1294,7 @@ class GameServer(
     private suspend fun handleCategoryWager(socket:WebSocketSession,event: GameEvent.SubmitCategoryWager) {
         val session = _gameSession.value
         if (session.state != GameState.WAGER_OPEN || event.questionId != session.categoryWagerQuestionId || event.teamId in session.categoryWagers) return
-        val limit = session.categoryWagerLimits[event.teamId] ?: return
-        if (event.amount !in 0..limit) return
+        if (session.categoryWagerLimits[event.teamId] == null || !Scoring.isValidStake(event.amount)) return
         if(!session.teamMode) {
             _gameSession.value = session.copy(categoryWagers = session.categoryWagers + (event.teamId to event.amount))
             broadcastState();return
@@ -1369,8 +1328,7 @@ class GameServer(
             updated.rejectedPlayerIds.size>proposal.eligiblePlayerIds.size-threshold -> CategoryWagerStatus.REJECTED
             else -> CategoryWagerStatus.PENDING
         }
-        val currentLimit=session.categoryWagerLimits[event.teamId]
-        if(status==CategoryWagerStatus.ACCEPTED && (currentLimit==null || proposal.amount !in 0..currentLimit)) status=CategoryWagerStatus.REJECTED
+        if(status==CategoryWagerStatus.ACCEPTED && (session.categoryWagerLimits[event.teamId]==null || !Scoring.isValidStake(proposal.amount))) status=CategoryWagerStatus.REJECTED
         val finalized=updated.copy(status=status)
         _gameSession.value=session.copy(
             categoryWagerProposals=session.categoryWagerProposals+(event.teamId to finalized),
@@ -1387,13 +1345,6 @@ class GameServer(
         return true
     }
 
-    private fun Int?.orZero(): Int = this ?: 0
-
-    private fun maximumCategoryReward(session: GameSession): Int =
-        QuestionBankRepository.getQuestionsForCategory(session.currentCategory.orEmpty())
-            .filter { it.id !in session.playedQuestionIds }.maxOfOrNull { it.basePoints }
-            ?: session.currentQuestion?.basePoints ?: 0
-
     @Synchronized
     private fun handleHostJudgeTextBuzz(socket: WebSocketSession, event: GameEvent.HostJudgeTextBuzz) {
         if (clientSessions.containsKey(socket)) return
@@ -1405,11 +1356,7 @@ class GameServer(
         val submission = session.submissions[event.teamId]?.takeIf { it.isLocked && it.questionId == question.id && it.isCorrect != false && it.isBuzz() } ?: return
 
         if (event.correct) {
-            val points = session.timingConfig.calculateScore(
-                question.basePoints,
-                submission.flipNumberWhenLocked,
-                submission.elapsedSecondsInFlipWhenLocked
-            )
+            val points = question.reward(submission.flipNumberWhenLocked, submission.elapsedSecondsInFlipWhenLocked)
             val teams = session.teams.map { team ->
                 if (team.id == event.teamId) team.copy(score = team.score + points) else team
             }
@@ -1419,13 +1366,16 @@ class GameServer(
                 state = GameState.REVEAL_ANSWER,
                 teams = teams,
                 submissions = session.submissions + (event.teamId to submission.copy(isCorrect = true)),
+                lastJudgement = LastJudgement(event.teamId, question.id, true, points, written = false),
                 answerTimerTeamId = null,
                 answerTimerRemainingSeconds = null,
                 answerTimerRunning = false
-            ).settleCategoryWagers()
+            ).let { it.claimPot(listOf(event.teamId)) }.settleCategoryWagers()
         } else {
             stopAnswerTimer()
             val rejected = session.rejectOralAnswer(event.teamId).advanceBuzzQueue()
+                .copy(lastJudgement = LastJudgement(event.teamId, question.id, false, -Scoring.BUZZER_PENALTY,
+                    potDelta = Scoring.BUZZER_PENALTY, written = false))
             _gameSession.value = rejected
             startTextAnswerTimer()
             if (rejected.answerTimerTeamId != null) { broadcastState(); return }
@@ -1448,6 +1398,15 @@ class GameServer(
             _gameSession.value = currentSession.copy(teams = updatedTeams)
             broadcastState()
         }
+    }
+
+    @Synchronized
+    private fun handleHostReverseLastJudgement() {
+        val before = _gameSession.value
+        val reversed = before.reverseLastJudgement() ?: return
+        if (reversed.state != before.state) { stopTimer(); stopAnswerTimer() }
+        _gameSession.value = reversed
+        broadcastState()
     }
 
     private fun handleHostAdjustScore(event: GameEvent.HostAdjustScore) {
@@ -1562,8 +1521,7 @@ class GameServer(
         soundedResults=results
         val current = _gameSession.value
         if (current.state == GameState.WAGER_OPEN) {
-            val maximum = maximumCategoryReward(current)
-            val limits = current.teams.associate { it.id to categoryWagerLimit(it.score, maximum) }
+            val limits = current.teams.associate { it.id to categoryWagerLimit() }
             _gameSession.value = current.copy(categoryWagerLimits = limits,
                 categoryWagers = current.categoryWagers.filterKeys { it in limits }
                     .mapValues { (id, amount) -> amount.coerceIn(0, limits.getValue(id)) })
@@ -1634,7 +1592,7 @@ class GameServer(
             "reading" to JsonPrimitive(state.questionReading),
             "paused" to JsonPrimitive(state.timerPaused),
             "seconds" to JsonPrimitive(if (state.answerTimerRunning) state.answerTimerRemainingSeconds ?: state.answerTimeSeconds else state.timingConfig.secondsPerFlip-state.elapsedSecondsInFlip),
-            "penalty" to JsonPrimitive((question as? Question.GuessWho)?.wrongAnswerPenalty() ?: 0)
+            "penalty" to JsonPrimitive(if (state.currentCategoryAnswerMode == CategoryAnswerMode.WRITTEN) 0 else Scoring.BUZZER_PENALTY)
         )).toString()
     }
 
@@ -1658,7 +1616,6 @@ class GameServer(
                 is Question.GuessWho -> "guessWho"
                 is Question.Ordering -> "ordering"
                 is Question.MapPin -> "mapChoice"
-                is Question.Wager -> "wager"
             })
             val choices = when (question) {
                 is Question.MultipleChoice -> question.options

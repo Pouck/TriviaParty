@@ -67,7 +67,7 @@ class QuestionFlowFeedbackTest {
             state(server).value=server.gameSession.value.copy(teams=listOf(Team("a","A",0,sessionToken="a")),timingConfig=HourglassConfig(secondsPerFlip=5,maxFlips=3,pointsDecayPerFlip=5))
             start(server,chrono); repeat(40) { tick(server) }
             assertTrue(server.gameSession.value.currentQuestion is Question.Ordering)
-            assertTrue(server.gameSession.value.timingConfig.secondsPerFlip*(server.gameSession.value.timingConfig.maxFlips+1)>=45)
+            assertEquals(Scoring.QUESTION_SECONDS,server.gameSession.value.timingConfig.secondsPerFlip)
             assertTrue(server.gameSession.value.questionReading)
             assertEquals(0,server.gameSession.value.elapsedSecondsInFlip)
             GameServer::class.java.getDeclaredMethod("handleLockAnswer",GameEvent.LockAnswer::class.java).apply { isAccessible=true }.invoke(server,GameEvent.LockAnswer("a",chrono.id,AnswerValue.MultipleChoiceSelection(0)))
@@ -81,7 +81,7 @@ class QuestionFlowFeedbackTest {
             tick(server); assertEquals(1,server.gameSession.value.elapsedSecondsInFlip)
             start(server,chrono.copy(id="ordinary",options=listOf("A","B","C","D")))
             assertFalse(server.gameSession.value.timerPaused); assertFalse(server.gameSession.value.questionReading)
-            assertEquals(15,server.gameSession.value.timingConfig.secondsPerFlip)
+            assertEquals(Scoring.QUESTION_SECONDS,server.gameSession.value.timingConfig.secondsPerFlip)
             tick(server); assertEquals(1,server.gameSession.value.elapsedSecondsInFlip)
             host.close()
         } } finally { client.close(); server.stop() }
@@ -99,7 +99,7 @@ class QuestionFlowFeedbackTest {
             state(server).value=server.gameSession.value.copy(teams=listOf(Team("a","A",0,sessionToken="a")),timingConfig=HourglassConfig(secondsPerFlip=5,maxFlips=3,pointsDecayPerFlip=5))
             start(server,q)
             judge.snapshot { it["answer"]==JsonPrimitive("Réponse secrète") }
-            assertEquals(20,server.gameSession.value.timingConfig.secondsPerFlip)
+            assertEquals(Scoring.CLUE_SECONDS,server.gameSession.value.timingConfig.secondsPerFlip)
             assertFalse(TvState.from(server.gameSession.value).encode().contains("Réponse secrète"))
             val public=GameServer::class.java.getDeclaredMethod("browserStateText",GameSession::class.java,String::class.java).apply { isAccessible=true }.invoke(server,server.gameSession.value,"a").toString()
             assertFalse(public.contains("Réponse secrète")); assertFalse(public.contains(key))
@@ -120,7 +120,7 @@ class QuestionFlowFeedbackTest {
             assertEquals(2,server.gameSession.value.buzzerSoundId)
             judge.control(GameEvent.HostJudgeTextBuzz("a",true),q.id)
             judge.snapshot { it["phase"]==JsonPrimitive("REVEAL_ANSWER") }
-            assertEquals(10,server.gameSession.value.teams.single().score)
+            assertEquals(15,server.gameSession.value.teams.single().score)   // -5 for the refusal, then 15 (clue 2) + the 5 in the pot
             assertEquals("good",server.gameSession.value.answerSound)
             assertTrue(server.gameSession.value.answerSoundClip in AnswerReactions.clips("good"))
             assertEquals(2,server.gameSession.value.answerSoundId)
@@ -161,7 +161,7 @@ class QuestionFlowFeedbackTest {
             lock.invoke(server,GameEvent.LockAnswer("b",q.id,AnswerValue.OrderingSelection(cards.correctOrderIds.reversed())))
             val result=server.gameSession.value
             assertEquals(GameState.REVEAL_ANSWER,result.state)
-            assertEquals(listOf(10,0),result.teams.map { it.score })
+            assertEquals(listOf(20,0),result.teams.map { it.score })
             assertEquals(true,result.submissions["a"]!!.isCorrect)
             assertEquals(false,result.submissions["b"]!!.isCorrect)
         } finally { server.stop() }
@@ -181,7 +181,7 @@ class QuestionFlowFeedbackTest {
                 submissions=mapOf("a" to AnswerSubmission("a",q.id,AnswerValue.OrderingSelection(q.correctOrderIds),true,0,0)))
             reveal.invoke(server)
             assertEquals(GameState.REVEAL_ANSWER,server.gameSession.value.state)
-            assertEquals(listOf(15,0),server.gameSession.value.teams.map { it.score })
+            assertEquals(listOf(20,0),server.gameSession.value.teams.map { it.score })
             assertEquals(true,server.gameSession.value.submissions["a"]!!.isCorrect)
         } finally { server.stop() }
     }

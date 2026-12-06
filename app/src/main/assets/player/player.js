@@ -442,27 +442,21 @@
         return;
       }
       if(state.teamMode&&proposal?.status==='REJECTED')scene.append(node('p','La proposition a \u00e9t\u00e9 refus\u00e9e. Vous pouvez en proposer une autre.','muted'));
-      if (wagerQuestionId !== state.categoryWagerQuestionId) {
-        wagerQuestionId = state.categoryWagerQuestionId; wagerDraft = 0;
-      }
-      const amount = locked ? state.categoryWagers[teamId] : Math.min(wagerDraft, limit);
+      const stakes = [10, 20, 30, 40], chosen = locked ? state.categoryWagers[teamId] : null;
       scene.append(node('h2', 'Votre mise'));
-      scene.append(node('p', 'Pour la première question uniquement. Bonne réponse : mise gagnée ; erreur ou absence de réponse : mise perdue.'));
-      const output = node('p', amount + ' pts', 'wager-amount');
-      const slider = node('input'); slider.type = 'range'; slider.min = '0'; slider.max = String(limit);
-      slider.step = '1'; slider.value = String(amount); slider.disabled = locked || !online() || !joined || limit === 0;
-      slider.setAttribute('aria-label', 'Mise de 0 à ' + limit + ' points');
-      slider.addEventListener('input', () => { wagerDraft = Number(slider.value); output.textContent = slider.value + ' pts'; });
-      const submit = () => {
+      scene.append(node('p', 'Pour la première question uniquement. Bonne réponse : mise gagnée ; erreur ou absence de réponse : mise perdue, versée à la cagnotte. Vous pouvez miser plus que votre score.'));
+      const choose = amount => {
         if (!joined || state.state !== 'WAGER_OPEN' || locked) return;
-        if (send(event('SubmitCategoryWager', { teamId, questionId: state.categoryWagerQuestionId,
-          amount: Number(slider.value) }))) { slider.disabled = true; lockButton.disabled = true; }
+        if (send(event('SubmitCategoryWager', { teamId, questionId: state.categoryWagerQuestionId, amount }))) {
+          stakeButtons.forEach(each => { each.disabled = true; });
+        }
       };
-      scene.append(output, slider, node('p', '0 — ' + limit + ' pts'));
-      const lockButton = button(locked ? 'MISE VERROUILLÉE' : (state.teamMode ? 'PROPOSER LA MISE' : 'VERROUILLER LA MISE'), submit);
-      lockButton.disabled = locked || !online() || !joined;
-      scene.append(lockButton);
-      scene.append(node('p', locked ? 'Mise confirmée' : 'Choisissez le montant, puis verrouillez votre mise.', 'muted'));
+      const stakeButtons = [], row = node('div', null, 'wager-stakes');
+      stakes.forEach(amount => { const each = button(amount + ' pts', () => choose(amount), chosen === amount ? 'selected' : 'option', locked || !joined); stakeButtons.push(each); row.append(each); });
+      scene.append(row);
+      const none = button('Pas de mise', () => choose(0), chosen === 0 ? 'selected' : 'option', locked || !joined); stakeButtons.push(none);
+      scene.append(none);
+      scene.append(node('p', locked ? 'Mise confirmée : ' + chosen + ' pts' : (state.teamMode ? 'Touchez un montant : un coéquipier doit l’approuver.' : 'Touchez un montant pour verrouiller votre mise.'), 'muted'));
       return;
     }
     if (state.state === 'GAME_ENDED') {

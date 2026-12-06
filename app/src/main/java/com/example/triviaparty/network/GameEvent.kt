@@ -84,6 +84,10 @@ sealed class GameEvent {
     @Serializable
     data class HostAdjustScore(val teamId: String, val deltaPoints: Int) : GameEvent()
 
+    /** Turns the last accepted answer into a refused one, or the reverse, with its points or penalty. */
+    @Serializable
+    object HostReverseLastJudgement : GameEvent()
+
     @Serializable
     data class HostSetScore(val teamId: String, val newScore: Int) : GameEvent()
 

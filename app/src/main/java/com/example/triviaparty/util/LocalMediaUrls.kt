@@ -26,7 +26,6 @@ object LocalMediaUrls {
             is Question.TextAnswer -> copy(imageUrl = resolved(imageUrl))
             is Question.GuessWho -> copy(imageUrl = resolved(imageUrl))
             is Question.MapPin -> copy(imageUrl = resolved(imageUrl).orEmpty())
-            is Question.Wager -> copy(imageUrl = resolved(imageUrl), subQuestion = subQuestion.copy(imageUrl = resolved(subQuestion.imageUrl)))
             is Question.SpeedRace -> copy(imageUrl = resolved(imageUrl), subQuestion = subQuestion.copy(imageUrl = resolved(subQuestion.imageUrl)))
         }
     }

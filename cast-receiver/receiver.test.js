@@ -79,10 +79,10 @@ test('submitted choice cards turn green or red immediately and reset for the nex
     const teams=[{name:'Right',score:0},{name:'Wrong',score:0},{name:'Waiting',score:0}];
     render(state({question:q,teams}));const scene=doc.getElementById('scene').firstChild;
     render(state({question:q,teams:teams.map((t,i)=>({...t,locked:i<2,answerResult:i===0?true:i===1?false:null}))}));
-    const cards=doc.getElementById('scores').children;
+    const cards=doc.getElementById('scores').children.filter(c=>c.className!=='pot');
     assert.ok(cards[0].className.includes('correct-team'));assert.ok(cards[1].className.includes('incorrect-team'));assert.equal(cards[2].className,'team');
     assert.equal(doc.getElementById('scene').firstChild,scene);
-    render(state({question:{...q,id:'next'},teams}));assert.ok(doc.getElementById('scores').children.every(c=>c.className==='team'));
+    render(state({question:{...q,id:'next'},teams}));assert.ok(doc.getElementById('scores').children.filter(c=>c.className!=='pot').every(c=>c.className==='team'));
   }
 });
 
@@ -139,7 +139,7 @@ test('a judged oral answer colours the team tile for the rest of that question o
   render(state({question,teams,answerSoundId:0}));
   render(state({question,teams,answerSoundId:0,answeringTeam:'B',answerSecondsRemaining:5}));
   render(state({question,teams,answerSoundId:1,answerSound:'bad'}));
-  const cards=()=>doc.getElementById('scores').children.map(card=>card.className);
+  const cards=()=>doc.getElementById('scores').children.filter(card=>card.className!=='pot').map(card=>card.className);
   assert.deepEqual(cards(),['team','team incorrect-team']);
   render(state({question:{...question,id:'next'},teams,answerSoundId:1,answerSound:'bad'}));
   assert.deepEqual(cards(),['team','team']);
@@ -150,7 +150,7 @@ test('teams keep their places and show the points gained during the question', (
   const question={id:'gain',prompt:'Question',options:['A','B'],answer:null};
   render(state({question,teams:[{name:'Low',score:10},{name:'High',score:40}]}));
   render(state({phase:'REVEAL_ANSWER',question:{...question,answer:'A',correctOptionIndex:0},teams:[{name:'Low',score:25},{name:'High',score:35}]}));
-  const cards=doc.getElementById('scores').children;
+  const cards=doc.getElementById('scores').children.filter(c=>c.className!=='pot');
   assert.match(cards[0].textContent,/^Low25\+15/);assert.match(cards[1].textContent,/^High35−5/);
   assert.equal(cards[0].className,'team correct-team');assert.equal(cards[1].className,'team incorrect-team');
 });
@@ -223,6 +223,21 @@ test('progressive clue snapshots update at point drops and stay stable during an
   }
 });
 
+test('the pot tile shows the amount in every phase but the lobby, always in the first place', () => {
+  const doc = documentStub();
+  const render = currentReceiver.makeRenderer(doc);
+  const teams = [20, 10].map((score, i) => ({ name: 'Team ' + i, score, connected: true }));
+  const pot = () => doc.getElementById('scores').children.filter(el => el.className === 'pot');
+  render(state({ phase: 'LOBBY', teams }));
+  assert.equal(pot().length, 0);
+  render(state({ phase: 'REVEAL_ANSWER', teams, pot: 15 }));
+  assert.equal(pot().length, 1);
+  assert.equal(doc.getElementById('scores').children[0].className, 'pot');
+  assert.match(pot()[0].textContent, /Cagnotte15/);
+  render(state({ phase: 'REVEAL_ANSWER', teams, pot: 0 }));
+  assert.match(pot()[0].textContent, /Cagnotte0/);
+});
+
 test('current TV shows wager phases and ranks every team including ties', () => {
   const doc = documentStub();
   const render = currentReceiver.makeRenderer(doc);
@@ -232,7 +247,7 @@ test('current TV shows wager phases and ranks every team including ties', () => 
   assert.equal(scores.style.display, '');
   assert.equal(scores.children.filter(el => el.className === 'team').length, 5);
   assert.match(scores.textContent, /Team 0.*Team 1.*Team 2.*Team 3.*Team 4/);
-  assert.deepEqual(scores.children.map(card => descendants(card).find(el => el.className.startsWith('rank')).textContent), ['1','2','3','3','5']);
+  assert.deepEqual(scores.children.filter(el => el.className !== 'pot').map(card => descendants(card).find(el => el.className.startsWith('rank')).textContent), ['1','2','3','3','5']);
   assert.ok(currentReceiver.parseState(state({ phase: 'WAGER_OPEN' })));
   render(state({ phase: 'WAGER_OPEN', question: null }));
   assert.match(doc.getElementById('scene').textContent, /mise/);
@@ -360,7 +375,7 @@ test('timer ticks preserve scene nodes and team names remain literal text', () =
   assert.equal(doc.getElementById('scores').style.display, '');
   render({ ...game, phase: 'CATEGORY_SELECT', question: null, categories: ['History'] });
   assert.equal(doc.getElementById('scores').style.display, '');
-  const name = doc.getElementById('scores').firstChild.firstChild;
+  const name = doc.getElementById('scores').children.find(el => el.className !== 'pot').firstChild;
   assert.equal(name.tag, 'span');
   assert.match(name.textContent, /<img src=x onerror=alert\(1\)>/);
   assert.equal(name.children.length, 0);

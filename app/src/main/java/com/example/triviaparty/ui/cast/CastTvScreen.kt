@@ -28,6 +28,7 @@ import com.example.triviaparty.model.activePrompt
 import com.example.triviaparty.model.Question
 import com.example.triviaparty.model.label
 import com.example.triviaparty.model.revealPrompt
+import com.example.triviaparty.model.reward
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import com.example.triviaparty.ui.components.HourglassTimer
@@ -235,8 +236,8 @@ private fun ActiveQuestionTvView(session: GameSession) {
                 color = Color(0xFFFFD700), fontSize = 24.sp, fontWeight = FontWeight.Bold)
             else {
                 val seconds = (session.timingConfig.secondsPerFlip - session.elapsedSecondsInFlip).coerceAtLeast(0)
-                val points = session.timingConfig.calculateScore(question.basePoints, session.currentFlipNumber, session.elapsedSecondsInFlip)
-                Text(if (session.questionReading) "Lecture · réponses fermées" else "$seconds s · $points pts", color = Color(0xFFFFD700), fontSize = 24.sp)
+                val points = question.reward(session.currentFlipNumber, session.elapsedSecondsInFlip)
+                Text(if (session.questionReading) "Lecture · réponses fermées" else "$seconds s · $points pts" + (if (session.pot > 0) " · cagnotte ${session.pot}" else ""), color = Color(0xFFFFD700), fontSize = 24.sp)
             }
             Column(Modifier.weight(1f).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Text(question.activePrompt(session.currentFlipNumber),
@@ -317,7 +318,6 @@ private fun RevealAnswerTvView(session: GameSession) {
                 is Question.TextAnswer -> question.acceptableAnswers.firstOrNull() ?: ""
                 is Question.GuessWho -> question.acceptableAnswers.firstOrNull() ?: ""
                 is Question.MapPin -> question.options.getOrNull(question.correctOptionIndex)?.label ?: "Réponse sur la carte"
-                is Question.Wager -> question.subQuestion.options.getOrNull(question.subQuestion.correctOptionIndex) ?: ""
                 is Question.SpeedRace -> question.subQuestion.options.getOrNull(question.subQuestion.correctOptionIndex) ?: ""
             }
             Text(

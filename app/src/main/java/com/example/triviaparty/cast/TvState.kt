@@ -2,6 +2,7 @@ package com.example.triviaparty.cast
 
 import com.example.triviaparty.model.GameSession
 import com.example.triviaparty.model.GameState
+import com.example.triviaparty.model.reward
 import com.example.triviaparty.model.AnswerValue
 import com.example.triviaparty.model.Question
 import com.example.triviaparty.model.CategoryAnswerMode
@@ -40,6 +41,8 @@ data class TvState(
     val flip: Int,
     val secondsRemaining: Int,
     val points: Int,
+    /** Penalties and lost wagers waiting for the next correct answer. */
+    val pot: Int = 0,
     val categoryAnswerTimeSeconds: Int = 0,
     val answeringTeam: String? = null,
     val submittedAnswer: String? = null,
@@ -112,7 +115,6 @@ data class TvState(
                 audioBankVersion=session.audioBankVersion,
                 gameEndSoundClip=session.gameEndSoundClip,
                 buzzerSoundId=session.buzzerSoundId,
-                pointsCountdown=session.timingConfig.pointsDecayPerSecond!=null,
                 readyCount=session.teams.count { it.isConnected && it.id in session.readyTeamIds },
                 connectedCount=session.teams.count { it.isConnected },
                 playersReadyReading=session.questionReading && session.currentQuestion?.isChronologyQuestion()==true,
@@ -152,7 +154,8 @@ data class TvState(
                 },
                 flip = session.currentFlipNumber,
                 secondsRemaining = (config.secondsPerFlip - session.elapsedSecondsInFlip).coerceAtLeast(0),
-                points = q?.let { config.calculateScore(it.basePoints, session.currentFlipNumber,session.elapsedSecondsInFlip) } ?: 0,
+                points = q?.reward(session.currentFlipNumber, session.elapsedSecondsInFlip) ?: 0,
+                pot = session.pot,
                 categoryAnswerTimeSeconds = session.currentCategoryAnswerTimeSeconds,
                 submittedAnswer = (reviewSubmission?.answer as? AnswerValue.TextSelection)?.text,
                 submittedAnswerResult = reviewSubmission?.isCorrect,
@@ -193,13 +196,11 @@ data class TvQuestion(
         fun from(question: Question, reveal: Boolean, flipNumber: Int = 0): TvQuestion {
             val choices = when (question) {
                 is Question.MultipleChoice -> question
-                is Question.Wager -> question.subQuestion
                 is Question.SpeedRace -> question.subQuestion
                 else -> null
             }
             val answer = if (!reveal) null else when (question) {
                 is Question.MultipleChoice -> question.options.getOrNull(question.correctOptionIndex)
-                is Question.Wager -> question.subQuestion.options.getOrNull(question.subQuestion.correctOptionIndex)
                 is Question.SpeedRace -> question.subQuestion.options.getOrNull(question.subQuestion.correctOptionIndex)
                 is Question.Ordering -> question.correctOrderIds.mapNotNull { id ->
                     question.items.find { it.id == id }?.text

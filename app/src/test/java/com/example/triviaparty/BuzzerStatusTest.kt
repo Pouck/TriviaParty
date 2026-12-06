@@ -13,7 +13,6 @@ class BuzzerStatusTest {
         assertEquals(false, game.copy(currentQuestion = Question.SpeedRace("s", "C", "Prompt", subQuestion = choice)).usesPlayerBuzzer())
         assertEquals(false, game.copy(currentQuestion = Question.Ordering("o", "C", "Prompt", items = emptyList(), correctOrderIds = emptyList())).usesPlayerBuzzer())
         assertEquals(false, game.copy(currentQuestion = Question.MapPin("m", "C", "Prompt")).usesPlayerBuzzer())
-        assertEquals(false, game.copy(currentQuestion = Question.Wager("w", "C", "Prompt", subQuestion = choice)).usesPlayerBuzzer())
         assertEquals(true, game.copy(currentQuestion = Question.TextAnswer("t", "C", "Prompt", acceptableAnswers = listOf("A"))).usesPlayerBuzzer())
     }
 

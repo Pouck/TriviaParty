@@ -25,7 +25,6 @@ fun Question.spectatorOptions(): List<String> {
     }
     is Question.Ordering -> emptyList()
     is Question.SpeedRace -> subQuestion.options
-    is Question.Wager -> subQuestion.options
     is Question.MapPin -> options.map { it.label }
     else -> emptyList()
     }

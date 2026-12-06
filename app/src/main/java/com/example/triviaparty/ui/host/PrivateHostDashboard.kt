@@ -30,7 +30,6 @@ internal fun PrivateHostDashboard(game: GameSession, client: GameClient, hasMore
         is Question.GuessWho -> question.acceptableAnswers.firstOrNull().orEmpty()
         is Question.Ordering -> question.correctOrderIds.mapNotNull { id -> question.items.find { it.id == id }?.text }.joinToString(" → ")
         is Question.MapPin -> question.options.getOrNull(question.correctOptionIndex)?.label.orEmpty()
-        is Question.Wager -> question.subQuestion.options.getOrNull(question.subQuestion.correctOptionIndex).orEmpty()
         is Question.SpeedRace -> question.subQuestion.options.getOrNull(question.subQuestion.correctOptionIndex).orEmpty()
         null -> ""
     }
@@ -99,7 +98,7 @@ internal fun PrivateHostDashboard(game: GameSession, client: GameClient, hasMore
                         else duration - game.elapsedSecondsInFlip
                     Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween,verticalAlignment=Alignment.CenterVertically) {
                         Text(if(game.answerTimerRunning) "Temps de réponse" else "Temps de question",color=Color.LightGray,fontSize=17.sp)
-                        Text((if(game.timingConfig.pointsDecayPerSecond!=null) "" else "${remaining.coerceAtLeast(0)} s · ")+"${game.timingConfig.calculateScore(question.basePoints, game.currentFlipNumber,game.elapsedSecondsInFlip)} pts",
+                        Text("${remaining.coerceAtLeast(0)} s · ${question.reward(game.currentFlipNumber,game.elapsedSecondsInFlip)} pts"+(if(game.pot>0) " · cagnotte ${game.pot}" else ""),
                             color = gold, fontSize = 25.sp, fontWeight = FontWeight.Bold)
                     }
                     if(!game.answerTimerRunning && !question.isChronologyQuestion()) Action(if (game.timerPaused) "REPRENDRE" else "PAUSE", true,

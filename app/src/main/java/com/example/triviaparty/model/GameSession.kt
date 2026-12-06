@@ -55,6 +55,10 @@ data class GameSession(
     val questionReading: Boolean = false,
     val readyTeamIds: List<String> = emptyList(),
     val validatedWrittenTeamId: String? = null,
+    val lastJudgement: LastJudgement? = null,
+    /** Penalties and lost wagers waiting for the next correct answer. */
+    val pot: Int = 0,
+    val potClaim: PotClaim? = null,
     val timerPaused: Boolean = false,
     val submissions: Map<String, AnswerSubmission> = emptyMap(), // teamId -> AnswerSubmission
     val textBuzzedTeamIds: List<String> = emptyList(),

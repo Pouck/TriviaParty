@@ -36,7 +36,7 @@ class ProgressiveCluesTest {
                 currentFlipNumber = flip, timingConfig = config, currentCategoryAnswerMode = CategoryAnswerMode.BUZZER)
             val tv = TvState.from(state)
             assertEquals(3, tv.clueCount)
-            assertEquals(listOf(15, 10, 5)[flip], tv.points)
+            assertEquals(listOf(20, 15, 10)[flip], tv.points)
             question.clues.forEachIndexed { index, clue -> assertEquals(index <= flip, tv.question!!.prompt.contains(clue)) }
             assertNull(tv.question!!.answer)
             assertFalse(tv.encode().contains("Solution privée"))
@@ -73,7 +73,7 @@ class ProgressiveCluesTest {
         assertFalse(TvState.from(GameSession("1234", state = GameState.CATEGORY_INTRO, currentQuestion = question)).pictureReveal)
     }
 
-    @Test fun demoImportsAndInvalidClueCountsOrCategoryModesAreRejected() {
+    @Test fun demoImportsAndInvalidCluesOrCategoryModesAreRejected() {
         val root = Files.createTempDirectory("progressive-import-").toFile()
         try {
             val archive = File("../package-examples/qui-suis-je-demo/qui-suis-je-demo.zip")
@@ -82,22 +82,6 @@ class ProgressiveCluesTest {
             assertTrue(category.questions.single() is Question.GuessWho)
             assertEquals(10, imported.gamePackage.answerTimeSeconds)
             assertEquals(3, (category.questions.single() as Question.GuessWho).clues.size)
-            for (count in listOf(1, 2, 4)) {
-                val source = File("../package-examples/qui-suis-je-demo/sources")
-                val categoryJson = Json.parseToJsonElement(File(source, "question-bank/qui-suis-je-demo.json").readText()).jsonObject.toMutableMap()
-                val q = categoryJson["questions"]!!.jsonArray.single().jsonObject.toMutableMap()
-                q["clues"] = JsonArray((1..count).map { JsonPrimitive("Indice $it") })
-                categoryJson["questions"] = JsonArray(listOf(JsonObject(q)))
-                val bytes = ByteArrayOutputStream()
-                ZipOutputStream(bytes).use { zip ->
-                    for ((path, content) in mapOf("game.json" to File(source,"game.json").readText(), "question-bank/qui-suis-je-demo.json" to JsonObject(categoryJson).toString())) {
-                        zip.putNextEntry(ZipEntry(path)); zip.write(content.toByteArray(Charsets.UTF_8)); zip.closeEntry()
-                    }
-                }
-                val failure = runCatching { GamePackageImportRepository.importArchive(ByteArrayInputStream(bytes.toByteArray()), root, "qui-suis-je-demo") }.exceptionOrNull()
-                assertNotNull(failure)
-                assertTrue(failure!!.message.orEmpty().contains("indice par palier"))
-            }
             assertTrue(runCatching { question.copy(clues = listOf(" ")) }.isFailure)
             assertTrue(runCatching { question.copy(acceptableAnswers = emptyList()) }.isFailure)
             assertTrue(runCatching { CategoryQuestionFile("Test", questionTypes = listOf("Qui suis-je ?"), questions = listOf(question)) }.isFailure)
@@ -148,7 +132,9 @@ class ProgressiveCluesTest {
                 assertEquals(1, server.gameSession.value.currentFlipNumber)
                 host.sendEvent(GameEvent.HostJudgeTextBuzz(bId, true))
                 host.stateWhere { it["state"]!!.jsonPrimitive.content == "REVEAL_ANSWER" }
-                assertEquals(10, server.gameSession.value.teams.first { it.id == bId }.score)
+                // Clue 2 pays 15, and the 5 points team A lost for its refused answer were waiting in the pot.
+                assertEquals(20, server.gameSession.value.teams.first { it.id == bId }.score)
+                assertEquals(0, server.gameSession.value.pot)
                 assertEquals(-5, server.gameSession.value.teams.first { it.id == aId }.score)
                 assertEquals("Solution privée", TvState.from(server.gameSession.value).question!!.answer)
                 a.close(); b.close(); host.close()

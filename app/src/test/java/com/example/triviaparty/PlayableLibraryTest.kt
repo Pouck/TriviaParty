@@ -51,7 +51,7 @@ class PlayableLibraryTest {
             assertTrue("Historical question IDs missing: ${original-questionIds}",questionIds.containsAll(original))
             val additions=questionIds-original
             // Generated visual-charade packages and local expansion/test questions are additions to the historical source banks.
-            assertTrue("Unexpected added IDs: $additions",additions.all { it=="charades-nun-ace" || it.startsWith("cv-") || it.startsWith("resize-20261012-") || it.startsWith("test-20261012-") })
+            assertTrue("Unexpected added IDs: $additions",additions.all { it=="charades-nun-ace" || it.startsWith("test-07-wager-") || it.startsWith("cv-") || it.startsWith("resize-20261012-") || it.startsWith("test-20261012-") })
             assertEquals(40,additions.count { it.startsWith("resize-20261012-") || it.startsWith("test-20261012-") })
             val migration=Json.parseToJsonElement(File(library,"MIGRATION.json").readText()).jsonObject
             assertTrue(migration["retiredPackageIds"]!!.jsonArray.none { it.jsonPrimitive.content in packageIds })

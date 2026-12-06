@@ -173,19 +173,6 @@ object QuestionBankRepository {
                 correctOptionIndex = 1
             ),
         ),
-        Question.Wager(
-            id = "q6",
-            category = "Gaming History",
-            prompt = "WAGER QUESTION! Choose how many points to wager, then answer: What was the best-selling game on the Game Boy?",
-            basePoints = 100,
-            subQuestion = Question.MultipleChoice(
-                id = "q6_sub",
-                category = "Gaming History",
-                prompt = "Best selling Game Boy title?",
-                options = listOf("Super Mario Land", "Tetris", "Pokémon Red & Blue", "Donkey Kong"),
-                correctOptionIndex = 1
-            )
-        ),
         Question.MultipleChoice(
             id = "q7",
             category = "Gaming History",
@@ -247,19 +234,6 @@ object QuestionBankRepository {
             basePoints = 100,
             acceptableAnswers = listOf("Nile", "Nile River", "The Nile"),
             allowFuzzyMatch = true
-        ),
-        Question.Wager(
-            id = "q12",
-            category = "World Geography",
-            prompt = "WAGER QUESTION! What mountain peak is furthest from the Earth's center due to the equatorial bulge?",
-            basePoints = 100,
-            subQuestion = Question.MultipleChoice(
-                id = "q12_sub",
-                category = "World Geography",
-                prompt = "Furthest peak from Earth's center?",
-                options = listOf("Mount Everest", "K2", "Mount Chimborazo", "Kilimanjaro"),
-                correctOptionIndex = 2
-            )
         ),
 
         // --- Pop Culture ---
@@ -385,19 +359,6 @@ object QuestionBankRepository {
             options = listOf("Apollo", "Athena", "Artemis", "Asteria"),
             correctOptionIndex = 1
         ),
-        Question.Wager(
-            id = "q25",
-            category = "Video Game Maps",
-            prompt = "WAGER QUESTION! What is the name of the futuristic metropolis setting in Cyberpunk 2077?",
-            basePoints = 100,
-            subQuestion = Question.MultipleChoice(
-                id = "q25_sub",
-                category = "Video Game Maps",
-                prompt = "Futuristic city in Cyberpunk 2077?",
-                options = listOf("Raccoon City", "Night City", "Neo-Tokyo", "Gotham City"),
-                correctOptionIndex = 1
-            )
-        )
     )
 
     fun getQuestionsForCategory(category: String): List<Question> {
@@ -629,7 +590,6 @@ object QuestionBankRepository {
             is Question.TextAnswer -> copy(imageUrl = local(imageUrl))
             is Question.GuessWho -> copy(imageUrl = local(imageUrl))
             is Question.MapPin -> copy(imageUrl = local(imageUrl).orEmpty())
-            is Question.Wager -> copy(imageUrl = local(imageUrl), subQuestion = subQuestion.copy(imageUrl = local(subQuestion.imageUrl)))
             is Question.SpeedRace -> copy(imageUrl = local(imageUrl), subQuestion = subQuestion.copy(imageUrl = local(subQuestion.imageUrl)))
         }
     }

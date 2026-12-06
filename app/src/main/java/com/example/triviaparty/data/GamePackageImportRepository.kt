@@ -93,11 +93,6 @@ object GamePackageImportRepository {
                     "Every question in ${categoryFile.name} must use category '${category.category}'"
                 }
                 category.questions.forEach { question ->
-                    if (question is Question.GuessWho) {
-                        require(question.imageRevealMode != com.example.triviaparty.model.ImageRevealMode.NONE || question.clues.size.toLong() == gamePackage.timingConfig.maxFlips.toLong() + 1) {
-                            "Qui suis-je ? : prévoir un indice par palier de points (${gamePackage.timingConfig.maxFlips + 1})."
-                        }
-                    }
                     if (question is Question.MultipleChoice) {
                         require(question.randomVariants.all {
                             it.prompt.isNotBlank() && it.correctOptionIndex in question.options.indices
@@ -190,7 +185,6 @@ object GamePackageImportRepository {
         is Question.TextAnswer -> listOfNotNull(imageUrl)
         is Question.GuessWho -> listOfNotNull(imageUrl)
         is Question.MapPin -> listOf(imageUrl).filter(String::isNotBlank)
-        is Question.Wager -> listOfNotNull(imageUrl) + subQuestion.imageUrls()
         is Question.SpeedRace -> listOfNotNull(imageUrl) + subQuestion.imageUrls()
     }
 }

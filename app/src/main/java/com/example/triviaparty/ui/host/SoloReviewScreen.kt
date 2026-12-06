@@ -32,7 +32,6 @@ internal fun reviewAnswer(question: Question): String = when(question) {
     is Question.TextAnswer -> question.acceptableAnswers.firstOrNull().orEmpty()
     is Question.GuessWho -> question.acceptableAnswers.firstOrNull().orEmpty()
     is Question.MapPin -> question.options.getOrNull(question.correctOptionIndex)?.label ?: "Emplacement attendu sur la carte"
-    is Question.Wager -> reviewAnswer(question.subQuestion)
     is Question.SpeedRace -> reviewAnswer(question.subQuestion)
 }
 
@@ -80,14 +79,12 @@ internal fun reviewAnswer(question: Question): String = when(question) {
     BackHandler { if(save()) close() }
     val choices=when(question) {
         is Question.MultipleChoice -> question.options
-        is Question.Wager -> question.subQuestion.options
         is Question.SpeedRace -> question.subQuestion.options
         is Question.MapPin -> question.options.map { it.label }
         else -> emptyList()
     }
     val correctIndex=when(question) {
         is Question.MultipleChoice -> question.correctOptionIndex
-        is Question.Wager -> question.subQuestion.correctOptionIndex
         is Question.SpeedRace -> question.subQuestion.correctOptionIndex
         is Question.MapPin -> question.correctOptionIndex
         else -> -1

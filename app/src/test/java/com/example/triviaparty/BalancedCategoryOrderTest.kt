@@ -91,7 +91,6 @@ class BalancedCategoryOrderTest {
             items = listOf(Question.OrderItem("a", "A")), correctOrderIds = listOf("a"))))
         assertEquals(CategoryFormat.BUZZER, categoryFormatFor(Question.TextAnswer("t", "x", "Question", acceptableAnswers = listOf("A"))))
         assertEquals(CategoryFormat.GUESS_WHO, categoryFormatFor(Question.GuessWho("g", "x", clues = listOf("Indice"), acceptableAnswers = listOf("A"))))
-        assertEquals(CategoryFormat.QCM, categoryFormatFor(Question.Wager("w", "x", "Question", subQuestion = mc)))
         assertEquals(CategoryFormat.SPEED_RACE, categoryFormatFor(Question.SpeedRace("s", "x", "Question", subQuestion = mc)))
     }
 

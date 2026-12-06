@@ -46,6 +46,12 @@ header { position: absolute; left: 52px; top: 34px; max-width: 520px; z-index: 5
 #scores.many .scorebox { font-size: 34px; width: 2.6ch; margin-left: -1.3ch; }
 #scores.many .gain { left: 0; right: 0; bottom: 44px; margin: 0; font-size: 18px; line-height: 20px; text-align: center; }
 #scores.many .rank { display: none; }
+.pot { position: relative; flex: 0 0 190px; border-radius: 14px; background: #3a2f12; box-shadow: inset 0 0 0 4px #ffd700; }
+.pot-label { position: absolute; left: 0; right: 0; top: 14px; text-align: center; font-size: 26px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #ffd700; }
+.pot-value { position: absolute; left: 0; right: 0; bottom: 10px; text-align: center; font-size: 60px; line-height: 64px; font-weight: 700; font-variant-numeric: tabular-nums; color: #fff3b0; }
+#scores.many .pot { flex-basis: 120px; }
+#scores.many .pot-label { font-size: 18px; top: 10px; }
+#scores.many .pot-value { font-size: 40px; line-height: 44px; }
 .team.correct-team { background: #194d37; box-shadow: inset 0 0 0 4px #8bf0ad; }
 .team.incorrect-team { background: #63232e; box-shadow: inset 0 0 0 4px #ff8293; }
 #scores.focus .team { opacity: .3; }

@@ -28,7 +28,8 @@ fun HourglassTimer(
     currentFlipNumber: Int,
     elapsedSecondsInFlip: Int,
     config: HourglassConfig,
-    basePoints: Int,
+    /** What a correct answer pays right now (see [com.example.triviaparty.model.reward]). */
+    rewardPoints: Int,
     modifier: Modifier = Modifier
 ) {
     val sandProgress by animateFloatAsState(
@@ -36,7 +37,7 @@ fun HourglassTimer(
         animationSpec = tween(durationMillis = 500), label = "sandProgress")
 
     val remainingSeconds = (config.secondsPerFlip - elapsedSecondsInFlip).coerceAtLeast(0)
-    val currentPointsReward = config.calculateScore(basePoints, currentFlipNumber,elapsedSecondsInFlip)
+    val currentPointsReward = rewardPoints
 
     Column(
         modifier = modifier

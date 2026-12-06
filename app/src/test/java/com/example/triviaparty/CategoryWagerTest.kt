@@ -15,32 +15,33 @@ class CategoryWagerTest {
         AnswerValue.MultipleChoiceSelection(if (correct) 1 else 0), true, 0, 0, isCorrect = correct)
 
     @Test
-    fun limitsUseCurrentScoreOrMaximumCategoryReward() {
-        assertEquals(100, categoryWagerLimit(100, 15))
-        assertEquals(15, categoryWagerLimit(5, 15))
-        assertEquals(15, categoryWagerLimit(14, 15))
-        assertEquals(15, categoryWagerLimit(15, 15))
-        assertEquals(20, categoryWagerLimit(20, 15))
-        assertEquals(15, categoryWagerLimit(0, 15))
-        assertEquals(15, categoryWagerLimit(-20, 15))
-        assertEquals(0, categoryWagerLimit(-20, -5))
-        assertEquals(5, categoryWagerLimit(5, -5))
+    fun stakesAreFixedAndAnyOfThemIsAllowedWhateverTheScore() {
+        assertEquals(listOf(10, 20, 30, 40), Scoring.STAKES)
+        assertEquals(40, categoryWagerLimit())
+        assertTrue(listOf(0, 10, 20, 30, 40).all { Scoring.isValidStake(it) })
+        assertFalse(listOf(-10, 5, 15, 41, 100).any { Scoring.isValidStake(it) })
     }
 
     @Test
-    fun settlementHandlesCorrectWrongMissingAndZeroStakesExactlyOnce() {
+    fun settlementHandlesCorrectWrongMissingAndZeroStakesAndPutsLostStakesInThePot() {
         val session = GameSession("test", currentQuestion = question,
             teams = listOf(team("a", 115), team("b", 0), team("c", 10), team("d", -5)),
             categoryWagerQuestionId = "first",
-            categoryWagerLimits = mapOf("a" to 100, "b" to 15, "c" to 10, "d" to 15),
-            categoryWagers = mapOf("a" to 50, "b" to 15, "c" to 10, "d" to 0),
+            categoryWagerLimits = mapOf("a" to 40, "b" to 40, "c" to 40, "d" to 40),
+            categoryWagers = mapOf("a" to 40, "b" to 30, "c" to 10, "d" to 0),
             submissions = mapOf("a" to submission("a", true), "b" to submission("b", false)))
         val settled = session.settleCategoryWagers()
-        assertEquals(listOf(165, -15, 0, -5), settled.teams.map { it.score })
-        assertEquals(listOf(50, -15, -10, 0), settled.categoryWagerResults.map { it.delta })
+        assertEquals(listOf(155, -30, 0, -5), settled.teams.map { it.score })
+        assertEquals(listOf(40, -30, -10, 0), settled.categoryWagerResults.map { it.delta })
+        assertEquals(40, settled.pot)   // b's 30 and c's 10 wait for the next correct answer
         assertSame(settled, settled.settleCategoryWagers())
         val second = session.copy(currentQuestion = question.copy(id = "second"))
         assertSame(second, second.settleCategoryWagers())
+        // Taking the settlement back restores scores and pot exactly.
+        val restored = settled.unsettleCategoryWagers()
+        assertEquals(session.teams, restored.teams)
+        assertEquals(0, restored.pot)
+        assertFalse(restored.categoryWagerSettled)
     }
 
     @Test
@@ -68,29 +69,31 @@ class CategoryWagerTest {
         try {
             invoke("offerCategoryWager")
             assertEquals(GameState.WAGER_OPEN, state.value.state)
-            assertEquals(mapOf("a" to 100, "b" to 15), state.value.categoryWagerLimits)
-            invoke("handleCategoryWager", GameEvent.SubmitCategoryWager("a", "first", 101))
-            invoke("handleCategoryWager", GameEvent.SubmitCategoryWager("b", "stale", 15))
+            assertEquals(mapOf("a" to 40, "b" to 40), state.value.categoryWagerLimits)
+            invoke("handleCategoryWager", GameEvent.SubmitCategoryWager("a", "first", 41))
+            invoke("handleCategoryWager", GameEvent.SubmitCategoryWager("b", "stale", 20))
             assertTrue(state.value.categoryWagers.isEmpty())
-            invoke("handleCategoryWager", GameEvent.SubmitCategoryWager("b", "first", 16))
+            invoke("handleCategoryWager", GameEvent.SubmitCategoryWager("b", "first", 25))
             assertTrue(state.value.categoryWagers.isEmpty())
-            invoke("handleCategoryWager", GameEvent.SubmitCategoryWager("a", "first", 50))
+            invoke("handleCategoryWager", GameEvent.SubmitCategoryWager("a", "first", 30))
             invoke("handleCategoryWager", GameEvent.SubmitCategoryWager("a", "first", 10))
-            assertEquals(50,state.value.categoryWagers["a"])
-            invoke("handleCategoryWager", GameEvent.SubmitCategoryWager("b", "first", 15))
+            assertEquals(30,state.value.categoryWagers["a"])
+            invoke("handleCategoryWager", GameEvent.SubmitCategoryWager("b", "first", 40))   // above b's 5 points: borrowing is allowed
             invoke("handleHostNextQuestion", GameEvent.HostNextQuestion())
             assertEquals(GameState.QUESTION_ACTIVE, state.value.state)
-            invoke("handleCategoryWager", GameEvent.SubmitCategoryWager("a", "first", 100))
-            assertEquals(50, state.value.categoryWagers["a"])
+            invoke("handleCategoryWager", GameEvent.SubmitCategoryWager("a", "first", 40))
+            assertEquals(30, state.value.categoryWagers["a"])
             state.value = state.value.copy(submissions = mapOf("a" to submission("a", true), "b" to submission("b", false)))
             invoke("evaluateQuestionScoresAndReveal")
             assertEquals(GameState.REVEAL_ANSWER, state.value.state)
-            assertEquals(listOf(165, -10), state.value.teams.map { it.score })
+            // a: 100 + 20 reward + 30 stake. b: 5 - 40 stake, which goes into the pot for the next correct answer.
+            assertEquals(listOf(150, -35), state.value.teams.map { it.score })
+            assertEquals(40, state.value.pot)
             invoke("handleHostNextQuestion", GameEvent.HostNextQuestion())
             assertEquals(GameState.WAGER_RESULTS, state.value.state)
             invoke("handleHostNextQuestion", GameEvent.HostNextQuestion())
             assertEquals(GameState.GAME_ENDED, state.value.state)
-            assertEquals(listOf(165, -10), state.value.teams.map { it.score })
+            assertEquals(listOf(150, -35), state.value.teams.map { it.score })
         } finally { server.stop() }
     }
 }

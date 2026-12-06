@@ -113,31 +113,30 @@ test('ordering restores a valid saved private draft on reconnect and disables ed
   assert.equal(h.all().filter(el => el.tag === 'button').every(el => el.disabled), true);
 });
 
-test('category wagers use a bounded slider and lock only on explicit confirmation', () => {
+test('category wagers are fixed stake buttons that lock on one tap, even above the score', () => {
   const h = harness(); h.join();
   h.update({ state: 'WAGER_OPEN', currentQuestion: null, categoryWagerQuestionId: 'first',
-    categoryWagerLimits: { a: 100 }, categoryWagers: {} });
-  const slider = () => h.all().find(el => el.tag === 'input' && el.type === 'range');
-  assert.equal(slider().min, '0'); assert.equal(slider().max, '100');
+    categoryWagerLimits: { a: 40 }, categoryWagers: {} });
+  const stake = text => h.all().find(el => el.tag === 'button' && el.textContent === text);
+  assert.deepEqual(['10 pts', '20 pts', '30 pts', '40 pts', 'Pas de mise'].map(text => Boolean(stake(text))), [true, true, true, true, true]);
+  assert.equal(h.all().some(el => el.tag === 'input'), false);
   assert.equal(h.all().some(el => el.className?.startsWith('buzz')), false);
-  slider().value = '45'; slider().events.input();
-  assert.match(h.$('scene').textContent, /45 pts/);
-  const before = h.socket.sent.length;
-  slider().events.change?.();
-  assert.equal(h.socket.sent.length,before);
-  h.all().find(el => el.textContent === 'VERROUILLER LA MISE').click();
+  h.update({ teams: [{ id: 'a', name: 'Team', score: -10 }] });   // borrowing: a negative score still allows every stake
+  assert.equal(stake('40 pts').disabled, false);
+  stake('30 pts').click();
   const wager = h.socket.sent.at(-1);
   assert.equal(wager.type, 'com.example.triviaparty.network.GameEvent.SubmitCategoryWager');
-  assert.equal(wager.amount, 45); assert.equal(wager.questionId, 'first'); assert.equal(wager.teamId, 'a');
-  h.update({ categoryWagers: { a: 45 } });
-  assert.equal(slider().value, '45');
-  assert.equal(slider().disabled,true);
-  h.update({ teams: [{ id: 'a', name: 'Team', score: -10 }], categoryWagerLimits: { a: 15 }, categoryWagers: { a: 0 } });
-  assert.equal(slider().max, '15');
+  assert.equal(wager.amount, 30); assert.equal(wager.questionId, 'first'); assert.equal(wager.teamId, 'a');
+  assert.equal(stake('30 pts').disabled, true);
+  h.update({ categoryWagers: { a: 30 } });
+  assert.equal(stake('30 pts').className, 'selected'); assert.equal(stake('40 pts').disabled, true);
+  const before = h.socket.sent.length;
+  stake('40 pts').click();
+  assert.equal(h.socket.sent.length, before);
   h.update({ state: 'QUESTION_ACTIVE', currentQuestion: { id: 'first', type: 'multipleChoice', options: ['A','B','C','D'] } });
-  assert.equal(slider(), undefined);
+  assert.equal(stake('30 pts'), undefined);
   h.update({ state: 'WAGER_RESULTS', currentQuestion: null });
-  assert.equal(slider(), undefined); assert.equal(h.$('scene').textContent, 'En attente…');
+  assert.equal(stake('30 pts'), undefined); assert.equal(h.$('scene').textContent, 'En attente…');
 });
 
 class Element {

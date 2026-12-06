@@ -27,16 +27,13 @@ fun Question.withChronologyCards(): Question {
         cards, correct.map { text -> cards.first { it.text == text }.id })
 }
 
-/** A rejected clue costs one equal share of the initial reward. */
-fun Question.GuessWho.wrongAnswerPenalty(): Int =
-    if (penaltyPoints > 0) penaltyPoints else
-        (basePoints / if (imageRevealMode == ImageRevealMode.NONE) clues.size else imageRevealSteps).coerceAtLeast(1)
-
+/** A refused buzzer answer costs the flat penalty, which goes into the pot for the next correct answer. */
 fun GameSession.rejectOralAnswer(teamId: String): GameSession {
     val submission = submissions[teamId] ?: return this
     if (!submission.isLocked || submission.isCorrect != null) return this
-    val penalty = (currentQuestion as? Question.GuessWho)?.wrongAnswerPenalty() ?: 0
+    val penalty = Scoring.BUZZER_PENALTY
     return copy(
+        pot = pot + penalty,
         teams = teams.map { if (it.id == teamId) it.copy(score=it.score-penalty) else it },
         submissions = submissions + (teamId to submission.copy(isCorrect=false)),
         textBuzzedTeamIds = (textBuzzedTeamIds + teamId).distinct(),
@@ -50,7 +47,6 @@ fun Question.publicFormatLabel(mode: CategoryAnswerMode?): String = when {
     this is Question.GuessWho -> if(mode==CategoryAnswerMode.WRITTEN) "Qui suis-je ? — réponse écrite" else "Qui suis-je ?"
     this is Question.TextAnswer -> if(mode==CategoryAnswerMode.WRITTEN) "Réponse écrite" else "Buzzer"
     this is Question.MapPin -> "Carte — choix multiples"
-    this is Question.Wager -> "Choix multiples avec mise"
     this is Question.SpeedRace -> "Choix multiples — rapidité"
     else -> "Choix multiples"
 }

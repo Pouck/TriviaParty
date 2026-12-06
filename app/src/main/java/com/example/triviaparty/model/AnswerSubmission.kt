@@ -15,9 +15,6 @@ sealed class AnswerValue {
 
     @Serializable
     data class MapPinSelection(val xRatio: Float, val yRatio: Float) : AnswerValue()
-
-    @Serializable
-    data class WagerSelection(val wageredAmount: Int, val subAnswerOptionIndex: Int) : AnswerValue()
 }
 
 @Serializable

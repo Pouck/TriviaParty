@@ -161,7 +161,6 @@ private fun Question.semanticKey(): String {
         is Question.TextAnswer -> acceptableAnswers.firstOrNull().orEmpty()
         is Question.GuessWho -> acceptableAnswers.firstOrNull().orEmpty()
         is Question.MapPin -> prompt
-        is Question.Wager -> subQuestion.prompt
         is Question.SpeedRace -> subQuestion.prompt
     }
     val questionText = if (this is Question.GuessWho) clues.joinToString(" ") else prompt
@@ -175,6 +174,5 @@ private fun Question.withCategory(category: String): Question = when (this) {
     is Question.TextAnswer -> copy(category = category)
     is Question.GuessWho -> copy(category = category)
     is Question.MapPin -> copy(category = category)
-    is Question.Wager -> copy(category = category, subQuestion = subQuestion.copy(category = category))
     is Question.SpeedRace -> copy(category = category, subQuestion = subQuestion.copy(category = category))
 }

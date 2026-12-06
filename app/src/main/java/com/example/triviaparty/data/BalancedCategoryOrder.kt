@@ -9,7 +9,6 @@ enum class CategoryFormat { QCM, BUZZER, GUESS_WHO, WRITTEN, CHRONOLOGY, SPEED_R
 data class CategoryProfile(val format: CategoryFormat, val subject: String)
 
 fun categoryFormatFor(question: Question): CategoryFormat = when {
-    question is Question.Wager -> categoryFormatFor(question.subQuestion)
     question is Question.GuessWho -> CategoryFormat.GUESS_WHO
     question.isChronologyQuestion() -> CategoryFormat.CHRONOLOGY
     question is Question.TextAnswer -> CategoryFormat.BUZZER
