@@ -190,15 +190,18 @@ class QuestionGenerator(
      */
     fun identify(entity: KbEntity, random: Random = Random.Default): GeneratedQuestion? {
         val image = kb.media.firstOrNull { it.subjectId == entity.id }?.path ?: return null
-        return picture("gen:identify:${entity.id}", entity, image, null, emptySet(), random)
+        return picture(pictureId(entity.id, image), entity, image, null, emptySet(), random)
     }
+
+    /** One id per picture, the same whichever way it is built, and stable when another picture is added or excluded. */
+    private fun pictureId(entityId: String, path: String) = "gen:identify:$entityId:$path"
 
     /** One question per picture; how it is shown (whole, or uncovered under a hint) is up to the game. */
     private fun pictureQuestions(random: Random): List<GeneratedQuestion> =
         kb.media.groupBy { it.subjectId }.flatMap { (id, list) ->
             val entity = kb.entitiesById[id] ?: return@flatMap emptyList()
-            list.mapIndexedNotNull { index, m ->
-                picture("gen:identify:$id${if (index == 0) "" else ":$index"}", entity, m.path, null, emptySet(), random)
+            list.mapNotNull { m ->
+                picture(pictureId(id, m.path), entity, m.path, null, emptySet(), random)
             }
         }
 
@@ -266,10 +269,12 @@ class QuestionGenerator(
         val (key, entities) = eligible.random(random)
         val label = key.first
         val pool = entities.map { it.id }.toSet()
-        val questions = entities.shuffled(random).take(count).mapNotNull { e ->
-            val m = kb.media.filter { it.subjectId == e.id }.random(random)
-            picture("gen:identify:${e.id}:${m.path}", e, m.path, label, pool, random)
-        }
+        // A thing that cannot be asked (its prompt names it) is replaced by the next one of the category.
+        val questions = entities.shuffled(random).asSequence().mapNotNull { e ->
+            val list = kb.media.filter { it.subjectId == e.id }
+            val index = list.indices.random(random)
+            picture(pictureId(e.id, list[index].path), e, list[index].path, label, pool, random)
+        }.take(count).toList()
         if (questions.size < count) return null
         return PictureRound(label, RevealEffect.ALL.random(random), RevealEffect.STEPS, questions)
     }
@@ -423,7 +428,9 @@ class QuestionGenerator(
         if (near.size < choiceCount - 1) {
             // Anyone ever linked to the country is left out here, so none of these can be right.
             val fact = kb.factsBySubject[answer.id].orEmpty().firstOrNull { it.predicate == "leader_of" && it.targetId == country.id }
-            near += distractors(answer, country, random, fact, limit = choiceCount - 1 - near.size)
+            // Someone in office during the asked years is right too, whether or not a fact links them to the country.
+            near += distractors(answer, country, random, fact, limit = Int.MAX_VALUE)
+                .filter { it.id !in present }.take(choiceCount - 1 - near.size)
         }
         if (near.size < choiceCount - 1) return null
         val options = (near.map { plainName(it) } + shown).shuffled(random)

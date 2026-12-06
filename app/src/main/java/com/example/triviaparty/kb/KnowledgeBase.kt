@@ -17,7 +17,9 @@ class KnowledgeBase(
     val circles: List<KbCircle> = emptyList(),
     val terms: List<KbTerm> = emptyList(),
     /** Ids of original questions that are picture puzzles (puzzles.json): replayed as written. */
-    val puzzles: List<String> = emptyList()
+    val puzzles: List<String> = emptyList(),
+    /** Optional files that exist but could not be read, found while loading (reported by [validate]). */
+    val loadProblems: List<String> = emptyList()
 ) {
     val entitiesById: Map<String, KbEntity> = entities.associateBy { it.id }
     val categoriesById: Map<String, KbCategory> = categories.associateBy { it.id }
@@ -52,7 +54,7 @@ class KnowledgeBase(
      * the seed's REPORT.md says passed when it was produced.
      */
     fun validate(): List<String> {
-        val problems = mutableListOf<String>()
+        val problems = loadProblems.toMutableList()
         fun duplicates(label: String, ids: List<String>) {
             if (ids.distinct().size != ids.size) problems += "duplicate $label ids"
         }
@@ -83,7 +85,6 @@ class KnowledgeBase(
         definitions.filter { it.id !in entitiesById }.forEach { problems += "definition of unknown entity ${it.id}" }
         riddles.filter { it.id !in entitiesById }.forEach { problems += "riddle of unknown entity ${it.id}" }
         val questionIds = questions.map { it.id }.toSet()
-        val paths = media.map { it.path }.toSet()
         riddles.flatMap { it.covers }.filter { it !in questionIds }.forEach { problems += "riddle covers unknown question $it" }
         circles.forEach { c -> c.members.filter { it !in entitiesById }.forEach { problems += "circle ${c.id}: unknown $it" } }
         terms.flatMap { listOf(it.leader, it.country) }.distinct().filter { it !in entitiesById }.forEach { problems += "term: unknown $it" }
@@ -139,7 +140,8 @@ class KnowledgeBase(
 
             val questions = json.decodeFromString(ListSerializer(KbQuestion.serializer()), read("questions.json"))
                 .map { q -> q.copy(subjectIds = q.subjectIds.filter { it !in dropped }.map(::target).distinct()) }
-            val puzzles = puzzles(read)
+            val loadProblems = mutableListOf<String>()
+            val puzzles = puzzles(read, loadProblems)
             // A rebus drawn for "Arc-en-ciel" is not a picture of any rainbow, or of the character of that name.
             val puzzleImages = questions.filter { it.id in puzzles }.mapNotNull { puzzlePresentation(it)?.imageUrl }.toSet()
 
@@ -159,9 +161,10 @@ class KnowledgeBase(
                 },
                 riddles = riddles(read).filter { it.id !in dropped }.map { it.copy(id = target(it.id), exclude = it.exclude.map(::target)) },
                 circles = circles(read).map { c -> c.copy(members = c.members.filter { it !in dropped }.map(::target)) },
-                terms = terms(read).filter { it.leader !in dropped && it.country !in dropped }
+                terms = terms(read, loadProblems).filter { it.leader !in dropped && it.country !in dropped }
                     .map { it.copy(leader = target(it.leader), country = target(it.country)) },
-                puzzles = puzzles
+                puzzles = puzzles,
+                loadProblems = loadProblems
             )
         }
 
@@ -176,14 +179,19 @@ class KnowledgeBase(
             question.presentations.firstOrNull { it.kind == "textAnswer" && !it.imageUrl.isNullOrBlank() }
 
         /** Picture puzzles kept from the original questions (puzzles.json, optional). */
-        private fun puzzles(read: (String) -> String): List<String> =
-            runCatching { json.decodeFromString(ListSerializer(String.serializer()), read("puzzles.json")) }
-                .getOrDefault(emptyList())
+        private fun puzzles(read: (String) -> String, problems: MutableList<String>): List<String> =
+            optionalList(read, "puzzles.json", String.serializer(), problems)
+
+        /** A missing optional file is empty; one that exists but does not parse is a problem, not silence. */
+        private fun <T> optionalList(read: (String) -> String, name: String, item: kotlinx.serialization.KSerializer<T>, problems: MutableList<String>): List<T> {
+            val text = runCatching { read(name) }.getOrNull() ?: return emptyList()
+            return runCatching { json.decodeFromString(ListSerializer(item), text) }
+                .getOrElse { problems += "$name does not parse: ${it.message?.lineSequence()?.firstOrNull()}"; emptyList() }
+        }
 
         /** Years in office and period questions (terms.json, optional). */
-        private fun terms(read: (String) -> String): List<KbTerm> =
-            runCatching { json.decodeFromString(ListSerializer(KbTerm.serializer()), read("terms.json")) }
-                .getOrDefault(emptyList())
+        private fun terms(read: (String) -> String, problems: MutableList<String>): List<KbTerm> =
+            optionalList(read, "terms.json", KbTerm.serializer(), problems)
 
         /** Finer groups of people and characters (circles.json, optional). */
         private fun circles(read: (String) -> String): List<KbCircle> =

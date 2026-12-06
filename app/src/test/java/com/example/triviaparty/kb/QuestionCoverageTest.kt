@@ -29,9 +29,32 @@ class QuestionCoverageTest {
     private val review = File("../game-library/kb-seed/review/revue_orphelines_reponses.csv")
 
     /** Original questions the review of the orphans marked "drop". */
-    private fun retired(): Set<String> = if (!review.exists()) emptySet() else review.readLines(Charsets.UTF_8)
-        .map { line -> line.trim().removeSurrounding("\"").split("\";\"") }
-        .filter { it.size >= 6 && it[5] == "drop" }.map { it[2] }.toSet()
+    private fun retired(): Set<String> {
+        assertTrue("review file missing: ${review.absolutePath}", review.exists())
+        return csvRows(review.readText(Charsets.UTF_8)).filter { it.size >= 6 && it[5] == "drop" }.map { it[2] }.toSet()
+    }
+
+    /** Semicolon-separated rows with quoted fields, which may hold semicolons, doubled quotes and line breaks. */
+    private fun csvRows(text: String): List<List<String>> {
+        val rows = mutableListOf<List<String>>()
+        var row = mutableListOf<String>()
+        val field = StringBuilder()
+        var quoted = false
+        var i = 0
+        while (i < text.length) {
+            val c = text[i]
+            when {
+                quoted && c == '"' && text.getOrNull(i + 1) == '"' -> { field.append('"'); i++ }
+                c == '"' -> quoted = !quoted
+                !quoted && c == ';' -> { row += field.toString(); field.clear() }
+                !quoted && c == '\n' -> { row += field.toString().trimEnd('\r'); field.clear(); rows += row; row = mutableListOf() }
+                else -> field.append(c)
+            }
+            i++
+        }
+        if (field.isNotEmpty() || row.isNotEmpty()) { row += field.toString(); rows += row }
+        return rows
+    }
 
     private fun words(text: String) = " " + AnswerMatcher.key(text.replace(Regex("""[^\p{L}\p{N}'’]+"""), " ")) + " "
 

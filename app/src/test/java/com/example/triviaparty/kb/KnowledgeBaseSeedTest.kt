@@ -14,6 +14,25 @@ class KnowledgeBaseSeedTest {
     }
 
     @Test
+    fun anOptionalFileThatDoesNotParseIsReportedNotIgnored() {
+        val dir = File("src/main/assets/kb-seed")
+        val broken = KnowledgeBase.fromSeed { name ->
+            if (name == "terms.json") """[{"leader": 1,""" else File(dir, name).readText(Charsets.UTF_8)
+        }
+        assertTrue(broken.validate().any { it.startsWith("terms.json does not parse") })
+        assertTrue(kb.validate().none { it.contains("does not parse") })
+    }
+
+    @Test
+    fun everyPictureOverlayPathExistsInTheSeedMedia() {
+        val dir = File("src/main/assets/kb-seed")
+        val seedPaths = Regex(""""path": "([^"]+)"""").findAll(File(dir, "media.json").readText(Charsets.UTF_8)).map { it.groupValues[1] }.toSet()
+        val overlay = Regex(""""path": "([^"]+)"""").findAll(File(dir, "media_subjects.json").readText(Charsets.UTF_8)).map { it.groupValues[1] }.toList()
+        assertTrue("paths read: ${seedPaths.size} seed, ${overlay.size} overlay", seedPaths.size > 100 && overlay.isNotEmpty())
+        assertTrue(overlay.filter { it !in seedPaths }.toString(), overlay.all { it in seedPaths })
+    }
+
+    @Test
     fun seedHasTheDocumentedSizes() {
         assertEquals(32, kb.categories.size)
         assertEquals(2157, kb.entities.size) // seed plus added entities, less dropped and merged ones
