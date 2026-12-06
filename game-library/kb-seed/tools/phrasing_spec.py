@@ -61,7 +61,7 @@ RULES={
  'same_person_as':[{'when':{},'target':"Quelle est l’autre identité {de_s} ?",'subject':"Quelle est l’autre identité {de_t} ?"}],
  'appears_in':[{'when':{},'target':"Dans quelle œuvre apparaît {s} ?",'subject':"Quel personnage apparaît dans {t} ?"}],
  'part_of_franchise':[{'when':{},'target':"De quelle série fait partie {s} ?",'subject':"Quel personnage fait partie de l’univers {de_t} ?"}],
- 'capital_of':[{"when": {"targetType": ["region", "province"]}, "target": "De quelle province ou de quel territoire {s} est-elle la capitale ?", "subject": "Quelle est la capitale {de_t} ?"},{'when':{},'target':"De quel pays ou peuple {s} est-elle la capitale ?",'subject':"Quelle est la capitale {de_t} ?"}],
+ 'capital_of':[{"when": {"targetType": ["region", "province"]}, "target": "De quelle province ou de quel territoire {s} est-elle la capitale ?", "subject": "Quelle est la capitale {de_t} ?"},{'when':{'targetType':['country']},'target':"De quel pays {s} est-elle la capitale ?",'subject':"Quelle est la capitale {de_t} ?"},{'when':{},'target':"De quel pays ou peuple {s} est-elle la capitale ?",'subject':"Quelle est la capitale {de_t} ?"}],
  'named_after':[{'when':{},'target':"Quelle personnalité a donné son nom {a_s} ?",'subject':"Quel lieu porte le nom {de_t} ?"}],
  'founded_by':[{'when':{},'target':"Qui a fondé {s} ?",'subject':"Qu’a fondé {t} ?"}],
  'commissioned_by':[{'when':{},'target':"Qui a commandé {s} ?",'subject':"Quel édifice a été commandé par {t} ?"}],

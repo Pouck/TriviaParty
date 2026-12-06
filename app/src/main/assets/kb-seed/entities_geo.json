@@ -1,0 +1,4370 @@
+[
+ {
+  "id": "libye",
+  "type": "country",
+  "label": "Libye",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "tunisie",
+  "type": "country",
+  "label": "Tunisie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "benin",
+  "type": "country",
+  "label": "Bénin",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "burkina-faso",
+  "type": "country",
+  "label": "Burkina Faso",
+  "aliases": [
+   "Burkina"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "cap-vert",
+  "type": "country",
+  "label": "Cap-Vert",
+  "aliases": [
+   "Cabo Verde"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "cote-d-ivoire",
+  "type": "country",
+  "label": "Côte d’Ivoire",
+  "aliases": [
+   "Ivory Coast"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "gambie",
+  "type": "country",
+  "label": "Gambie",
+  "aliases": [
+   "Gambia"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "ghana",
+  "type": "country",
+  "label": "Ghana",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "guinee",
+  "type": "country",
+  "label": "Guinée",
+  "aliases": [
+   "Guinée-Conakry"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "guinee-bissau",
+  "type": "country",
+  "label": "Guinée-Bissau",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "liberia",
+  "type": "country",
+  "label": "Libéria",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "mauritanie",
+  "type": "country",
+  "label": "Mauritanie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "niger",
+  "type": "country",
+  "label": "Niger",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "nigeria",
+  "type": "country",
+  "label": "Nigeria",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "senegal",
+  "type": "country",
+  "label": "Sénégal",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "sierra-leone",
+  "type": "country",
+  "label": "Sierra Leone",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "togo",
+  "type": "country",
+  "label": "Togo",
+  "aliases": [
+   "Lome"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "cameroun",
+  "type": "country",
+  "label": "Cameroun",
+  "aliases": [
+   "Cameroon"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "republique-centrafricaine",
+  "type": "country",
+  "label": "République centrafricaine",
+  "aliases": [
+   "Centrafrique",
+   "RCA"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "tchad",
+  "type": "country",
+  "label": "Tchad",
+  "aliases": [
+   "Chad",
+   "N'Djamena"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "republique-du-congo",
+  "type": "country",
+  "label": "République du Congo",
+  "aliases": [
+   "Congo",
+   "Congo-Brazzaville"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "guinee-equatoriale",
+  "type": "country",
+  "label": "Guinée équatoriale",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "gabon",
+  "type": "country",
+  "label": "Gabon",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "sao-tome-et-principe",
+  "type": "country",
+  "label": "Sao Tomé-et-Principe",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "burundi",
+  "type": "country",
+  "label": "Burundi",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "djibouti",
+  "type": "country",
+  "label": "Djibouti",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "erythree",
+  "type": "country",
+  "label": "Érythrée",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "ethiopie",
+  "type": "country",
+  "label": "Éthiopie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "rwanda",
+  "type": "country",
+  "label": "Rwanda",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "soudan-du-sud",
+  "type": "country",
+  "label": "Soudan du Sud",
+  "aliases": [
+   "Sud-Soudan"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "somalie",
+  "type": "country",
+  "label": "Somalie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "soudan",
+  "type": "country",
+  "label": "Soudan",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "angola",
+  "type": "country",
+  "label": "Angola",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "botswana",
+  "type": "country",
+  "label": "Botswana",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "comores",
+  "type": "country",
+  "label": "Comores",
+  "aliases": [
+   "Union des Comores"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "eswatini",
+  "type": "country",
+  "label": "Eswatini",
+  "aliases": [
+   "Swaziland"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "lesotho",
+  "type": "country",
+  "label": "Lesotho",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "madagascar",
+  "type": "country",
+  "label": "Madagascar",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "malawi",
+  "type": "country",
+  "label": "Malawi",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "maurice",
+  "type": "country",
+  "label": "Maurice",
+  "aliases": [
+   "Ile Maurice",
+   "Mauritius",
+   "Île Maurice"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "mozambique",
+  "type": "country",
+  "label": "Mozambique",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "namibie",
+  "type": "country",
+  "label": "Namibie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "seychelles",
+  "type": "country",
+  "label": "Seychelles",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "zambie",
+  "type": "country",
+  "label": "Zambie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "zimbabwe",
+  "type": "country",
+  "label": "Zimbabwe",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "albanie",
+  "type": "country",
+  "label": "Albanie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "bielorussie",
+  "type": "country",
+  "label": "Biélorussie",
+  "aliases": [
+   "Belarus",
+   "Bélarus"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "bosnie-herzegovine",
+  "type": "country",
+  "label": "Bosnie-Herzégovine",
+  "aliases": [
+   "Bosnie"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "bulgarie",
+  "type": "country",
+  "label": "Bulgarie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "croatie",
+  "type": "country",
+  "label": "Croatie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "estonie",
+  "type": "country",
+  "label": "Estonie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "finlande",
+  "type": "country",
+  "label": "Finlande",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "islande",
+  "type": "country",
+  "label": "Islande",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "lettonie",
+  "type": "country",
+  "label": "Lettonie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "liechtenstein",
+  "type": "country",
+  "label": "Liechtenstein",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "lituanie",
+  "type": "country",
+  "label": "Lituanie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "macedoine-du-nord",
+  "type": "country",
+  "label": "Macédoine du Nord",
+  "aliases": [
+   "Macedoine",
+   "Macédoine"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "malte",
+  "type": "country",
+  "label": "Malte",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "moldavie",
+  "type": "country",
+  "label": "Moldavie",
+  "aliases": [
+   "Moldova"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "monaco",
+  "type": "country",
+  "label": "Monaco",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "montenegro",
+  "type": "country",
+  "label": "Monténégro",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "roumanie",
+  "type": "country",
+  "label": "Roumanie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "serbie",
+  "type": "country",
+  "label": "Serbie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "slovaquie",
+  "type": "country",
+  "label": "Slovaquie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "slovenie",
+  "type": "country",
+  "label": "Slovénie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "suisse",
+  "type": "country",
+  "label": "Suisse",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "cite-du-vatican-country",
+  "type": "country",
+  "label": "Cité du Vatican",
+  "aliases": [
+   "Saint-Siège",
+   "Vatican"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "chypre",
+  "type": "country",
+  "label": "Chypre",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "afghanistan",
+  "type": "country",
+  "label": "Afghanistan",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "armenie",
+  "type": "country",
+  "label": "Arménie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "azerbaidjan",
+  "type": "country",
+  "label": "Azerbaïdjan",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "bahrein",
+  "type": "country",
+  "label": "Bahreïn",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "bangladesh",
+  "type": "country",
+  "label": "Bangladesh",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "bhoutan",
+  "type": "country",
+  "label": "Bhoutan",
+  "aliases": [
+   "Bhutan"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "brunei",
+  "type": "country",
+  "label": "Brunei",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "georgie",
+  "type": "country",
+  "label": "Géorgie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "indonesie",
+  "type": "country",
+  "label": "Indonésie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "iran",
+  "type": "country",
+  "label": "Iran",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "jordanie",
+  "type": "country",
+  "label": "Jordanie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "koweit",
+  "type": "country",
+  "label": "Koweït",
+  "aliases": [
+   "Kuwait"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "kirghizistan",
+  "type": "country",
+  "label": "Kirghizistan",
+  "aliases": [
+   "Kirghizstan",
+   "Kyrgyzstan"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "laos",
+  "type": "country",
+  "label": "Laos",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "liban",
+  "type": "country",
+  "label": "Liban",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "maldives",
+  "type": "country",
+  "label": "Maldives",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "mongolie",
+  "type": "country",
+  "label": "Mongolie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "birmanie",
+  "type": "country",
+  "label": "Birmanie",
+  "aliases": [
+   "Myanmar"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "nepal",
+  "type": "country",
+  "label": "Népal",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "coree-du-nord",
+  "type": "country",
+  "label": "Corée du Nord",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "oman",
+  "type": "country",
+  "label": "Oman",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "palestine",
+  "type": "country",
+  "label": "Palestine",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "philippines",
+  "type": "country",
+  "label": "Philippines",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "qatar",
+  "type": "country",
+  "label": "Qatar",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "arabie-saoudite",
+  "type": "country",
+  "label": "Arabie saoudite",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "coree-du-sud",
+  "type": "country",
+  "label": "Corée du Sud",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "syrie",
+  "type": "country",
+  "label": "Syrie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "tadjikistan",
+  "type": "country",
+  "label": "Tadjikistan",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "thailande",
+  "type": "country",
+  "label": "Thaïlande",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "timor-oriental",
+  "type": "country",
+  "label": "Timor oriental",
+  "aliases": [
+   "Timor Leste",
+   "Timor-Leste"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "turkmenistan",
+  "type": "country",
+  "label": "Turkménistan",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "ouzbekistan",
+  "type": "country",
+  "label": "Ouzbékistan",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "yemen",
+  "type": "country",
+  "label": "Yémen",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "belize",
+  "type": "country",
+  "label": "Belize",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "costa-rica",
+  "type": "country",
+  "label": "Costa Rica",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "salvador",
+  "type": "country",
+  "label": "Salvador",
+  "aliases": [
+   "El Salvador"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "guatemala",
+  "type": "country",
+  "label": "Guatemala",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "honduras",
+  "type": "country",
+  "label": "Honduras",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "nicaragua",
+  "type": "country",
+  "label": "Nicaragua",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "panama",
+  "type": "country",
+  "label": "Panama",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "antigua-et-barbuda",
+  "type": "country",
+  "label": "Antigua-et-Barbuda",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "bahamas",
+  "type": "country",
+  "label": "Bahamas",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "barbade",
+  "type": "country",
+  "label": "Barbade",
+  "aliases": [
+   "Barbados"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "dominique",
+  "type": "country",
+  "label": "Dominique",
+  "aliases": [
+   "Dominica"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "republique-dominicaine",
+  "type": "country",
+  "label": "République dominicaine",
+  "aliases": [
+   "Rép. dominicaine"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "grenade-country",
+  "type": "country",
+  "label": "Grenade",
+  "aliases": [
+   "Grenada"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "haiti",
+  "type": "country",
+  "label": "Haïti",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "jamaique",
+  "type": "country",
+  "label": "Jamaïque",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "saint-christophe-et-nieves",
+  "type": "country",
+  "label": "Saint-Christophe-et-Niévès",
+  "aliases": [
+   "Saint Kitts et Nevis",
+   "Saint-Kitts-et-Nevis"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "sainte-lucie",
+  "type": "country",
+  "label": "Sainte-Lucie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "saint-vincent-et-les-grenadines",
+  "type": "country",
+  "label": "Saint-Vincent-et-les-Grenadines",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "trinite-et-tobago",
+  "type": "country",
+  "label": "Trinité-et-Tobago",
+  "aliases": [
+   "Trinidad et Tobago"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "bolivie",
+  "type": "country",
+  "label": "Bolivie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "colombie",
+  "type": "country",
+  "label": "Colombie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "guyana",
+  "type": "country",
+  "label": "Guyana",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "paraguay",
+  "type": "country",
+  "label": "Paraguay",
+  "aliases": [
+   "Asunción"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "suriname",
+  "type": "country",
+  "label": "Suriname",
+  "aliases": [
+   "Surinam"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "uruguay",
+  "type": "country",
+  "label": "Uruguay",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "venezuela",
+  "type": "country",
+  "label": "Venezuela",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "nouvelle-zelande",
+  "type": "country",
+  "label": "Nouvelle-Zélande",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "papouasie-nouvelle-guinee",
+  "type": "country",
+  "label": "Papouasie-Nouvelle-Guinée",
+  "aliases": [
+   "Papouasie"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "fidji",
+  "type": "country",
+  "label": "Fidji",
+  "aliases": [
+   "Fiji"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "iles-salomon",
+  "type": "country",
+  "label": "Îles Salomon",
+  "aliases": [
+   "Salomon"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "vanuatu",
+  "type": "country",
+  "label": "Vanuatu",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "samoa",
+  "type": "country",
+  "label": "Samoa",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "tonga",
+  "type": "country",
+  "label": "Tonga",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "tuvalu",
+  "type": "country",
+  "label": "Tuvalu",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "kiribati",
+  "type": "country",
+  "label": "Kiribati",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "nauru",
+  "type": "country",
+  "label": "Nauru",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "palaos",
+  "type": "country",
+  "label": "Palaos",
+  "aliases": [
+   "Palau"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "iles-marshall",
+  "type": "country",
+  "label": "Îles Marshall",
+  "aliases": [
+   "Marshall"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "les"
+ },
+ {
+  "id": "micronesie",
+  "type": "country",
+  "label": "Micronésie",
+  "aliases": [
+   "États fédérés de Micronésie"
+  ],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "kosovo",
+  "type": "country",
+  "label": "Kosovo",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "alger",
+  "type": "city",
+  "label": "Alger",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "caire",
+  "type": "city",
+  "label": "Le Caire",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "tripoli",
+  "type": "city",
+  "label": "Tripoli",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "tunis",
+  "type": "city",
+  "label": "Tunis",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "porto-novo",
+  "type": "city",
+  "label": "Porto-Novo",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "ouagadougou",
+  "type": "city",
+  "label": "Ouagadougou",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "praia",
+  "type": "city",
+  "label": "Praia",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "yamoussoukro",
+  "type": "city",
+  "label": "Yamoussoukro",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "banjul",
+  "type": "city",
+  "label": "Banjul",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "accra",
+  "type": "city",
+  "label": "Accra",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "conakry",
+  "type": "city",
+  "label": "Conakry",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "monrovia",
+  "type": "city",
+  "label": "Monrovia",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "bamako",
+  "type": "city",
+  "label": "Bamako",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "nouakchott",
+  "type": "city",
+  "label": "Nouakchott",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "niamey",
+  "type": "city",
+  "label": "Niamey",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "abuja",
+  "type": "city",
+  "label": "Abuja",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "dakar",
+  "type": "city",
+  "label": "Dakar",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "freetown",
+  "type": "city",
+  "label": "Freetown",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "lome",
+  "type": "city",
+  "label": "Lomé",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "yaounde",
+  "type": "city",
+  "label": "Yaoundé",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "bangui",
+  "type": "city",
+  "label": "Bangui",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "n-djamena",
+  "type": "city",
+  "label": "N’Djaména",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "brazzaville",
+  "type": "city",
+  "label": "Brazzaville",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "malabo",
+  "type": "city",
+  "label": "Malabo",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "libreville",
+  "type": "city",
+  "label": "Libreville",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "sao-tome",
+  "type": "city",
+  "label": "São Tomé",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "gitega",
+  "type": "city",
+  "label": "Gitega",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "asmara",
+  "type": "city",
+  "label": "Asmara",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "nairobi",
+  "type": "city",
+  "label": "Nairobi",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "kigali",
+  "type": "city",
+  "label": "Kigali",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "djouba",
+  "type": "city",
+  "label": "Djouba",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "mogadiscio",
+  "type": "city",
+  "label": "Mogadiscio",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "khartoum",
+  "type": "city",
+  "label": "Khartoum",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "dodoma",
+  "type": "city",
+  "label": "Dodoma",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "kampala",
+  "type": "city",
+  "label": "Kampala",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "luanda",
+  "type": "city",
+  "label": "Luanda",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "gaborone",
+  "type": "city",
+  "label": "Gaborone",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "moroni",
+  "type": "city",
+  "label": "Moroni",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "mbabane",
+  "type": "city",
+  "label": "Mbabane",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "maseru",
+  "type": "city",
+  "label": "Maseru",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "antananarivo",
+  "type": "city",
+  "label": "Antananarivo",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "lilongwe",
+  "type": "city",
+  "label": "Lilongwe",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "port-louis",
+  "type": "city",
+  "label": "Port-Louis",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "maputo",
+  "type": "city",
+  "label": "Maputo",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "windhoek",
+  "type": "city",
+  "label": "Windhoek",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "pretoria",
+  "type": "city",
+  "label": "Pretoria",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "lusaka",
+  "type": "city",
+  "label": "Lusaka",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "harare",
+  "type": "city",
+  "label": "Harare",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "tirana",
+  "type": "city",
+  "label": "Tirana",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "minsk",
+  "type": "city",
+  "label": "Minsk",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "sarajevo",
+  "type": "city",
+  "label": "Sarajevo",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "sofia",
+  "type": "city",
+  "label": "Sofia",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "zagreb",
+  "type": "city",
+  "label": "Zagreb",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "tallinn",
+  "type": "city",
+  "label": "Tallinn",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "helsinki",
+  "type": "city",
+  "label": "Helsinki",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "reykjavik",
+  "type": "city",
+  "label": "Reykjavik",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "vaduz",
+  "type": "city",
+  "label": "Vaduz",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "vilnius",
+  "type": "city",
+  "label": "Vilnius",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "skopje",
+  "type": "city",
+  "label": "Skopje",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "valette",
+  "type": "city",
+  "label": "La Valette",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "chisinau",
+  "type": "city",
+  "label": "Chisinau",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "podgorica",
+  "type": "city",
+  "label": "Podgorica",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "belgrade",
+  "type": "city",
+  "label": "Belgrade",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "bratislava",
+  "type": "city",
+  "label": "Bratislava",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "ljubljana",
+  "type": "city",
+  "label": "Ljubljana",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "stockholm",
+  "type": "city",
+  "label": "Stockholm",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "berne",
+  "type": "city",
+  "label": "Berne",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "kiev",
+  "type": "city",
+  "label": "Kiev",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "nicosie",
+  "type": "city",
+  "label": "Nicosie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "erevan",
+  "type": "city",
+  "label": "Erevan",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "bakou",
+  "type": "city",
+  "label": "Bakou",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "manama",
+  "type": "city",
+  "label": "Manama",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "dacca",
+  "type": "city",
+  "label": "Dacca",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "thimphou",
+  "type": "city",
+  "label": "Thimphou",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "bandar-seri-begawan",
+  "type": "city",
+  "label": "Bandar Seri Begawan",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "phnom-penh",
+  "type": "city",
+  "label": "Phnom Penh",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "tbilissi",
+  "type": "city",
+  "label": "Tbilissi",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "new-delhi",
+  "type": "city",
+  "label": "New Delhi",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "jakarta",
+  "type": "city",
+  "label": "Jakarta",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "teheran",
+  "type": "city",
+  "label": "Téhéran",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "amman",
+  "type": "city",
+  "label": "Amman",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "astana",
+  "type": "city",
+  "label": "Astana",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "bichkek",
+  "type": "city",
+  "label": "Bichkek",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "vientiane",
+  "type": "city",
+  "label": "Vientiane",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "male",
+  "type": "city",
+  "label": "Malé",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "oulan-bator",
+  "type": "city",
+  "label": "Oulan-Bator",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "naypyidaw",
+  "type": "city",
+  "label": "Naypyidaw",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "katmandou",
+  "type": "city",
+  "label": "Katmandou",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "pyongyang",
+  "type": "city",
+  "label": "Pyongyang",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "mascate",
+  "type": "city",
+  "label": "Mascate",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "islamabad",
+  "type": "city",
+  "label": "Islamabad",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "manille",
+  "type": "city",
+  "label": "Manille",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "doha",
+  "type": "city",
+  "label": "Doha",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "riyad",
+  "type": "city",
+  "label": "Riyad",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "seoul",
+  "type": "city",
+  "label": "Séoul",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "colombo",
+  "type": "city",
+  "label": "Colombo",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "damas",
+  "type": "city",
+  "label": "Damas",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "douchanbe",
+  "type": "city",
+  "label": "Douchanbé",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "dili",
+  "type": "city",
+  "label": "Dili",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "ankara",
+  "type": "city",
+  "label": "Ankara",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "achgabat",
+  "type": "city",
+  "label": "Achgabat",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "abou-dabi",
+  "type": "city",
+  "label": "Abou Dabi",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "tachkent",
+  "type": "city",
+  "label": "Tachkent",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "hanoi",
+  "type": "city",
+  "label": "Hanoï",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "sanaa",
+  "type": "city",
+  "label": "Sanaa",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "belmopan",
+  "type": "city",
+  "label": "Belmopan",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "san-salvador",
+  "type": "city",
+  "label": "San Salvador",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "tegucigalpa",
+  "type": "city",
+  "label": "Tégucigalpa",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "managua",
+  "type": "city",
+  "label": "Managua",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "saint-john-s",
+  "type": "city",
+  "label": "Saint John’s",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "nassau",
+  "type": "city",
+  "label": "Nassau",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "bridgetown",
+  "type": "city",
+  "label": "Bridgetown",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "havane",
+  "type": "city",
+  "label": "La Havane",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "roseau",
+  "type": "city",
+  "label": "Roseau",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "saint-domingue",
+  "type": "city",
+  "label": "Saint-Domingue",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "saint-georges",
+  "type": "city",
+  "label": "Saint-Georges",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "kingston",
+  "type": "city",
+  "label": "Kingston",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "basseterre",
+  "type": "city",
+  "label": "Basseterre",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "castries",
+  "type": "city",
+  "label": "Castries",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "kingstown",
+  "type": "city",
+  "label": "Kingstown",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "port-d-espagne",
+  "type": "city",
+  "label": "Port-d’Espagne",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "buenos-aires",
+  "type": "city",
+  "label": "Buenos Aires",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "bogota",
+  "type": "city",
+  "label": "Bogota",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "quito",
+  "type": "city",
+  "label": "Quito",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "georgetown",
+  "type": "city",
+  "label": "Georgetown",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "asuncion",
+  "type": "city",
+  "label": "Asuncion",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "paramaribo",
+  "type": "city",
+  "label": "Paramaribo",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "montevideo",
+  "type": "city",
+  "label": "Montevideo",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "wellington",
+  "type": "city",
+  "label": "Wellington",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "port-moresby",
+  "type": "city",
+  "label": "Port Moresby",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "suva",
+  "type": "city",
+  "label": "Suva",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "honiara",
+  "type": "city",
+  "label": "Honiara",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "port-vila",
+  "type": "city",
+  "label": "Port-Vila",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "apia",
+  "type": "city",
+  "label": "Apia",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "nuku-alofa",
+  "type": "city",
+  "label": "Nuku’alofa",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "funafuti",
+  "type": "city",
+  "label": "Funafuti",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "tarawa-sud",
+  "type": "city",
+  "label": "Tarawa-Sud",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "yaren",
+  "type": "city",
+  "label": "Yaren",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "ngerulmud",
+  "type": "city",
+  "label": "Ngerulmud",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "majuro",
+  "type": "city",
+  "label": "Majuro",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "palikir",
+  "type": "city",
+  "label": "Palikir",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "alabama",
+  "type": "region",
+  "label": "Alabama",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "alaska",
+  "type": "region",
+  "label": "Alaska",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "arizona",
+  "type": "region",
+  "label": "Arizona",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "arkansas",
+  "type": "region",
+  "label": "Arkansas",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "californie",
+  "type": "region",
+  "label": "Californie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "colorado",
+  "type": "region",
+  "label": "Colorado",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "connecticut",
+  "type": "region",
+  "label": "Connecticut",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "delaware",
+  "type": "region",
+  "label": "Delaware",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "floride",
+  "type": "region",
+  "label": "Floride",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "etat-de-georgie",
+  "type": "region",
+  "label": "État de Géorgie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "hawai",
+  "type": "region",
+  "label": "Hawaï",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "idaho",
+  "type": "region",
+  "label": "Idaho",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "illinois",
+  "type": "region",
+  "label": "Illinois",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "indiana",
+  "type": "region",
+  "label": "Indiana",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "kansas",
+  "type": "region",
+  "label": "Kansas",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "kentucky",
+  "type": "region",
+  "label": "Kentucky",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "louisiane",
+  "type": "region",
+  "label": "Louisiane",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "maine",
+  "type": "region",
+  "label": "Maine",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "maryland",
+  "type": "region",
+  "label": "Maryland",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "massachusetts",
+  "type": "region",
+  "label": "Massachusetts",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "michigan",
+  "type": "region",
+  "label": "Michigan",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "minnesota",
+  "type": "region",
+  "label": "Minnesota",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "missouri",
+  "type": "region",
+  "label": "Missouri",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "montana",
+  "type": "region",
+  "label": "Montana",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "nebraska",
+  "type": "region",
+  "label": "Nebraska",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "nevada",
+  "type": "region",
+  "label": "Nevada",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "new-hampshire",
+  "type": "region",
+  "label": "New Hampshire",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "new-jersey",
+  "type": "region",
+  "label": "New Jersey",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "nouveau-mexique",
+  "type": "region",
+  "label": "Nouveau-Mexique",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "new-york",
+  "type": "region",
+  "label": "New York",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "caroline-du-nord",
+  "type": "region",
+  "label": "Caroline du Nord",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "dakota-du-nord",
+  "type": "region",
+  "label": "Dakota du Nord",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "ohio",
+  "type": "region",
+  "label": "Ohio",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "oklahoma",
+  "type": "region",
+  "label": "Oklahoma",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "oregon",
+  "type": "region",
+  "label": "Oregon",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "rhode-island",
+  "type": "region",
+  "label": "Rhode Island",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "caroline-du-sud",
+  "type": "region",
+  "label": "Caroline du Sud",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "dakota-du-sud",
+  "type": "region",
+  "label": "Dakota du Sud",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "tennessee",
+  "type": "region",
+  "label": "Tennessee",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "texas",
+  "type": "region",
+  "label": "Texas",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "utah",
+  "type": "region",
+  "label": "Utah",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "vermont",
+  "type": "region",
+  "label": "Vermont",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "virginie",
+  "type": "region",
+  "label": "Virginie",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "washington-region",
+  "type": "region",
+  "label": "Washington",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "virginie-occidentale",
+  "type": "region",
+  "label": "Virginie-Occidentale",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "wisconsin",
+  "type": "region",
+  "label": "Wisconsin",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "wyoming",
+  "type": "region",
+  "label": "Wyoming",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "alberta",
+  "type": "province",
+  "label": "Alberta",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "l’"
+ },
+ {
+  "id": "manitoba",
+  "type": "province",
+  "label": "Manitoba",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "le"
+ },
+ {
+  "id": "nouvelle-ecosse",
+  "type": "province",
+  "label": "Nouvelle-Écosse",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": "la"
+ },
+ {
+  "id": "juneau",
+  "type": "city",
+  "label": "Juneau",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "phoenix",
+  "type": "city",
+  "label": "Phoenix",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "little-rock",
+  "type": "city",
+  "label": "Little Rock",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "sacramento",
+  "type": "city",
+  "label": "Sacramento",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "denver",
+  "type": "city",
+  "label": "Denver",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "hartford",
+  "type": "city",
+  "label": "Hartford",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "dover",
+  "type": "city",
+  "label": "Dover",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "tallahassee",
+  "type": "city",
+  "label": "Tallahassee",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "atlanta",
+  "type": "city",
+  "label": "Atlanta",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "boise",
+  "type": "city",
+  "label": "Boise",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "springfield",
+  "type": "city",
+  "label": "Springfield",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "indianapolis",
+  "type": "city",
+  "label": "Indianapolis",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "des-moines",
+  "type": "city",
+  "label": "Des Moines",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "topeka",
+  "type": "city",
+  "label": "Topeka",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "frankfort",
+  "type": "city",
+  "label": "Frankfort",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "baton-rouge",
+  "type": "city",
+  "label": "Bâton-Rouge",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "augusta",
+  "type": "city",
+  "label": "Augusta",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "annapolis",
+  "type": "city",
+  "label": "Annapolis",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "boston",
+  "type": "city",
+  "label": "Boston",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "lansing",
+  "type": "city",
+  "label": "Lansing",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "saint-paul",
+  "type": "city",
+  "label": "Saint Paul",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "jackson",
+  "type": "city",
+  "label": "Jackson",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "jefferson-city",
+  "type": "city",
+  "label": "Jefferson City",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "helena",
+  "type": "city",
+  "label": "Helena",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "lincoln",
+  "type": "city",
+  "label": "Lincoln",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "carson-city",
+  "type": "city",
+  "label": "Carson City",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "concord",
+  "type": "city",
+  "label": "Concord",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "trenton",
+  "type": "city",
+  "label": "Trenton",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "santa-fe",
+  "type": "city",
+  "label": "Santa Fe",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "albany",
+  "type": "city",
+  "label": "Albany",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "raleigh",
+  "type": "city",
+  "label": "Raleigh",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "bismarck",
+  "type": "city",
+  "label": "Bismarck",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "columbus",
+  "type": "city",
+  "label": "Columbus",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "oklahoma-city",
+  "type": "city",
+  "label": "Oklahoma City",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "salem",
+  "type": "city",
+  "label": "Salem",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "harrisburg",
+  "type": "city",
+  "label": "Harrisburg",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "providence",
+  "type": "city",
+  "label": "Providence",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "columbia",
+  "type": "city",
+  "label": "Columbia",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "pierre-city",
+  "type": "city",
+  "label": "Pierre",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "nashville",
+  "type": "city",
+  "label": "Nashville",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "austin",
+  "type": "city",
+  "label": "Austin",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "salt-lake-city",
+  "type": "city",
+  "label": "Salt Lake City",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "montpelier",
+  "type": "city",
+  "label": "Montpelier",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "richmond",
+  "type": "city",
+  "label": "Richmond",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "olympia-city",
+  "type": "city",
+  "label": "Olympia",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "charleston",
+  "type": "city",
+  "label": "Charleston",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "madison",
+  "type": "city",
+  "label": "Madison",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "cheyenne",
+  "type": "city",
+  "label": "Cheyenne",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "edmonton",
+  "type": "city",
+  "label": "Edmonton",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "fredericton",
+  "type": "city",
+  "label": "Fredericton",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "st-john-s",
+  "type": "city",
+  "label": "St. John’s",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "halifax",
+  "type": "city",
+  "label": "Halifax",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "yellowknife",
+  "type": "city",
+  "label": "Yellowknife",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "charlottetown",
+  "type": "city",
+  "label": "Charlottetown",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "quebec",
+  "type": "city",
+  "label": "Québec",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "regina",
+  "type": "city",
+  "label": "Regina",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ },
+ {
+  "id": "whitehorse",
+  "type": "city",
+  "label": "Whitehorse",
+  "aliases": [],
+  "categoryIds": [
+   "geography"
+  ],
+  "verified": false,
+  "article": ""
+ }
+]

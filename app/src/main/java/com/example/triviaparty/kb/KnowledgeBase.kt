@@ -19,7 +19,8 @@ class KnowledgeBase(
     /** Ids of original questions that are picture puzzles (puzzles.json): replayed as written. */
     val puzzles: List<String> = emptyList(),
     /** Optional files that exist but could not be read, found while loading (reported by [validate]). */
-    val loadProblems: List<String> = emptyList()
+    val loadProblems: List<String> = emptyList(),
+    val maps: List<KbMap> = emptyList()
 ) {
     val entitiesById: Map<String, KbEntity> = entities.associateBy { it.id }
     val categoriesById: Map<String, KbCategory> = categories.associateBy { it.id }
@@ -81,6 +82,13 @@ class KnowledgeBase(
         media.forEach { m ->
             if (m.subjectId !in entitiesById) problems += "media ${m.path}: unknown subject ${m.subjectId}"
             m.questionIds.filter { it !in questionsById }.forEach { problems += "media ${m.path}: unknown question $it" }
+        }
+        maps.forEach { m ->
+            m.regions.forEach { r ->
+                if (r.id !in entitiesById) problems += "map ${m.id}: region of unknown entity ${r.id}"
+                (r.neighbours + r.towards.values).filter { it !in entitiesById }.forEach { problems += "map ${m.id}: ${r.id} has unknown neighbour $it" }
+            }
+            if (m.regions.map { it.id }.distinct().size != m.regions.size) problems += "map ${m.id}: duplicate regions"
         }
         definitions.filter { it.id !in entitiesById }.forEach { problems += "definition of unknown entity ${it.id}" }
         riddles.filter { it.id !in entitiesById }.forEach { problems += "riddle of unknown entity ${it.id}" }
@@ -164,7 +172,8 @@ class KnowledgeBase(
                 terms = terms(read, loadProblems).filter { it.leader !in dropped && it.country !in dropped }
                     .map { it.copy(leader = target(it.leader), country = target(it.country)) },
                 puzzles = puzzles,
-                loadProblems = loadProblems
+                loadProblems = loadProblems,
+                maps = maps(read, loadProblems)
             )
         }
 
@@ -179,6 +188,13 @@ class KnowledgeBase(
             question.presentations.firstOrNull { it.kind == "textAnswer" && !it.imageUrl.isNullOrBlank() }
 
         /** Picture puzzles kept from the original questions (puzzles.json, optional). */
+        /** Maps of countries, states and provinces (maps.json, optional). */
+        private fun maps(read: (String) -> String, problems: MutableList<String>): List<KbMap> {
+            val text = runCatching { read("maps.json") }.getOrNull() ?: return emptyList()
+            return runCatching { json.decodeFromString(KbMaps.serializer(), text).maps }
+                .getOrElse { problems += "maps.json does not parse: ${it.message?.lineSequence()?.firstOrNull()}"; emptyList() }
+        }
+
         private fun puzzles(read: (String) -> String, problems: MutableList<String>): List<String> =
             optionalList(read, "puzzles.json", String.serializer(), problems)
 
@@ -234,13 +250,15 @@ class KnowledgeBase(
 
         /** Entities added on top of the seed (entities_extra.json, optional), e.g. creators the facts refer to. */
         private fun extraEntities(read: (String) -> String): List<KbEntity> =
-            runCatching { json.decodeFromString(ListSerializer(KbEntity.serializer()), read("entities_extra.json")) }
-                .getOrDefault(emptyList())
+            listOf("entities_extra.json", "entities_geo.json").flatMap { name ->
+                runCatching { json.decodeFromString(ListSerializer(KbEntity.serializer()), read(name)) }.getOrDefault(emptyList())
+            }
 
         /** Facts added on top of the seed (facts_extra.json, optional); the seed file is never edited. */
         private fun extraFacts(read: (String) -> String): List<KbFact> =
-            runCatching { json.decodeFromString(ListSerializer(KbFact.serializer()), read("facts_extra.json")) }
-                .getOrDefault(emptyList())
+            listOf("facts_extra.json", "facts_geo.json").flatMap { name ->
+                runCatching { json.decodeFromString(ListSerializer(KbFact.serializer()), read(name)) }.getOrDefault(emptyList())
+            }
 
         /** Entities removed from the lab (dropped.json, optional): answers that are sentences, not things. */
         private fun droppedIds(read: (String) -> String): Set<String> =
@@ -248,8 +266,13 @@ class KnowledgeBase(
                 .getOrDefault(emptyList()).toSet()
 
         private fun nameOverrides(read: (String) -> String): Map<String, KbNameOverride> =
-            runCatching { json.decodeFromString(ListSerializer(KbNameOverride.serializer()), read("names.json")) }
-                .getOrDefault(emptyList()).associateBy { it.id }
+            listOf("names.json", "names_geo.json").flatMap { name ->
+                runCatching { json.decodeFromString(ListSerializer(KbNameOverride.serializer()), read(name)) }.getOrDefault(emptyList())
+            }.groupBy { it.id }.mapValues { (_, rows) -> rows.reduce { a, b ->
+                // A row of names_geo.json adds to the reviewed row of the same entity; it never replaces a reviewed name.
+                a.copy(type = a.type ?: b.type, aliases = (a.aliases + b.aliases).distinct(), labelFr = a.labelFr ?: b.labelFr,
+                    article = a.article ?: b.article)
+            } }
 
         /** Loads the seed bundled with the app. */
         fun fromAssets(context: android.content.Context): KnowledgeBase =

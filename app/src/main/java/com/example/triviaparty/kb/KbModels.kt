@@ -156,6 +156,33 @@ data class KbFact(
     val isDated: Boolean get() = year != null
 }
 
+/**
+ * One region of a map (maps.json): a country, a state or a province, linked to its entity by [id].
+ * The forms ([det] "le Kenya", [a] "au Kenya", [de] "du Kenya") are ready for a sentence; [tier] is
+ * "known" for regions asked on their own ("Quel est ce pays ?"). Neighbours and directions are
+ * computed from the borders when the map is built: [towards] gives the one neighbour clearly to
+ * the north, east, south or west, when there is exactly one. [centre] and [label] are points on the
+ * map; [tiny] regions are circled when shown.
+ */
+@Serializable
+data class KbMapRegion(
+    val id: String, val name: String, val det: String, val a: String, val de: String,
+    val tier: String = "other", val landlocked: Boolean = false, val island: Boolean = false,
+    val subregion: String = "", val neighbours: List<String> = emptyList(),
+    val towards: Map<String, String> = emptyMap(), val centre: List<Int> = emptyList(),
+    val label: List<Int> = emptyList(), val tiny: Boolean = false
+)
+
+/** A map (an SVG in assets/kb-seed/maps) whose [regions] are paths with the region's entity id as id. [kind]: pays, etat or province. */
+@Serializable
+data class KbMap(val id: String, val label: String, val kind: String, val svg: String, val width: Int, val height: Int, val regions: List<KbMapRegion>)
+
+@Serializable
+data class KbMaps(val maps: List<KbMap> = emptyList())
+
+/** What a map question shows: the map, the regions to colour, and letters standing on regions. */
+data class MapPrompt(val mapId: String, val highlight: List<String> = emptyList(), val letters: Map<String, String> = emptyMap())
+
 /** The ways the game can uncover a picture. */
 object RevealEffect {
     /** The ways the game can uncover a picture; one is drawn per round, never per picture. */

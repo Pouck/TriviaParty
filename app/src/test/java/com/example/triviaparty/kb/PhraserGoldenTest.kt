@@ -26,7 +26,8 @@ class PhraserGoldenTest {
     }
     private val entities: Map<String, KbEntity> by lazy {
         // The reference Python knows the raw seed only, so the review overlays are left out here.
-        val overlays = setOf("names.json", "merged.json", "facts_removed.json", "dropped.json", "entities_extra.json", "facts_extra.json")
+        val overlays = setOf("names.json", "merged.json", "facts_removed.json", "dropped.json", "entities_extra.json", "facts_extra.json",
+            "entities_geo.json", "names_geo.json", "facts_geo.json")
         val kb = KnowledgeBase.fromSeed { if (it in overlays) "[]" else File(assets, it).readText(Charsets.UTF_8) }
         kb.entitiesById + golden.extraEntities.associateBy { it.id }
     }

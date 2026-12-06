@@ -1,0 +1,7054 @@
+{
+ "maps": [
+  {
+   "id": "afrique",
+   "label": "Afrique",
+   "kind": "pays",
+   "svg": "maps/afrique.svg",
+   "width": 774,
+   "height": 666,
+   "regions": [
+    {
+     "id": "lalgerie",
+     "name": "Algérie",
+     "det": "l’Algérie",
+     "a": "à l’Algérie",
+     "de": "de l’Algérie",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique du Nord",
+     "neighbours": [
+      "libye",
+      "mali",
+      "maroc",
+      "mauritanie",
+      "niger",
+      "tunisie"
+     ],
+     "towards": {},
+     "centre": [
+      258,
+      89
+     ],
+     "label": [
+      266,
+      90
+     ],
+     "tiny": false
+    },
+    {
+     "id": "legypte",
+     "name": "Égypte",
+     "det": "l’Égypte",
+     "a": "à l’Égypte",
+     "de": "de l’Égypte",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique du Nord",
+     "neighbours": [
+      "israel",
+      "libye",
+      "soudan"
+     ],
+     "towards": {
+      "sud": "soudan",
+      "ouest": "libye"
+     },
+     "centre": [
+      503,
+      104
+     ],
+     "label": [
+      500,
+      105
+     ],
+     "tiny": false
+    },
+    {
+     "id": "libye",
+     "name": "Libye",
+     "det": "la Libye",
+     "a": "à la Libye",
+     "de": "de la Libye",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique du Nord",
+     "neighbours": [
+      "lalgerie",
+      "legypte",
+      "niger",
+      "soudan",
+      "tchad",
+      "tunisie"
+     ],
+     "towards": {},
+     "centre": [
+      396,
+      99
+     ],
+     "label": [
+      418,
+      105
+     ],
+     "tiny": false
+    },
+    {
+     "id": "maroc",
+     "name": "Maroc",
+     "det": "le Maroc",
+     "a": "au Maroc",
+     "de": "du Maroc",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique du Nord",
+     "neighbours": [
+      "lalgerie"
+     ],
+     "towards": {},
+     "centre": [
+      158,
+      73
+     ],
+     "label": [
+      181,
+      51
+     ],
+     "tiny": false
+    },
+    {
+     "id": "tunisie",
+     "name": "Tunisie",
+     "det": "la Tunisie",
+     "a": "à la Tunisie",
+     "de": "de la Tunisie",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique du Nord",
+     "neighbours": [
+      "lalgerie",
+      "libye"
+     ],
+     "towards": {},
+     "centre": [
+      320,
+      35
+     ],
+     "label": [
+      320,
+      25
+     ],
+     "tiny": false
+    },
+    {
+     "id": "benin",
+     "name": "Bénin",
+     "det": "le Bénin",
+     "a": "au Bénin",
+     "de": "du Bénin",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [
+      "burkina-faso",
+      "niger",
+      "nigeria",
+      "togo"
+     ],
+     "towards": {},
+     "centre": [
+      255,
+      255
+     ],
+     "label": [
+      256,
+      247
+     ],
+     "tiny": false
+    },
+    {
+     "id": "burkina-faso",
+     "name": "Burkina Faso",
+     "det": "le Burkina Faso",
+     "a": "au Burkina Faso",
+     "de": "du Burkina Faso",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [
+      "benin",
+      "cote-d-ivoire",
+      "ghana",
+      "mali",
+      "niger",
+      "togo"
+     ],
+     "towards": {},
+     "centre": [
+      218,
+      232
+     ],
+     "label": [
+      227,
+      227
+     ],
+     "tiny": false
+    },
+    {
+     "id": "cap-vert",
+     "name": "Cap-Vert",
+     "det": "le Cap-Vert",
+     "a": "au Cap-Vert",
+     "de": "du Cap-Vert",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      21,
+      206
+     ],
+     "label": [
+      21,
+      206
+     ],
+     "tiny": true
+    },
+    {
+     "id": "cote-d-ivoire",
+     "name": "Côte d’Ivoire",
+     "det": "la Côte d’Ivoire",
+     "a": "à la Côte d’Ivoire",
+     "de": "de la Côte d’Ivoire",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [
+      "burkina-faso",
+      "ghana",
+      "guinee",
+      "liberia",
+      "mali"
+     ],
+     "towards": {},
+     "centre": [
+      184,
+      273
+     ],
+     "label": [
+      184,
+      274
+     ],
+     "tiny": false
+    },
+    {
+     "id": "gambie",
+     "name": "Gambie",
+     "det": "la Gambie",
+     "a": "à la Gambie",
+     "de": "de la Gambie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [
+      "senegal"
+     ],
+     "towards": {},
+     "centre": [
+      95,
+      221
+     ],
+     "label": [
+      96,
+      220
+     ],
+     "tiny": true
+    },
+    {
+     "id": "ghana",
+     "name": "Ghana",
+     "det": "le Ghana",
+     "a": "au Ghana",
+     "de": "du Ghana",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [
+      "burkina-faso",
+      "cote-d-ivoire",
+      "togo"
+     ],
+     "towards": {
+      "nord": "burkina-faso",
+      "est": "togo",
+      "ouest": "cote-d-ivoire"
+     },
+     "centre": [
+      223,
+      270
+     ],
+     "label": [
+      223,
+      279
+     ],
+     "tiny": false
+    },
+    {
+     "id": "guinee",
+     "name": "Guinée",
+     "det": "la Guinée",
+     "a": "à la Guinée",
+     "de": "de la Guinée",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [
+      "cote-d-ivoire",
+      "guinee-bissau",
+      "liberia",
+      "mali",
+      "senegal",
+      "sierra-leone"
+     ],
+     "towards": {},
+     "centre": [
+      136,
+      248
+     ],
+     "label": [
+      145,
+      248
+     ],
+     "tiny": false
+    },
+    {
+     "id": "guinee-bissau",
+     "name": "Guinée-Bissau",
+     "det": "la Guinée-Bissau",
+     "a": "à la Guinée-Bissau",
+     "de": "de la Guinée-Bissau",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [
+      "guinee",
+      "senegal"
+     ],
+     "towards": {},
+     "centre": [
+      100,
+      233
+     ],
+     "label": [
+      103,
+      233
+     ],
+     "tiny": false
+    },
+    {
+     "id": "liberia",
+     "name": "Libéria",
+     "det": "le Libéria",
+     "a": "au Libéria",
+     "de": "du Libéria",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [
+      "cote-d-ivoire",
+      "guinee",
+      "sierra-leone"
+     ],
+     "towards": {
+      "est": "cote-d-ivoire"
+     },
+     "centre": [
+      150,
+      284
+     ],
+     "label": [
+      149,
+      284
+     ],
+     "tiny": false
+    },
+    {
+     "id": "mali",
+     "name": "Mali",
+     "det": "le Mali",
+     "a": "au Mali",
+     "de": "du Mali",
+     "tier": "known",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [
+      "burkina-faso",
+      "cote-d-ivoire",
+      "guinee",
+      "lalgerie",
+      "mauritanie",
+      "niger",
+      "senegal"
+     ],
+     "towards": {},
+     "centre": [
+      202,
+      186
+     ],
+     "label": [
+      213,
+      171
+     ],
+     "tiny": false
+    },
+    {
+     "id": "mauritanie",
+     "name": "Mauritanie",
+     "det": "la Mauritanie",
+     "a": "à la Mauritanie",
+     "de": "de la Mauritanie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [
+      "lalgerie",
+      "mali",
+      "senegal"
+     ],
+     "towards": {},
+     "centre": [
+      141,
+      160
+     ],
+     "label": [
+      145,
+      164
+     ],
+     "tiny": false
+    },
+    {
+     "id": "niger",
+     "name": "Niger",
+     "det": "le Niger",
+     "a": "au Niger",
+     "de": "du Niger",
+     "tier": "known",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [
+      "benin",
+      "burkina-faso",
+      "lalgerie",
+      "libye",
+      "mali",
+      "nigeria",
+      "tchad"
+     ],
+     "towards": {},
+     "centre": [
+      318,
+      185
+     ],
+     "label": [
+      328,
+      184
+     ],
+     "tiny": false
+    },
+    {
+     "id": "nigeria",
+     "name": "Nigeria",
+     "det": "le Nigeria",
+     "a": "au Nigeria",
+     "de": "du Nigeria",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [
+      "benin",
+      "cameroun",
+      "niger",
+      "tchad"
+     ],
+     "towards": {
+      "ouest": "benin"
+     },
+     "centre": [
+      307,
+      256
+     ],
+     "label": [
+      301,
+      256
+     ],
+     "tiny": false
+    },
+    {
+     "id": "senegal",
+     "name": "Sénégal",
+     "det": "le Sénégal",
+     "a": "au Sénégal",
+     "de": "du Sénégal",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [
+      "gambie",
+      "guinee",
+      "guinee-bissau",
+      "mali",
+      "mauritanie"
+     ],
+     "towards": {},
+     "centre": [
+      104,
+      213
+     ],
+     "label": [
+      98,
+      206
+     ],
+     "tiny": false
+    },
+    {
+     "id": "sierra-leone",
+     "name": "Sierra Leone",
+     "det": "la Sierra Leone",
+     "a": "à la Sierra Leone",
+     "de": "de la Sierra Leone",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [
+      "guinee",
+      "liberia"
+     ],
+     "towards": {},
+     "centre": [
+      128,
+      265
+     ],
+     "label": [
+      128,
+      265
+     ],
+     "tiny": false
+    },
+    {
+     "id": "togo",
+     "name": "Togo",
+     "det": "le Togo",
+     "a": "au Togo",
+     "de": "du Togo",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Ouest",
+     "neighbours": [
+      "benin",
+      "burkina-faso",
+      "ghana"
+     ],
+     "towards": {},
+     "centre": [
+      243,
+      265
+     ],
+     "label": [
+      243,
+      262
+     ],
+     "tiny": false
+    },
+    {
+     "id": "cameroun",
+     "name": "Cameroun",
+     "det": "le Cameroun",
+     "a": "au Cameroun",
+     "de": "du Cameroun",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique centrale",
+     "neighbours": [
+      "gabon",
+      "guinee-equatoriale",
+      "nigeria",
+      "republique-centrafricaine",
+      "republique-du-congo",
+      "tchad"
+     ],
+     "towards": {},
+     "centre": [
+      349,
+      291
+     ],
+     "label": [
+      345,
+      301
+     ],
+     "tiny": false
+    },
+    {
+     "id": "republique-centrafricaine",
+     "name": "République centrafricaine",
+     "det": "la République centrafricaine",
+     "a": "à la République centrafricaine",
+     "de": "de la République centrafricaine",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique centrale",
+     "neighbours": [
+      "cameroun",
+      "republique-democratique-du-congo",
+      "republique-du-congo",
+      "soudan",
+      "soudan-du-sud",
+      "tchad"
+     ],
+     "towards": {},
+     "centre": [
+      418,
+      283
+     ],
+     "label": [
+      428,
+      278
+     ],
+     "tiny": false
+    },
+    {
+     "id": "tchad",
+     "name": "Tchad",
+     "det": "le Tchad",
+     "a": "au Tchad",
+     "de": "du Tchad",
+     "tier": "known",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique centrale",
+     "neighbours": [
+      "cameroun",
+      "libye",
+      "niger",
+      "nigeria",
+      "republique-centrafricaine",
+      "soudan"
+     ],
+     "towards": {
+      "nord": "libye",
+      "est": "soudan"
+     },
+     "centre": [
+      402,
+      204
+     ],
+     "label": [
+      407,
+      189
+     ],
+     "tiny": false
+    },
+    {
+     "id": "republique-du-congo",
+     "name": "République du Congo",
+     "det": "la République du Congo",
+     "a": "à la République du Congo",
+     "de": "de la République du Congo",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique centrale",
+     "neighbours": [
+      "angola",
+      "cameroun",
+      "gabon",
+      "republique-centrafricaine",
+      "republique-democratique-du-congo"
+     ],
+     "towards": {
+      "sud": "angola"
+     },
+     "centre": [
+      371,
+      350
+     ],
+     "label": [
+      378,
+      340
+     ],
+     "tiny": false
+    },
+    {
+     "id": "republique-democratique-du-congo",
+     "name": "République démocratique du Congo",
+     "det": "la République démocratique du Congo",
+     "a": "à la République démocratique du Congo",
+     "de": "de la République démocratique du Congo",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique centrale",
+     "neighbours": [
+      "angola",
+      "burundi",
+      "ouganda",
+      "republique-centrafricaine",
+      "republique-du-congo",
+      "rwanda",
+      "soudan-du-sud",
+      "tanzanie",
+      "zambie"
+     ],
+     "towards": {},
+     "centre": [
+      447,
+      368
+     ],
+     "label": [
+      446,
+      354
+     ],
+     "tiny": false
+    },
+    {
+     "id": "guinee-equatoriale",
+     "name": "Guinée équatoriale",
+     "det": "la Guinée équatoriale",
+     "a": "à la Guinée équatoriale",
+     "de": "de la Guinée équatoriale",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique centrale",
+     "neighbours": [
+      "cameroun",
+      "gabon"
+     ],
+     "towards": {},
+     "centre": [
+      328,
+      328
+     ],
+     "label": [
+      331,
+      328
+     ],
+     "tiny": false
+    },
+    {
+     "id": "gabon",
+     "name": "Gabon",
+     "det": "le Gabon",
+     "a": "au Gabon",
+     "de": "du Gabon",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique centrale",
+     "neighbours": [
+      "cameroun",
+      "guinee-equatoriale",
+      "republique-du-congo"
+     ],
+     "towards": {
+      "est": "republique-du-congo"
+     },
+     "centre": [
+      340,
+      347
+     ],
+     "label": [
+      336,
+      349
+     ],
+     "tiny": false
+    },
+    {
+     "id": "sao-tome-et-principe",
+     "name": "Sao Tomé-et-Principe",
+     "det": "Sao Tomé-et-Principe",
+     "a": "à Sao Tomé-et-Principe",
+     "de": "de Sao Tomé-et-Principe",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Afrique centrale",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      293,
+      340
+     ],
+     "label": [
+      293,
+      340
+     ],
+     "tiny": true
+    },
+    {
+     "id": "burundi",
+     "name": "Burundi",
+     "det": "le Burundi",
+     "a": "au Burundi",
+     "de": "du Burundi",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique de l’Est",
+     "neighbours": [
+      "republique-democratique-du-congo",
+      "rwanda",
+      "tanzanie"
+     ],
+     "towards": {
+      "nord": "rwanda",
+      "est": "tanzanie",
+      "ouest": "republique-democratique-du-congo"
+     },
+     "centre": [
+      503,
+      372
+     ],
+     "label": [
+      502,
+      372
+     ],
+     "tiny": false
+    },
+    {
+     "id": "djibouti",
+     "name": "Djibouti",
+     "det": "Djibouti",
+     "a": "à Djibouti",
+     "de": "de Djibouti",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Est",
+     "neighbours": [
+      "erythree",
+      "ethiopie",
+      "somalie"
+     ],
+     "towards": {},
+     "centre": [
+      617,
+      236
+     ],
+     "label": [
+      614,
+      240
+     ],
+     "tiny": false
+    },
+    {
+     "id": "erythree",
+     "name": "Érythrée",
+     "det": "l’Érythrée",
+     "a": "à l’Érythrée",
+     "de": "de l’Érythrée",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Est",
+     "neighbours": [
+      "djibouti",
+      "ethiopie",
+      "soudan"
+     ],
+     "towards": {
+      "ouest": "soudan"
+     },
+     "centre": [
+      583,
+      204
+     ],
+     "label": [
+      577,
+      198
+     ],
+     "tiny": false
+    },
+    {
+     "id": "ethiopie",
+     "name": "Éthiopie",
+     "det": "l’Éthiopie",
+     "a": "à l’Éthiopie",
+     "de": "de l’Éthiopie",
+     "tier": "known",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique de l’Est",
+     "neighbours": [
+      "djibouti",
+      "erythree",
+      "kenya",
+      "somalie",
+      "soudan",
+      "soudan-du-sud"
+     ],
+     "towards": {},
+     "centre": [
+      590,
+      264
+     ],
+     "label": [
+      585,
+      270
+     ],
+     "tiny": false
+    },
+    {
+     "id": "kenya",
+     "name": "Kenya",
+     "det": "le Kenya",
+     "a": "au Kenya",
+     "de": "du Kenya",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Est",
+     "neighbours": [
+      "ethiopie",
+      "ouganda",
+      "somalie",
+      "soudan-du-sud",
+      "tanzanie"
+     ],
+     "towards": {
+      "est": "somalie",
+      "sud": "tanzanie"
+     },
+     "centre": [
+      574,
+      337
+     ],
+     "label": [
+      575,
+      338
+     ],
+     "tiny": false
+    },
+    {
+     "id": "rwanda",
+     "name": "Rwanda",
+     "det": "le Rwanda",
+     "a": "au Rwanda",
+     "de": "du Rwanda",
+     "tier": "known",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique de l’Est",
+     "neighbours": [
+      "burundi",
+      "ouganda",
+      "republique-democratique-du-congo",
+      "tanzanie"
+     ],
+     "towards": {
+      "ouest": "republique-democratique-du-congo"
+     },
+     "centre": [
+      503,
+      360
+     ],
+     "label": [
+      506,
+      359
+     ],
+     "tiny": false
+    },
+    {
+     "id": "soudan-du-sud",
+     "name": "Soudan du Sud",
+     "det": "le Soudan du Sud",
+     "a": "au Soudan du Sud",
+     "de": "du Soudan du Sud",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique de l’Est",
+     "neighbours": [
+      "ethiopie",
+      "kenya",
+      "ouganda",
+      "republique-centrafricaine",
+      "republique-democratique-du-congo",
+      "soudan"
+     ],
+     "towards": {
+      "nord": "soudan"
+     },
+     "centre": [
+      506,
+      276
+     ],
+     "label": [
+      506,
+      279
+     ],
+     "tiny": false
+    },
+    {
+     "id": "somalie",
+     "name": "Somalie",
+     "det": "la Somalie",
+     "a": "à la Somalie",
+     "de": "de la Somalie",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Est",
+     "neighbours": [
+      "djibouti",
+      "ethiopie",
+      "kenya"
+     ],
+     "towards": {},
+     "centre": [
+      645,
+      299
+     ],
+     "label": [
+      621,
+      320
+     ],
+     "tiny": false
+    },
+    {
+     "id": "soudan",
+     "name": "Soudan",
+     "det": "le Soudan",
+     "a": "au Soudan",
+     "de": "du Soudan",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Est",
+     "neighbours": [
+      "erythree",
+      "ethiopie",
+      "legypte",
+      "libye",
+      "republique-centrafricaine",
+      "soudan-du-sud",
+      "tchad"
+     ],
+     "towards": {},
+     "centre": [
+      503,
+      198
+     ],
+     "label": [
+      498,
+      191
+     ],
+     "tiny": false
+    },
+    {
+     "id": "tanzanie",
+     "name": "Tanzanie",
+     "det": "la Tanzanie",
+     "a": "à la Tanzanie",
+     "de": "de la Tanzanie",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique de l’Est",
+     "neighbours": [
+      "burundi",
+      "kenya",
+      "malawi",
+      "mozambique",
+      "ouganda",
+      "republique-democratique-du-congo",
+      "rwanda",
+      "zambie"
+     ],
+     "towards": {},
+     "centre": [
+      547,
+      398
+     ],
+     "label": [
+      543,
+      394
+     ],
+     "tiny": false
+    },
+    {
+     "id": "ouganda",
+     "name": "Ouganda",
+     "det": "l’Ouganda",
+     "a": "à l’Ouganda",
+     "de": "de l’Ouganda",
+     "tier": "known",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique de l’Est",
+     "neighbours": [
+      "kenya",
+      "republique-democratique-du-congo",
+      "rwanda",
+      "soudan-du-sud",
+      "tanzanie"
+     ],
+     "towards": {
+      "nord": "soudan-du-sud",
+      "est": "kenya"
+     },
+     "centre": [
+      525,
+      331
+     ],
+     "label": [
+      532,
+      324
+     ],
+     "tiny": false
+    },
+    {
+     "id": "angola",
+     "name": "Angola",
+     "det": "l’Angola",
+     "a": "à l’Angola",
+     "de": "de l’Angola",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique australe",
+     "neighbours": [
+      "namibie",
+      "republique-democratique-du-congo",
+      "republique-du-congo",
+      "zambie"
+     ],
+     "towards": {
+      "sud": "namibie"
+     },
+     "centre": [
+      392,
+      453
+     ],
+     "label": [
+      395,
+      455
+     ],
+     "tiny": false
+    },
+    {
+     "id": "botswana",
+     "name": "Botswana",
+     "det": "le Botswana",
+     "a": "au Botswana",
+     "de": "du Botswana",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique australe",
+     "neighbours": [
+      "afrique-du-sud",
+      "namibie",
+      "zimbabwe"
+     ],
+     "towards": {
+      "est": "zimbabwe",
+      "sud": "afrique-du-sud",
+      "ouest": "namibie"
+     },
+     "centre": [
+      448,
+      542
+     ],
+     "label": [
+      452,
+      539
+     ],
+     "tiny": false
+    },
+    {
+     "id": "comores",
+     "name": "Comores",
+     "det": "les Comores",
+     "a": "aux Comores",
+     "de": "des Comores",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Afrique australe",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      624,
+      447
+     ],
+     "label": [
+      624,
+      448
+     ],
+     "tiny": true
+    },
+    {
+     "id": "eswatini",
+     "name": "Eswatini",
+     "det": "l’Eswatini",
+     "a": "à l’Eswatini",
+     "de": "de l’Eswatini",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique australe",
+     "neighbours": [
+      "afrique-du-sud",
+      "mozambique"
+     ],
+     "towards": {},
+     "centre": [
+      517,
+      581
+     ],
+     "label": [
+      517,
+      581
+     ],
+     "tiny": true
+    },
+    {
+     "id": "lesotho",
+     "name": "Lesotho",
+     "det": "le Lesotho",
+     "a": "au Lesotho",
+     "de": "du Lesotho",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique australe",
+     "neighbours": [
+      "afrique-du-sud"
+     ],
+     "towards": {},
+     "centre": [
+      488,
+      608
+     ],
+     "label": [
+      490,
+      607
+     ],
+     "tiny": false
+    },
+    {
+     "id": "madagascar",
+     "name": "Madagascar",
+     "det": "Madagascar",
+     "a": "à Madagascar",
+     "de": "de Madagascar",
+     "tier": "known",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Afrique australe",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      654,
+      516
+     ],
+     "label": [
+      656,
+      505
+     ],
+     "tiny": false
+    },
+    {
+     "id": "malawi",
+     "name": "Malawi",
+     "det": "le Malawi",
+     "a": "au Malawi",
+     "de": "du Malawi",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique australe",
+     "neighbours": [
+      "mozambique",
+      "tanzanie",
+      "zambie"
+     ],
+     "towards": {
+      "nord": "tanzanie",
+      "sud": "mozambique",
+      "ouest": "zambie"
+     },
+     "centre": [
+      543,
+      461
+     ],
+     "label": [
+      538,
+      461
+     ],
+     "tiny": false
+    },
+    {
+     "id": "maurice",
+     "name": "Maurice",
+     "det": "Maurice",
+     "a": "à Maurice",
+     "de": "de Maurice",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Afrique australe",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      752,
+      525
+     ],
+     "label": [
+      752,
+      525
+     ],
+     "tiny": true
+    },
+    {
+     "id": "mozambique",
+     "name": "Mozambique",
+     "det": "le Mozambique",
+     "a": "au Mozambique",
+     "de": "du Mozambique",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique australe",
+     "neighbours": [
+      "afrique-du-sud",
+      "eswatini",
+      "malawi",
+      "tanzanie",
+      "zambie",
+      "zimbabwe"
+     ],
+     "towards": {},
+     "centre": [
+      554,
+      497
+     ],
+     "label": [
+      578,
+      473
+     ],
+     "tiny": false
+    },
+    {
+     "id": "namibie",
+     "name": "Namibie",
+     "det": "la Namibie",
+     "a": "à la Namibie",
+     "de": "de la Namibie",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique australe",
+     "neighbours": [
+      "afrique-du-sud",
+      "angola",
+      "botswana",
+      "zambie"
+     ],
+     "towards": {},
+     "centre": [
+      389,
+      541
+     ],
+     "label": [
+      388,
+      527
+     ],
+     "tiny": false
+    },
+    {
+     "id": "seychelles",
+     "name": "Seychelles",
+     "det": "les Seychelles",
+     "a": "aux Seychelles",
+     "de": "des Seychelles",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Afrique australe",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      733,
+      384
+     ],
+     "label": [
+      733,
+      384
+     ],
+     "tiny": true
+    },
+    {
+     "id": "afrique-du-sud",
+     "name": "Afrique du Sud",
+     "det": "l’Afrique du Sud",
+     "a": "à l’Afrique du Sud",
+     "de": "de l’Afrique du Sud",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Afrique australe",
+     "neighbours": [
+      "botswana",
+      "eswatini",
+      "lesotho",
+      "mozambique",
+      "namibie",
+      "zimbabwe"
+     ],
+     "towards": {},
+     "centre": [
+      460,
+      603
+     ],
+     "label": [
+      463,
+      610
+     ],
+     "tiny": false
+    },
+    {
+     "id": "zambie",
+     "name": "Zambie",
+     "det": "la Zambie",
+     "a": "à la Zambie",
+     "de": "de la Zambie",
+     "tier": "known",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique australe",
+     "neighbours": [
+      "angola",
+      "malawi",
+      "mozambique",
+      "namibie",
+      "republique-democratique-du-congo",
+      "tanzanie",
+      "zimbabwe"
+     ],
+     "towards": {},
+     "centre": [
+      484,
+      463
+     ],
+     "label": [
+      469,
+      477
+     ],
+     "tiny": false
+    },
+    {
+     "id": "zimbabwe",
+     "name": "Zimbabwe",
+     "det": "le Zimbabwe",
+     "a": "au Zimbabwe",
+     "de": "du Zimbabwe",
+     "tier": "known",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Afrique australe",
+     "neighbours": [
+      "afrique-du-sud",
+      "botswana",
+      "mozambique",
+      "zambie"
+     ],
+     "towards": {
+      "nord": "zambie",
+      "est": "mozambique"
+     },
+     "centre": [
+      503,
+      513
+     ],
+     "label": [
+      503,
+      513
+     ],
+     "tiny": false
+    }
+   ]
+  },
+  {
+   "id": "europe",
+   "label": "Europe",
+   "kind": "pays",
+   "svg": "maps/europe.svg",
+   "width": 475,
+   "height": 429,
+   "regions": [
+    {
+     "id": "albanie",
+     "name": "Albanie",
+     "det": "l’Albanie",
+     "a": "à l’Albanie",
+     "de": "de l’Albanie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe du Sud",
+     "neighbours": [
+      "grece",
+      "macedoine-du-nord",
+      "montenegro"
+     ],
+     "towards": {},
+     "centre": [
+      302,
+      339
+     ],
+     "label": [
+      302,
+      344
+     ],
+     "tiny": false
+    },
+    {
+     "id": "andorre",
+     "name": "Andorre",
+     "det": "Andorre",
+     "a": "à Andorre",
+     "de": "d’Andorre",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Europe du Sud",
+     "neighbours": [
+      "espagne",
+      "la-france"
+     ],
+     "towards": {},
+     "centre": [
+      178,
+      324
+     ],
+     "label": [
+      178,
+      324
+     ],
+     "tiny": true
+    },
+    {
+     "id": "autriche",
+     "name": "Autriche",
+     "det": "l’Autriche",
+     "a": "à l’Autriche",
+     "de": "de l’Autriche",
+     "tier": "known",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Europe centrale",
+     "neighbours": [
+      "allemagne",
+      "hongrie",
+      "italie",
+      "liechtenstein",
+      "slovaquie",
+      "slovenie",
+      "suisse",
+      "tchequie"
+     ],
+     "towards": {},
+     "centre": [
+      262,
+      269
+     ],
+     "label": [
+      267,
+      269
+     ],
+     "tiny": false
+    },
+    {
+     "id": "bielorussie",
+     "name": "Biélorussie",
+     "det": "la Biélorussie",
+     "a": "à la Biélorussie",
+     "de": "de la Biélorussie",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Europe de l’Est",
+     "neighbours": [
+      "la-russie",
+      "lettonie",
+      "lituanie",
+      "pologne",
+      "ukraine"
+     ],
+     "towards": {
+      "sud": "ukraine"
+     },
+     "centre": [
+      355,
+      203
+     ],
+     "label": [
+      358,
+      204
+     ],
+     "tiny": false
+    },
+    {
+     "id": "belgique",
+     "name": "Belgique",
+     "det": "la Belgique",
+     "a": "à la Belgique",
+     "de": "de la Belgique",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe de l’Ouest",
+     "neighbours": [
+      "allemagne",
+      "la-france",
+      "luxembourg",
+      "pays-bas"
+     ],
+     "towards": {
+      "nord": "pays-bas"
+     },
+     "centre": [
+      198,
+      235
+     ],
+     "label": [
+      198,
+      233
+     ],
+     "tiny": false
+    },
+    {
+     "id": "bosnie-herzegovine",
+     "name": "Bosnie-Herzégovine",
+     "det": "la Bosnie-Herzégovine",
+     "a": "à la Bosnie-Herzégovine",
+     "de": "de la Bosnie-Herzégovine",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe du Sud",
+     "neighbours": [
+      "croatie",
+      "montenegro",
+      "serbie"
+     ],
+     "towards": {
+      "sud": "montenegro"
+     },
+     "centre": [
+      286,
+      306
+     ],
+     "label": [
+      287,
+      306
+     ],
+     "tiny": false
+    },
+    {
+     "id": "bulgarie",
+     "name": "Bulgarie",
+     "det": "la Bulgarie",
+     "a": "à la Bulgarie",
+     "de": "de la Bulgarie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe de l’Est",
+     "neighbours": [
+      "grece",
+      "macedoine-du-nord",
+      "roumanie",
+      "serbie",
+      "turquie"
+     ],
+     "towards": {},
+     "centre": [
+      336,
+      322
+     ],
+     "label": [
+      334,
+      324
+     ],
+     "tiny": false
+    },
+    {
+     "id": "croatie",
+     "name": "Croatie",
+     "det": "la Croatie",
+     "a": "à la Croatie",
+     "de": "de la Croatie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe du Sud",
+     "neighbours": [
+      "bosnie-herzegovine",
+      "hongrie",
+      "montenegro",
+      "serbie",
+      "slovenie"
+     ],
+     "towards": {},
+     "centre": [
+      277,
+      295
+     ],
+     "label": [
+      278,
+      288
+     ],
+     "tiny": false
+    },
+    {
+     "id": "tchequie",
+     "name": "Tchéquie",
+     "det": "la Tchéquie",
+     "a": "à la Tchéquie",
+     "de": "de la Tchéquie",
+     "tier": "known",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Europe centrale",
+     "neighbours": [
+      "allemagne",
+      "autriche",
+      "pologne",
+      "slovaquie"
+     ],
+     "towards": {
+      "ouest": "allemagne"
+     },
+     "centre": [
+      270,
+      245
+     ],
+     "label": [
+      264,
+      243
+     ],
+     "tiny": false
+    },
+    {
+     "id": "danemark",
+     "name": "Danemark",
+     "det": "le Danemark",
+     "a": "au Danemark",
+     "de": "du Danemark",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe du Nord",
+     "neighbours": [
+      "allemagne"
+     ],
+     "towards": {},
+     "centre": [
+      230,
+      173
+     ],
+     "label": [
+      228,
+      176
+     ],
+     "tiny": false
+    },
+    {
+     "id": "estonie",
+     "name": "Estonie",
+     "det": "l’Estonie",
+     "a": "à l’Estonie",
+     "de": "de l’Estonie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe du Nord",
+     "neighbours": [
+      "la-russie",
+      "lettonie"
+     ],
+     "towards": {},
+     "centre": [
+      340,
+      146
+     ],
+     "label": [
+      342,
+      145
+     ],
+     "tiny": false
+    },
+    {
+     "id": "finlande",
+     "name": "Finlande",
+     "det": "la Finlande",
+     "a": "à la Finlande",
+     "de": "de la Finlande",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe du Nord",
+     "neighbours": [
+      "la-russie",
+      "norvege",
+      "suede"
+     ],
+     "towards": {
+      "est": "la-russie"
+     },
+     "centre": [
+      343,
+      82
+     ],
+     "label": [
+      346,
+      100
+     ],
+     "tiny": false
+    },
+    {
+     "id": "la-france",
+     "name": "France",
+     "det": "la France",
+     "a": "à la France",
+     "de": "de la France",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe de l’Ouest",
+     "neighbours": [
+      "allemagne",
+      "andorre",
+      "belgique",
+      "bresil",
+      "espagne",
+      "italie",
+      "luxembourg",
+      "monaco",
+      "suisse",
+      "suriname"
+     ],
+     "towards": {},
+     "centre": [
+      184,
+      279
+     ],
+     "label": [
+      183,
+      273
+     ],
+     "tiny": false
+    },
+    {
+     "id": "allemagne",
+     "name": "Allemagne",
+     "det": "l’Allemagne",
+     "a": "à l’Allemagne",
+     "de": "de l’Allemagne",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe centrale",
+     "neighbours": [
+      "autriche",
+      "belgique",
+      "danemark",
+      "la-france",
+      "luxembourg",
+      "pays-bas",
+      "pologne",
+      "suisse",
+      "tchequie"
+     ],
+     "towards": {},
+     "centre": [
+      237,
+      230
+     ],
+     "label": [
+      237,
+      221
+     ],
+     "tiny": false
+    },
+    {
+     "id": "grece",
+     "name": "Grèce",
+     "det": "la Grèce",
+     "a": "à la Grèce",
+     "de": "de la Grèce",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe du Sud",
+     "neighbours": [
+      "albanie",
+      "bulgarie",
+      "macedoine-du-nord",
+      "turquie"
+     ],
+     "towards": {},
+     "centre": [
+      319,
+      358
+     ],
+     "label": [
+      313,
+      356
+     ],
+     "tiny": false
+    },
+    {
+     "id": "hongrie",
+     "name": "Hongrie",
+     "det": "la Hongrie",
+     "a": "à la Hongrie",
+     "de": "de la Hongrie",
+     "tier": "known",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Europe centrale",
+     "neighbours": [
+      "autriche",
+      "croatie",
+      "roumanie",
+      "serbie",
+      "slovaquie",
+      "slovenie",
+      "ukraine"
+     ],
+     "towards": {
+      "nord": "slovaquie"
+     },
+     "centre": [
+      297,
+      273
+     ],
+     "label": [
+      300,
+      273
+     ],
+     "tiny": false
+    },
+    {
+     "id": "islande",
+     "name": "Islande",
+     "det": "l’Islande",
+     "a": "à l’Islande",
+     "de": "de l’Islande",
+     "tier": "known",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Europe du Nord",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      43,
+      77
+     ],
+     "label": [
+      40,
+      81
+     ],
+     "tiny": false
+    },
+    {
+     "id": "irlande",
+     "name": "Irlande",
+     "det": "l’Irlande",
+     "a": "à l’Irlande",
+     "de": "de l’Irlande",
+     "tier": "known",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Europe de l’Ouest",
+     "neighbours": [
+      "royaume-uni"
+     ],
+     "towards": {},
+     "centre": [
+      113,
+      207
+     ],
+     "label": [
+      117,
+      209
+     ],
+     "tiny": false
+    },
+    {
+     "id": "italie",
+     "name": "Italie",
+     "det": "l’Italie",
+     "a": "à l’Italie",
+     "de": "de l’Italie",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe du Sud",
+     "neighbours": [
+      "autriche",
+      "cite-du-vatican-country",
+      "la-france",
+      "saint-marin",
+      "slovenie",
+      "suisse"
+     ],
+     "towards": {
+      "sud": "cite-du-vatican-country"
+     },
+     "centre": [
+      249,
+      313
+     ],
+     "label": [
+      236,
+      294
+     ],
+     "tiny": false
+    },
+    {
+     "id": "lettonie",
+     "name": "Lettonie",
+     "det": "la Lettonie",
+     "a": "à la Lettonie",
+     "de": "de la Lettonie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe du Nord",
+     "neighbours": [
+      "bielorussie",
+      "estonie",
+      "la-russie",
+      "lituanie"
+     ],
+     "towards": {
+      "nord": "estonie"
+     },
+     "centre": [
+      334,
+      167
+     ],
+     "label": [
+      344,
+      168
+     ],
+     "tiny": false
+    },
+    {
+     "id": "liechtenstein",
+     "name": "Liechtenstein",
+     "det": "le Liechtenstein",
+     "a": "au Liechtenstein",
+     "de": "du Liechtenstein",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Europe centrale",
+     "neighbours": [
+      "autriche",
+      "suisse"
+     ],
+     "towards": {},
+     "centre": [
+      231,
+      273
+     ],
+     "label": [
+      231,
+      274
+     ],
+     "tiny": true
+    },
+    {
+     "id": "lituanie",
+     "name": "Lituanie",
+     "det": "la Lituanie",
+     "a": "à la Lituanie",
+     "de": "de la Lituanie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe du Nord",
+     "neighbours": [
+      "bielorussie",
+      "la-russie",
+      "lettonie",
+      "pologne"
+     ],
+     "towards": {
+      "nord": "lettonie"
+     },
+     "centre": [
+      327,
+      183
+     ],
+     "label": [
+      329,
+      184
+     ],
+     "tiny": false
+    },
+    {
+     "id": "luxembourg",
+     "name": "Luxembourg",
+     "det": "le Luxembourg",
+     "a": "au Luxembourg",
+     "de": "du Luxembourg",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Europe de l’Ouest",
+     "neighbours": [
+      "allemagne",
+      "belgique",
+      "la-france"
+     ],
+     "towards": {
+      "est": "allemagne",
+      "sud": "la-france"
+     },
+     "centre": [
+      208,
+      245
+     ],
+     "label": [
+      209,
+      245
+     ],
+     "tiny": true
+    },
+    {
+     "id": "macedoine-du-nord",
+     "name": "Macédoine du Nord",
+     "det": "la Macédoine du Nord",
+     "a": "à la Macédoine du Nord",
+     "de": "de la Macédoine du Nord",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Europe du Sud",
+     "neighbours": [
+      "albanie",
+      "bulgarie",
+      "grece",
+      "serbie"
+     ],
+     "towards": {
+      "est": "bulgarie",
+      "ouest": "albanie"
+     },
+     "centre": [
+      313,
+      334
+     ],
+     "label": [
+      314,
+      334
+     ],
+     "tiny": false
+    },
+    {
+     "id": "malte",
+     "name": "Malte",
+     "det": "Malte",
+     "a": "à Malte",
+     "de": "de Malte",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Europe du Sud",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      264,
+      397
+     ],
+     "label": [
+      264,
+      397
+     ],
+     "tiny": true
+    },
+    {
+     "id": "moldavie",
+     "name": "Moldavie",
+     "det": "la Moldavie",
+     "a": "à la Moldavie",
+     "de": "de la Moldavie",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Europe de l’Est",
+     "neighbours": [
+      "roumanie",
+      "ukraine"
+     ],
+     "towards": {},
+     "centre": [
+      358,
+      273
+     ],
+     "label": [
+      357,
+      269
+     ],
+     "tiny": false
+    },
+    {
+     "id": "monaco",
+     "name": "Monaco",
+     "det": "Monaco",
+     "a": "à Monaco",
+     "de": "de Monaco",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe de l’Ouest",
+     "neighbours": [
+      "la-france"
+     ],
+     "towards": {},
+     "centre": [
+      217,
+      311
+     ],
+     "label": [
+      217,
+      311
+     ],
+     "tiny": true
+    },
+    {
+     "id": "montenegro",
+     "name": "Monténégro",
+     "det": "le Monténégro",
+     "a": "au Monténégro",
+     "de": "du Monténégro",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe du Sud",
+     "neighbours": [
+      "albanie",
+      "bosnie-herzegovine",
+      "croatie",
+      "serbie"
+     ],
+     "towards": {
+      "sud": "albanie"
+     },
+     "centre": [
+      296,
+      321
+     ],
+     "label": [
+      296,
+      320
+     ],
+     "tiny": true
+    },
+    {
+     "id": "pays-bas",
+     "name": "Pays-Bas",
+     "det": "les Pays-Bas",
+     "a": "aux Pays-Bas",
+     "de": "des Pays-Bas",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe de l’Ouest",
+     "neighbours": [
+      "allemagne",
+      "belgique"
+     ],
+     "towards": {},
+     "centre": [
+      205,
+      217
+     ],
+     "label": [
+      206,
+      215
+     ],
+     "tiny": false
+    },
+    {
+     "id": "norvege",
+     "name": "Norvège",
+     "det": "la Norvège",
+     "a": "à la Norvège",
+     "de": "de la Norvège",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe du Nord",
+     "neighbours": [
+      "finlande",
+      "la-russie",
+      "suede"
+     ],
+     "towards": {},
+     "centre": [
+      261,
+      85
+     ],
+     "label": [
+      236,
+      117
+     ],
+     "tiny": false
+    },
+    {
+     "id": "pologne",
+     "name": "Pologne",
+     "det": "la Pologne",
+     "a": "à la Pologne",
+     "de": "de la Pologne",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe de l’Est",
+     "neighbours": [
+      "allemagne",
+      "bielorussie",
+      "la-russie",
+      "lituanie",
+      "slovaquie",
+      "tchequie",
+      "ukraine"
+     ],
+     "towards": {},
+     "centre": [
+      297,
+      219
+     ],
+     "label": [
+      299,
+      218
+     ],
+     "tiny": false
+    },
+    {
+     "id": "portugal",
+     "name": "Portugal",
+     "det": "le Portugal",
+     "a": "au Portugal",
+     "de": "du Portugal",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe du Sud",
+     "neighbours": [
+      "espagne"
+     ],
+     "towards": {},
+     "centre": [
+      114,
+      356
+     ],
+     "label": [
+      115,
+      345
+     ],
+     "tiny": false
+    },
+    {
+     "id": "roumanie",
+     "name": "Roumanie",
+     "det": "la Roumanie",
+     "a": "à la Roumanie",
+     "de": "de la Roumanie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe de l’Est",
+     "neighbours": [
+      "bulgarie",
+      "hongrie",
+      "moldavie",
+      "serbie",
+      "ukraine"
+     ],
+     "towards": {},
+     "centre": [
+      335,
+      288
+     ],
+     "label": [
+      335,
+      289
+     ],
+     "tiny": false
+    },
+    {
+     "id": "saint-marin",
+     "name": "Saint-Marin",
+     "det": "Saint-Marin",
+     "a": "à Saint-Marin",
+     "de": "de Saint-Marin",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Europe du Sud",
+     "neighbours": [
+      "italie"
+     ],
+     "towards": {},
+     "centre": [
+      251,
+      309
+     ],
+     "label": [
+      251,
+      309
+     ],
+     "tiny": true
+    },
+    {
+     "id": "serbie",
+     "name": "Serbie",
+     "det": "la Serbie",
+     "a": "à la Serbie",
+     "de": "de la Serbie",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Europe du Sud",
+     "neighbours": [
+      "bosnie-herzegovine",
+      "bulgarie",
+      "croatie",
+      "hongrie",
+      "macedoine-du-nord",
+      "montenegro",
+      "roumanie"
+     ],
+     "towards": {},
+     "centre": [
+      307,
+      306
+     ],
+     "label": [
+      309,
+      308
+     ],
+     "tiny": false
+    },
+    {
+     "id": "slovaquie",
+     "name": "Slovaquie",
+     "det": "la Slovaquie",
+     "a": "à la Slovaquie",
+     "de": "de la Slovaquie",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Europe centrale",
+     "neighbours": [
+      "autriche",
+      "hongrie",
+      "pologne",
+      "tchequie",
+      "ukraine"
+     ],
+     "towards": {
+      "est": "ukraine",
+      "sud": "hongrie"
+     },
+     "centre": [
+      298,
+      256
+     ],
+     "label": [
+      294,
+      257
+     ],
+     "tiny": false
+    },
+    {
+     "id": "slovenie",
+     "name": "Slovénie",
+     "det": "la Slovénie",
+     "a": "à la Slovénie",
+     "de": "de la Slovénie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe centrale",
+     "neighbours": [
+      "autriche",
+      "croatie",
+      "hongrie",
+      "italie"
+     ],
+     "towards": {},
+     "centre": [
+      267,
+      285
+     ],
+     "label": [
+      268,
+      285
+     ],
+     "tiny": false
+    },
+    {
+     "id": "espagne",
+     "name": "Espagne",
+     "det": "l’Espagne",
+     "a": "à l’Espagne",
+     "de": "de l’Espagne",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe du Sud",
+     "neighbours": [
+      "andorre",
+      "la-france",
+      "portugal"
+     ],
+     "towards": {
+      "ouest": "portugal"
+     },
+     "centre": [
+      144,
+      348
+     ],
+     "label": [
+      143,
+      362
+     ],
+     "tiny": false
+    },
+    {
+     "id": "suede",
+     "name": "Suède",
+     "det": "la Suède",
+     "a": "à la Suède",
+     "de": "de la Suède",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe du Nord",
+     "neighbours": [
+      "finlande",
+      "norvege"
+     ],
+     "towards": {},
+     "centre": [
+      279,
+      101
+     ],
+     "label": [
+      285,
+      78
+     ],
+     "tiny": false
+    },
+    {
+     "id": "suisse",
+     "name": "Suisse",
+     "det": "la Suisse",
+     "a": "à la Suisse",
+     "de": "de la Suisse",
+     "tier": "known",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Europe centrale",
+     "neighbours": [
+      "allemagne",
+      "autriche",
+      "italie",
+      "la-france",
+      "liechtenstein"
+     ],
+     "towards": {
+      "ouest": "la-france"
+     },
+     "centre": [
+      222,
+      277
+     ],
+     "label": [
+      219,
+      276
+     ],
+     "tiny": false
+    },
+    {
+     "id": "ukraine",
+     "name": "Ukraine",
+     "det": "l’Ukraine",
+     "a": "à l’Ukraine",
+     "de": "de l’Ukraine",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe de l’Est",
+     "neighbours": [
+      "bielorussie",
+      "hongrie",
+      "la-russie",
+      "moldavie",
+      "pologne",
+      "roumanie",
+      "slovaquie"
+     ],
+     "towards": {
+      "est": "la-russie"
+     },
+     "centre": [
+      377,
+      251
+     ],
+     "label": [
+      382,
+      247
+     ],
+     "tiny": false
+    },
+    {
+     "id": "royaume-uni",
+     "name": "Royaume-Uni",
+     "det": "le Royaume-Uni",
+     "a": "au Royaume-Uni",
+     "de": "du Royaume-Uni",
+     "tier": "known",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Europe de l’Ouest",
+     "neighbours": [
+      "irlande"
+     ],
+     "towards": {},
+     "centre": [
+      151,
+      199
+     ],
+     "label": [
+      158,
+      213
+     ],
+     "tiny": false
+    },
+    {
+     "id": "cite-du-vatican-country",
+     "name": "Cité du Vatican",
+     "det": "la Cité du Vatican",
+     "a": "à la Cité du Vatican",
+     "de": "de la Cité du Vatican",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Europe du Sud",
+     "neighbours": [
+      "italie"
+     ],
+     "towards": {},
+     "centre": [
+      251,
+      331
+     ],
+     "label": [
+      251,
+      331
+     ],
+     "tiny": true
+    },
+    {
+     "id": "chypre",
+     "name": "Chypre",
+     "det": "Chypre",
+     "a": "à Chypre",
+     "de": "de Chypre",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Europe du Sud",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      388,
+      408
+     ],
+     "label": [
+      387,
+      408
+     ],
+     "tiny": true
+    },
+    {
+     "id": "la-russie",
+     "name": "Russie",
+     "det": "la Russie",
+     "a": "à la Russie",
+     "de": "de la Russie",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe de l’Est",
+     "neighbours": [
+      "azerbaidjan",
+      "bielorussie",
+      "coree-du-nord",
+      "estonie",
+      "finlande",
+      "georgie",
+      "kazakhstan",
+      "la-chine",
+      "lettonie",
+      "lituanie",
+      "mongolie",
+      "norvege",
+      "pologne",
+      "ukraine"
+     ],
+     "towards": {},
+     "centre": [
+      835,
+      113
+     ],
+     "label": [
+      892,
+      115
+     ],
+     "tiny": false
+    }
+   ]
+  },
+  {
+   "id": "asie",
+   "label": "Asie",
+   "kind": "pays",
+   "svg": "maps/asie.svg",
+   "width": 793,
+   "height": 518,
+   "regions": [
+    {
+     "id": "la-russie",
+     "name": "Russie",
+     "det": "la Russie",
+     "a": "à la Russie",
+     "de": "de la Russie",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Europe de l’Est",
+     "neighbours": [
+      "azerbaidjan",
+      "bielorussie",
+      "coree-du-nord",
+      "estonie",
+      "finlande",
+      "georgie",
+      "kazakhstan",
+      "la-chine",
+      "lettonie",
+      "lituanie",
+      "mongolie",
+      "norvege",
+      "pologne",
+      "ukraine"
+     ],
+     "towards": {},
+     "centre": [
+      474,
+      2
+     ],
+     "label": [
+      528,
+      3
+     ],
+     "tiny": false
+    },
+    {
+     "id": "afghanistan",
+     "name": "Afghanistan",
+     "det": "l’Afghanistan",
+     "a": "à l’Afghanistan",
+     "de": "de l’Afghanistan",
+     "tier": "known",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Asie du Sud",
+     "neighbours": [
+      "iran",
+      "la-chine",
+      "ouzbekistan",
+      "pakistan",
+      "tadjikistan",
+      "turkmenistan"
+     ],
+     "towards": {},
+     "centre": [
+      260,
+      197
+     ],
+     "label": [
+      266,
+      193
+     ],
+     "tiny": false
+    },
+    {
+     "id": "armenie",
+     "name": "Arménie",
+     "det": "l’Arménie",
+     "a": "à l’Arménie",
+     "de": "de l’Arménie",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "azerbaidjan",
+      "georgie",
+      "iran",
+      "turquie"
+     ],
+     "towards": {
+      "nord": "georgie"
+     },
+     "centre": [
+      126,
+      152
+     ],
+     "label": [
+      125,
+      150
+     ],
+     "tiny": true
+    },
+    {
+     "id": "azerbaidjan",
+     "name": "Azerbaïdjan",
+     "det": "l’Azerbaïdjan",
+     "a": "à l’Azerbaïdjan",
+     "de": "de l’Azerbaïdjan",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "armenie",
+      "georgie",
+      "iran",
+      "la-russie",
+      "turquie"
+     ],
+     "towards": {},
+     "centre": [
+      144,
+      152
+     ],
+     "label": [
+      141,
+      152
+     ],
+     "tiny": false
+    },
+    {
+     "id": "bahrein",
+     "name": "Bahreïn",
+     "det": "Bahreïn",
+     "a": "à Bahreïn",
+     "de": "de Bahreïn",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      162,
+      252
+     ],
+     "label": [
+      162,
+      252
+     ],
+     "tiny": true
+    },
+    {
+     "id": "bangladesh",
+     "name": "Bangladesh",
+     "det": "le Bangladesh",
+     "a": "au Bangladesh",
+     "de": "du Bangladesh",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie du Sud",
+     "neighbours": [
+      "birmanie",
+      "linde"
+     ],
+     "towards": {},
+     "centre": [
+      414,
+      267
+     ],
+     "label": [
+      412,
+      264
+     ],
+     "tiny": false
+    },
+    {
+     "id": "bhoutan",
+     "name": "Bhoutan",
+     "det": "le Bhoutan",
+     "a": "au Bhoutan",
+     "de": "du Bhoutan",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Asie du Sud",
+     "neighbours": [
+      "la-chine",
+      "linde"
+     ],
+     "towards": {},
+     "centre": [
+      415,
+      242
+     ],
+     "label": [
+      412,
+      241
+     ],
+     "tiny": false
+    },
+    {
+     "id": "brunei",
+     "name": "Brunei",
+     "det": "Brunei",
+     "a": "à Brunei",
+     "de": "de Brunei",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie du Sud-Est",
+     "neighbours": [
+      "malaisie"
+     ],
+     "towards": {},
+     "centre": [
+      568,
+      403
+     ],
+     "label": [
+      568,
+      403
+     ],
+     "tiny": true
+    },
+    {
+     "id": "cambodge",
+     "name": "Cambodge",
+     "det": "le Cambodge",
+     "a": "au Cambodge",
+     "de": "du Cambodge",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie du Sud-Est",
+     "neighbours": [
+      "laos",
+      "thailande",
+      "viet-nam"
+     ],
+     "towards": {
+      "ouest": "thailande"
+     },
+     "centre": [
+      507,
+      345
+     ],
+     "label": [
+      504,
+      345
+     ],
+     "tiny": false
+    },
+    {
+     "id": "la-chine",
+     "name": "Chine",
+     "det": "la Chine",
+     "a": "à la Chine",
+     "de": "de la Chine",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Est",
+     "neighbours": [
+      "afghanistan",
+      "bhoutan",
+      "birmanie",
+      "coree-du-nord",
+      "kazakhstan",
+      "kirghizistan",
+      "la-russie",
+      "laos",
+      "linde",
+      "mongolie",
+      "nepal",
+      "pakistan",
+      "tadjikistan",
+      "viet-nam"
+     ],
+     "towards": {
+      "est": "coree-du-nord"
+     },
+     "centre": [
+      500,
+      178
+     ],
+     "label": [
+      541,
+      210
+     ],
+     "tiny": false
+    },
+    {
+     "id": "georgie",
+     "name": "Géorgie",
+     "det": "la Géorgie",
+     "a": "à la Géorgie",
+     "de": "de la Géorgie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "armenie",
+      "azerbaidjan",
+      "la-russie",
+      "turquie"
+     ],
+     "towards": {
+      "ouest": "turquie"
+     },
+     "centre": [
+      117,
+      139
+     ],
+     "label": [
+      112,
+      138
+     ],
+     "tiny": false
+    },
+    {
+     "id": "linde",
+     "name": "Inde",
+     "det": "l’Inde",
+     "a": "à l’Inde",
+     "de": "de l’Inde",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie du Sud",
+     "neighbours": [
+      "bangladesh",
+      "bhoutan",
+      "birmanie",
+      "la-chine",
+      "nepal",
+      "pakistan"
+     ],
+     "towards": {},
+     "centre": [
+      346,
+      274
+     ],
+     "label": [
+      348,
+      279
+     ],
+     "tiny": false
+    },
+    {
+     "id": "indonesie",
+     "name": "Indonésie",
+     "det": "l’Indonésie",
+     "a": "à l’Indonésie",
+     "de": "de l’Indonésie",
+     "tier": "known",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Asie du Sud-Est",
+     "neighbours": [
+      "malaisie",
+      "papouasie-nouvelle-guinee",
+      "timor-oriental"
+     ],
+     "towards": {
+      "nord": "malaisie"
+     },
+     "centre": [
+      565,
+      435
+     ],
+     "label": [
+      564,
+      439
+     ],
+     "tiny": false
+    },
+    {
+     "id": "iran",
+     "name": "Iran",
+     "det": "l’Iran",
+     "a": "à l’Iran",
+     "de": "de l’Iran",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "afghanistan",
+      "armenie",
+      "azerbaidjan",
+      "irak",
+      "pakistan",
+      "turkmenistan",
+      "turquie"
+     ],
+     "towards": {},
+     "centre": [
+      186,
+      206
+     ],
+     "label": [
+      194,
+      207
+     ],
+     "tiny": false
+    },
+    {
+     "id": "irak",
+     "name": "Irak",
+     "det": "l’Irak",
+     "a": "à l’Irak",
+     "de": "de l’Irak",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "arabie-saoudite",
+      "iran",
+      "jordanie",
+      "koweit",
+      "syrie",
+      "turquie"
+     ],
+     "towards": {},
+     "centre": [
+      119,
+      203
+     ],
+     "label": [
+      115,
+      201
+     ],
+     "tiny": false
+    },
+    {
+     "id": "israel",
+     "name": "Israël",
+     "det": "Israël",
+     "a": "à Israël",
+     "de": "d’Israël",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "jordanie",
+      "legypte",
+      "liban",
+      "syrie"
+     ],
+     "towards": {},
+     "centre": [
+      63,
+      214
+     ],
+     "label": [
+      62,
+      218
+     ],
+     "tiny": true
+    },
+    {
+     "id": "le-japon",
+     "name": "Japon",
+     "det": "le Japon",
+     "a": "au Japon",
+     "de": "du Japon",
+     "tier": "known",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Asie de l’Est",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      717,
+      177
+     ],
+     "label": [
+      721,
+      180
+     ],
+     "tiny": false
+    },
+    {
+     "id": "jordanie",
+     "name": "Jordanie",
+     "det": "la Jordanie",
+     "a": "à la Jordanie",
+     "de": "de la Jordanie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "arabie-saoudite",
+      "irak",
+      "israel",
+      "syrie"
+     ],
+     "towards": {
+      "nord": "syrie",
+      "ouest": "israel"
+     },
+     "centre": [
+      75,
+      215
+     ],
+     "label": [
+      71,
+      219
+     ],
+     "tiny": false
+    },
+    {
+     "id": "kazakhstan",
+     "name": "Kazakhstan",
+     "det": "le Kazakhstan",
+     "a": "au Kazakhstan",
+     "de": "du Kazakhstan",
+     "tier": "known",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Asie centrale",
+     "neighbours": [
+      "kirghizistan",
+      "la-chine",
+      "la-russie",
+      "ouzbekistan",
+      "turkmenistan"
+     ],
+     "towards": {},
+     "centre": [
+      268,
+      97
+     ],
+     "label": [
+      279,
+      93
+     ],
+     "tiny": false
+    },
+    {
+     "id": "koweit",
+     "name": "Koweït",
+     "det": "le Koweït",
+     "a": "au Koweït",
+     "de": "du Koweït",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "arabie-saoudite",
+      "irak"
+     ],
+     "towards": {},
+     "centre": [
+      143,
+      229
+     ],
+     "label": [
+      141,
+      228
+     ],
+     "tiny": true
+    },
+    {
+     "id": "kirghizistan",
+     "name": "Kirghizistan",
+     "det": "le Kirghizistan",
+     "a": "au Kirghizistan",
+     "de": "du Kirghizistan",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Asie centrale",
+     "neighbours": [
+      "kazakhstan",
+      "la-chine",
+      "ouzbekistan",
+      "tadjikistan"
+     ],
+     "towards": {
+      "est": "la-chine"
+     },
+     "centre": [
+      314,
+      144
+     ],
+     "label": [
+      316,
+      141
+     ],
+     "tiny": false
+    },
+    {
+     "id": "laos",
+     "name": "Laos",
+     "det": "le Laos",
+     "a": "au Laos",
+     "de": "du Laos",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Asie du Sud-Est",
+     "neighbours": [
+      "birmanie",
+      "cambodge",
+      "la-chine",
+      "thailande",
+      "viet-nam"
+     ],
+     "towards": {},
+     "centre": [
+      500,
+      304
+     ],
+     "label": [
+      491,
+      294
+     ],
+     "tiny": false
+    },
+    {
+     "id": "liban",
+     "name": "Liban",
+     "det": "le Liban",
+     "a": "au Liban",
+     "de": "du Liban",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "israel",
+      "syrie"
+     ],
+     "towards": {},
+     "centre": [
+      69,
+      197
+     ],
+     "label": [
+      70,
+      195
+     ],
+     "tiny": true
+    },
+    {
+     "id": "malaisie",
+     "name": "Malaisie",
+     "det": "la Malaisie",
+     "a": "à la Malaisie",
+     "de": "de la Malaisie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie du Sud-Est",
+     "neighbours": [
+      "brunei",
+      "indonesie",
+      "thailande"
+     ],
+     "towards": {
+      "sud": "indonesie"
+     },
+     "centre": [
+      569,
+      409
+     ],
+     "label": [
+      564,
+      415
+     ],
+     "tiny": false
+    },
+    {
+     "id": "maldives",
+     "name": "Maldives",
+     "det": "les Maldives",
+     "a": "aux Maldives",
+     "de": "des Maldives",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Asie du Sud",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      308,
+      405
+     ],
+     "label": [
+      308,
+      405
+     ],
+     "tiny": true
+    },
+    {
+     "id": "mongolie",
+     "name": "Mongolie",
+     "det": "la Mongolie",
+     "a": "à la Mongolie",
+     "de": "de la Mongolie",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Asie de l’Est",
+     "neighbours": [
+      "la-chine",
+      "la-russie"
+     ],
+     "towards": {},
+     "centre": [
+      495,
+      106
+     ],
+     "label": [
+      510,
+      109
+     ],
+     "tiny": false
+    },
+    {
+     "id": "birmanie",
+     "name": "Birmanie",
+     "det": "la Birmanie",
+     "a": "à la Birmanie",
+     "de": "de la Birmanie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie du Sud-Est",
+     "neighbours": [
+      "bangladesh",
+      "la-chine",
+      "laos",
+      "linde",
+      "thailande"
+     ],
+     "towards": {},
+     "centre": [
+      454,
+      285
+     ],
+     "label": [
+      449,
+      280
+     ],
+     "tiny": false
+    },
+    {
+     "id": "nepal",
+     "name": "Népal",
+     "det": "le Népal",
+     "a": "au Népal",
+     "de": "du Népal",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Asie du Sud",
+     "neighbours": [
+      "la-chine",
+      "linde"
+     ],
+     "towards": {},
+     "centre": [
+      374,
+      236
+     ],
+     "label": [
+      362,
+      231
+     ],
+     "tiny": false
+    },
+    {
+     "id": "coree-du-nord",
+     "name": "Corée du Nord",
+     "det": "la Corée du Nord",
+     "a": "à la Corée du Nord",
+     "de": "de la Corée du Nord",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Est",
+     "neighbours": [
+      "coree-du-sud",
+      "la-chine",
+      "la-russie"
+     ],
+     "towards": {
+      "sud": "coree-du-sud"
+     },
+     "centre": [
+      648,
+      153
+     ],
+     "label": [
+      644,
+      153
+     ],
+     "tiny": false
+    },
+    {
+     "id": "oman",
+     "name": "Oman",
+     "det": "Oman",
+     "a": "à Oman",
+     "de": "d’Oman",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "arabie-saoudite",
+      "emirats-arabes-unis",
+      "yemen"
+     ],
+     "towards": {
+      "nord": "emirats-arabes-unis"
+     },
+     "centre": [
+      197,
+      290
+     ],
+     "label": [
+      206,
+      280
+     ],
+     "tiny": false
+    },
+    {
+     "id": "pakistan",
+     "name": "Pakistan",
+     "det": "le Pakistan",
+     "a": "au Pakistan",
+     "de": "du Pakistan",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie du Sud",
+     "neighbours": [
+      "afghanistan",
+      "iran",
+      "la-chine",
+      "linde"
+     ],
+     "towards": {},
+     "centre": [
+      281,
+      224
+     ],
+     "label": [
+      268,
+      240
+     ],
+     "tiny": false
+    },
+    {
+     "id": "philippines",
+     "name": "Philippines",
+     "det": "les Philippines",
+     "a": "aux Philippines",
+     "de": "des Philippines",
+     "tier": "known",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Asie du Sud-Est",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      612,
+      322
+     ],
+     "label": [
+      611,
+      316
+     ],
+     "tiny": false
+    },
+    {
+     "id": "qatar",
+     "name": "Qatar",
+     "det": "le Qatar",
+     "a": "au Qatar",
+     "de": "du Qatar",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "arabie-saoudite"
+     ],
+     "towards": {},
+     "centre": [
+      166,
+      257
+     ],
+     "label": [
+      166,
+      258
+     ],
+     "tiny": true
+    },
+    {
+     "id": "arabie-saoudite",
+     "name": "Arabie saoudite",
+     "det": "l’Arabie saoudite",
+     "a": "à l’Arabie saoudite",
+     "de": "de l’Arabie saoudite",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "emirats-arabes-unis",
+      "irak",
+      "jordanie",
+      "koweit",
+      "oman",
+      "qatar",
+      "yemen"
+     ],
+     "towards": {
+      "sud": "yemen"
+     },
+     "centre": [
+      124,
+      265
+     ],
+     "label": [
+      128,
+      270
+     ],
+     "tiny": false
+    },
+    {
+     "id": "singapour",
+     "name": "Singapour",
+     "det": "Singapour",
+     "a": "à Singapour",
+     "de": "de Singapour",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Asie du Sud-Est",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      500,
+      424
+     ],
+     "label": [
+      500,
+      425
+     ],
+     "tiny": true
+    },
+    {
+     "id": "coree-du-sud",
+     "name": "Corée du Sud",
+     "det": "la Corée du Sud",
+     "a": "à la Corée du Sud",
+     "de": "de la Corée du Sud",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Est",
+     "neighbours": [
+      "coree-du-nord"
+     ],
+     "towards": {},
+     "centre": [
+      653,
+      179
+     ],
+     "label": [
+      654,
+      180
+     ],
+     "tiny": false
+    },
+    {
+     "id": "sri-lanka",
+     "name": "Sri Lanka",
+     "det": "Sri Lanka",
+     "a": "à Sri Lanka",
+     "de": "de Sri Lanka",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Asie du Sud",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      353,
+      381
+     ],
+     "label": [
+      355,
+      384
+     ],
+     "tiny": false
+    },
+    {
+     "id": "syrie",
+     "name": "Syrie",
+     "det": "la Syrie",
+     "a": "à la Syrie",
+     "de": "de la Syrie",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "irak",
+      "israel",
+      "jordanie",
+      "liban",
+      "turquie"
+     ],
+     "towards": {
+      "est": "irak"
+     },
+     "centre": [
+      86,
+      189
+     ],
+     "label": [
+      85,
+      189
+     ],
+     "tiny": false
+    },
+    {
+     "id": "taiwan",
+     "name": "Taïwan",
+     "det": "Taïwan",
+     "a": "à Taïwan",
+     "de": "de Taïwan",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Asie de l’Est",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      609,
+      268
+     ],
+     "label": [
+      608,
+      270
+     ],
+     "tiny": false
+    },
+    {
+     "id": "tadjikistan",
+     "name": "Tadjikistan",
+     "det": "le Tadjikistan",
+     "a": "au Tadjikistan",
+     "de": "du Tadjikistan",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Asie centrale",
+     "neighbours": [
+      "afghanistan",
+      "kirghizistan",
+      "la-chine",
+      "ouzbekistan"
+     ],
+     "towards": {},
+     "centre": [
+      292,
+      164
+     ],
+     "label": [
+      303,
+      165
+     ],
+     "tiny": false
+    },
+    {
+     "id": "thailande",
+     "name": "Thaïlande",
+     "det": "la Thaïlande",
+     "a": "à la Thaïlande",
+     "de": "de la Thaïlande",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie du Sud-Est",
+     "neighbours": [
+      "birmanie",
+      "cambodge",
+      "laos",
+      "malaisie"
+     ],
+     "towards": {},
+     "centre": [
+      482,
+      328
+     ],
+     "label": [
+      491,
+      322
+     ],
+     "tiny": false
+    },
+    {
+     "id": "timor-oriental",
+     "name": "Timor oriental",
+     "det": "le Timor oriental",
+     "a": "au Timor oriental",
+     "de": "du Timor oriental",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Asie du Sud-Est",
+     "neighbours": [
+      "indonesie"
+     ],
+     "towards": {},
+     "centre": [
+      640,
+      496
+     ],
+     "label": [
+      638,
+      496
+     ],
+     "tiny": true
+    },
+    {
+     "id": "turquie",
+     "name": "Turquie",
+     "det": "la Turquie",
+     "a": "à la Turquie",
+     "de": "de la Turquie",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "armenie",
+      "azerbaidjan",
+      "bulgarie",
+      "georgie",
+      "grece",
+      "irak",
+      "iran",
+      "syrie"
+     ],
+     "towards": {},
+     "centre": [
+      66,
+      161
+     ],
+     "label": [
+      54,
+      159
+     ],
+     "tiny": false
+    },
+    {
+     "id": "turkmenistan",
+     "name": "Turkménistan",
+     "det": "le Turkménistan",
+     "a": "au Turkménistan",
+     "de": "du Turkménistan",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie centrale",
+     "neighbours": [
+      "afghanistan",
+      "iran",
+      "kazakhstan",
+      "ouzbekistan"
+     ],
+     "towards": {},
+     "centre": [
+      218,
+      160
+     ],
+     "label": [
+      215,
+      156
+     ],
+     "tiny": false
+    },
+    {
+     "id": "emirats-arabes-unis",
+     "name": "Émirats arabes unis",
+     "det": "les Émirats arabes unis",
+     "a": "aux Émirats arabes unis",
+     "de": "des Émirats arabes unis",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "arabie-saoudite",
+      "oman"
+     ],
+     "towards": {},
+     "centre": [
+      186,
+      267
+     ],
+     "label": [
+      187,
+      270
+     ],
+     "tiny": false
+    },
+    {
+     "id": "ouzbekistan",
+     "name": "Ouzbékistan",
+     "det": "l’Ouzbékistan",
+     "a": "à l’Ouzbékistan",
+     "de": "de l’Ouzbékistan",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Asie centrale",
+     "neighbours": [
+      "afghanistan",
+      "kazakhstan",
+      "kirghizistan",
+      "tadjikistan",
+      "turkmenistan"
+     ],
+     "towards": {
+      "nord": "kazakhstan"
+     },
+     "centre": [
+      242,
+      142
+     ],
+     "label": [
+      250,
+      147
+     ],
+     "tiny": false
+    },
+    {
+     "id": "viet-nam",
+     "name": "Viêt Nam",
+     "det": "le Viêt Nam",
+     "a": "au Viêt Nam",
+     "de": "du Viêt Nam",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie du Sud-Est",
+     "neighbours": [
+      "cambodge",
+      "la-chine",
+      "laos"
+     ],
+     "towards": {
+      "sud": "cambodge"
+     },
+     "centre": [
+      516,
+      317
+     ],
+     "label": [
+      510,
+      281
+     ],
+     "tiny": false
+    },
+    {
+     "id": "yemen",
+     "name": "Yémen",
+     "det": "le Yémen",
+     "a": "au Yémen",
+     "de": "du Yémen",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Asie de l’Ouest",
+     "neighbours": [
+      "arabie-saoudite",
+      "oman"
+     ],
+     "towards": {},
+     "centre": [
+      143,
+      322
+     ],
+     "label": [
+      129,
+      328
+     ],
+     "tiny": false
+    }
+   ]
+  },
+  {
+   "id": "amerique-du-nord",
+   "label": "Amérique du Nord",
+   "kind": "pays",
+   "svg": "maps/amerique-du-nord.svg",
+   "width": 751,
+   "height": 536,
+   "regions": [
+    {
+     "id": "canada",
+     "name": "Canada",
+     "det": "le Canada",
+     "a": "au Canada",
+     "de": "du Canada",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique du Nord",
+     "neighbours": [
+      "etats-unis"
+     ],
+     "towards": {},
+     "centre": [
+      423,
+      113
+     ],
+     "label": [
+      341,
+      108
+     ],
+     "tiny": false
+    },
+    {
+     "id": "etats-unis",
+     "name": "États-Unis",
+     "det": "les États-Unis",
+     "a": "aux États-Unis",
+     "de": "des États-Unis",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique du Nord",
+     "neighbours": [
+      "canada",
+      "mexique"
+     ],
+     "towards": {},
+     "centre": [
+      444,
+      260
+     ],
+     "label": [
+      446,
+      260
+     ],
+     "tiny": false
+    },
+    {
+     "id": "mexique",
+     "name": "Mexique",
+     "det": "le Mexique",
+     "a": "au Mexique",
+     "de": "du Mexique",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique du Nord",
+     "neighbours": [
+      "belize",
+      "etats-unis",
+      "guatemala"
+     ],
+     "towards": {
+      "nord": "etats-unis"
+     },
+     "centre": [
+      423,
+      384
+     ],
+     "label": [
+      426,
+      387
+     ],
+     "tiny": false
+    },
+    {
+     "id": "belize",
+     "name": "Belize",
+     "det": "le Belize",
+     "a": "au Belize",
+     "de": "du Belize",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique centrale",
+     "neighbours": [
+      "guatemala",
+      "mexique"
+     ],
+     "towards": {},
+     "centre": [
+      509,
+      438
+     ],
+     "label": [
+      509,
+      436
+     ],
+     "tiny": true
+    },
+    {
+     "id": "costa-rica",
+     "name": "Costa Rica",
+     "det": "le Costa Rica",
+     "a": "au Costa Rica",
+     "de": "du Costa Rica",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique centrale",
+     "neighbours": [
+      "nicaragua",
+      "panama"
+     ],
+     "towards": {},
+     "centre": [
+      537,
+      496
+     ],
+     "label": [
+      539,
+      496
+     ],
+     "tiny": false
+    },
+    {
+     "id": "salvador",
+     "name": "Salvador",
+     "det": "le Salvador",
+     "a": "au Salvador",
+     "de": "du Salvador",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique centrale",
+     "neighbours": [
+      "guatemala",
+      "honduras"
+     ],
+     "towards": {},
+     "centre": [
+      508,
+      466
+     ],
+     "label": [
+      505,
+      465
+     ],
+     "tiny": true
+    },
+    {
+     "id": "guatemala",
+     "name": "Guatemala",
+     "det": "le Guatemala",
+     "a": "au Guatemala",
+     "de": "du Guatemala",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique centrale",
+     "neighbours": [
+      "belize",
+      "honduras",
+      "mexique",
+      "salvador"
+     ],
+     "towards": {
+      "sud": "salvador"
+     },
+     "centre": [
+      499,
+      450
+     ],
+     "label": [
+      497,
+      456
+     ],
+     "tiny": false
+    },
+    {
+     "id": "honduras",
+     "name": "Honduras",
+     "det": "le Honduras",
+     "a": "au Honduras",
+     "de": "du Honduras",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique centrale",
+     "neighbours": [
+      "guatemala",
+      "nicaragua",
+      "salvador"
+     ],
+     "towards": {},
+     "centre": [
+      522,
+      457
+     ],
+     "label": [
+      518,
+      458
+     ],
+     "tiny": false
+    },
+    {
+     "id": "nicaragua",
+     "name": "Nicaragua",
+     "det": "le Nicaragua",
+     "a": "au Nicaragua",
+     "de": "du Nicaragua",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique centrale",
+     "neighbours": [
+      "costa-rica",
+      "honduras"
+     ],
+     "towards": {},
+     "centre": [
+      532,
+      473
+     ],
+     "label": [
+      530,
+      475
+     ],
+     "tiny": false
+    },
+    {
+     "id": "panama",
+     "name": "Panama",
+     "det": "le Panama",
+     "a": "au Panama",
+     "de": "du Panama",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique centrale",
+     "neighbours": [
+      "colombie",
+      "costa-rica"
+     ],
+     "towards": {},
+     "centre": [
+      563,
+      508
+     ],
+     "label": [
+      557,
+      509
+     ],
+     "tiny": false
+    },
+    {
+     "id": "antigua-et-barbuda",
+     "name": "Antigua-et-Barbuda",
+     "det": "Antigua-et-Barbuda",
+     "a": "à Antigua-et-Barbuda",
+     "de": "d’Antigua-et-Barbuda",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "des Caraïbes",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      677,
+      439
+     ],
+     "label": [
+      677,
+      439
+     ],
+     "tiny": true
+    },
+    {
+     "id": "bahamas",
+     "name": "Bahamas",
+     "det": "les Bahamas",
+     "a": "aux Bahamas",
+     "de": "des Bahamas",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "des Caraïbes",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      576,
+      378
+     ],
+     "label": [
+      576,
+      379
+     ],
+     "tiny": true
+    },
+    {
+     "id": "barbade",
+     "name": "Barbade",
+     "det": "la Barbade",
+     "a": "à la Barbade",
+     "de": "de la Barbade",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "des Caraïbes",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      691,
+      471
+     ],
+     "label": [
+      692,
+      471
+     ],
+     "tiny": true
+    },
+    {
+     "id": "cuba",
+     "name": "Cuba",
+     "det": "Cuba",
+     "a": "à Cuba",
+     "de": "de Cuba",
+     "tier": "known",
+     "landlocked": false,
+     "island": true,
+     "subregion": "des Caraïbes",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      570,
+      403
+     ],
+     "label": [
+      577,
+      405
+     ],
+     "tiny": false
+    },
+    {
+     "id": "dominique",
+     "name": "Dominique",
+     "det": "la Dominique",
+     "a": "à la Dominique",
+     "de": "de la Dominique",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "des Caraïbes",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      680,
+      452
+     ],
+     "label": [
+      680,
+      452
+     ],
+     "tiny": true
+    },
+    {
+     "id": "republique-dominicaine",
+     "name": "République dominicaine",
+     "det": "la République dominicaine",
+     "a": "à la République dominicaine",
+     "de": "de la République dominicaine",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "des Caraïbes",
+     "neighbours": [
+      "haiti"
+     ],
+     "towards": {},
+     "centre": [
+      623,
+      425
+     ],
+     "label": [
+      623,
+      424
+     ],
+     "tiny": false
+    },
+    {
+     "id": "grenade-country",
+     "name": "Grenade",
+     "det": "la Grenade",
+     "a": "à la Grenade",
+     "de": "de la Grenade",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "des Caraïbes",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      678,
+      479
+     ],
+     "label": [
+      678,
+      479
+     ],
+     "tiny": true
+    },
+    {
+     "id": "haiti",
+     "name": "Haïti",
+     "det": "Haïti",
+     "a": "à Haïti",
+     "de": "de Haïti",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "des Caraïbes",
+     "neighbours": [
+      "republique-dominicaine"
+     ],
+     "towards": {},
+     "centre": [
+      609,
+      425
+     ],
+     "label": [
+      612,
+      423
+     ],
+     "tiny": true
+    },
+    {
+     "id": "jamaique",
+     "name": "Jamaïque",
+     "det": "la Jamaïque",
+     "a": "à la Jamaïque",
+     "de": "de la Jamaïque",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "des Caraïbes",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      580,
+      431
+     ],
+     "label": [
+      580,
+      431
+     ],
+     "tiny": true
+    },
+    {
+     "id": "saint-christophe-et-nieves",
+     "name": "Saint-Christophe-et-Niévès",
+     "det": "Saint-Christophe-et-Niévès",
+     "a": "à Saint-Christophe-et-Niévès",
+     "de": "de Saint-Christophe-et-Niévès",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "des Caraïbes",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      671,
+      437
+     ],
+     "label": [
+      671,
+      437
+     ],
+     "tiny": true
+    },
+    {
+     "id": "sainte-lucie",
+     "name": "Sainte-Lucie",
+     "det": "Sainte-Lucie",
+     "a": "à Sainte-Lucie",
+     "de": "de Sainte-Lucie",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "des Caraïbes",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      683,
+      465
+     ],
+     "label": [
+      683,
+      465
+     ],
+     "tiny": true
+    },
+    {
+     "id": "saint-vincent-et-les-grenadines",
+     "name": "Saint-Vincent-et-les-Grenadines",
+     "det": "Saint-Vincent-et-les-Grenadines",
+     "a": "à Saint-Vincent-et-les-Grenadines",
+     "de": "de Saint-Vincent-et-les-Grenadines",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "des Caraïbes",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      681,
+      470
+     ],
+     "label": [
+      681,
+      470
+     ],
+     "tiny": true
+    },
+    {
+     "id": "trinite-et-tobago",
+     "name": "Trinité-et-Tobago",
+     "det": "Trinité-et-Tobago",
+     "a": "à Trinité-et-Tobago",
+     "de": "de Trinité-et-Tobago",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "des Caraïbes",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      681,
+      493
+     ],
+     "label": [
+      681,
+      494
+     ],
+     "tiny": true
+    }
+   ]
+  },
+  {
+   "id": "amerique-du-sud",
+   "label": "Amérique du Sud",
+   "kind": "pays",
+   "svg": "maps/amerique-du-sud.svg",
+   "width": 532,
+   "height": 781,
+   "regions": [
+    {
+     "id": "argentine",
+     "name": "Argentine",
+     "det": "l’Argentine",
+     "a": "à l’Argentine",
+     "de": "de l’Argentine",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique du Sud",
+     "neighbours": [
+      "bolivie",
+      "bresil",
+      "chili",
+      "paraguay",
+      "uruguay"
+     ],
+     "towards": {
+      "ouest": "chili"
+     },
+     "centre": [
+      203,
+      541
+     ],
+     "label": [
+      219,
+      495
+     ],
+     "tiny": false
+    },
+    {
+     "id": "bolivie",
+     "name": "Bolivie",
+     "det": "la Bolivie",
+     "a": "à la Bolivie",
+     "de": "de la Bolivie",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Amérique du Sud",
+     "neighbours": [
+      "argentine",
+      "bresil",
+      "chili",
+      "le-perou",
+      "paraguay"
+     ],
+     "towards": {},
+     "centre": [
+      208,
+      338
+     ],
+     "label": [
+      207,
+      341
+     ],
+     "tiny": false
+    },
+    {
+     "id": "bresil",
+     "name": "Brésil",
+     "det": "le Brésil",
+     "a": "au Brésil",
+     "de": "du Brésil",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique du Sud",
+     "neighbours": [
+      "argentine",
+      "bolivie",
+      "colombie",
+      "guyana",
+      "la-france",
+      "le-perou",
+      "paraguay",
+      "suriname",
+      "uruguay",
+      "venezuela"
+     ],
+     "towards": {},
+     "centre": [
+      326,
+      273
+     ],
+     "label": [
+      373,
+      286
+     ],
+     "tiny": false
+    },
+    {
+     "id": "chili",
+     "name": "Chili",
+     "det": "le Chili",
+     "a": "au Chili",
+     "de": "du Chili",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique du Sud",
+     "neighbours": [
+      "argentine",
+      "bolivie",
+      "le-perou"
+     ],
+     "towards": {
+      "est": "argentine"
+     },
+     "centre": [
+      140,
+      547
+     ],
+     "label": [
+      165,
+      409
+     ],
+     "tiny": false
+    },
+    {
+     "id": "colombie",
+     "name": "Colombie",
+     "det": "la Colombie",
+     "a": "à la Colombie",
+     "de": "de la Colombie",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique du Sud",
+     "neighbours": [
+      "bresil",
+      "le-perou",
+      "lequateur",
+      "panama",
+      "venezuela"
+     ],
+     "towards": {},
+     "centre": [
+      122,
+      111
+     ],
+     "label": [
+      117,
+      118
+     ],
+     "tiny": false
+    },
+    {
+     "id": "lequateur",
+     "name": "Équateur",
+     "det": "l’Équateur",
+     "a": "à l’Équateur",
+     "de": "de l’Équateur",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique du Sud",
+     "neighbours": [
+      "colombie",
+      "le-perou"
+     ],
+     "towards": {},
+     "centre": [
+      68,
+      170
+     ],
+     "label": [
+      68,
+      166
+     ],
+     "tiny": false
+    },
+    {
+     "id": "guyana",
+     "name": "Guyana",
+     "det": "le Guyana",
+     "a": "au Guyana",
+     "de": "du Guyana",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique du Sud",
+     "neighbours": [
+      "bresil",
+      "suriname",
+      "venezuela"
+     ],
+     "towards": {
+      "est": "suriname",
+      "sud": "bresil",
+      "ouest": "venezuela"
+     },
+     "centre": [
+      266,
+      101
+     ],
+     "label": [
+      269,
+      125
+     ],
+     "tiny": false
+    },
+    {
+     "id": "paraguay",
+     "name": "Paraguay",
+     "det": "le Paraguay",
+     "a": "au Paraguay",
+     "de": "du Paraguay",
+     "tier": "other",
+     "landlocked": true,
+     "island": false,
+     "subregion": "d’Amérique du Sud",
+     "neighbours": [
+      "argentine",
+      "bolivie",
+      "bresil"
+     ],
+     "towards": {
+      "sud": "argentine"
+     },
+     "centre": [
+      272,
+      410
+     ],
+     "label": [
+      255,
+      393
+     ],
+     "tiny": false
+    },
+    {
+     "id": "le-perou",
+     "name": "Pérou",
+     "det": "le Pérou",
+     "a": "au Pérou",
+     "de": "du Pérou",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique du Sud",
+     "neighbours": [
+      "bolivie",
+      "bresil",
+      "chili",
+      "colombie",
+      "lequateur"
+     ],
+     "towards": {},
+     "centre": [
+      109,
+      255
+     ],
+     "label": [
+      121,
+      295
+     ],
+     "tiny": false
+    },
+    {
+     "id": "suriname",
+     "name": "Suriname",
+     "det": "le Suriname",
+     "a": "au Suriname",
+     "de": "du Suriname",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique du Sud",
+     "neighbours": [
+      "bresil",
+      "guyana",
+      "la-france"
+     ],
+     "towards": {
+      "sud": "bresil",
+      "ouest": "guyana"
+     },
+     "centre": [
+      298,
+      109
+     ],
+     "label": [
+      297,
+      109
+     ],
+     "tiny": false
+    },
+    {
+     "id": "uruguay",
+     "name": "Uruguay",
+     "det": "l’Uruguay",
+     "a": "à l’Uruguay",
+     "de": "de l’Uruguay",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique du Sud",
+     "neighbours": [
+      "argentine",
+      "bresil"
+     ],
+     "towards": {},
+     "centre": [
+      297,
+      515
+     ],
+     "label": [
+      296,
+      517
+     ],
+     "tiny": false
+    },
+    {
+     "id": "venezuela",
+     "name": "Venezuela",
+     "det": "le Venezuela",
+     "a": "au Venezuela",
+     "de": "du Venezuela",
+     "tier": "known",
+     "landlocked": false,
+     "island": false,
+     "subregion": "d’Amérique du Sud",
+     "neighbours": [
+      "bresil",
+      "colombie",
+      "guyana"
+     ],
+     "towards": {
+      "ouest": "colombie"
+     },
+     "centre": [
+      193,
+      76
+     ],
+     "label": [
+      208,
+      77
+     ],
+     "tiny": false
+    }
+   ]
+  },
+  {
+   "id": "oceanie",
+   "label": "Océanie",
+   "kind": "pays",
+   "svg": "maps/oceanie.svg",
+   "width": 761,
+   "height": 512,
+   "regions": [
+    {
+     "id": "laustralie",
+     "name": "Australie",
+     "det": "l’Australie",
+     "a": "à l’Australie",
+     "de": "de l’Australie",
+     "tier": "known",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Australasie",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      185,
+      317
+     ],
+     "label": [
+      178,
+      301
+     ],
+     "tiny": false
+    },
+    {
+     "id": "nouvelle-zelande",
+     "name": "Nouvelle-Zélande",
+     "det": "la Nouvelle-Zélande",
+     "a": "à la Nouvelle-Zélande",
+     "de": "de la Nouvelle-Zélande",
+     "tier": "known",
+     "landlocked": false,
+     "island": true,
+     "subregion": "d’Australasie",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      461,
+      464
+     ],
+     "label": [
+      451,
+      473
+     ],
+     "tiny": false
+    },
+    {
+     "id": "papouasie-nouvelle-guinee",
+     "name": "Papouasie-Nouvelle-Guinée",
+     "det": "la Papouasie-Nouvelle-Guinée",
+     "a": "à la Papouasie-Nouvelle-Guinée",
+     "de": "de la Papouasie-Nouvelle-Guinée",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "de Mélanésie",
+     "neighbours": [
+      "indonesie"
+     ],
+     "towards": {},
+     "centre": [
+      261,
+      165
+     ],
+     "label": [
+      254,
+      155
+     ],
+     "tiny": false
+    },
+    {
+     "id": "fidji",
+     "name": "Fidji",
+     "det": "les Fidji",
+     "a": "aux Fidji",
+     "de": "des Fidji",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "de Mélanésie",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      517,
+      255
+     ],
+     "label": [
+      517,
+      255
+     ],
+     "tiny": true
+    },
+    {
+     "id": "iles-salomon",
+     "name": "Îles Salomon",
+     "det": "les îles Salomon",
+     "a": "aux îles Salomon",
+     "de": "des îles Salomon",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "de Mélanésie",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      382,
+      189
+     ],
+     "label": [
+      383,
+      189
+     ],
+     "tiny": true
+    },
+    {
+     "id": "vanuatu",
+     "name": "Vanuatu",
+     "det": "le Vanuatu",
+     "a": "au Vanuatu",
+     "de": "du Vanuatu",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "de Mélanésie",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      433,
+      234
+     ],
+     "label": [
+      433,
+      235
+     ],
+     "tiny": true
+    },
+    {
+     "id": "samoa",
+     "name": "Samoa",
+     "det": "Samoa",
+     "a": "à Samoa",
+     "de": "de Samoa",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "de Polynésie",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      590,
+      221
+     ],
+     "label": [
+      590,
+      221
+     ],
+     "tiny": true
+    },
+    {
+     "id": "tonga",
+     "name": "Tonga",
+     "det": "Tonga",
+     "a": "à Tonga",
+     "de": "de Tonga",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "de Polynésie",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      569,
+      281
+     ],
+     "label": [
+      569,
+      281
+     ],
+     "tiny": true
+    },
+    {
+     "id": "kiribati",
+     "name": "Kiribati",
+     "det": "Kiribati",
+     "a": "à Kiribati",
+     "de": "de Kiribati",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "de Micronésie",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      705,
+      97
+     ],
+     "label": [
+      705,
+      97
+     ],
+     "tiny": true
+    },
+    {
+     "id": "nauru",
+     "name": "Nauru",
+     "det": "Nauru",
+     "a": "à Nauru",
+     "de": "de Nauru",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "de Micronésie",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      433,
+      116
+     ],
+     "label": [
+      433,
+      116
+     ],
+     "tiny": true
+    },
+    {
+     "id": "palaos",
+     "name": "Palaos",
+     "det": "les Palaos",
+     "a": "aux Palaos",
+     "de": "des Palaos",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "de Micronésie",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      187,
+      52
+     ],
+     "label": [
+      187,
+      52
+     ],
+     "tiny": true
+    },
+    {
+     "id": "iles-marshall",
+     "name": "Îles Marshall",
+     "det": "les îles Marshall",
+     "a": "aux îles Marshall",
+     "de": "des îles Marshall",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "de Micronésie",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      466,
+      55
+     ],
+     "label": [
+      465,
+      55
+     ],
+     "tiny": true
+    },
+    {
+     "id": "micronesie",
+     "name": "Micronésie",
+     "det": "la Micronésie",
+     "a": "à la Micronésie",
+     "de": "de la Micronésie",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "de Micronésie",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      367,
+      57
+     ],
+     "label": [
+      367,
+      57
+     ],
+     "tiny": true
+    }
+   ]
+  },
+  {
+   "id": "etats-unis",
+   "label": "États-Unis",
+   "kind": "etat",
+   "svg": "maps/etats-unis.svg",
+   "width": 860,
+   "height": 744,
+   "regions": [
+    {
+     "id": "alabama",
+     "name": "Alabama",
+     "det": "l’État de l’Alabama",
+     "a": "à l’État de l’Alabama",
+     "de": "de l’État de l’Alabama",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "etat-de-georgie",
+      "floride",
+      "mississippi",
+      "tennessee"
+     ],
+     "towards": {
+      "nord": "tennessee",
+      "ouest": "mississippi"
+     },
+     "centre": [
+      594,
+      385
+     ],
+     "label": [
+      595,
+      393
+     ],
+     "tiny": false
+    },
+    {
+     "id": "alaska",
+     "name": "Alaska",
+     "det": "l’État de l’Alaska",
+     "a": "à l’État de l’Alaska",
+     "de": "de l’État de l’Alaska",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      160,
+      611
+     ],
+     "label": [
+      164,
+      598
+     ],
+     "tiny": false
+    },
+    {
+     "id": "arizona",
+     "name": "Arizona",
+     "det": "l’État de l’Arizona",
+     "a": "à l’État de l’Arizona",
+     "de": "de l’État de l’Arizona",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "californie",
+      "nevada",
+      "nouveau-mexique",
+      "utah"
+     ],
+     "towards": {
+      "est": "nouveau-mexique"
+     },
+     "centre": [
+      181,
+      341
+     ],
+     "label": [
+      182,
+      343
+     ],
+     "tiny": false
+    },
+    {
+     "id": "arkansas",
+     "name": "Arkansas",
+     "det": "l’État de l’Arkansas",
+     "a": "à l’État de l’Arkansas",
+     "de": "de l’État de l’Arkansas",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "louisiane",
+      "mississippi",
+      "missouri",
+      "oklahoma",
+      "tennessee",
+      "texas"
+     ],
+     "towards": {
+      "nord": "missouri"
+     },
+     "centre": [
+      498,
+      349
+     ],
+     "label": [
+      498,
+      348
+     ],
+     "tiny": false
+    },
+    {
+     "id": "californie",
+     "name": "Californie",
+     "det": "l’État de la Californie",
+     "a": "à l’État de la Californie",
+     "de": "de l’État de la Californie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "arizona",
+      "nevada",
+      "oregon"
+     ],
+     "towards": {},
+     "centre": [
+      70,
+      257
+     ],
+     "label": [
+      78,
+      285
+     ],
+     "tiny": false
+    },
+    {
+     "id": "colorado",
+     "name": "Colorado",
+     "det": "l’État du Colorado",
+     "a": "à l’État du Colorado",
+     "de": "de l’État du Colorado",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "kansas",
+      "nebraska",
+      "nouveau-mexique",
+      "oklahoma",
+      "utah",
+      "wyoming"
+     ],
+     "towards": {
+      "ouest": "utah"
+     },
+     "centre": [
+      292,
+      261
+     ],
+     "label": [
+      284,
+      260
+     ],
+     "tiny": false
+    },
+    {
+     "id": "connecticut",
+     "name": "Connecticut",
+     "det": "l’État du Connecticut",
+     "a": "à l’État du Connecticut",
+     "de": "de l’État du Connecticut",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "massachusetts",
+      "new-york",
+      "rhode-island"
+     ],
+     "towards": {
+      "ouest": "new-york"
+     },
+     "centre": [
+      784,
+      171
+     ],
+     "label": [
+      785,
+      171
+     ],
+     "tiny": false
+    },
+    {
+     "id": "delaware",
+     "name": "Delaware",
+     "det": "l’État du Delaware",
+     "a": "à l’État du Delaware",
+     "de": "de l’État du Delaware",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "maryland",
+      "pennsylvanie"
+     ],
+     "towards": {},
+     "centre": [
+      755,
+      233
+     ],
+     "label": [
+      758,
+      238
+     ],
+     "tiny": false
+    },
+    {
+     "id": "floride",
+     "name": "Floride",
+     "det": "l’État de la Floride",
+     "a": "à l’État de la Floride",
+     "de": "de l’État de la Floride",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "alabama",
+      "etat-de-georgie"
+     ],
+     "towards": {},
+     "centre": [
+      680,
+      459
+     ],
+     "label": [
+      702,
+      475
+     ],
+     "tiny": false
+    },
+    {
+     "id": "etat-de-georgie",
+     "name": "État de Géorgie",
+     "det": "l’État de l’État de Géorgie",
+     "a": "à l’État de l’État de Géorgie",
+     "de": "de l’État de l’État de Géorgie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "alabama",
+      "caroline-du-nord",
+      "caroline-du-sud",
+      "floride",
+      "tennessee"
+     ],
+     "towards": {
+      "sud": "floride"
+     },
+     "centre": [
+      651,
+      381
+     ],
+     "label": [
+      657,
+      387
+     ],
+     "tiny": false
+    },
+    {
+     "id": "hawai",
+     "name": "Hawaï",
+     "det": "l’État d’Hawaï",
+     "a": "à l’État d’Hawaï",
+     "de": "de l’État d’Hawaï",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      460,
+      699
+     ],
+     "label": [
+      460,
+      699
+     ],
+     "tiny": false
+    },
+    {
+     "id": "idaho",
+     "name": "Idaho",
+     "det": "l’État de l’Idaho",
+     "a": "à l’État de l’Idaho",
+     "de": "de l’État de l’Idaho",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "montana",
+      "nevada",
+      "oregon",
+      "utah",
+      "washington-region",
+      "wyoming"
+     ],
+     "towards": {},
+     "centre": [
+      174,
+      134
+     ],
+     "label": [
+      168,
+      143
+     ],
+     "tiny": false
+    },
+    {
+     "id": "illinois",
+     "name": "Illinois",
+     "det": "l’État de l’Illinois",
+     "a": "à l’État de l’Illinois",
+     "de": "de l’État de l’Illinois",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "indiana",
+      "iowa",
+      "kentucky",
+      "michigan",
+      "missouri",
+      "wisconsin"
+     ],
+     "towards": {},
+     "centre": [
+      544,
+      242
+     ],
+     "label": [
+      540,
+      242
+     ],
+     "tiny": false
+    },
+    {
+     "id": "indiana",
+     "name": "Indiana",
+     "det": "l’État de l’Indiana",
+     "a": "à l’État de l’Indiana",
+     "de": "de l’État de l’Indiana",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "illinois",
+      "kentucky",
+      "michigan",
+      "ohio"
+     ],
+     "towards": {
+      "nord": "michigan",
+      "sud": "kentucky",
+      "ouest": "illinois"
+     },
+     "centre": [
+      588,
+      242
+     ],
+     "label": [
+      589,
+      232
+     ],
+     "tiny": false
+    },
+    {
+     "id": "iowa",
+     "name": "Iowa",
+     "det": "l’État de l’Iowa",
+     "a": "à l’État de l’Iowa",
+     "de": "de l’État de l’Iowa",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "dakota-du-sud",
+      "illinois",
+      "minnesota",
+      "missouri",
+      "nebraska",
+      "wisconsin"
+     ],
+     "towards": {},
+     "centre": [
+      477,
+      206
+     ],
+     "label": [
+      469,
+      208
+     ],
+     "tiny": false
+    },
+    {
+     "id": "kansas",
+     "name": "Kansas",
+     "det": "l’État du Kansas",
+     "a": "à l’État du Kansas",
+     "de": "de l’État du Kansas",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "colorado",
+      "missouri",
+      "nebraska",
+      "oklahoma"
+     ],
+     "towards": {
+      "nord": "nebraska",
+      "est": "missouri",
+      "sud": "oklahoma",
+      "ouest": "colorado"
+     },
+     "centre": [
+      402,
+      278
+     ],
+     "label": [
+      379,
+      277
+     ],
+     "tiny": false
+    },
+    {
+     "id": "kentucky",
+     "name": "Kentucky",
+     "det": "l’État du Kentucky",
+     "a": "à l’État du Kentucky",
+     "de": "de l’État du Kentucky",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "illinois",
+      "indiana",
+      "missouri",
+      "ohio",
+      "tennessee",
+      "virginie",
+      "virginie-occidentale"
+     ],
+     "towards": {
+      "sud": "tennessee"
+     },
+     "centre": [
+      609,
+      287
+     ],
+     "label": [
+      620,
+      282
+     ],
+     "tiny": false
+    },
+    {
+     "id": "louisiane",
+     "name": "Louisiane",
+     "det": "l’État de la Louisiane",
+     "a": "à l’État de la Louisiane",
+     "de": "de l’État de la Louisiane",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "arkansas",
+      "mississippi",
+      "texas"
+     ],
+     "towards": {
+      "ouest": "texas"
+     },
+     "centre": [
+      508,
+      426
+     ],
+     "label": [
+      500,
+      406
+     ],
+     "tiny": false
+    },
+    {
+     "id": "maine",
+     "name": "Maine",
+     "det": "l’État du Maine",
+     "a": "à l’État du Maine",
+     "de": "de l’État du Maine",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "new-hampshire"
+     ],
+     "towards": {},
+     "centre": [
+      812,
+      85
+     ],
+     "label": [
+      814,
+      80
+     ],
+     "tiny": false
+    },
+    {
+     "id": "maryland",
+     "name": "Maryland",
+     "det": "l’État du Maryland",
+     "a": "à l’État du Maryland",
+     "de": "de l’État du Maryland",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "delaware",
+      "pennsylvanie",
+      "virginie",
+      "virginie-occidentale"
+     ],
+     "towards": {
+      "est": "delaware"
+     },
+     "centre": [
+      735,
+      236
+     ],
+     "label": [
+      729,
+      230
+     ],
+     "tiny": false
+    },
+    {
+     "id": "massachusetts",
+     "name": "Massachusetts",
+     "det": "l’État du Massachusetts",
+     "a": "à l’État du Massachusetts",
+     "de": "de l’État du Massachusetts",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "connecticut",
+      "new-hampshire",
+      "new-york",
+      "rhode-island",
+      "vermont"
+     ],
+     "towards": {},
+     "centre": [
+      794,
+      155
+     ],
+     "label": [
+      786,
+      155
+     ],
+     "tiny": false
+    },
+    {
+     "id": "michigan",
+     "name": "Michigan",
+     "det": "l’État du Michigan",
+     "a": "à l’État du Michigan",
+     "de": "de l’État du Michigan",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "illinois",
+      "indiana",
+      "minnesota",
+      "ohio",
+      "wisconsin"
+     ],
+     "towards": {},
+     "centre": [
+      586,
+      143
+     ],
+     "label": [
+      603,
+      161
+     ],
+     "tiny": false
+    },
+    {
+     "id": "minnesota",
+     "name": "Minnesota",
+     "det": "l’État du Minnesota",
+     "a": "à l’État du Minnesota",
+     "de": "de l’État du Minnesota",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "dakota-du-nord",
+      "dakota-du-sud",
+      "iowa",
+      "michigan",
+      "wisconsin"
+     ],
+     "towards": {},
+     "centre": [
+      464,
+      121
+     ],
+     "label": [
+      460,
+      107
+     ],
+     "tiny": false
+    },
+    {
+     "id": "mississippi",
+     "name": "Mississippi",
+     "det": "l’État du Mississippi",
+     "a": "à l’État du Mississippi",
+     "de": "de l’État du Mississippi",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "alabama",
+      "arkansas",
+      "louisiane",
+      "tennessee"
+     ],
+     "towards": {},
+     "centre": [
+      546,
+      390
+     ],
+     "label": [
+      546,
+      372
+     ],
+     "tiny": false
+    },
+    {
+     "id": "missouri",
+     "name": "Missouri",
+     "det": "l’État du Missouri",
+     "a": "à l’État du Missouri",
+     "de": "de l’État du Missouri",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "arkansas",
+      "illinois",
+      "iowa",
+      "kansas",
+      "kentucky",
+      "nebraska",
+      "oklahoma",
+      "tennessee"
+     ],
+     "towards": {},
+     "centre": [
+      495,
+      280
+     ],
+     "label": [
+      496,
+      285
+     ],
+     "tiny": false
+    },
+    {
+     "id": "montana",
+     "name": "Montana",
+     "det": "l’État du Montana",
+     "a": "à l’État du Montana",
+     "de": "de l’État du Montana",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "dakota-du-nord",
+      "dakota-du-sud",
+      "idaho",
+      "wyoming"
+     ],
+     "towards": {
+      "ouest": "idaho"
+     },
+     "centre": [
+      253,
+      93
+     ],
+     "label": [
+      267,
+      96
+     ],
+     "tiny": false
+    },
+    {
+     "id": "nebraska",
+     "name": "Nebraska",
+     "det": "l’État du Nebraska",
+     "a": "à l’État du Nebraska",
+     "de": "de l’État du Nebraska",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "colorado",
+      "dakota-du-sud",
+      "iowa",
+      "kansas",
+      "missouri",
+      "wyoming"
+     ],
+     "towards": {
+      "nord": "dakota-du-sud"
+     },
+     "centre": [
+      383,
+      216
+     ],
+     "label": [
+      377,
+      216
+     ],
+     "tiny": false
+    },
+    {
+     "id": "nevada",
+     "name": "Nevada",
+     "det": "l’État du Nevada",
+     "a": "à l’État du Nevada",
+     "de": "de l’État du Nevada",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "arizona",
+      "californie",
+      "idaho",
+      "oregon",
+      "utah"
+     ],
+     "towards": {
+      "ouest": "californie"
+     },
+     "centre": [
+      123,
+      226
+     ],
+     "label": [
+      122,
+      216
+     ],
+     "tiny": false
+    },
+    {
+     "id": "new-hampshire",
+     "name": "New Hampshire",
+     "det": "l’État du New Hampshire",
+     "a": "à l’État du New Hampshire",
+     "de": "de l’État du New Hampshire",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "maine",
+      "massachusetts",
+      "vermont"
+     ],
+     "towards": {
+      "nord": "maine",
+      "sud": "massachusetts",
+      "ouest": "vermont"
+     },
+     "centre": [
+      789,
+      127
+     ],
+     "label": [
+      791,
+      135
+     ],
+     "tiny": false
+    },
+    {
+     "id": "new-jersey",
+     "name": "New Jersey",
+     "det": "l’État du New Jersey",
+     "a": "à l’État du New Jersey",
+     "de": "de l’État du New Jersey",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "new-york",
+      "pennsylvanie"
+     ],
+     "towards": {},
+     "centre": [
+      762,
+      206
+     ],
+     "label": [
+      760,
+      193
+     ],
+     "tiny": false
+    },
+    {
+     "id": "nouveau-mexique",
+     "name": "Nouveau-Mexique",
+     "det": "l’État du Nouveau-Mexique",
+     "a": "à l’État du Nouveau-Mexique",
+     "de": "de l’État du Nouveau-Mexique",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "arizona",
+      "colorado",
+      "oklahoma",
+      "texas"
+     ],
+     "towards": {
+      "nord": "colorado",
+      "ouest": "arizona"
+     },
+     "centre": [
+      272,
+      351
+     ],
+     "label": [
+      271,
+      351
+     ],
+     "tiny": false
+    },
+    {
+     "id": "new-york",
+     "name": "New York",
+     "det": "l’État de New York",
+     "a": "à l’État de New York",
+     "de": "de l’État de New York",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "connecticut",
+      "massachusetts",
+      "new-jersey",
+      "pennsylvanie",
+      "vermont"
+     ],
+     "towards": {},
+     "centre": [
+      733,
+      154
+     ],
+     "label": [
+      741,
+      146
+     ],
+     "tiny": false
+    },
+    {
+     "id": "caroline-du-nord",
+     "name": "Caroline du Nord",
+     "det": "l’État de la Caroline du Nord",
+     "a": "à l’État de la Caroline du Nord",
+     "de": "de l’État de la Caroline du Nord",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "caroline-du-sud",
+      "etat-de-georgie",
+      "tennessee",
+      "virginie"
+     ],
+     "towards": {
+      "nord": "virginie"
+     },
+     "centre": [
+      708,
+      312
+     ],
+     "label": [
+      725,
+      312
+     ],
+     "tiny": false
+    },
+    {
+     "id": "dakota-du-nord",
+     "name": "Dakota du Nord",
+     "det": "l’État du Dakota du Nord",
+     "a": "à l’État du Dakota du Nord",
+     "de": "de l’État du Dakota du Nord",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "dakota-du-sud",
+      "minnesota",
+      "montana"
+     ],
+     "towards": {
+      "est": "minnesota",
+      "sud": "dakota-du-sud",
+      "ouest": "montana"
+     },
+     "centre": [
+      378,
+      97
+     ],
+     "label": [
+      364,
+      96
+     ],
+     "tiny": false
+    },
+    {
+     "id": "ohio",
+     "name": "Ohio",
+     "det": "l’État de l’Ohio",
+     "a": "à l’État de l’Ohio",
+     "de": "de l’État de l’Ohio",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "indiana",
+      "kentucky",
+      "michigan",
+      "pennsylvanie",
+      "virginie-occidentale"
+     ],
+     "towards": {
+      "nord": "michigan"
+     },
+     "centre": [
+      641,
+      225
+     ],
+     "label": [
+      640,
+      227
+     ],
+     "tiny": false
+    },
+    {
+     "id": "oklahoma",
+     "name": "Oklahoma",
+     "det": "l’État de l’Oklahoma",
+     "a": "à l’État de l’Oklahoma",
+     "de": "de l’État de l’Oklahoma",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "arkansas",
+      "colorado",
+      "kansas",
+      "missouri",
+      "nouveau-mexique",
+      "texas"
+     ],
+     "towards": {
+      "sud": "texas"
+     },
+     "centre": [
+      415,
+      336
+     ],
+     "label": [
+      430,
+      340
+     ],
+     "tiny": false
+    },
+    {
+     "id": "oregon",
+     "name": "Oregon",
+     "det": "l’État de l’Oregon",
+     "a": "à l’État de l’Oregon",
+     "de": "de l’État de l’Oregon",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "californie",
+      "idaho",
+      "nevada",
+      "washington-region"
+     ],
+     "towards": {
+      "nord": "washington-region",
+      "est": "idaho"
+     },
+     "centre": [
+      89,
+      122
+     ],
+     "label": [
+      89,
+      123
+     ],
+     "tiny": false
+    },
+    {
+     "id": "pennsylvanie",
+     "name": "Pennsylvanie",
+     "det": "l’État de la Pennsylvanie",
+     "a": "à l’État de la Pennsylvanie",
+     "de": "de l’État de la Pennsylvanie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "delaware",
+      "maryland",
+      "new-jersey",
+      "new-york",
+      "ohio",
+      "virginie-occidentale"
+     ],
+     "towards": {
+      "nord": "new-york"
+     },
+     "centre": [
+      712,
+      203
+     ],
+     "label": [
+      729,
+      201
+     ],
+     "tiny": false
+    },
+    {
+     "id": "rhode-island",
+     "name": "Rhode Island",
+     "det": "l’État du Rhode Island",
+     "a": "à l’État du Rhode Island",
+     "de": "de l’État du Rhode Island",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "connecticut",
+      "massachusetts"
+     ],
+     "towards": {},
+     "centre": [
+      800,
+      166
+     ],
+     "label": [
+      800,
+      165
+     ],
+     "tiny": true
+    },
+    {
+     "id": "caroline-du-sud",
+     "name": "Caroline du Sud",
+     "det": "l’État de la Caroline du Sud",
+     "a": "à l’État de la Caroline du Sud",
+     "de": "de l’État de la Caroline du Sud",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "caroline-du-nord",
+      "etat-de-georgie"
+     ],
+     "towards": {},
+     "centre": [
+      690,
+      349
+     ],
+     "label": [
+      696,
+      353
+     ],
+     "tiny": false
+    },
+    {
+     "id": "dakota-du-sud",
+     "name": "Dakota du Sud",
+     "det": "l’État du Dakota du Sud",
+     "a": "à l’État du Dakota du Sud",
+     "de": "de l’État du Dakota du Sud",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "dakota-du-nord",
+      "iowa",
+      "minnesota",
+      "montana",
+      "nebraska",
+      "wyoming"
+     ],
+     "towards": {},
+     "centre": [
+      379,
+      158
+     ],
+     "label": [
+      383,
+      157
+     ],
+     "tiny": false
+    },
+    {
+     "id": "tennessee",
+     "name": "Tennessee",
+     "det": "l’État du Tennessee",
+     "a": "à l’État du Tennessee",
+     "de": "de l’État du Tennessee",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "alabama",
+      "arkansas",
+      "caroline-du-nord",
+      "etat-de-georgie",
+      "kentucky",
+      "mississippi",
+      "missouri",
+      "virginie"
+     ],
+     "towards": {},
+     "centre": [
+      596,
+      323
+     ],
+     "label": [
+      587,
+      324
+     ],
+     "tiny": false
+    },
+    {
+     "id": "texas",
+     "name": "Texas",
+     "det": "l’État du Texas",
+     "a": "à l’État du Texas",
+     "de": "de l’État du Texas",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "arkansas",
+      "louisiane",
+      "nouveau-mexique",
+      "oklahoma"
+     ],
+     "towards": {
+      "ouest": "nouveau-mexique"
+     },
+     "centre": [
+      382,
+      418
+     ],
+     "label": [
+      392,
+      423
+     ],
+     "tiny": false
+    },
+    {
+     "id": "utah",
+     "name": "Utah",
+     "det": "l’État de l’Utah",
+     "a": "à l’État de l’Utah",
+     "de": "de l’État de l’Utah",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "arizona",
+      "colorado",
+      "idaho",
+      "nevada",
+      "wyoming"
+     ],
+     "towards": {
+      "sud": "arizona",
+      "ouest": "nevada"
+     },
+     "centre": [
+      198,
+      241
+     ],
+     "label": [
+      198,
+      249
+     ],
+     "tiny": false
+    },
+    {
+     "id": "vermont",
+     "name": "Vermont",
+     "det": "l’État du Vermont",
+     "a": "à l’État du Vermont",
+     "de": "de l’État du Vermont",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "massachusetts",
+      "new-hampshire",
+      "new-york"
+     ],
+     "towards": {},
+     "centre": [
+      772,
+      124
+     ],
+     "label": [
+      771,
+      114
+     ],
+     "tiny": false
+    },
+    {
+     "id": "virginie",
+     "name": "Virginie",
+     "det": "l’État de la Virginie",
+     "a": "à l’État de la Virginie",
+     "de": "de l’État de la Virginie",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "caroline-du-nord",
+      "kentucky",
+      "maryland",
+      "tennessee",
+      "virginie-occidentale"
+     ],
+     "towards": {},
+     "centre": [
+      709,
+      272
+     ],
+     "label": [
+      711,
+      271
+     ],
+     "tiny": false
+    },
+    {
+     "id": "washington-region",
+     "name": "Washington",
+     "det": "l’État de Washington",
+     "a": "à l’État de Washington",
+     "de": "de l’État de Washington",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "idaho",
+      "oregon"
+     ],
+     "towards": {},
+     "centre": [
+      109,
+      55
+     ],
+     "label": [
+      113,
+      54
+     ],
+     "tiny": false
+    },
+    {
+     "id": "virginie-occidentale",
+     "name": "Virginie-Occidentale",
+     "det": "l’État de la Virginie-Occidentale",
+     "a": "à l’État de la Virginie-Occidentale",
+     "de": "de l’État de la Virginie-Occidentale",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "kentucky",
+      "maryland",
+      "ohio",
+      "pennsylvanie",
+      "virginie"
+     ],
+     "towards": {},
+     "centre": [
+      678,
+      255
+     ],
+     "label": [
+      673,
+      261
+     ],
+     "tiny": false
+    },
+    {
+     "id": "wisconsin",
+     "name": "Wisconsin",
+     "det": "l’État du Wisconsin",
+     "a": "à l’État du Wisconsin",
+     "de": "de l’État du Wisconsin",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "illinois",
+      "iowa",
+      "michigan",
+      "minnesota"
+     ],
+     "towards": {
+      "est": "michigan"
+     },
+     "centre": [
+      529,
+      152
+     ],
+     "label": [
+      535,
+      157
+     ],
+     "tiny": false
+    },
+    {
+     "id": "wyoming",
+     "name": "Wyoming",
+     "det": "l’État du Wyoming",
+     "a": "à l’État du Wyoming",
+     "de": "de l’État du Wyoming",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "colorado",
+      "dakota-du-sud",
+      "idaho",
+      "montana",
+      "nebraska",
+      "utah"
+     ],
+     "towards": {},
+     "centre": [
+      271,
+      178
+     ],
+     "label": [
+      264,
+      177
+     ],
+     "tiny": false
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "label": "Canada",
+   "kind": "province",
+   "svg": "maps/canada.svg",
+   "width": 860,
+   "height": 738,
+   "regions": [
+    {
+     "id": "alberta",
+     "name": "Alberta",
+     "det": "l’Alberta",
+     "a": "à l’Alberta",
+     "de": "de l’Alberta",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "la-colombie-britannique",
+      "les-territoires-du-nord-ouest",
+      "saskatchewan"
+     ],
+     "towards": {
+      "nord": "les-territoires-du-nord-ouest",
+      "est": "saskatchewan",
+      "ouest": "la-colombie-britannique"
+     },
+     "centre": [
+      191,
+      480
+     ],
+     "label": [
+      186,
+      476
+     ],
+     "tiny": false
+    },
+    {
+     "id": "la-colombie-britannique",
+     "name": "Colombie-Britannique",
+     "det": "la Colombie-Britannique",
+     "a": "à la Colombie-Britannique",
+     "de": "de la Colombie-Britannique",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "alberta",
+      "le-yukon",
+      "les-territoires-du-nord-ouest"
+     ],
+     "towards": {},
+     "centre": [
+      101,
+      448
+     ],
+     "label": [
+      110,
+      410
+     ],
+     "tiny": false
+    },
+    {
+     "id": "manitoba",
+     "name": "Manitoba",
+     "det": "le Manitoba",
+     "a": "au Manitoba",
+     "de": "du Manitoba",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "le-nunavut",
+      "ontario",
+      "saskatchewan"
+     ],
+     "towards": {
+      "nord": "le-nunavut",
+      "est": "ontario",
+      "ouest": "saskatchewan"
+     },
+     "centre": [
+      353,
+      512
+     ],
+     "label": [
+      357,
+      496
+     ],
+     "tiny": false
+    },
+    {
+     "id": "le-nouveau-brunswick",
+     "name": "Nouveau-Brunswick",
+     "det": "le Nouveau-Brunswick",
+     "a": "au Nouveau-Brunswick",
+     "de": "du Nouveau-Brunswick",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "le-quebec",
+      "nouvelle-ecosse"
+     ],
+     "towards": {},
+     "centre": [
+      711,
+      576
+     ],
+     "label": [
+      713,
+      579
+     ],
+     "tiny": false
+    },
+    {
+     "id": "terre-neuve-aujourdhui-terre-neuve-et-labrador",
+     "name": "Terre-Neuve-et-Labrador",
+     "det": "Terre-Neuve-et-Labrador",
+     "a": "à Terre-Neuve-et-Labrador",
+     "de": "de Terre-Neuve-et-Labrador",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "le-quebec"
+     ],
+     "towards": {},
+     "centre": [
+      693,
+      437
+     ],
+     "label": [
+      694,
+      443
+     ],
+     "tiny": false
+    },
+    {
+     "id": "nouvelle-ecosse",
+     "name": "Nouvelle-Écosse",
+     "det": "la Nouvelle-Écosse",
+     "a": "à la Nouvelle-Écosse",
+     "de": "de la Nouvelle-Écosse",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "le-nouveau-brunswick"
+     ],
+     "towards": {},
+     "centre": [
+      751,
+      589
+     ],
+     "label": [
+      740,
+      609
+     ],
+     "tiny": false
+    },
+    {
+     "id": "les-territoires-du-nord-ouest",
+     "name": "Territoires du Nord-Ouest",
+     "det": "les Territoires du Nord-Ouest",
+     "a": "aux Territoires du Nord-Ouest",
+     "de": "des Territoires du Nord-Ouest",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "alberta",
+      "la-colombie-britannique",
+      "le-nunavut",
+      "le-yukon",
+      "saskatchewan"
+     ],
+     "towards": {
+      "est": "le-nunavut"
+     },
+     "centre": [
+      209,
+      318
+     ],
+     "label": [
+      182,
+      304
+     ],
+     "tiny": false
+    },
+    {
+     "id": "le-nunavut",
+     "name": "Nunavut",
+     "det": "le Nunavut",
+     "a": "au Nunavut",
+     "de": "du Nunavut",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "les-territoires-du-nord-ouest",
+      "manitoba"
+     ],
+     "towards": {},
+     "centre": [
+      353,
+      323
+     ],
+     "label": [
+      355,
+      342
+     ],
+     "tiny": false
+    },
+    {
+     "id": "ontario",
+     "name": "Ontario",
+     "det": "l’Ontario",
+     "a": "à l’Ontario",
+     "de": "de l’Ontario",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "le-quebec",
+      "manitoba"
+     ],
+     "towards": {},
+     "centre": [
+      485,
+      588
+     ],
+     "label": [
+      439,
+      562
+     ],
+     "tiny": false
+    },
+    {
+     "id": "lile-du-prince-edouard",
+     "name": "Île-du-Prince-Édouard",
+     "det": "l’Île-du-Prince-Édouard",
+     "a": "à l’Île-du-Prince-Édouard",
+     "de": "de l’Île-du-Prince-Édouard",
+     "tier": "other",
+     "landlocked": false,
+     "island": true,
+     "subregion": "",
+     "neighbours": [],
+     "towards": {},
+     "centre": [
+      746,
+      562
+     ],
+     "label": [
+      744,
+      564
+     ],
+     "tiny": false
+    },
+    {
+     "id": "le-quebec",
+     "name": "Québec",
+     "det": "le Québec",
+     "a": "au Québec",
+     "de": "du Québec",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "le-nouveau-brunswick",
+      "ontario",
+      "terre-neuve-aujourdhui-terre-neuve-et-labrador"
+     ],
+     "towards": {},
+     "centre": [
+      607,
+      494
+     ],
+     "label": [
+      607,
+      524
+     ],
+     "tiny": false
+    },
+    {
+     "id": "saskatchewan",
+     "name": "Saskatchewan",
+     "det": "la Saskatchewan",
+     "a": "à la Saskatchewan",
+     "de": "de la Saskatchewan",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "alberta",
+      "les-territoires-du-nord-ouest",
+      "manitoba"
+     ],
+     "towards": {
+      "est": "manitoba",
+      "ouest": "alberta"
+     },
+     "centre": [
+      269,
+      513
+     ],
+     "label": [
+      264,
+      557
+     ],
+     "tiny": false
+    },
+    {
+     "id": "le-yukon",
+     "name": "Yukon",
+     "det": "le Yukon",
+     "a": "au Yukon",
+     "de": "du Yukon",
+     "tier": "other",
+     "landlocked": false,
+     "island": false,
+     "subregion": "",
+     "neighbours": [
+      "la-colombie-britannique",
+      "les-territoires-du-nord-ouest"
+     ],
+     "towards": {},
+     "centre": [
+      95,
+      272
+     ],
+     "label": [
+      85,
+      278
+     ],
+     "tiny": false
+    }
+   ]
+  }
+ ]
+}

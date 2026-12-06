@@ -946,6 +946,15 @@
     "subject": "Quelle est la capitale {de_t} ?"
    },
    {
+    "when": {
+     "targetType": [
+      "country"
+     ]
+    },
+    "target": "De quel pays {s} est-elle la capitale ?",
+    "subject": "Quelle est la capitale {de_t} ?"
+   },
+   {
     "when": {},
     "target": "De quel pays ou peuple {s} est-elle la capitale ?",
     "subject": "Quelle est la capitale {de_t} ?"

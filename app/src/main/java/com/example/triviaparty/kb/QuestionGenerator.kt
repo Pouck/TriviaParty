@@ -39,6 +39,8 @@ data class GeneratedQuestion(
     val clues: List<String> = emptyList(),
     /** For a picture uncovered step by step in a round: the category shown with it, as its only clue. */
     val pictureHint: String? = null,
+    /** For a question about a map: which map, which regions to colour, which letters to show. */
+    val map: MapPrompt? = null,
     /** True when showing this picture whole makes the question trivial: ask it uncovered or not at all. */
     val revealOnly: Boolean = false,
 ) {
@@ -279,6 +281,91 @@ class QuestionGenerator(
         return PictureRound(label, RevealEffect.ALL.random(random), RevealEffect.STEPS, questions)
     }
 
+    // ---------------------------------------------------------------- maps
+
+    private val regionById: Map<String, KbMapRegion> = kb.maps.flatMap { it.regions }.associateBy { it.id }
+
+    /** Four shapes of question per region of every map: which one is it, which letter, which neighbour, "Qui suis-je ?". */
+    fun mapQuestions(random: Random = Random.Default): List<GeneratedQuestion> = kb.maps.flatMap { mapQuestions(it, random) }
+
+    fun mapQuestions(map: KbMap, random: Random = Random.Default): List<GeneratedQuestion> {
+        val regions = map.regions.filter { kb.entitiesById[it.id] != null }
+        val byId = regions.associateBy { it.id }
+        fun entity(r: KbMapRegion) = kb.entitiesById.getValue(r.id)
+        fun near(r: KbMapRegion, count: Int, excluded: Set<String> = emptySet()): List<KbMapRegion> {
+            if (r.centre.size < 2) return emptyList()
+            return regions.filter { it.id != r.id && it.id !in excluded && it.centre.size == 2 }
+                .sortedBy { Math.hypot((it.centre[0] - r.centre[0]).toDouble(), (it.centre[1] - r.centre[1]).toDouble()) }
+                .take(count + 3).shuffled(random).take(count)
+        }
+        fun question(id: String, prompt: String, answer: String, accepted: List<String>, options: List<String>, r: KbMapRegion,
+                     prompt2: MapPrompt, clues: List<String> = emptyList(), direction: String? = null): GeneratedQuestion {
+            val e = entity(r)
+            val ok = options.size == choiceCount && options.distinct().size == choiceCount
+            return GeneratedQuestion(
+                id = id, prompt = prompt, answer = answer, acceptableAnswers = accepted,
+                options = if (ok) options else emptyList(), correctIndex = if (ok) options.indexOf(answer) else null,
+                direction = PhrasedQuestion.DIRECTION_MAP, fact = null, angle = "map ${map.kind} ${direction ?: "identifier"}",
+                subjectIds = listOf(e.id), categoryIds = e.categoryIds, clues = clues, map = prompt2
+            )
+        }
+        val out = mutableListOf<GeneratedQuestion>()
+        regions.forEach { r ->
+            val e = entity(r)
+            if (isPlaceholderName(e)) return@forEach
+            val shown = plainName(e)
+            val accepted = acceptedAnswers(e, shown, e.displayName)
+            fun optionsWith(others: List<KbMapRegion>) = (others.map { plainName(entity(it)) } + shown).shuffled(random)
+            // 1. Which is it? Only for regions everyone knows; the others are asked by letter or by clue.
+            if (r.tier == "known") {
+                val prompt = when (map.kind) { "etat" -> "Quel est cet État ?"; "province" -> "Quelle est cette province ou ce territoire ?"; else -> "Quel est ce pays ?" }
+                out += question("gen:map:identify:${map.id}:${r.id}", prompt, shown, accepted, optionsWith(near(r, choiceCount - 1)), r, MapPrompt(map.id, listOf(r.id)))
+            }
+            // 2. Which letter? Three nearby regions share the map, each in its own colour.
+            val others = near(r, choiceCount - 1)
+            if (others.size == choiceCount - 1) {
+                val group = (others + r).shuffled(random)
+                val letters = group.mapIndexed { i, g -> g.id to "ABCD"[i].toString() }.toMap()
+                val letter = letters.getValue(r.id)
+                out += question("gen:map:letters:${map.id}:${r.id}", "Quelle lettre correspond ${r.a} sur la carte ?", letter, listOf(letter, letter.lowercase()),
+                    letters.values.sorted(), r, MapPrompt(map.id, emptyList(), letters), direction = "lettre")
+            }
+            // 3. Which neighbour is to the north? The map is only a support: nothing is coloured.
+            val onMap = r.neighbours.filter { it in byId }
+            r.towards.forEach { (cardinal, answerId) ->
+                val answer = byId[answerId] ?: return@forEach
+                val phrase = mapOf("nord" to "au nord", "sud" to "au sud", "est" to "à l’est", "ouest" to "à l’ouest")[cardinal] ?: return@forEach
+                val wrong = (onMap.filter { it != answerId && it !in r.towards.values }.shuffled(random).mapNotNull { byId[it] } +
+                    near(r, 4, excluded = onMap.toSet())).distinctBy { it.id }.take(choiceCount - 1)
+                val noun = if (map.kind == "pays") "Quel pays voisin" else "Quel voisin"
+                out += question("gen:map:direction:${map.id}:${r.id}:$cardinal", "$noun se trouve $phrase ${r.de} ?", plainName(entity(answer)),
+                    acceptedAnswers(entity(answer), plainName(entity(answer)), entity(answer).displayName),
+                    (wrong.map { plainName(entity(it)) } + plainName(entity(answer))).shuffled(random), r, MapPrompt(map.id), direction = "voisin $cardinal")
+            }
+            // 4. "Qui suis-je ?" with the map as a support, ending on the easiest clue: the first letter.
+            val clues = mutableListOf<String>()
+            when {
+                map.kind != "pays" -> clues += if (map.kind == "etat") "Je suis un État américain." else "Je suis une province ou un territoire du Canada."
+                r.island -> clues += "Je suis une île, ou un archipel."
+                r.landlocked -> clues += "Je n’ai aucun accès à la mer."
+                else -> clues += "Je borde un océan ou une mer."
+            }
+            if (map.kind == "pays" && r.subregion.isNotBlank()) clues += "Je suis un pays ${r.subregion}."
+            if (r.neighbours.isNotEmpty()) clues += "J’ai ${r.neighbours.size} " + (if (map.kind == "pays") "pays voisin" else "voisin") + (if (r.neighbours.size > 1) "s." else ".")
+            if (r.neighbours.size >= 2) {
+                val named = r.neighbours.shuffled(random).take(3).mapNotNull { regionById[it]?.det }
+                if (named.size >= 2) clues += "Je partage une frontière avec " + named.dropLast(1).joinToString(", ") + " et " + named.last() + "."
+            }
+            val first = java.text.Normalizer.normalize(r.name, java.text.Normalizer.Form.NFD).first { it.isLetter() }.uppercaseChar()
+            clues += "Mon nom commence par la lettre $first."
+            if (clues.size >= 4 && clues.none { containsName(it, listOf(shown, e.displayName)) }) {
+                out += question("gen:map:riddle:${map.id}:${r.id}", "Qui suis-je ?", shown, accepted, optionsWith(near(r, choiceCount - 1)), r,
+                    MapPrompt(map.id), clues = clues, direction = "riddle")
+            }
+        }
+        return out
+    }
+
     private val groups: Map<String, String> = kb.definitions.mapNotNull { d -> d.group?.let { d.id to it } }.toMap()
 
     /** One question per written clue: the thing is asked, among others of its type, its own group first. */
@@ -472,7 +559,8 @@ class QuestionGenerator(
             kb.titleGroups.mapNotNull { titleIntruder(it, random) } +
             kb.terms.mapNotNull { term(it, random) } +
             kb.questions.filter { it.id in kb.puzzles }.mapNotNull { puzzle(it) } +
-            kb.entities.flatMap { riddles(it, random) }
+            kb.entities.flatMap { riddles(it, random) } +
+            mapQuestions(random)
 
     /**
      * A dated fact asked as multiple choice. Policy: from 1800 on, the exact year; before that only
