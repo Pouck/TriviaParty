@@ -7567,5 +7567,55 @@
    "geography"
   ],
   "verified": false
+ },
+ {
+  "id": "le-wendigo",
+  "type": "mythological-figure",
+  "label": "Wendigo",
+  "article": "le",
+  "aliases": [
+   "Windigo"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false
+ },
+ {
+  "id": "loiseau-tonnerre",
+  "type": "mythological-figure",
+  "label": "L’Oiseau-tonnerre",
+  "labelFr": "Oiseau-tonnerre",
+  "article": "l’",
+  "aliases": [
+   "Thunderbird",
+   "Oiseau-tonnerre"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false
+ },
+ {
+  "id": "pandore",
+  "type": "mythological-figure",
+  "label": "Pandore",
+  "article": "-",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false
+ },
+ {
+  "id": "medee",
+  "type": "mythological-figure",
+  "label": "Médée",
+  "article": "-",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false
  }
 ]

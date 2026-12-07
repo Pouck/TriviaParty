@@ -1348,12 +1348,6 @@
   ]
  },
  {
-  "id": "glooscap",
-  "clues": [
-   "Quel héros est associé notamment aux récits mi’kmaq ?"
-  ]
- },
- {
   "id": "jack",
   "clues": [
    "Quel héros grimpe vers un géant grâce à une plante magique ?"
@@ -1423,6 +1417,30 @@
   "id": "la-nep",
   "clues": [
    "Quelle politique de Lénine réintroduit un commerce privé limité en 1921 ?"
+  ]
+ },
+ {
+  "id": "le-wendigo",
+  "clues": [
+   "Quel esprit cannibale des récits algonquiens est lié à l’hiver et à la famine ?"
+  ]
+ },
+ {
+  "id": "loiseau-tonnerre",
+  "clues": [
+   "Quel oiseau géant des récits autochtones d’Amérique du Nord provoque le tonnerre ?"
+  ]
+ },
+ {
+  "id": "pandore",
+  "clues": [
+   "Quelle première femme de la mythologie grecque ouvre une jarre d’où s’échappent tous les maux ?"
+  ]
+ },
+ {
+  "id": "medee",
+  "clues": [
+   "Quelle magicienne de Colchide aide Jason à conquérir la Toison d’or ?"
   ]
  }
 ]

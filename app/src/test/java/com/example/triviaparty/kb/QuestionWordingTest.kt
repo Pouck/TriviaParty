@@ -84,7 +84,8 @@ class QuestionWordingTest {
         val both = asked.single()
         assertEquals(2, both.answersNeeded)
         assertEquals(2, both.requiredAnswers.size)
-        assertTrue(both.prompt, both.prompt.endsWith("(2 réponses)"))
+        // With whole sets to choose from, the number of answers is not spelled out.
+        assertTrue(both.prompt, "réponses" !in both.prompt)
         // Whole sets are offered: both builders against other pairs of builders.
         assertEquals(4, both.options.distinct().size)
         assertEquals(both.answer, both.options[both.correctIndex!!])

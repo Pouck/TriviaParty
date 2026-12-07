@@ -15,11 +15,11 @@ import json, os, re
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 SEED = ROOT + '/app/src/main/assets/kb-seed/'
 
-FEMALE = set('''jacqueline-riviere louise-bourgeois jeanne-darc sacagawea charlotte-corday charlize-theron aretha-franklin anne-hebert
+FEMALE = set('''pandore medee kim-campbell jacqueline-riviere louise-bourgeois jeanne-darc sacagawea charlotte-corday charlize-theron aretha-franklin anne-hebert
 gabrielle-roy barbara mary-shelley toni-morrison edith-piaf jane-austen ella-fitzgerald celine-dion elsie-macgill zaha-hadid
 julia-morgan emily-bronte louise-forestier madonna jk-rowling marie-antoinette catherine-de-medicis la-reine-victoria
 indira-gandhi elizabeth-ii eva-peron angela-merkel margaret-thatcher benazir-bhutto golda-meir rosa-parks cleopatra
-minerve venus vesta artemis diane junon athena nike aphrodite hestia hera penelope circe la-femme-du-ciel les-sirenes sedna
+minerve venus vesta artemis diane junon athena nike aphrodite hestia hera penelope circe les-sirenes sedna
 la-tarasque la-bete-du-gevaudan meduse kiki la-fee-marraine alice ponyo emma-woodhouse chihiro guenievre sophie elizabeth-bennet
 emma-bovary mathilde-loisel zelda sailor-moon sylvette natacha-fictional-character batwoman bianca-castafiore
 melusine-fictional-character mathurine ariel jessie wonder-woman mulan ai-haibara chichi videl elastigirl cinderella catwoman
@@ -35,13 +35,14 @@ snohetta shreve-lamb-harmon unknown unknown-attributed-to-alexandros-of-antioch 
 buste-darles-presume-representer-jules-cesar robert-e-howard-artwork-attribution-as-listed-on-wikipedia
 romulus-et-remus les-korrigans arc-en-ciel-fictional-character'''.split())
 # mythological beasts and monsters are not offered or excluded by gender
-BEASTS = set('cerbere cyclope minotaure pegase le-phenix la-tarasque la-bete-du-gevaudan les-sirenes'.split())
+BEASTS = set('cerbere cyclope minotaure pegase le-phenix la-tarasque la-bete-du-gevaudan les-sirenes le-wendigo loiseau-tonnerre'.split())
 GENDER_TYPES = {'person', 'political-figure', 'mythological-figure', 'deity', 'fictional-character'}
 
 ROLE = {}
 for i in 'arthur guenievre simba elsa black-panther aquaman thor'.split(): ROLE[i] = 'souverain'
-for i in 'heracles hercule persee jason achille enee dedale romulus ulysse telemaque thesee bellerophon laocoon glooscap'.split(): ROLE[i] = 'heros'
-for i in 'cerbere cyclope minotaure meduse les-sirenes la-tarasque la-bete-du-gevaudan'.split(): ROLE[i] = 'monstre'
+for i in 'heracles hercule persee jason achille enee dedale romulus ulysse telemaque thesee bellerophon laocoon'.split(): ROLE[i] = 'heros'
+for i in 'cerbere cyclope minotaure meduse les-sirenes la-tarasque la-bete-du-gevaudan le-wendigo'.split(): ROLE[i] = 'monstre'
+ROLE['loiseau-tonnerre'] = 'bete'
 for i in 'pegase le-phenix'.split(): ROLE[i] = 'bete'
 
 YEARS = '''

@@ -196,7 +196,7 @@ class QuestionGeneratorTest {
     fun whoAmIDrawsSeveralCluesFromEveryTopicWithoutNamingTheAnswer() {
         val riddles = generator.generateAll(Random(18)).filter { it.direction == PhrasedQuestion.DIRECTION_RIDDLE }
         assertTrue(riddles.size > 350)
-        assertTrue(riddles.all { it.clues.size >= 3 && it.clues.distinct().size == it.clues.size })
+        assertTrue(riddles.all { it.clues.size == 4 && it.clues.distinct().size == it.clues.size })
         val named = riddles.filter { q -> q.clues.any { " ${AnswerMatcher.key(q.answer)} " in " ${AnswerMatcher.key(it.replace(Regex("""[^\p{L}\p{N}'’]+"""), " "))} " } }
         assertTrue(named.map { it.id }.toString(), named.isEmpty())
         // An artwork is a clue through its author, without its title.
@@ -204,8 +204,11 @@ class QuestionGeneratorTest {
         assertTrue(horse.toString(), "Un célèbre tableau de Jacques-Louis David me représente." in horse)
         assertTrue(horse.toString(), horse.none { "Guernica" in it })
         // Topics without any hand-written clue get theirs from their relations.
-        val rodin = generator.riddles(kb.entitiesById.getValue("auguste-rodin"), Random(1))
-        assertTrue(rodin.any { q -> q.clues.all { c -> listOf("On me doit", "J’ai créé", "Parmi mes réalisations").any { c.startsWith(it) } } })
+        val written = kb.riddles.map { it.id }.toSet()
+        assertTrue(riddles.any { it.id.endsWith(":drawn") && it.subjectIds.single() !in written })
+        // Four clues of one kind are no riddle, and an obscure thing is not drawn from relations alone.
+        assertTrue(generator.riddles(kb.entitiesById.getValue("auguste-rodin"), Random(1)).none { it.id.endsWith(":drawn") })
+        assertTrue(riddles.none { it.id.startsWith("gen:riddle:harold-griffith:drawn") || it.id.startsWith("gen:riddle:le-tiers-etat:drawn") })
         assertTrue(riddles.any { it.id.startsWith("gen:riddle:john-a-macdonald:original") })
         // A relation does not repeat what a hand-written clue says.
         val malaysia = (1..20).flatMap { generator.riddles(kb.entitiesById.getValue("malaisie"), Random(it)) }.map { it.clues }

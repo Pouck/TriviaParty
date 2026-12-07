@@ -1248,8 +1248,7 @@
  },
  {
   "id": "glooscap",
-  "gender": "m",
-  "role": "heros"
+  "gender": "m"
  },
  {
   "id": "golda-meir",
@@ -1979,7 +1978,7 @@
  },
  {
   "id": "kim-campbell",
-  "gender": "m",
+  "gender": "f",
   "year": 1947
  },
  {
@@ -2013,7 +2012,7 @@
  },
  {
   "id": "la-femme-du-ciel",
-  "gender": "f"
+  "gender": "m"
  },
  {
   "id": "la-reine-victoria",
@@ -2075,6 +2074,10 @@
   "gender": "m"
  },
  {
+  "id": "le-wendigo",
+  "role": "monstre"
+ },
+ {
   "id": "lech-walesa",
   "gender": "m",
   "year": 1943
@@ -2130,6 +2133,10 @@
  {
   "id": "link",
   "gender": "m"
+ },
+ {
+  "id": "loiseau-tonnerre",
+  "role": "bete"
  },
  {
   "id": "loki",
@@ -2316,6 +2323,10 @@
  {
   "id": "maximus",
   "gender": "m"
+ },
+ {
+  "id": "medee",
+  "gender": "f"
  },
  {
   "id": "meduse",
@@ -2562,6 +2573,10 @@
   "id": "pablo-picasso",
   "gender": "m",
   "year": 1881
+ },
+ {
+  "id": "pandore",
+  "gender": "f"
  },
  {
   "id": "panoramix",

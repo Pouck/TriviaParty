@@ -21,34 +21,6 @@
   ]
  },
  {
-  "id": "antiquite",
-  "members": [
-   "alexandre-le-grand",
-   "antonin-le-pieux",
-   "aristote",
-   "auguste",
-   "caton-le-jeune",
-   "cleopatra",
-   "crassus",
-   "diogene-de-sinope",
-   "hadrien",
-   "hippocrate",
-   "homere",
-   "justinien",
-   "marc-antoine",
-   "marius",
-   "pericles",
-   "philippe-ii",
-   "platon",
-   "pompee",
-   "socrate",
-   "solon",
-   "thucydide",
-   "titus",
-   "vespasien"
-  ]
- },
- {
   "id": "architecte",
   "members": [
    "adrian-smith",
@@ -331,18 +303,12 @@
  {
   "id": "conte-legende",
   "members": [
-   "arthur",
    "boucle-dor",
    "frere-tuck",
-   "galahad",
-   "guenievre",
    "humpty-dumpty",
    "jack",
    "la-fee-marraine",
-   "lancelot",
    "le-petit-poucet",
-   "merlin",
-   "perceval",
    "petit-jean",
    "pinocchio",
    "robin-des-bois",
@@ -461,54 +427,23 @@
   "id": "ecrivain",
   "members": [
    "albert-camus",
-   "aldous-huxley",
    "alexandre-dumas",
-   "anne-hebert",
-   "arthur-conan-doyle",
-   "bram-stoker",
    "carlo-collodi",
-   "charles-dickens",
    "charles-perrault",
    "chretien-de-troyes",
-   "emile-nelligan",
    "emile-zola",
-   "emily-bronte",
-   "ernest-hemingway",
-   "f-scott-fitzgerald",
-   "frank-herbert",
-   "gabrielle-roy",
    "gaston-leroux",
-   "gaston-miron",
-   "geoffrey-chaucer",
-   "george-orwell",
    "gustave-flaubert",
-   "henry-david-thoreau",
    "honore-de-balzac",
-   "jane-austen",
-   "jk-rowling",
    "joachim-du-bellay",
-   "john-milton",
-   "john-steinbeck",
-   "joseph-heller",
-   "jrr-tolkien",
    "jules-verne",
-   "lewis-carroll",
    "lord-durham",
-   "louis-hemon",
-   "mark-twain",
-   "mary-shelley",
    "michel-de-montaigne",
-   "michel-tremblay",
    "moliere",
-   "oscar-wilde",
    "pierre-de-ronsard",
    "stendhal",
-   "toni-morrison",
    "victor-hugo",
-   "voltaire",
-   "william-faulkner",
-   "william-golding",
-   "william-shakespeare"
+   "voltaire"
   ]
  },
  {
@@ -621,11 +556,11 @@
  {
   "id": "legende-populaire",
   "members": [
-   "glooscap",
    "la-bete-du-gevaudan",
-   "la-femme-du-ciel",
    "la-tarasque",
+   "le-wendigo",
    "les-korrigans",
+   "loiseau-tonnerre",
    "sedna"
   ]
  },
@@ -724,7 +659,9 @@
    "jason",
    "le-phenix",
    "les-sirenes",
+   "medee",
    "minotaure",
+   "pandore",
    "pegase",
    "penelope",
    "persee",
@@ -935,6 +872,92 @@
    "satsuki",
    "sophie",
    "totoro"
+  ]
+ },
+ {
+  "id": "ecrivain-anglophone",
+  "members": [
+   "aldous-huxley",
+   "arthur-conan-doyle",
+   "bram-stoker",
+   "charles-dickens",
+   "emily-bronte",
+   "ernest-hemingway",
+   "f-scott-fitzgerald",
+   "frank-herbert",
+   "geoffrey-chaucer",
+   "george-orwell",
+   "henry-david-thoreau",
+   "jane-austen",
+   "jk-rowling",
+   "john-milton",
+   "john-steinbeck",
+   "joseph-heller",
+   "jrr-tolkien",
+   "lewis-carroll",
+   "mark-twain",
+   "mary-shelley",
+   "oscar-wilde",
+   "toni-morrison",
+   "william-faulkner",
+   "william-golding",
+   "william-shakespeare"
+  ]
+ },
+ {
+  "id": "ecrivain-quebecois",
+  "members": [
+   "anne-hebert",
+   "emile-nelligan",
+   "gabrielle-roy",
+   "gaston-miron",
+   "louis-hemon",
+   "michel-tremblay"
+  ]
+ },
+ {
+  "id": "rome-antique",
+  "members": [
+   "antonin-le-pieux",
+   "auguste",
+   "buste-darles-presume-representer-jules-cesar",
+   "caton-le-jeune",
+   "cleopatra",
+   "crassus",
+   "hadrien",
+   "justinien",
+   "marc-antoine",
+   "marius",
+   "pompee",
+   "titus",
+   "vespasien"
+  ]
+ },
+ {
+  "id": "grece-antique",
+  "members": [
+   "alexandre-le-grand",
+   "aristote",
+   "diogene-de-sinope",
+   "hippocrate",
+   "homere",
+   "pericles",
+   "philippe-ii",
+   "platon",
+   "socrate",
+   "solon",
+   "thucydide"
+  ]
+ },
+ {
+  "id": "table-ronde",
+  "members": [
+   "arthur",
+   "galahad",
+   "guenievre",
+   "lancelot",
+   "merlin",
+   "perceval"
   ]
  }
 ]

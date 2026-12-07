@@ -1566,7 +1566,7 @@
   ],
   "member_of": [
    {
-    "target": "{s} compte parmi mes membres.",
+    "target": "{s} compte parmi mes membres.||Parmi mes membres, on trouve {s}.||{s} fait partie de mes rangs.",
     "subject": "Je fais partie {de_t}."
    }
   ],

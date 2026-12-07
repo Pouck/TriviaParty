@@ -172,5 +172,26 @@
   "path": "media/johan-pirlouit.jpg",
   "subjectId": "johan-et-pirlouit-fictional-character-pair",
   "excluded": "partie gauche distrayante : à recadrer ou remplacer"
+ },
+ {
+  "path": "media/dd136286dc6f416fe79596da.jpg",
+  "subjectId": "nighthawks"
+ },
+ {
+  "path": "media/a2759458dbc9cf1150ddc8b5.jpg",
+  "subjectId": "the-starry-night"
+ },
+ {
+  "path": "media/6f1a0c80ad62afda389c5f3a.jpg",
+  "subjectId": "girl-with-a-pearl-earring"
+ },
+ {
+  "path": "media/d9f3f5f2d7680959c38c9537.jpg",
+  "subjectId": "las-meninas"
+ },
+ {
+  "path": "media/ab59f040e280773cd2be78bf.jpg",
+  "subjectId": "joseph-armand-bombardier",
+  "excluded": "des motoneiges, pas la personne"
  }
 ]

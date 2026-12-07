@@ -2584,15 +2584,6 @@
   ]
  },
  {
-  "id": "glooscap",
-  "fixed": [
-   "Je suis un héros de récits wabanaki.",
-   "Je suis notamment associé à la tradition mi’kmaq.",
-   "Une Première Nation de Nouvelle-Écosse porte mon nom.",
-   "Dans les récits, je façonne le monde et viens en aide aux humains."
-  ]
- },
- {
   "id": "mars-planet",
   "fixed": [
    "Je suis une planète du Système solaire.",
@@ -3488,15 +3479,6 @@
    "Homère nous situe dans un pré entouré d’ossements de marins.",
    "Notre chant attire les navigateurs vers leur perte.",
    "Ulysse nous écoute attaché au mât, pendant que ses compagnons ont les oreilles bouchées avec de la cire."
-  ]
- },
- {
-  "id": "la-femme-du-ciel",
-  "fixed": [
-   "Mon récit est notamment raconté par les Oneida.",
-   "Des oiseaux me portent après ma chute.",
-   "Une tortue me reçoit au-dessus de l’eau.",
-   "Mon arrivée marque le début d’un récit de création."
   ]
  },
  {
@@ -6193,5 +6175,67 @@
   "covers": [
    "litterature-le-maccarthysme-et-la-chasse-aux"
   ]
+ },
+ {
+  "id": "harold-griffith",
+  "noDraw": true
+ },
+ {
+  "id": "le-tiers-etat",
+  "noDraw": true
+ },
+ {
+  "id": "le-wendigo",
+  "fixed": [
+   "Je suis une créature des récits de peuples algonquiens.",
+   "On dit que je rôde dans les forêts du nord, surtout l’hiver.",
+   "On me dit habité par une faim que rien ne peut rassasier.",
+   "Je suis l’esprit cannibale lié au froid et à la famine."
+  ],
+  "group": "mythe"
+ },
+ {
+  "id": "loiseau-tonnerre",
+  "fixed": [
+   "Je figure dans les récits de nombreux peuples autochtones d’Amérique du Nord.",
+   "On me représente souvent sur les totems de la côte du Pacifique.",
+   "On dit que mes ailes font gronder le tonnerre.",
+   "Je suis l’oiseau géant d’où viennent les éclairs."
+  ],
+  "group": "mythe"
+ },
+ {
+  "id": "jacques-louis-david",
+  "hard": [
+   "Je suis le chef de file du néoclassicisme en France.",
+   "Je meurs en exil à Bruxelles."
+  ],
+  "medium": [
+   "Je siège à la Convention pendant la Révolution française.",
+   "Mes tableaux sont souvent de très grand format."
+  ],
+  "easy": [
+   "Je suis le premier peintre de Napoléon."
+  ]
+ },
+ {
+  "id": "pandore",
+  "fixed": [
+   "Je suis une figure de la mythologie grecque.",
+   "Héphaïstos me façonne dans l’argile sur ordre de Zeus.",
+   "Je reçois une jarre qu’il ne faut surtout pas ouvrir.",
+   "En l’ouvrant, je libère les maux du monde ; seule l’espérance reste au fond."
+  ],
+  "group": "mythe"
+ },
+ {
+  "id": "medee",
+  "fixed": [
+   "Je suis une magicienne de la mythologie grecque.",
+   "Je suis la fille du roi de Colchide.",
+   "J’aide Jason à s’emparer de la Toison d’or.",
+   "Dans la tragédie d’Euripide, je tue mes propres enfants."
+  ],
+  "group": "mythe"
  }
 ]

@@ -72,4 +72,42 @@ class DistractorTraitsTest {
             assertTrue(q.prompt, q.options.all { it.split(" et ").size >= q.answersNeeded })
         }
     }
+
+    @Test
+    fun aRiddleAboutAWomanOffersWomenAndAYearInAClueRulesOutYearsInTheChoices() {
+        val all = generator.generateAll(Random(3))
+        val campbell = all.single { it.id == "gen:riddle:kim-campbell:drawn" }
+        val women = kb.traitsById.filterValues { it.gender == "f" }.keys.mapNotNull { kb.entitiesById[it] }.map { generator.plainName(it) }.toSet()
+        assertTrue(campbell.options.toString(), campbell.options.all { it in women })
+        val withYear = Regex("""\b(1\d{3}|20\d{2})\b""")
+        all.filter { it.direction == PhrasedQuestion.DIRECTION_RIDDLE && it.options.size == 4 && it.clues.any { c -> withYear.containsMatchIn(c) } }
+            .filter { q -> q.options.count { withYear.containsMatchIn(it) } > 0 && q.options.count { !withYear.containsMatchIn(it) } >= 3 }
+            .forEach { q -> assertTrue("${q.id} ${q.options}", withYear.containsMatchIn(q.answer) || q.options.none { withYear.containsMatchIn(it) }) }
+    }
+
+    @Test
+    fun anOddOneOutAmongCountriesComesFromANeighbouringContinent() {
+        val odd = generator.generateAll(Random(3)).first { it.prompt == "Lequel de ces pays ne se trouve pas en Amérique du Nord ?" }
+        val intruder = kb.entities.first { generator.plainName(it) == odd.answer && kb.traitsById[it.id]?.region != null }
+        assertEquals("lamerique-du-sud", kb.traitsById.getValue(intruder.id).region)
+    }
+
+    @Test
+    fun aCharacterQuestionSaysWhichWorkTheCharacterComesFrom() {
+        val all = generator.generateAll(Random(3))
+        val asked = all.single { it.id == "gen:born_in:bachir-lazhar:lalgerie::→ cible" }
+        assertEquals("Bachir Lazhar est un personnage de « Monsieur Lazhar ».", asked.reveal)
+        // ... and nobody is asked which character appears in the work whose title is in the answer.
+        assertTrue(all.none { it.fact?.predicate == "appears_in" && it.fact?.subjectId == "bachir-lazhar" })
+    }
+
+    @Test
+    fun aPersonIsAlsoAcceptedByFamilyNameWhenNobodyElseHasIt() {
+        val all = generator.generateAll(Random(3))
+        val accepted = all.filter { it.answer == "Honoré de Balzac" }.flatMap { it.acceptableAnswers }.toSet()
+        assertTrue(accepted.toString(), "Balzac" in accepted)
+        // "Trudeau" names two people of the bank, "Jeanne d’Arc" has no family name to give.
+        assertTrue(all.filter { it.answer == "Justin Trudeau" }.all { "Trudeau" !in it.acceptableAnswers })
+        assertTrue(all.filter { it.answer.startsWith("Jeanne d") }.all { "Arc" !in it.acceptableAnswers })
+    }
 }

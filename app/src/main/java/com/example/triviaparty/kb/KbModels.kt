@@ -129,6 +129,8 @@ data class KbRiddle(
     val fixed: List<String> = emptyList(),
     val group: String? = null,
     val exclude: List<String> = emptyList(),
+    /** True for a thing too obscure to be drawn from relations alone; only its written clues are asked. */
+    val noDraw: Boolean = false,
     /** Original question ids whose content these clues take over, though the answer or angle differs. */
     val covers: List<String> = emptyList()
 )

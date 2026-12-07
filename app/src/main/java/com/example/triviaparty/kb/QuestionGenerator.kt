@@ -201,6 +201,8 @@ class QuestionGenerator(
             // ... and so does an answer that holds the name of what is asked about ("Quel site se trouve à Gizeh ?" -> "Pyramides de Gizeh").
             if (shown.length >= 5 && anchor.type != "question-anchor" && plainName(anchor).length >= 5 &&
                 (normalize(shown).contains(normalize(plainName(anchor))) || normalize(plainName(anchor)).contains(normalize(shown)))) return@mapNotNull null
+            // "Quel personnage apparaît dans « Monsieur Lazhar » ?" -> "Bachir Lazhar": a word of the title is in the answer.
+            if (anchor.type != "question-anchor" && sharesLongWord(shown, plainName(anchor))) return@mapNotNull null
             val acceptable = acceptedAnswers(answerEntity, shown, phrased.answer)
             val wrong = distractors(answerEntity, anchor, random, fact)
             val options: List<String>
@@ -228,9 +230,18 @@ class QuestionGenerator(
                 categoryIds = (subject.categoryIds + target.categoryIds).distinct(),
                 imagePath = image.takeIf { isImageQuestion },
                 showsSubjectTitle = titleShown,
-                reveal = answerEntity.revealName?.takeIf { !it.equals(shown, ignoreCase = true) }
+                reveal = answerEntity.revealName?.takeIf { !it.equals(shown, ignoreCase = true) } ?: characterOrigin(subject, fact, phrased.direction)
             )
         }
+    }
+
+    /** "Bachir Lazhar est un personnage de « Monsieur Lazhar »": not everyone knows the work a character comes from. */
+    private fun characterOrigin(subject: KbEntity, fact: KbFact, direction: String): String? {
+        if (direction != PhrasedQuestion.DIRECTION_TARGET || fact.predicate == "appears_in") return null
+        if (phraser.effectiveType(subject) != "fictional-character") return null
+        val work = kb.factsBySubject[subject.id].orEmpty().firstOrNull { it.predicate == "appears_in" }
+            ?.targetId?.let { kb.entitiesById[it] } ?: return null
+        return "${plainName(subject)} est un personnage de « ${plainName(work)} »."
     }
 
     /**
@@ -462,10 +473,21 @@ class QuestionGenerator(
     private val riddlesById: Map<String, List<KbRiddle>> = kb.riddles.groupBy { it.id }
 
     /** [about] is the other thing a relation clue speaks of; null for a hand-written clue. */
-    private data class Clue(val text: String, val level: Int, val identifies: Boolean, val about: KbEntity? = null)
+    private data class Clue(
+        val text: String, val level: Int, val identifies: Boolean, val about: KbEntity? = null,
+        /** The kind of clue ("created_by/true"): a riddle does not repeat one kind when it can avoid it. */
+        val family: String = "",
+        /** How much is known about [about]: the better known, the closer to the end the clue goes. */
+        val fame: Int = 0
+    )
 
     /** The clues the relations of [entity] give, in the first person. */
     /** True when one name contains the other as whole words ("Chihiro" in "Le Voyage de Chihiro"). */
+    private fun sharesLongWord(a: String, b: String): Boolean {
+        fun words(t: String) = normalize(t).split(Regex("[^\\p{L}\\p{N}]+")).filter { it.length >= 5 }.toSet()
+        return words(a).intersect(words(b)).isNotEmpty()
+    }
+
     private fun sharesAWord(a: String, b: String): Boolean {
         val x = normalize(a); val y = normalize(b)
         if (x.length < 4 || y.length < 4) return false
@@ -488,7 +510,8 @@ class QuestionGenerator(
                 in EASY_CLUES -> EASY
                 else -> MEDIUM
             }
-            Clue(text, level, sharing.count { it.predicate == fact.predicate } == 1, other)
+            Clue(text, level, sharing.count { it.predicate == fact.predicate } == 1, other, "${fact.predicate}/$answerIsTarget",
+                kb.factsBySubject[other.id].orEmpty().size + kb.relationsByTarget[other.id].orEmpty().size)
         }
     }
 
@@ -509,6 +532,36 @@ class QuestionGenerator(
      * clues (never fewer than [MIN_CLUES]), hardest first, and holds at least one clue that is
      * hand-written or true of this thing only.
      */
+    /**
+     * Four clues from [pool]: no two about things that are linked to each other (Mario and Luigi
+     * are one clue), one clue of a kind where possible, the giveaway last. Hardest first; at the same
+     * level the clue about the better-known thing comes later.
+     */
+    private fun drawClues(pool: List<Clue>): List<String> {
+        val picked = mutableListOf<Clue>()
+        fun linked(a: Clue, b: Clue) = a.about != null && b.about != null &&
+            (b.about.id in kb.linkedEntityIds(a.about.id) || a.about.id in kb.linkedEntityIds(b.about.id))
+        fun fits(c: Clue, perFamily: Int) = c !in picked && picked.none { linked(it, c) } &&
+            (c.family.isEmpty() || picked.count { it.family == c.family } < perFamily)
+        fun take(level: Int, upTo: Int, perFamily: Int) {
+            var n = 0
+            for (c in pool) {
+                if (picked.size == RIDDLE_CLUES || n == upTo) break
+                if (c.level == level && fits(c, perFamily)) { picked += c; n++ }
+            }
+        }
+        for (perFamily in 1..RIDDLE_CLUES) {
+            if (picked.none { it.level == EASY }) take(EASY, 1, perFamily)
+            if (picked.none { it.identifies }) pool.firstOrNull { it.identifies && fits(it, perFamily) }?.let { picked += it }
+            take(HARD, 2, perFamily); take(MEDIUM, RIDDLE_CLUES, perFamily); take(HARD, RIDDLE_CLUES, perFamily); take(EASY, RIDDLE_CLUES, perFamily)
+            if (picked.size == RIDDLE_CLUES) break
+        }
+        if (picked.size < MIN_CLUES) return emptyList()
+        // Four clues of one kind ("X compte parmi mes membres" four times) are not a riddle.
+        if (picked.none { it.family.isEmpty() } && picked.map { it.family }.distinct().size < 2) return emptyList()
+        return picked.sortedWith(compareBy({ it.level }, { it.fame })).map { it.text }
+    }
+
     fun riddles(entity: KbEntity, random: Random = Random.Default): List<GeneratedQuestion> {
         if (isPlaceholderName(entity) || phraser.effectiveType(entity) == PLACEHOLDER_TYPE) return emptyList()
         val rows = riddlesById[entity.id].orEmpty()
@@ -525,17 +578,10 @@ class QuestionGenerator(
             c.about != null && names.any { sharesAWord(it, plainName(c.about)) }
         }
         val pool = clean(written + told).shuffled(random)
-        val drawn = if (pool.size < MIN_CLUES || pool.none { it.identifies }) emptyList() else {
-            val picked = mutableListOf<Clue>()
-            // The giveaway comes last; before it, two hard clues if there are, then medium ones.
-            pool.firstOrNull { it.level == EASY }?.let { picked += it }
-            if (picked.none { it.identifies }) picked += pool.first { it.identifies }
-            fun take(level: Int, upTo: Int) = pool.filter { it.level == level && it !in picked }
-                .take(minOf(upTo, RIDDLE_CLUES - picked.size).coerceAtLeast(0)).let { picked += it }
-            take(HARD, 2); take(MEDIUM, RIDDLE_CLUES); take(HARD, RIDDLE_CLUES); take(EASY, RIDDLE_CLUES)
-            picked.sortedBy { it.level }.map { it.text }
-        }
-        val fixed = rows.filter { it.fixed.isNotEmpty() }.map { row -> clean(row.fixed.map { Clue(it, MEDIUM, true) }).map { it.text } }
+        val drawn = if (rows.any { it.noDraw } || pool.size < MIN_CLUES || pool.none { it.identifies }) emptyList() else drawClues(pool)
+        // The game uses four clues, so a longer list keeps its first ones and its two easiest.
+        fun four(texts: List<String>) = if (texts.size <= RIDDLE_CLUES) texts else texts.take(RIDDLE_CLUES - 2) + texts.takeLast(2)
+        val fixed = rows.filter { it.fixed.isNotEmpty() }.map { row -> four(clean(row.fixed.map { Clue(it, MEDIUM, true) }).map { it.text }) }
         val lists = (fixed.mapIndexed { index, clues -> "original:$index" to clues } + ("drawn" to drawn))
             .filter { it.second.size >= MIN_CLUES }
         if (lists.isEmpty()) return emptyList()
@@ -546,6 +592,8 @@ class QuestionGenerator(
             val wrong = distractors(entity, entity, random, limit = Int.MAX_VALUE)
                 .filter { it.id !in exclude }
                 .sortedByDescending { group != null && groupOf(it.id) == group }
+                // A year in a clue must not be matched by a year in an option ("Acte constitutionnel de 1791").
+                .sortedBy { o -> clues.any { YEAR.containsMatchIn(it) } && YEAR.containsMatchIn(plainName(o)) }
                 .take(choiceCount - 1)
             val all = if (wrong.size == choiceCount - 1) (wrong.map { plainName(it) } + shown).shuffled(random) else emptyList()
             GeneratedQuestion(
@@ -815,7 +863,8 @@ class QuestionGenerator(
         val options = pairedOptions(first, answers, random)
         return first.copy(
             id = "${first.id}:all", angle = "${first.angle} (toutes)",
-            prompt = "${first.prompt} (${answers.size} réponses)",
+            // With whole sets to choose from, the number of answers is plain; typed, it has to be said.
+            prompt = if (options != null) first.prompt else "${first.prompt} (${answers.size} réponses)",
             answer = text, acceptableAnswers = emptyList(),
             options = options.orEmpty(), correctIndex = options?.indexOf(text), reveal = null,
             subjectIds = answers.flatMap { it.subjectIds }.distinct(),
@@ -860,9 +909,12 @@ class QuestionGenerator(
         // painting with a known other painter); an entity with no known links could still be a right answer.
         val fact = first.fact!!
         val answerIsTarget = first.direction != PhrasedQuestion.DIRECTION_SUBJECT
-        val intruder = distractors(right.first(), asked, random, fact, limit = 80).firstOrNull {
+        val candidates = distractors(right.first(), asked, random, fact, limit = 400).filter {
             normalize(plainName(it)) !in taken && playsSameRole(it, fact, asked, answerIsTarget)
-        } ?: return null
+        }
+        // "Which of these is not in North America?": a country of a neighbouring continent, not Nepal.
+        val near = NEIGHBOURS[asked.id].orEmpty()
+        val intruder = candidates.firstOrNull { kb.traitsById[it.id]?.region in near } ?: candidates.firstOrNull() ?: return null
         val shown = plainName(intruder)
         val options = (right.map { plainName(it) } + shown).shuffled(random)
         return first.copy(
@@ -894,9 +946,38 @@ class QuestionGenerator(
      * What a player may type: the displayed form, the French title, the original title and the
      * stored label, with any disambiguation suffix removed, plus aliases.
      */
-    private fun acceptedAnswers(e: KbEntity, shown: String, phrased: String): List<String> =
-        (listOf(shown, phrased) + e.acceptedTitles + e.acceptedTitles.map { it.replace(SUFFIX, "").ifEmpty { it } } + e.aliases)
+    private fun acceptedAnswers(e: KbEntity, shown: String, phrased: String): List<String> {
+        val base = (listOf(shown, phrased) + e.acceptedTitles + e.acceptedTitles.map { it.replace(SUFFIX, "").ifEmpty { it } } + e.aliases)
             .map { it.trim() }.filter { it.isNotEmpty() }.distinct()
+        return (base + familyName(e, shown) + base.flatMap(::abbreviated)).distinct()
+    }
+
+    /** How many people of the bank end in each last word: "Trudeau" alone names two of them. */
+    private val lastWords: Map<String, Int> by lazy {
+        kb.entities.filter { phraser.effectiveType(it) in PERSON_TYPES }
+            .mapNotNull { lastWord(plainName(it)) }.groupingBy { normalize(it) }.eachCount()
+    }
+
+    private fun lastWord(name: String): String? {
+        if ('’' in name || '\'' in name) return null   // "Jeanne d’Arc": "Arc" alone is no answer
+        val words = name.trim().split(' ')
+        val last = words.last()
+        if (words.size < 2 || last.length < 4 || !last.all { it.isLetter() || it == '-' } || last.all { it in "IVXLC" }) return null
+        return last
+    }
+
+    /** The family name of a person, when nobody else of the bank carries it. */
+    private fun familyName(e: KbEntity, shown: String): List<String> {
+        if (phraser.effectiveType(e) !in PERSON_TYPES) return emptyList()
+        val last = lastWord(shown) ?: return emptyList()
+        return if (lastWords[normalize(last)] == 1) listOf(last) else emptyList()
+    }
+
+    /** "Saint-Laurent" is typed "St-Laurent" too. */
+    private fun abbreviated(name: String): List<String> {
+        val short = name.replace(Regex("""\bSaint(e?)\b"""), "St$1")
+        return if (short != name) listOf(short) else emptyList()
+    }
 
     /** Every way the work is named (display name, plain title, label, aliases), lower-cased. */
     private fun namesOf(e: KbEntity): Set<String> =
@@ -923,9 +1004,16 @@ class QuestionGenerator(
         const val PLACEHOLDER_TYPE = "question-anchor"
         val REVEAL_ONLY_TYPES = setOf("animal", "dish", "musical-instrument", "natural-phenomenon", "fictional-character")
         const val RIDDLE_CLUES = 4
+        val PERSON_TYPES = setOf("person", "political-figure")
         const val NEARBY_LEADERS = 5
         const val ANY_OFFICE = "ruler"
-        const val MIN_CLUES = 3
+        const val MIN_CLUES = 4
+        val NEIGHBOURS = mapOf(
+            "lamerique-du-nord" to setOf("lamerique-du-sud"), "lamerique-du-sud" to setOf("lamerique-du-nord"),
+            "europe" to setOf("asie", "afrique"), "asie" to setOf("europe", "oceanie", "afrique"),
+            "afrique" to setOf("europe", "asie"), "oceanie" to setOf("asie")
+        )
+        val YEAR = Regex("""\b(1\d{3}|20\d{2})\b""")
         const val HARD = 0
         const val MEDIUM = 1
         const val EASY = 2
