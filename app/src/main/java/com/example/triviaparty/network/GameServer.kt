@@ -429,7 +429,7 @@ class GameServer(
     private suspend fun handleJoinRoom(session: WebSocketSession, event: GameEvent.JoinRoom) {
         val currentSession = _gameSession.value
         if (event.roomId != currentSession.roomId || event.teamName.isBlank() ||
-            event.teamName.length > 60 || event.sessionToken.isBlank() ||
+            event.teamName.trim().length > TeamLimits.MAX_NAME_LENGTH || event.sessionToken.isBlank() ||
             currentSession.teamMode && (event.playerName.isBlank() || event.playerName.length > 60)) {
             sendToSession(session, GameEvent.JoinResponse(false, "Code de partie ou nom d’équipe invalide."))
             return
@@ -684,6 +684,7 @@ class GameServer(
             categoryWagerSettled = false,
             categoryWagerResultsShown = false,
             pot = 0, potClaim = null, lastJudgement = null,
+            hostless = event.hostless?.normalized(),
             currentCategory = null,
             currentCategoryAnswerMode = null,
             currentCategoryAnswerTimeSeconds = 0,

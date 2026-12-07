@@ -65,6 +65,7 @@ fun HostScreen(
     answerSoundsEnabled: Boolean = false,
     buzzerSoundsEnabled: Boolean = false,
     teamMode: Boolean = false,
+    hostless: com.example.triviaparty.model.HostlessSetup? = null,
     startNewGame: Boolean = true,
     onGameStarted: () -> Unit = {},
     onBackToMain: () -> Unit
@@ -104,7 +105,7 @@ fun HostScreen(
             delay(300)
             client.connect(hostIp = "127.0.0.1") {
                 if (shouldStartNewGame) {
-                    client.sendEvent(GameEvent.HostStartGame(selectedCategories, totalRounds, timingConfig, answerTimeSeconds, categoryRules,voteSettings,allAudiencesOnly,questionsPerPackage,answerSoundsEnabled,teamMode,buzzerSoundsEnabled,limitQuestionsPerCategory))
+                    client.sendEvent(GameEvent.HostStartGame(selectedCategories, totalRounds, timingConfig, answerTimeSeconds, categoryRules,voteSettings,allAudiencesOnly,questionsPerPackage,answerSoundsEnabled,teamMode,buzzerSoundsEnabled,limitQuestionsPerCategory,hostless))
                 }
             }
         }

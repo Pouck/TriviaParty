@@ -36,7 +36,8 @@ sealed class GameEvent {
         val answerSoundsEnabled: Boolean = true,
         val teamMode: Boolean = false,
         val buzzerSoundsEnabled: Boolean = true,
-        val limitQuestionsPerCategory: Boolean = false
+        val limitQuestionsPerCategory: Boolean = false,
+        val hostless: com.example.triviaparty.model.HostlessSetup? = null
     ) : GameEvent()
 
     @Serializable data class HostSkipCategory(val category: String) : GameEvent()

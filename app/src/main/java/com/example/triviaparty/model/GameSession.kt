@@ -59,6 +59,8 @@ data class GameSession(
     /** Penalties and lost wagers waiting for the next correct answer. */
     val pot: Int = 0,
     val potClaim: PotClaim? = null,
+    /** Set for a game without a host; null for a normal hosted game. */
+    val hostless: HostlessSetup? = null,
     val timerPaused: Boolean = false,
     val submissions: Map<String, AnswerSubmission> = emptyMap(), // teamId -> AnswerSubmission
     val textBuzzedTeamIds: List<String> = emptyList(),

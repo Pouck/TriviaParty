@@ -136,6 +136,7 @@ fun TriviaPartyApp() {
     var hostAnswerSoundsEnabled by remember { mutableStateOf(false) }
     var hostBuzzerSoundsEnabled by remember { mutableStateOf(false) }
     var hostTeamMode by remember { mutableStateOf(false) }
+    var hostHostless by remember { mutableStateOf<com.example.triviaparty.model.HostlessSetup?>(null) }
     var hostVoteSettings by remember { mutableStateOf<com.example.triviaparty.model.VoteSettings?>(null) }
     val activity = LocalContext.current as? ComponentActivity
     DisposableEffect(activity, currentRole) {
@@ -186,7 +187,7 @@ fun TriviaPartyApp() {
         Box(Modifier.fillMaxSize().padding(innerPadding)) {
             when (currentRole) {
                 AppRole.HOST_SETUP -> GameSetupScreen(
-                    onStartGame = { categories, rounds, timingConfig, answerTimeSeconds, categoryRules, voteSettings, allAudiencesOnly, questionsPerPackage, answerSoundsEnabled, teamMode, buzzerSoundsEnabled, limitQuestionsPerCategory ->
+                    onStartGame = { categories, rounds, timingConfig, answerTimeSeconds, categoryRules, voteSettings, allAudiencesOnly, questionsPerPackage, answerSoundsEnabled, teamMode, buzzerSoundsEnabled, limitQuestionsPerCategory, hostless ->
                         hostSelectedCategories = categories
                         hostTotalRounds = rounds
                         hostTimingConfig = timingConfig
@@ -198,6 +199,7 @@ fun TriviaPartyApp() {
                         hostAnswerSoundsEnabled=answerSoundsEnabled
                         hostBuzzerSoundsEnabled=buzzerSoundsEnabled
                         hostTeamMode=teamMode
+                        hostHostless=hostless
                         hostQuestionsPerPackage=questionsPerPackage
                         hostLimitQuestionsPerCategory=limitQuestionsPerCategory
                         currentRole = AppRole.HOST_DASHBOARD
@@ -220,6 +222,7 @@ fun TriviaPartyApp() {
                     answerSoundsEnabled=hostAnswerSoundsEnabled,
                     buzzerSoundsEnabled=hostBuzzerSoundsEnabled,
                     teamMode=hostTeamMode,
+                    hostless=hostHostless,
                     startNewGame = !hostSessionStarted,
                     onGameStarted = { hostSessionStarted = true },
                     onBackToMain = {
