@@ -18,6 +18,20 @@ sealed class GameEvent {
 
     @Serializable
     data class LockAnswer(val teamId: String, val questionId: String, val answer: AnswerValue) : GameEvent()
+    /** A team says it is ready (or not) in the lobby of a hostless game. */
+    @Serializable data class SetLobbyReady(val teamId: String, val ready: Boolean = true) : GameEvent()
+    /** The team that buzzed types its answer (hostless games). */
+    @Serializable data class SubmitBuzzAnswer(val teamId: String, val questionId: String, val text: String) : GameEvent()
+    /** The team passes on this question instead of answering (hostless games). */
+    @Serializable data class DeclineAnswer(val teamId: String, val questionId: String) : GameEvent()
+    /** Asks the other teams to change the ruling on a typed answer after the reveal (hostless games). */
+    @Serializable data class ContestAnswer(val teamId: String, val targetTeamId: String, val questionId: String) : GameEvent()
+    @Serializable data class CastContestVote(val teamId: String, val contestId: String, val approve: Boolean) : GameEvent()
+    /** The team leaves a hostless game for good; its score stays in the ranking. */
+    @Serializable data class QuitGame(val teamId: String) : GameEvent()
+    @Serializable data class PauseGame(val teamId: String) : GameEvent()
+    /** The pausing team resumes at once; the other teams resume only when all of them ask. */
+    @Serializable data class ResumeGame(val teamId: String) : GameEvent()
     @Serializable data class PlayerReady(val teamId: String,val questionId: String,val clueIndex: Int) : GameEvent()
     @Serializable data class HostJudgeWrittenAnswer(val teamId: String,val questionId: String,val correct: Boolean,val playSound: Boolean = false) : GameEvent()
 

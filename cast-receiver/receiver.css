@@ -38,6 +38,11 @@ header { position: absolute; left: 52px; top: 34px; max-width: 520px; z-index: 5
 .rank { position: absolute; left: 10px; bottom: 10px; width: 34px; height: 34px; border-radius: 17px; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700; background: #ffffff1f; }
 .rank.lead { background: #ffd700; color: #17140a; }
 .team small { position: absolute; right: 8px; bottom: 6px; font-size: 14px; color: #c9cad8; }
+.vote-banner { position: absolute; left: 6px; right: 6px; top: -34px; height: 28px; line-height: 28px; border-radius: 8px; text-align: center; font-size: 20px; font-weight: 700; color: #fff; }
+.vote-banner.yes { background: #2e7d4f; }
+.vote-banner.no { background: #a33a3a; }
+.team.ready { box-shadow: 0 0 0 4px #9be3b4; }
+.team small.typed { left: 52px; right: 8px; bottom: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: right; color: #e8e9f4; }
 #scores.n6 .team-name, #scores.n8 .team-name { left: 6px; right: 6px; font-size: 26px; }
 #scores.n8 .gain { margin-left: 6px; font-size: 28px; }
 #scores.n8 .team small { display: none; }
@@ -138,6 +143,7 @@ header { position: absolute; left: 52px; top: 34px; max-width: 520px; z-index: 5
 .said { max-width: 100%; max-height: 240px; overflow: hidden; padding: 36px 80px; border-radius: 26px; background: #2b2b43; font-size: 104px; font-weight: 700; line-height: 1.15; overflow-wrap: anywhere; animation: fade .45s ease both; transition: background-color .4s, box-shadow .4s; }
 #answer-overlay.review-correct .said { background: #194d37; box-shadow: inset 0 0 0 6px #8bf0ad; }
 #answer-overlay.review-incorrect .said { background: #63232e; box-shadow: inset 0 0 0 6px #ff8293; }
+#answering.hostless-note { bottom: 222px; font-size: 30px; }
 #answering { position: absolute; left: 120px; right: 120px; bottom: 182px; z-index: 4; text-align: center; font-size: 36px; font-weight: 700; color: #ffd700; }
 
 /* ---------- other phases ---------- */

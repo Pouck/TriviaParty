@@ -94,6 +94,9 @@ class GameServer(
     private val clientMutationMutex = Mutex()
     private var broadcastJob: Job? = null
     private var timerJob: Job? = null
+    private var lobbyJob: Job? = null
+    /** Current time in milliseconds; tests replace it to move time by hand. */
+    internal var clock: () -> Long = { System.currentTimeMillis() }
     private var answerTimerJob: Job? = null
     private var isTimerPaused = false
     private var gameTimingConfig: HourglassConfig? = null
@@ -352,6 +355,7 @@ class GameServer(
 
     fun stop() {
         timerJob?.cancel()
+        lobbyJob?.cancel()
         stopAnswerTimer()
         serverEngine?.stop(1000, 2000)
         serverEngine = null
@@ -373,7 +377,9 @@ class GameServer(
 
         // Browser connections are always players, including before they join.
         if (session in browserPlayers && event !is GameEvent.JoinRoom &&
-            event !is GameEvent.UpdateDraftAnswer && event !is GameEvent.LockAnswer && event !is GameEvent.SubmitCategoryWager && event !is GameEvent.VoteCategoryWager && event !is GameEvent.SubmitSubjectVote && event !is GameEvent.PlayerReady) return
+            event !is GameEvent.UpdateDraftAnswer && event !is GameEvent.LockAnswer && event !is GameEvent.SubmitCategoryWager && event !is GameEvent.VoteCategoryWager && event !is GameEvent.SubmitSubjectVote && event !is GameEvent.PlayerReady && event !is GameEvent.SetLobbyReady && event !is GameEvent.SubmitBuzzAnswer && event !is GameEvent.DeclineAnswer &&
+            event !is GameEvent.ContestAnswer && event !is GameEvent.CastContestVote &&
+            event !is GameEvent.QuitGame && event !is GameEvent.PauseGame && event !is GameEvent.ResumeGame) return
 
         clientMutationMutex.withLock { when (event) {
             is GameEvent.JoinRoom -> handleJoinRoom(session, event)
@@ -412,6 +418,14 @@ class GameServer(
             is GameEvent.HostAdvanceClue -> if (!clientSessions.containsKey(session)) handleHostAdvanceClue()
             is GameEvent.HostRevealAnswer -> if (!clientSessions.containsKey(session)) handleHostRevealAnswer()
             is GameEvent.PlayerReady -> if(clientSessions[session]==event.teamId) handlePlayerReady(event)
+            is GameEvent.SetLobbyReady -> if(clientSessions[session]==event.teamId) handleSetLobbyReady(event)
+            is GameEvent.SubmitBuzzAnswer -> if(clientSessions[session]==event.teamId) handleSubmitBuzzAnswer(event)
+            is GameEvent.DeclineAnswer -> if(clientSessions[session]==event.teamId) handleDeclineAnswer(event)
+            is GameEvent.ContestAnswer -> if(clientSessions[session]==event.teamId) handleContestAnswer(event)
+            is GameEvent.QuitGame -> if(clientSessions[session]==event.teamId) handleQuitGame(event)
+            is GameEvent.PauseGame -> if(clientSessions[session]==event.teamId) handlePauseGame(event)
+            is GameEvent.ResumeGame -> if(clientSessions[session]==event.teamId) handleResumeGame(event)
+            is GameEvent.CastContestVote -> if(clientSessions[session]==event.teamId) handleCastContestVote(event)
             is GameEvent.HostContinueWrittenReview -> if(!clientSessions.containsKey(session)) handleContinueWrittenReview(event)
             is GameEvent.HostJudgeWrittenAnswer -> if(!clientSessions.containsKey(session)) handleWrittenJudgement(event)
             is GameEvent.HostJudgeTextBuzz -> handleHostJudgeTextBuzz(session, event)
@@ -435,6 +449,9 @@ class GameServer(
             return
         }
         if (clientSessions.containsKey(session)) return
+        currentSession.hostlessJoinRefusal(event.teamName, event.sessionToken)?.let {
+            sendToSession(session, GameEvent.JoinResponse(false, it)); return
+        }
         if(currentSession.teamMode) {
             val player=currentSession.players.firstOrNull { it.sessionToken==event.sessionToken }
             if(player!=null) {
@@ -475,7 +492,7 @@ class GameServer(
                 broadcastState()
             }
         } else {
-            if (currentSession.requireHostValidation) {
+            if (currentSession.requireHostValidation && currentSession.hostless == null) {
                 pendingPlayers[session] = event
                 val updatedPending = (currentSession.pendingJoinRequests + event.teamName).distinct()
                 _gameSession.value = currentSession.copy(pendingJoinRequests = updatedPending)
@@ -675,7 +692,8 @@ class GameServer(
             sessionImageRevealMode=sessionRevealMode,
             gameEndSoundClip=endingSoundPicker.choose(),
             state = GameState.LOBBY,
-            teamMode=event.teamMode,players=emptyList(),answeringPlayerIds=emptyMap(),
+            // A game without a host is played by teams only, one phone or browser per team.
+            teamMode=event.teamMode && event.hostless==null,players=emptyList(),answeringPlayerIds=emptyMap(),
             categoryWagerQuestionId = null,
             categoryWagerLimits = emptyMap(),
             categoryWagers = emptyMap(),
@@ -685,6 +703,11 @@ class GameServer(
             categoryWagerResultsShown = false,
             pot = 0, potClaim = null, lastJudgement = null,
             hostless = event.hostless?.normalized(),
+            contests = emptyList(), contestQuotaUsed = emptyMap(), contestWindowEndsMs = null, voteBanners = emptyMap(),
+            phaseId = null, phaseDeadlineMs = null,
+            quitTeamIds = emptyList(), awaySince = emptyMap(), pausedByTeamId = null, pausedAtMs = null, resumeVotes = emptyList(),
+            lobbyDeadlineMs = event.hostless?.let { clock() + HostlessTiming.LOBBY_TIMEOUT_MS },
+            readyTeamIds = emptyList(),
             currentCategory = null,
             currentCategoryAnswerMode = null,
             currentCategoryAnswerTimeSeconds = 0,
@@ -714,6 +737,230 @@ class GameServer(
             playedQuestionIds = emptyList()
         )
         broadcastState()
+        startLobbyWatcher()
+    }
+
+    /** Moves a hostless game along every second: the lobby, then every wait of the game. */
+    private fun startLobbyWatcher() {
+        lobbyJob?.cancel()
+        if (_gameSession.value.hostless == null) return
+        lobbyJob = serverScope.launch {
+            while (isActive) {
+                delay(1000)
+                if (!hostlessTick()) break
+            }
+        }
+    }
+
+    /** One step of a hostless game; false once the game is over and there is nothing left to watch. */
+    @Synchronized private fun hostlessTick(): Boolean {
+        val current = _gameSession.value
+        if (current.hostless == null || current.state == GameState.GAME_ENDED) return false
+        if (current.state == GameState.LOBBY) { hostlessLobbyTick(); return true }
+        if (current.paused) return true
+        // Teams that are back are no longer away.
+        val stillAway = current.awaySince.filterKeys { id -> current.teams.any { it.id == id && !it.isConnected } }
+        if (stillAway.size != current.awaySince.size) { _gameSession.value = current.copy(awaySince = stillAway); return true }
+        val key = current.phaseKey()
+        if (current.phaseId != key) {
+            // A new wait begins: give it its deadline and clear the ready taps of the one before.
+            val next = current.copy(phaseId = key, phaseDeadlineMs = current.phaseTimeoutMs()?.let { clock() + it },
+                readyTeamIds = if (current.state in READY_GATE_STATES) emptyList() else current.readyTeamIds)
+            _gameSession.value = if (current.state == GameState.REVEAL_ANSWER) openReview(next) else next
+            broadcastState()
+            return true
+        }
+        when (current.driverStep(clock())) {
+            DriverStep.WAIT -> {}
+            DriverStep.CLOSE_VOTE -> closeSubjectVote()
+            DriverStep.OFFER_WAGER -> offerCategoryWager()
+            DriverStep.START_QUESTION -> handleHostNextQuestion(GameEvent.HostNextQuestion())
+            DriverStep.NEXT -> hostlessAdvance()
+            DriverStep.GRADE_WRITTEN -> hostlessGradeWritten()
+            DriverStep.RESOLVE_CONTESTS -> resolveContests()
+        }
+        return true
+    }
+
+    /** The team that buzzed types its answer; a clear match is correct, everything else is refused for now. */
+    @Synchronized private fun handleSubmitBuzzAnswer(event: GameEvent.SubmitBuzzAnswer) {
+        val session = _gameSession.value
+        val question = session.currentQuestion ?: return
+        if (session.hostless == null || session.state != GameState.QUESTION_ACTIVE || question.id != event.questionId ||
+            session.answerTimerTeamId != event.teamId) return
+        val text = event.text.trim().take(240)
+        if (text.isBlank()) return
+        val buzz = session.submissions[event.teamId]
+            ?.takeIf { it.isLocked && it.questionId == question.id && it.isCorrect != false && it.isBuzz() } ?: return
+        _gameSession.value = session.copy(submissions = session.submissions + (event.teamId to buzz.copy(typedText = text)))
+        judgeTextBuzz(GameEvent.HostJudgeTextBuzz(event.teamId, AnswerGrading.match(question, text) == AnswerMatch.CLEAR_MATCH))
+    }
+
+    /** A team passes: it counts as having answered, so the question can end as soon as everyone has. */
+    @Synchronized private fun handleDeclineAnswer(event: GameEvent.DeclineAnswer) {
+        val session = _gameSession.value
+        val question = session.currentQuestion ?: return
+        if (session.hostless == null || session.state != GameState.QUESTION_ACTIVE || session.questionReading ||
+            question.id != event.questionId || session.teams.none { it.id == event.teamId } ||
+            session.submissions[event.teamId]?.isLocked == true) return
+        val written = session.currentCategoryAnswerMode == CategoryAnswerMode.WRITTEN
+        if (!written && (question.isOralBuzzerQuestion() || session.currentCategoryAnswerMode == CategoryAnswerMode.BUZZER)) return
+        val declined = AnswerSubmission(event.teamId, question.id, AnswerValue.TextSelection(""), true, clock(),
+            session.currentFlipNumber, session.elapsedSecondsInFlip, declined = true)
+        val updated = session.copy(submissions = session.submissions + (event.teamId to declined))
+        _gameSession.value = updated
+        val connected = updated.teams.filter { it.isConnected }
+        val allIn = connected.isNotEmpty() && connected.all { updated.submissions[it.id]?.isLocked == true }
+        when {
+            !allIn -> broadcastState()
+            written -> beginWrittenReview()
+            else -> { stopTimer(); evaluateQuestionScoresAndReveal() }
+        }
+    }
+
+    /** Written answers are graded by comparison with the accepted answers; near misses are refused for now. */
+    private fun hostlessGradeWritten() {
+        repeat(64) {
+            val session = _gameSession.value
+            val question = session.currentQuestion ?: return
+            if (session.state != GameState.ANSWER_REVIEW) return
+            val pending = session.pendingWrittenAnswers().firstOrNull() ?: return
+            val text = (pending.answer as? AnswerValue.TextSelection)?.text.orEmpty()
+            val correct = !pending.declined && AnswerGrading.match(question, text) == AnswerMatch.CLEAR_MATCH
+            handleWrittenJudgement(GameEvent.HostJudgeWrittenAnswer(pending.teamId, question.id, correct))
+            handleContinueWrittenReview(GameEvent.HostContinueWrittenReview(question.id))
+        }
+    }
+
+    @Synchronized private fun handleQuitGame(event: GameEvent.QuitGame) {
+        val session = _gameSession.value
+        if (session.hostless == null || session.teams.none { it.id == event.teamId } || event.teamId in session.quitTeamIds) return
+        if (session.state == GameState.LOBBY) {
+            // Before the game starts a team that leaves simply frees its slot.
+            _gameSession.value = session.copy(teams = session.teams.filter { it.id != event.teamId }, readyTeamIds = session.readyTeamIds - event.teamId)
+            broadcastState()
+            return
+        }
+        var left = session.copy(
+            quitTeamIds = session.quitTeamIds + event.teamId,
+            teams = session.teams.map { if (it.id == event.teamId) it.copy(isConnected = false) else it },
+            readyTeamIds = session.readyTeamIds - event.teamId)
+        // The team that paused cannot hold the game up by leaving.
+        if (left.pausedByTeamId == event.teamId) { left = left.resumed(clock()); isTimerPaused = false }
+        val remaining = left.teams.count { it.id !in left.quitTeamIds }
+        if (remaining <= 1 && left.state != GameState.LOBBY) {
+            stopTimer(); stopAnswerTimer()
+            left = left.copy(state = GameState.GAME_ENDED)
+        }
+        _gameSession.value = left
+        broadcastState()
+    }
+
+    @Synchronized private fun handlePauseGame(event: GameEvent.PauseGame) {
+        val session = _gameSession.value
+        if (!session.canPause(event.teamId)) return
+        isTimerPaused = true
+        _gameSession.value = session.pausedBy(event.teamId, clock())
+        broadcastState()
+    }
+
+    @Synchronized private fun handleResumeGame(event: GameEvent.ResumeGame) {
+        val session = _gameSession.value
+        if (!session.paused) return
+        val next = session.resumeRequestedBy(event.teamId, clock())
+        if (!next.paused) isTimerPaused = false
+        _gameSession.value = next
+        broadcastState()
+    }
+
+    /** The reveal opens the contest window, and sends every near miss straight to a vote. */
+    private fun openReview(session: GameSession): GameSession {
+        val now = clock()
+        var result = session.copy(contestWindowEndsMs = now + HostlessTiming.CONTEST_WINDOW_MS)
+        val question = result.currentQuestion ?: return result
+        for (team in result.teams) {
+            val text = result.typedAnswer(team.id) ?: continue
+            if (result.submissions[team.id]?.isCorrect == false && AnswerGrading.match(question, text) == AnswerMatch.NEAR_MISS)
+                result = result.openContest(UUID.randomUUID().toString(), ContestKind.NEAR_MISS, null, team.id, now)
+        }
+        return result
+    }
+
+    @Synchronized private fun handleContestAnswer(event: GameEvent.ContestAnswer) {
+        val session = _gameSession.value
+        if (session.currentQuestion?.id != event.questionId || !session.canContest(event.teamId, event.targetTeamId, clock())) return
+        _gameSession.value = session.openContest(UUID.randomUUID().toString(), ContestKind.CONTEST, event.teamId, event.targetTeamId, clock())
+        broadcastState()
+    }
+
+    @Synchronized private fun handleCastContestVote(event: GameEvent.CastContestVote) {
+        val voted = _gameSession.value.castContestVote(event.teamId, event.contestId, event.approve) ?: return
+        _gameSession.value = voted
+        broadcastState()
+        hostlessTick()
+    }
+
+    /** Settles the disputes that are decided or out of time, then gives the teams a moment to read the result. */
+    private fun resolveContests() {
+        val before = _gameSession.value
+        val after = before.resolveDueContests(clock())
+        val pause = clock() + HostlessTiming.RESULT_PAUSE_MS
+        _gameSession.value = after.copy(phaseDeadlineMs = maxOf(after.phaseDeadlineMs ?: 0L, pause))
+        broadcastState()
+        val logFile = importedPackagesDirectory?.parentFile?.let { File(it, "contest-log.jsonl") } ?: return
+        val settled = after.contests.filter { c -> !c.open && before.contests.any { it.id == c.id && it.open } }
+        runCatching {
+            settled.mapNotNull { after.logEntryFor(it) }.forEach {
+                logFile.appendText(json.encodeToString(ContestLogEntry.serializer(), it) + "\n")
+            }
+        }
+    }
+
+    /** After a question: the next one in the category, otherwise the next category (or the end of the game). */
+    private fun hostlessAdvance() {
+        if (showWagerResultsBeforeContinuing()) return
+        val current = _gameSession.value
+        val moreInCategory = current.currentCategory?.let { unplayedQuestionsInCategory(current, it).isNotEmpty() } == true
+        if (moreInCategory && current.playedQuestionIds.size < current.totalRounds) handleHostNextQuestion(GameEvent.HostNextQuestion())
+        else handleHostBeginCategorySelect()
+    }
+
+    /** Returns false once the lobby is over and there is nothing left to watch. */
+    @Synchronized private fun hostlessLobbyTick(): Boolean {
+        val current = _gameSession.value
+        if (current.hostless == null || current.state != GameState.LOBBY) return false
+        when (current.lobbyDecision(clock())) {
+            LobbyDecision.WAIT -> {}
+            LobbyDecision.EXTEND -> {
+                _gameSession.value = current.copy(lobbyDeadlineMs = clock() + HostlessTiming.LOBBY_TIMEOUT_MS)
+                broadcastState()
+            }
+            LobbyDecision.START -> { startHostlessGame(); return false }
+        }
+        return true
+    }
+
+    /** Closes the lobby (dropping empty slots) and moves on to the first category, as the host would. */
+    @Synchronized private fun startHostlessGame() {
+        val current = _gameSession.value
+        val setup = current.hostless ?: return
+        _gameSession.value = current.copy(
+            hostless = setup.copy(teamSlots = current.teams.size),
+            lobbyDeadlineMs = null, readyTeamIds = emptyList())
+        if (current.subjectVoting != null) {
+            _gameSession.value = _gameSession.value.copy(state = GameState.SUBJECT_VOTING)
+            broadcastState()
+        } else handleHostBeginCategorySelect()
+    }
+
+    @Synchronized private fun handleSetLobbyReady(event: GameEvent.SetLobbyReady) {
+        val current = _gameSession.value
+        if (current.hostless == null || current.state != GameState.LOBBY && current.state !in READY_GATE_STATES ||
+            current.teams.none { it.id == event.teamId }) return
+        val ready = if (event.ready) (current.readyTeamIds + event.teamId).distinct() else current.readyTeamIds - event.teamId
+        _gameSession.value = current.copy(readyTeamIds = ready)
+        broadcastState()
+        hostlessTick()
     }
 
     @Synchronized private fun handleSubjectVote(event: GameEvent.SubmitSubjectVote) {
@@ -731,7 +978,7 @@ class GameServer(
         val current=_gameSession.value
         val vote=current.subjectVoting ?: return
         if(current.state!=GameState.SUBJECT_VOTING || vote.hostTieBreak || vote.completed) return
-        val next=vote.closeRound()
+        val next=if(current.hostless!=null) vote.closeSingleRound() else vote.closeRound()
         _gameSession.value=current.copy(subjectVoting=next)
         if(next.completed) finishSubjectVote(next) else broadcastState()
     }
@@ -757,6 +1004,8 @@ class GameServer(
         _gameSession.value=_gameSession.value.copy(state=GameState.LOBBY,subjectVoting=vote,
             masterCategories=categories,availableCategories=categories,totalRounds=plan.totalQuestions,categoryRules=categoryRules)
         broadcastState()
+        // Without a host nobody presses "begin": the first category comes straight after the vote.
+        if(_gameSession.value.hostless!=null) handleHostBeginCategorySelect()
     }
 
     private fun unplayedQuestionsInCategory(session: GameSession, category: String): List<Question> {
@@ -928,6 +1177,7 @@ class GameServer(
             categoryWagerSettled = false,
             categoryWagerResultsShown = false,
             potClaim = null,
+            contests = emptyList(), contestWindowEndsMs = null, voteBanners = emptyMap(),
             currentFlipNumber = 0,
             elapsedSecondsInFlip = 0,
             submissions = emptyMap(),
@@ -1242,6 +1492,7 @@ class GameServer(
         val questionCount = remainingInCategory.coerceAtMost(remainingInGame)
         _gameSession.value = currentSession.copy(
             state = GameState.CATEGORY_INTRO,
+            contests = emptyList(), contestWindowEndsMs = null, voteBanners = emptyMap(),
             categoryBuzzerSound = CategoryBuzzerSounds.choose(currentSession.categoryBuzzerSound),
             categoryWagerQuestionId = null,
             categoryWagerLimits = emptyMap(),
@@ -1349,6 +1600,12 @@ class GameServer(
     @Synchronized
     private fun handleHostJudgeTextBuzz(socket: WebSocketSession, event: GameEvent.HostJudgeTextBuzz) {
         if (clientSessions.containsKey(socket)) return
+        judgeTextBuzz(event)
+    }
+
+    /** The oral verdict itself, given by the host or, in a hostless game, by the answer grading. */
+    @Synchronized
+    private fun judgeTextBuzz(event: GameEvent.HostJudgeTextBuzz) {
         val session = _gameSession.value
         if(session.currentCategoryAnswerMode==CategoryAnswerMode.WRITTEN) return
         val question = session.currentQuestion ?: return
@@ -1396,7 +1653,10 @@ class GameServer(
             if (team.id == teamId) team.copy(isConnected = false) else team
         }
         if (updatedTeams != currentSession.teams) {
-            _gameSession.value = currentSession.copy(teams = updatedTeams)
+            // A hostless game keeps waiting for a team that just dropped; the clock starts now.
+            val away = if (currentSession.hostless != null && teamId !in currentSession.awaySince)
+                currentSession.awaySince + (teamId to clock()) else currentSession.awaySince
+            _gameSession.value = currentSession.copy(teams = updatedTeams, awaySince = away)
             broadcastState()
         }
     }

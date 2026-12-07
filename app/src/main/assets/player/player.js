@@ -123,7 +123,8 @@
   let orderQuestionId = null, orderedIds = [];
   let wagerQuestionId = null, wagerDraft = 0;
   let voteRoundKey = null, voteDraft = [];
-  let writtenKey='',writtenDraft='',writtenSubmitted=false;
+  let writtenKey='',writtenDraft='',writtenSubmitted=false,buzzDraft='';
+  const declineAnswer=()=>send(event('DeclineAnswer',{teamId,questionId}));
   const roomFromLink = new URLSearchParams(location.search).get('room') || '';
   const storageKey = 'trivia-player:' + location.host;
   let identity = null;
@@ -327,6 +328,80 @@
     if (state.state === 'QUESTION_ACTIVE') scene.append(button(pendingLock || state.submissions?.[teamId]?.isLocked ?
       'ORDRE ENVOYÉ' : 'ENVOYER L’ORDRE', submitOrder, 'order-submit', !editable));
   }
+  let quitArmed = false, lastPanel = '';
+  const typedAnswerOf = sub => {
+    if (!sub || sub.declined) return null;
+    const text = sub.typedText || sub.answer?.text;
+    return text && text !== 'BUZZ' && text.trim() ? text : null;
+  };
+  // Pause, quit, contests and votes of a hostless game, kept apart from the question view.
+  function renderHostlessPanel() {
+    const panel = $('hostless-panel');
+    if (!state?.hostless || !teamId) { if (lastPanel) { panel.replaceChildren(); lastPanel = ''; } return; }
+    const quitSet = state.quitTeamIds || [];
+    const signature = JSON.stringify([state.state, state.pausedByTeamId, state.resumeVotes, state.contests, state.contestQuotaUsed, quitArmed,
+      state.state === 'REVEAL_ANSWER' ? state.teams.map(team => [team.id, state.submissions?.[team.id]?.isCorrect]) : null, quitSet]);
+    if (signature === lastPanel) return;
+    lastPanel = signature;
+    panel.replaceChildren();
+    const can = online() && joined;
+    if (state.pausedByTeamId) {
+      const pauser = state.teams.find(team => team.id === state.pausedByTeamId);
+      const others = state.teams.filter(team => team.id !== state.pausedByTeamId && !quitSet.includes(team.id)).length;
+      const votes = state.resumeVotes || [];
+      panel.append(node('h2', 'Partie en pause'));
+      panel.append(node('p', (pauser?.name || 'Une équipe') + ' a mis la partie en pause.'));
+      if (state.pausedByTeamId === teamId) panel.append(button('REPRENDRE', () => send(event('ResumeGame', { teamId })), '', !can));
+      else {
+        panel.append(button('DEMANDER LA REPRISE (' + votes.length + '/' + others + ')', () => send(event('ResumeGame', { teamId })), votes.includes(teamId) ? 'selected' : '', !can || votes.includes(teamId)));
+        panel.append(node('p', 'La partie reprend quand toutes les autres équipes le demandent.', 'muted'));
+      }
+      return;
+    }
+    // Votes this team is asked for.
+    (state.contests || []).filter(c => !c.outcome && (c.voterIds || []).includes(teamId) && c.votes?.[teamId] === undefined).forEach(c => {
+      const target = state.teams.find(team => team.id === c.targetTeamId);
+      const typed = typedAnswerOf(state.submissions?.[c.targetTeamId]);
+      const card = node('div', null, 'contest-card');
+      card.append(node('h2', c.kind === 'NEAR_MISS' ? 'Réponse proche' : 'Contestation'));
+      card.append(node('p', (target?.name || 'Une équipe') + ' a répondu « ' + (typed || '…') + ' ».'));
+      const accepted = state.currentQuestion?.acceptableAnswers;
+      if (accepted?.length) card.append(node('p', 'Réponses acceptées : ' + accepted.join(' / '), 'muted'));
+      card.append(node('p', c.toCorrect ? 'Faut-il accepter cette réponse ?' : 'Faut-il refuser cette réponse ?'));
+      const row = node('div', null, 'wager-stakes');
+      row.append(button('OUI', () => send(event('CastContestVote', { teamId, contestId: c.id, approve: true })), '', !can));
+      row.append(button('NON', () => send(event('CastContestVote', { teamId, contestId: c.id, approve: false })), '', !can));
+      card.append(row);
+      panel.append(card);
+    });
+    const waiting = (state.contests || []).filter(c => !c.outcome && !(c.voterIds || []).includes(teamId));
+    if (waiting.length) panel.append(node('p', 'Les autres équipes votent…', 'waiting-message'));
+    // Contest buttons under the typed answers, once the answer is revealed.
+    if (state.state === 'REVEAL_ANSWER' && ['textAnswer', 'guessWho'].includes(state.currentQuestion?.type)) {
+      const used = (state.contestQuotaUsed?.[teamId] || 0) + (state.contests || []).filter(c => !c.outcome && c.byTeamId === teamId).length;
+      const rows = state.teams.map(team => {
+        const sub = state.submissions?.[team.id], typed = typedAnswerOf(sub);
+        if (!typed || typeof sub.isCorrect !== 'boolean') return null;
+        const asked = (state.contests || []).some(c => c.targetTeamId === team.id);
+        const allowed = team.id === teamId ? !sub.isCorrect : sub.isCorrect;
+        const row = node('div', null, 'answer-row');
+        row.append(node('span', team.name + ' : « ' + typed + ' » ' + (sub.isCorrect ? '✓' : '✗')));
+        if (allowed && !asked && used < 3) row.append(button('CONTESTER', () => send(event('ContestAnswer', { teamId, targetTeamId: team.id, questionId })), '', !can));
+        return row;
+      }).filter(Boolean);
+      if (rows.length) { panel.append(node('h2', 'Réponses')); rows.forEach(row => panel.append(row)); }
+    }
+    if (state.state !== 'GAME_ENDED') {
+      const bar = node('div', null, 'game-controls');
+      if (state.state !== 'LOBBY') bar.append(button('PAUSE', () => send(event('PauseGame', { teamId })), 'secondary', !can));
+      bar.append(button(quitArmed ? 'CONFIRMER : QUITTER LA PARTIE' : 'QUITTER', () => {
+        if (!quitArmed) { quitArmed = true; lastPanel = ''; renderHostlessPanel(); return; }
+        send(event('QuitGame', { teamId })); quitArmed = false;
+      }, 'secondary', !can));
+      panel.append(bar);
+    }
+  }
+
   function render() {
     $('join').hidden = Boolean(teamId);
     $('game').hidden = !teamId;
@@ -334,6 +409,7 @@
     $('player-name').required=Boolean(state?.teamMode);
     updateJoinButton();
     if (!teamId || !state) return;
+    renderHostlessPanel();
     const me = state.teams.find(team => team.id === teamId);
     $('team').textContent = state.teamMode && identity?.playerName ? identity.playerName+' · '+(me?.name||identity.teamName) : me?.name || identity?.teamName || '';
     $('score').textContent = (me?.score || 0) + ' pts';
@@ -354,7 +430,7 @@
       state.currentCategoryAnswerMode, state.buzzActiveTeamId, state.buzzQueue, state.currentQuestion?.options, state.currentQuestion?.items, orderedIds, selectedIndex,
       state.categoryWagerQuestionId, state.categoryWagerLimits?.[teamId], state.categoryWagers?.[teamId],state.categoryWagerProposals?.[teamId],
       state.state === 'GAME_ENDED' ? state.teams.map(team => [team.id, team.score]) : null,
-      state.subjectVoting, voteDraft,state.questionReading,state.readingQuestionId,state.currentCategoryAnswerMode==='WRITTEN'?0:state.currentFlipNumber,state.readyTeamIds,
+      state.subjectVoting, voteDraft,state.hostless?state.answerTimerTeamId:null,(state.hostless?[state.teams.length,state.hostless.teamSlots]:null),state.questionReading,state.readingQuestionId,state.currentCategoryAnswerMode==='WRITTEN'?0:state.currentFlipNumber,state.readyTeamIds,
       state.submissions?.[teamId]?.isLocked,state.submissions?.[teamId]?.isCorrect,state.submissions?.[teamId]?.answer?.text,
       state.teamMode&&claimOwner!==playerId?claimOwner:null]);
     if (signature === lastView) return;
@@ -387,7 +463,8 @@
       scene.append(input);
       const submit=button('ENVOYER',()=>{if(send(event('LockAnswer',{teamId,questionId,answer:answer('TextSelection',{text:writtenDraft.trim()})}))) {pendingLock=true;lastView='';render();}},'',locked||!writtenDraft.trim()||!online()||!joined);
       input.onkeydown=e=>{if(e.key==='Enter'&&!submit.disabled){e.preventDefault();submit.click();}};
-      if(!locked) scene.append(submit);else scene.append(node('p',own?.isCorrect!=null?'En attente des autres validations…':submitted?'Validation par l’hôte…':'Aucune réponse envoyée.'));
+      if(!locked) scene.append(submit);else scene.append(node('p',own?.isCorrect!=null?'En attente des autres validations…':submitted?(state.hostless?'Correction en cours…':'Validation par l’hôte…'):'Aucune réponse envoyée.'));
+      if(!locked&&state.hostless&&!state.questionReading) scene.append(button('PASSER',declineAnswer,'secondary'));
       return;
     }
     if (state.state === 'SUBJECT_VOTING' && state.subjectVoting) {
@@ -477,11 +554,38 @@
       scene.append(choices);
     }
     if (!awaitingQuestion(state) && state.currentQuestion?.type === 'ordering') orderingCards(scene, status);
+    if (state.hostless && state.state === 'LOBBY') {
+      const ready = (state.readyTeamIds || []).includes(teamId);
+      scene.append(node('h2', 'Équipes : ' + state.teams.length + ' / ' + state.hostless.teamSlots));
+      scene.append(button(ready ? 'PRÊT ✓' : 'PRÊT', () => send(event('SetLobbyReady', { teamId, ready: !ready })), ready ? 'selected' : '', !online() || !joined));
+      scene.append(node('p', ready ? 'Touchez de nouveau pour annuler. La partie commence quand toutes les équipes sont prêtes.' : 'La partie commence quand toutes les équipes sont prêtes.'));
+      return;
+    }
+    if (state.hostless && ['REVEAL_ANSWER', 'WAGER_RESULTS', 'ROUND_SUMMARY'].includes(state.state)) {
+      const ready = (state.readyTeamIds || []).includes(teamId);
+      scene.append(button(ready ? 'PRÊT ✓' : 'PRÊT POUR LA SUITE', () => send(event('SetLobbyReady', { teamId, ready: !ready })), ready ? 'selected' : '', !online() || !joined));
+      scene.append(node('p', ready ? 'En attente des autres équipes…' : 'La suite commence quand toutes les équipes sont prêtes, ou dans quelques secondes.'));
+    }
     if (awaitingQuestion(state) || !state.currentQuestion) {
       const waiting = node('p', state.state === 'GAME_ENDED' ? 'Partie terminée' :
         (!online() || !joined ? 'Reconnexion…' : 'En attente…'), 'waiting-message');
       waiting.setAttribute('role', 'status');
       scene.append(waiting);
+    }
+    if (state.hostless && state.state === 'QUESTION_ACTIVE' && !state.questionReading) {
+      if (usesBuzzer(state)) {
+        if (state.answerTimerTeamId === teamId) {
+          scene.append(node('h2', 'À vous de répondre !'));
+          const input = node('input'); input.type = 'text'; input.maxLength = 240; input.autocomplete = 'off';
+          input.value = buzzDraft; input.setAttribute('aria-label', 'Votre réponse');
+          const sendAnswer = () => { const text = buzzDraft.trim(); if (text && send(event('SubmitBuzzAnswer', { teamId, questionId, text }))) buzzDraft = ''; };
+          input.oninput = () => { buzzDraft = input.value; };
+          input.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); sendAnswer(); } };
+          scene.append(input, button('RÉPONDRE', sendAnswer));
+        }
+      } else if (!state.submissions?.[teamId]?.isLocked && !awaitingQuestion(state)) {
+        scene.append(button('PASSER', declineAnswer, 'secondary'));
+      }
     }
     if (!awaitingQuestion(state) && usesBuzzer(state)) {
       const buzz = button('', lock, 'buzz ' + status, status !== 'ready');

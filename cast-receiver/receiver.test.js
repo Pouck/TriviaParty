@@ -223,6 +223,31 @@ test('progressive clue snapshots update at point drops and stay stable during an
   }
 });
 
+test('a hostless game shows slots and ready teams in the lobby, vote banners, typed answers and notes', () => {
+  const doc = documentStub();
+  const render = currentReceiver.makeRenderer(doc);
+  const teams = [{ name: 'A', score: 0, connected: true, ready: true }, { name: 'B', score: 0, connected: true }];
+  render(state({ phase: 'LOBBY', hostless: true, teamSlots: 4, teams }));
+  assert.match(doc.getElementById('scene').textContent, /Équipes : 2 \/ 4 · Prêtes : 1\/2/);
+  const tiles = () => doc.getElementById('scores').children.filter(el => /^team/.test(el.className));
+  assert.match(tiles()[0].className, /ready/); assert.doesNotMatch(tiles()[1].className, /ready/);
+  const q = { id: 'q', prompt: 'Capitale ?', options: [], answer: 'Paris', imageUrl: null };
+  const voted = teams.map((t, i) => ({ ...t, ready: false, typed: i ? 'Paris' : 'Pariss', vote: i ? true : null }));
+  render(state({ phase: 'REVEAL_ANSWER', hostless: true, teamSlots: 2, question: q, teams: voted, contestText: 'Vote : « Pariss » de A — accepter ? (1/1)' }));
+  assert.match(tiles()[1].textContent, /Approuvé/); assert.match(tiles()[1].textContent, /« Paris »/);
+  assert.doesNotMatch(tiles()[0].textContent, /Approuvé|Refusé/);
+  assert.match(doc.getElementById('answering').textContent, /Vote : « Pariss » de A/);
+  render(state({ phase: 'REVEAL_ANSWER', hostless: true, question: q, teams: voted.map(t => ({ ...t, vote: false })), pausedBy: 'B' }));
+  assert.match(tiles()[0].textContent, /Refusé/);
+  assert.match(doc.getElementById('answering').textContent, /Partie en pause · B/);
+  render(state({ phase: 'REVEAL_ANSWER', hostless: true, question: q, teams: voted, readyCount: 1, connectedCount: 2 }));
+  assert.match(doc.getElementById('answering').textContent, /Prêts pour la suite : 1\/2/);
+  render(state({ phase: 'REVEAL_ANSWER', question: q, teams: voted }));          // a hosted game keeps its old wording
+  assert.equal(doc.getElementById('answering').textContent, '');
+  render(state({ phase: 'REVEAL_ANSWER', hostless: true, question: q, teams: [{ ...voted[0], quit: true }, voted[1]] }));
+  assert.match(tiles()[0].textContent, /A quitté/);
+});
+
 test('the pot tile shows the amount in every phase but the lobby, always in the first place', () => {
   const doc = documentStub();
   const render = currentReceiver.makeRenderer(doc);

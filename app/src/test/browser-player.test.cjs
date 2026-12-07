@@ -139,6 +139,105 @@ test('category wagers are fixed stake buttons that lock on one tap, even above t
   assert.equal(stake('30 pts'), undefined); assert.equal(h.$('scene').textContent, 'En attente…');
 });
 
+test('the lobby of a hostless game shows the team count and a ready button that toggles', () => {
+  const h = harness(); h.join();
+  h.update({ state: 'LOBBY', currentQuestion: null, hostless: { teamSlots: 3 }, readyTeamIds: [],
+    teams: [{ id: 'a', name: 'Team', score: 0 }, { id: 'b', name: 'Other', score: 0 }] });
+  assert.match(h.$('scene').textContent, /Équipes : 2 \/ 3/);
+  const ready = () => h.all().find(el => el.tag === 'button' && el.textContent.startsWith('PRÊT'));
+  ready().click();
+  const sent = h.socket.sent.at(-1);
+  assert.equal(sent.type, 'com.example.triviaparty.network.GameEvent.SetLobbyReady');
+  assert.equal(sent.teamId, 'a'); assert.equal(sent.ready, true);
+  h.update({ readyTeamIds: ['a'] });
+  assert.equal(ready().textContent, 'PRÊT ✓');
+  ready().click();
+  assert.equal(h.socket.sent.at(-1).ready, false);
+  h.update({ state: 'CATEGORY_INTRO' });
+  assert.equal(ready(), undefined);
+});
+
+test('between questions a hostless game asks each team to tap ready for the next one', () => {
+  const h = harness(); h.join();
+  h.update({ state: 'REVEAL_ANSWER', hostless: { teamSlots: 2 }, readyTeamIds: [], currentQuestion: { id: 'q', type: 'multipleChoice', options: ['A', 'B'] },
+    teams: [{ id: 'a', name: 'Team', score: 0 }, { id: 'b', name: 'Other', score: 0 }] });
+  const ready = () => h.all().find(el => el.tag === 'button' && el.textContent.startsWith('PRÊT'));
+  ready().click();
+  assert.equal(h.socket.sent.at(-1).type, 'com.example.triviaparty.network.GameEvent.SetLobbyReady');
+  h.update({ readyTeamIds: ['a'] });
+  assert.equal(ready().textContent, 'PRÊT ✓');
+  h.update({ state: 'QUESTION_ACTIVE', readyTeamIds: [] });
+  assert.equal(h.all().some(el => el.tag === 'button' && el.textContent.startsWith('PRÊT')), false);
+});
+
+test('a hostless game lets a team pass, and lets the team that buzzed type its answer', () => {
+  const h = harness(); h.join();
+  const buttonText = text => h.all().find(el => el.tag === 'button' && el.textContent === text);
+  h.update({ state: 'QUESTION_ACTIVE', hostless: { teamSlots: 2 }, currentCategoryAnswerMode: 'SIMULTANEOUS',
+    currentQuestion: { id: 'mc', type: 'multipleChoice', options: ['A', 'B'] }, teams: [{ id: 'a', name: 'Team', score: 0 }, { id: 'b', name: 'Other', score: 0 }] });
+  buttonText('PASSER').click();
+  const declined = h.socket.sent.at(-1);
+  assert.equal(declined.type, 'com.example.triviaparty.network.GameEvent.DeclineAnswer');
+  assert.equal(declined.questionId, 'mc'); assert.equal(declined.teamId, 'a');
+  h.update({ submissions: { a: { isLocked: true } } });
+  assert.equal(buttonText('PASSER'), undefined);
+  // an oral question: no pass button, and a typing box only for the team that buzzed
+  h.update({ currentCategoryAnswerMode: 'BUZZER', submissions: {}, currentQuestion: { id: 'g', type: 'guessWho', clues: ['1', '2'] }, answerTimerTeamId: 'b' });
+  assert.equal(buttonText('PASSER'), undefined); assert.equal(buttonText('RÉPONDRE'), undefined);
+  h.update({ answerTimerTeamId: 'a' });
+  assert.ok(buttonText('RÉPONDRE'));
+  const input = h.all().find(el => el.tag === 'input'); input.value = ' Paris '; input.oninput();
+  buttonText('RÉPONDRE').click();
+  const typed = h.socket.sent.at(-1);
+  assert.equal(typed.type, 'com.example.triviaparty.network.GameEvent.SubmitBuzzAnswer');
+  assert.equal(typed.text, 'Paris'); assert.equal(typed.questionId, 'g');
+});
+
+test('hostless panel: contest buttons after the reveal, votes for the other teams, pause and quit', () => {
+  const h = harness(); h.join();
+  const buttons = text => h.all().filter(el => el.tag === 'button' && el.textContent.startsWith(text));
+  const teams = [{ id: 'a', name: 'Team', score: 0 }, { id: 'b', name: 'Other', score: 0 }, { id: 'c', name: 'Third', score: 0 }];
+  const subs = { a: { isLocked: true, isCorrect: false, answer: { text: 'Yess' } }, b: { isLocked: true, isCorrect: true, answer: { text: 'Yes' } },
+    c: { isLocked: true, isCorrect: true, typedText: 'Yes', answer: { text: 'BUZZ' } } };
+  h.update({ state: 'REVEAL_ANSWER', hostless: { teamSlots: 3 }, teams, submissions: subs, contests: [], contestQuotaUsed: {},
+    currentQuestion: { id: 'q', type: 'textAnswer' } });
+  // my refusal and the others' acceptances can be contested
+  assert.equal(buttons('CONTESTER').length, 3);
+  buttons('CONTESTER')[0].click();
+  const asked = h.socket.sent.at(-1);
+  assert.equal(asked.type, 'com.example.triviaparty.network.GameEvent.ContestAnswer');
+  assert.equal(asked.teamId, 'a'); assert.equal(asked.targetTeamId, 'a'); assert.equal(asked.questionId, 'q');
+  // three lost contests: no more buttons
+  h.update({ contestQuotaUsed: { a: 3 } });
+  assert.equal(buttons('CONTESTER').length, 0);
+  // a vote asked of this team
+  h.update({ contestQuotaUsed: {}, contests: [{ id: 'k1', kind: 'CONTEST', targetTeamId: 'b', byTeamId: 'c', toCorrect: false, voterIds: ['a', 'b'], votes: {} }] });
+  assert.equal(buttons('CONTESTER').length, 2);   // b already has a dispute: only my own refusal and c remain
+  buttons('NON')[0].click();
+  const vote = h.socket.sent.at(-1);
+  assert.equal(vote.type, 'com.example.triviaparty.network.GameEvent.CastContestVote');
+  assert.equal(vote.contestId, 'k1'); assert.equal(vote.approve, false);
+  h.update({ contests: [{ id: 'k1', kind: 'CONTEST', targetTeamId: 'b', byTeamId: 'c', toCorrect: false, voterIds: ['a', 'b'], votes: { a: false } }] });
+  assert.equal(buttons('OUI').length, 0);
+  // pause: the other teams must all ask to resume
+  h.update({ state: 'QUESTION_ACTIVE', contests: [], pausedByTeamId: 'b', resumeVotes: [] });
+  assert.match(h.$('hostless-panel').textContent, /Partie en pause/);
+  buttons('DEMANDER LA REPRISE (0/2)')[0].click();
+  assert.equal(h.socket.sent.at(-1).type, 'com.example.triviaparty.network.GameEvent.ResumeGame');
+  h.update({ pausedByTeamId: null });
+  buttons('PAUSE')[0].click();
+  assert.equal(h.socket.sent.at(-1).type, 'com.example.triviaparty.network.GameEvent.PauseGame');
+  // quitting needs a second tap
+  const before = h.socket.sent.length;
+  buttons('QUITTER')[0].click();
+  assert.equal(h.socket.sent.length, before);
+  buttons('CONFIRMER')[0].click();
+  assert.equal(h.socket.sent.at(-1).type, 'com.example.triviaparty.network.GameEvent.QuitGame');
+  // nothing of this for a hosted game
+  h.update({ hostless: null });
+  assert.equal(h.$('hostless-panel').textContent, '');
+});
+
 class Element {
   constructor(tag) { this.tag = tag; this.children = []; this.events = {}; this.style = {}; this.value = ''; }
   set textContent(value) { this.text = String(value); this.children = []; }

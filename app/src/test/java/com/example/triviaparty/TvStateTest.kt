@@ -111,4 +111,26 @@ class TvStateTest {
         assertEquals(listOf("Map", "Ordering"), state.categoryQuestionTypes)
         assertEquals(CategoryAnswerMode.SIMULTANEOUS, state.categoryAnswerMode)
     }
+
+    @Test fun hostlessGamesShowReadyTeamsVotesTypedAnswersAndPauses() {
+        val q = Question.TextAnswer("w", "Test", "Q", acceptableAnswers = listOf("Paris"))
+        val typed = AnswerSubmission("a", "w", AnswerValue.TextSelection("Pariss"), true, 0, 0, isCorrect = false)
+        val session = GameSession("r", state = GameState.REVEAL_ANSWER, currentQuestion = q, hostless = HostlessSetup(3),
+            teams = listOf(Team("a", "A", sessionToken = "ta"), Team("b", "B", sessionToken = "tb"), Team("c", "C", sessionToken = "tc")),
+            submissions = mapOf("a" to typed), readyTeamIds = listOf("b"), voteBanners = mapOf("b" to true), quitTeamIds = listOf("c"))
+        val tv = TvState.from(session)
+        assertTrue(tv.hostless); assertEquals(3, tv.teamSlots)
+        assertEquals(listOf(false, true, false), tv.teams.map { it.ready })
+        assertEquals(listOf(null, true, null), tv.teams.map { it.vote })
+        assertEquals(listOf("Pariss", null, null), tv.teams.map { it.typed })
+        assertEquals(listOf(false, false, true), tv.teams.map { it.quit })
+        assertNull(tv.pausedBy); assertNull(tv.contestText)
+        val open = session.openContest("k", ContestKind.NEAR_MISS, null, "a", 0).copy(pausedByTeamId = "b")
+        assertEquals("B", TvState.from(open).pausedBy)
+        assertEquals("Vote : « Pariss » de A — accepter ? (0/1)", TvState.from(open).contestText)
+        // typed answers stay private until the reveal, and a hosted game shows none of this
+        assertTrue(TvState.from(session.copy(state = GameState.QUESTION_ACTIVE)).teams.all { it.typed == null })
+        val hosted = TvState.from(session.copy(hostless = null))
+        assertFalse(hosted.hostless); assertTrue(hosted.teams.none { it.ready || it.typed != null })
+    }
 }

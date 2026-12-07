@@ -26,7 +26,11 @@ data class AnswerSubmission(
     val timestamp: Long,
     val flipNumberWhenLocked: Int,
     val elapsedSecondsInFlipWhenLocked: Int = 0,
-    val isCorrect: Boolean? = null
+    val isCorrect: Boolean? = null,
+    /** What a team typed after buzzing, in a hostless game. */
+    val typedText: String? = null,
+    /** The team chose not to answer. */
+    val declined: Boolean = false
 )
 
 fun AnswerSubmission.isBuzz(): Boolean = (answer as? AnswerValue.TextSelection)?.text == "BUZZ"

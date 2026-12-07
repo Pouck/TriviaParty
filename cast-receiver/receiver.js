@@ -872,7 +872,7 @@
       var scores = doc.getElementById("scores");
       var count = state.teams.length;
       scores.className = (count > 8 ? "n8 many" : count > 6 ? "n8" : count > 4 ? "n6" : "") + (onFloor ? " focus" : "");
-      var nextScoreKey = JSON.stringify([state.teams, state.answeringTeam, state.phase, verdictKey, verdicts, state.pot || 0]);
+      var nextScoreKey = JSON.stringify([state.teams, state.answeringTeam, state.phase, verdictKey, verdicts, state.pot || 0, state.hostless || false]);
       if (nextScoreKey === scoreKey) return;
       scoreKey = nextScoreKey;
       clear(scores); scores.style.display = "";
@@ -902,7 +902,12 @@
         if (gain !== 0) box.appendChild(node("i", gain > 0 ? "+" + gain : "−" + -gain, "gain" + (gain < 0 ? " negative" : "")));
         card.appendChild(box);
         card.appendChild(node("span", rank, "rank" + (rank === 1 && team.score > 0 ? " lead" : "")));
-        if (team.connected === false) card.appendChild(node("small", "Hors ligne"));
+        if (team.quit) card.appendChild(node("small", "A quitté"));
+        else if (team.connected === false) card.appendChild(node("small", "Hors ligne"));
+        else if (team.typed) card.appendChild(node("small", "« " + team.typed + " »", "typed"));
+        if (team.vote != null) card.appendChild(node("span", team.vote ? "Approuvé" : "Refusé", "vote-banner " + (team.vote ? "yes" : "no")));
+        if (state.hostless && team.ready && !team.quit) card.className += " ready";
+        if (team.quit) card.style.opacity = ".45";
         scores.appendChild(card);
       });
     }
@@ -996,8 +1001,12 @@
       var reviewing = state.phase === 'ANSWER_REVIEW' && typeof state.submittedAnswer === 'string';
       var onFloor = reviewing || active && !!state.answeringTeam;
       renderFloor(state, onFloor, reviewing, answering);
-      text("answering", state.phase === 'ANSWER_REVIEW' && !reviewing ?
+      var gateWait = ['REVEAL_ANSWER','WAGER_RESULTS','ROUND_SUMMARY'].indexOf(state.phase) >= 0;
+      var hostlessNote = !state.hostless ? null : state.pausedBy ? '⏸ Partie en pause · ' + state.pausedBy : state.contestText ? state.contestText :
+        state.phase === 'ANSWER_REVIEW' ? 'Correction des réponses…' : gateWait ? 'Prêts pour la suite : ' + state.readyCount + '/' + state.connectedCount : null;
+      text("answering", hostlessNote ? hostlessNote : state.phase === 'ANSWER_REVIEW' && !reviewing ?
         (state.answeringTeam ? state.answeringTeam + ' · Validation' : 'L’hôte valide les réponses écrites…') : "");
+      doc.getElementById("answering").className = hostlessNote ? "hostless-note" : "";
       doc.getElementById("scene").style.visibility = onFloor ? "hidden" : "";
       timer.style.visibility = onFloor ? "hidden" : "";
       renderScores(state, onFloor);
@@ -1109,7 +1118,10 @@
           }
           scene.appendChild(node("p", "Même Wi-Fi que l’hôte · Scannez et jouez"));
           if (state.joinUrl) scene.appendChild(node("p", state.joinUrl, "join-url"));
-          scene.appendChild(node("p", state.teams.length + (state.teams.length === 1 ? " équipe prête" : " équipes prêtes")));
+          if (state.hostless) {
+            scene.appendChild(node("p", "Équipes : " + state.teams.length + " / " + state.teamSlots + " · Prêtes : " +
+              state.teams.filter(function (team) { return team.ready; }).length + "/" + state.teams.length));
+          } else scene.appendChild(node("p", state.teams.length + (state.teams.length === 1 ? " équipe prête" : " équipes prêtes")));
           break;
         case "CATEGORY_SELECT":
           scene.appendChild(node("h1", (state.picker || "Le joueur en tête") + " choisit une catégorie"));

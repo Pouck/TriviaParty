@@ -14,6 +14,8 @@ import com.example.triviaparty.model.activePrompt
 import com.example.triviaparty.model.isChronologyQuestion
 import com.example.triviaparty.model.choiceVerdict
 import com.example.triviaparty.model.pendingWrittenAnswers
+import com.example.triviaparty.model.openContestText
+import com.example.triviaparty.model.typedAnswer
 import com.example.triviaparty.util.LocalMediaUrls
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.EncodeDefault
@@ -71,7 +73,14 @@ data class TvState(
     val playersReadyReading: Boolean = false,
     val clueCount: Int = 0,
     val inRoundMusicMode: String? = null,
-    val pictureReveal: Boolean = false
+    val pictureReveal: Boolean = false,
+    /** A game without a host: the TV shows the lobby slots, ready counts, votes and pauses. */
+    val hostless: Boolean = false,
+    val teamSlots: Int = 0,
+    /** Name of the team that paused the game. */
+    val pausedBy: String? = null,
+    /** The vote the teams are asked for, in words. */
+    val contestText: String? = null
 ) {
     fun encode(): String = json.encodeToString(this)
 
@@ -121,6 +130,10 @@ data class TvState(
                 // Text clues only: a picture reveals continuously and has none to count.
                 clueCount=if (pictureReveal) 0 else guess?.clues?.size ?: 0,
                 pictureReveal=pictureReveal,
+                hostless = session.hostless != null,
+                teamSlots = session.hostless?.teamSlots ?: 0,
+                pausedBy = session.pausedByTeamId?.let { id -> session.teams.find { it.id == id }?.name },
+                contestText = session.openContestText(),
                 inRoundMusicMode=when {
                     session.state != GameState.QUESTION_ACTIVE || session.questionReading -> null
                     session.currentQuestion is Question.GuessWho && session.currentQuestion.imageRevealMode != com.example.triviaparty.model.ImageRevealMode.NONE -> "IMAGE_GUESS_WHO"
@@ -150,7 +163,11 @@ data class TvState(
                     TvTeam(it.name, it.score, submission?.isLocked == true, it.isConnected,
                         correct = reveal && q != null && submission?.questionId == q.id &&
                             submission.isLocked && submission.isCorrect == true,
-                        answerResult = result,colorIndex=colorIndex)
+                        answerResult = result,colorIndex=colorIndex,
+                        ready = session.hostless != null && it.id in session.readyTeamIds,
+                        vote = session.voteBanners[it.id],
+                        typed = if (session.hostless != null && reveal) session.typedAnswer(it.id) else null,
+                        quit = it.id in session.quitTeamIds)
                 },
                 flip = session.currentFlipNumber,
                 secondsRemaining = (config.secondsPerFlip - session.elapsedSecondsInFlip).coerceAtLeast(0),
@@ -173,7 +190,9 @@ data class TvState(
 
 @Serializable
 data class TvTeam(val name: String, val score: Int, val locked: Boolean, val connected: Boolean,
-    val correct: Boolean = false, val answerResult: Boolean? = null,val colorIndex: Int = 0)
+    val correct: Boolean = false, val answerResult: Boolean? = null,val colorIndex: Int = 0,
+    /** Hostless games: ready for the next step, the vote cast above the tile, the typed answer, and having left. */
+    val ready: Boolean = false, val vote: Boolean? = null, val typed: String? = null, val quit: Boolean = false)
 
 @Serializable
 data class TvQuestion(

@@ -31,3 +31,20 @@ fun SubjectVoting.closeRound(): SubjectVoting {
     }
     return copy(selected=elected,completed=true)
 }
+
+/**
+ * Hostless games vote once. The most voted subjects are elected; a tie that spans the cutoff is
+ * settled by drawing at random among the tied subjects, so no host and no second ballot are needed.
+ */
+fun SubjectVoting.closeSingleRound(random: kotlin.random.Random = kotlin.random.Random): SubjectVoting {
+    if(completed) return this
+    val totals = totals()
+    val ranked = candidates.groupBy { totals[it] ?: 0 }.toSortedMap(compareByDescending { it })
+    val elected = selected.toMutableList()
+    for(group in ranked.values) {
+        val slots = settings.categories - elected.size
+        if(slots <= 0) break
+        if(group.size <= slots) elected.addAll(group) else { elected.addAll(group.shuffled(random).take(slots)); break }
+    }
+    return copy(selected=elected,completed=true,hostTieBreak=false)
+}

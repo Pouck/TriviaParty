@@ -61,6 +61,29 @@ data class GameSession(
     val potClaim: PotClaim? = null,
     /** Set for a game without a host; null for a normal hosted game. */
     val hostless: HostlessSetup? = null,
+    /** When the lobby of a hostless game stops waiting for missing teams (epoch milliseconds). */
+    val lobbyDeadlineMs: Long? = null,
+    /** Identifies the wait a hostless game is in, so a new wait gets a new deadline. */
+    val phaseId: String? = null,
+    /** When the current wait of a hostless game ends (epoch milliseconds). */
+    val phaseDeadlineMs: Long? = null,
+    /** Disputes over typed answers to the current question (hostless games). */
+    val contests: List<Contest> = emptyList(),
+    /** How many contests each team has lost; a won contest is not counted. */
+    val contestQuotaUsed: Map<String, Int> = emptyMap(),
+    /** Until when teams may contest after the reveal (epoch milliseconds). */
+    val contestWindowEndsMs: Long? = null,
+    /** What each voting team decided, shown above its score until the next question or round. */
+    val voteBanners: Map<String, Boolean> = emptyMap(),
+    /** Teams that left a hostless game; they keep their score but nothing waits for them. */
+    val quitTeamIds: List<String> = emptyList(),
+    /** When each disconnected team dropped (epoch milliseconds). */
+    val awaySince: Map<String, Long> = emptyMap(),
+    /** The team that paused a hostless game, and when. */
+    val pausedByTeamId: String? = null,
+    val pausedAtMs: Long? = null,
+    /** Teams other than the one that paused that want the game to resume. */
+    val resumeVotes: List<String> = emptyList(),
     val timerPaused: Boolean = false,
     val submissions: Map<String, AnswerSubmission> = emptyMap(), // teamId -> AnswerSubmission
     val textBuzzedTeamIds: List<String> = emptyList(),

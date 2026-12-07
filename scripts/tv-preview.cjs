@@ -121,7 +121,12 @@ server.listen(0,'127.0.0.1',async()=>{
       finalnone:base(4,null,{phase:'GAME_ENDED',teams:teams(4).map(t=>({...t,score:0}))}),
       final16:base(4,null,{phase:'GAME_ENDED',teams:[...teams(12),...teams(4).map((t,i)=>({...t,name:'Autre '+i,colorIndex:12+i}))]}),
       finalname:base(4,null,{phase:'GAME_ENDED',teams:teams(3).map((t,i)=>i?t:{...t,name:'Les incroyables explorateurs du dimanche après-midi',score:90})}),
-      reading:base(4,{id:'read',prompt:cases.chrono.q.prompt,options:[],answer:null},{questionReading:true,playersReadyReading:true,readyCount:1,connectedCount:4})
+      reading:base(4,{id:'read',prompt:cases.chrono.q.prompt,options:[],answer:null},{questionReading:true,playersReadyReading:true,readyCount:1,connectedCount:4}),
+      hostlesslobby:base(4,null,{phase:'LOBBY',hostless:true,teamSlots:6,joinUrl:'http://192.168.1.5:8080/play',joinQrUrl:'data:image/svg+xml;base64,'+Buffer.from(map).toString('base64'),teams:teams(4).map((t,i)=>({...t,ready:i<2}))}),
+      hostlessvote:base(4,{id:'hv',prompt:'Quelle est la capitale de la France ?',options:[],answer:'Paris',imageUrl:null},{phase:'REVEAL_ANSWER',hostless:true,teamSlots:4,readyCount:1,connectedCount:4,
+        contestText:'Vote : « Pariss » de Les étoiles — accepter ? (1/3)',teams:teams(4).map((t,i)=>({...t,typed:i===0?'Pariss':i===1?'Paris':'Londres',answerResult:i===1,vote:i===2?true:i===3?false:null,ready:i===1}))}),
+      hostlessmany:base(12,{id:'hm',prompt:'Quelle est la capitale de la France ?',options:[],answer:'Paris',imageUrl:null},{phase:'REVEAL_ANSWER',hostless:true,teamSlots:12,pausedBy:'Les étoiles',
+        teams:teams(12).map((t,i)=>({...t,typed:i%2?'Paris':'Pariss',vote:i%3===0?true:null,quit:i===5}))})
     };
     for(const [name,s] of Object.entries(others).filter(([name])=>wanted(name))){
       await open();await show(s,name.startsWith('final')?3800:900);await shot(name);

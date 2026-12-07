@@ -86,3 +86,28 @@ Stages 1 to 3 are small and safe. Stage 4 is the core of the driver. Stage 6 is 
 - Timer tests need an injectable clock, which the server does not have today. Stage 4 adds it.
 - Existing tests rely on reflection into private handlers, so new handlers follow the same naming to stay testable.
 - Another session edits question content in the same folder; none of the stages touch `kb/` or the question banks.
+
+## Status (2026-12-07, written during the overnight run)
+Stages 1 and 2 are committed. Stages 3 to 8 are implemented in the working tree, uncommitted, with tests. Stage 9 (a scripted full game) was not written; see the last point below.
+
+| Stage | State | Main files |
+|---|---|---|
+| 1 Answer grading | committed | `model/AnswerGrading.kt` |
+| 2 Setup, team count, 20-character names | committed | `model/Hostless.kt`, setup screen |
+| 3 Lobby and slots | done | `model/HostlessLobby.kt`, `GameServer` lobby watcher |
+| 4 Driver (vote, intro, wagers, ready gate) | done | `model/HostlessDriver.kt`, `hostlessTick` |
+| 5 Answering (decline, typed buzz answer, written grading) | done | `GameServer` handlers |
+| 6 Contests and votes, quota, banners, log | done | `model/Contest.kt` |
+| 7 Quit, disconnect grace, pause | done | `model/HostlessPause.kt` |
+| 8 Player page and browser TV | done | `player.js`, `receiver.js`, `TvState.kt` |
+
+### Differences from the spec to review
+1. **Settlement delay is not implemented.** Scores and the pot update at the reveal as in host mode, and a successful contest corrects them (`applyVerdict`). The TV can therefore show a gain that a vote later takes back. Delaying settlement is the riskiest change to the scoring flow; decide whether the visual is acceptable before doing it.
+2. **Wagers are offered every category** in a hostless game. The spec says "when the round has one"; there was no rule for that, so every category gets one.
+3. **Waits that the spec did not give a length:** category vote 30 s, category intro 8 s, wager 15 s, result pause after a vote 5 s. All are constants in `HostlessTiming`.
+4. **Near misses are voted on at the reveal**, even in a buzzer round (the provisional refusal costs the 5-point penalty until the vote reverses it).
+5. **Contest rules chosen:** a team may contest its own refused answer, or another team's accepted answer; not its own accepted answer, nor another team's refused one. Choice questions (grading is exact) cannot be contested. Voters are the teams that are active when the dispute opens; the contesting team (or, for a near miss, the answering team) does not vote.
+6. **Quitting in the lobby** frees the slot (the team may rejoin); quitting later keeps the score and blocks rejoining.
+7. **Hostless games are always played by teams**, not by individual players (`teamMode` is forced off).
+8. **The native TV screen (`CastTvScreen`) shows nothing hostless-specific**, as agreed. The host phone's own screen is the normal host screen and can still act as an override.
+9. **Not done:** a scripted end-to-end test of a whole game. The question bank has too many question types to script generically; each stage is covered by its own tests using a fake clock (`GameServer.clock`). A manual run on the phone with several browser windows is the real stage 9.
