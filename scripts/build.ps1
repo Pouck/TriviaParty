@@ -38,6 +38,7 @@ try {
     $tasks = @(':app:assembleDebug')
     if ($Test) { $tasks = @(':app:testDebugUnitTest') + $tasks + '--continue' }
     if (-not $Online) { $tasks += '--offline' }
+    $tasks += $GradleIsolationArgs
     & ./gradlew.bat @tasks
     if ($LASTEXITCODE) { $failures += 'Gradle' }
 

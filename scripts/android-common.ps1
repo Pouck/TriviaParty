@@ -3,7 +3,14 @@ $ErrorActionPreference = 'Stop'
 
 $RepoRoot = Split-Path $PSScriptRoot -Parent
 $AppId = 'com.example.triviaparty'
-$ApkPath = Join-Path $RepoRoot 'app/build/outputs/apk/debug/app-debug.apk'
+# Two sessions building in this folder collide on the build output. A session can set TRIVIA_BUILD_ROOT
+# to a folder of its own (outside the repository): Gradle then writes every build there, and the
+# scripts read the APK from there. Unset, everything stays in app/build as before.
+$BuildRoot = $env:TRIVIA_BUILD_ROOT
+$AppBuildDir = if ($BuildRoot) { Join-Path $BuildRoot 'app' } else { Join-Path $RepoRoot 'app/build' }
+$ApkPath = Join-Path $AppBuildDir 'outputs/apk/debug/app-debug.apk'
+# Extra Gradle arguments that keep a session's own build folder and Gradle cache apart.
+$GradleIsolationArgs = if ($BuildRoot) { @('--project-cache-dir', (Join-Path $BuildRoot '.gradle')) } else { @() }
 
 function Get-AdbPath {
     $sdk = $null
