@@ -29,6 +29,8 @@ sealed class GameEvent {
     @Serializable data class CastContestVote(val teamId: String, val contestId: String, val approve: Boolean) : GameEvent()
     /** The team leaves a hostless game for good; its score stays in the ranking. */
     @Serializable data class QuitGame(val teamId: String) : GameEvent()
+    /** One player's opinion of a question after its answer is shown: a button, taken back or not, or a comment. */
+    @Serializable data class SubmitFeedback(val teamId: String, val questionId: String, val tag: String, val on: Boolean = true, val text: String = "") : GameEvent()
     @Serializable data class PauseGame(val teamId: String) : GameEvent()
     /** The pausing team resumes at once; the other teams resume only when all of them ask. */
     @Serializable data class ResumeGame(val teamId: String) : GameEvent()

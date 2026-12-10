@@ -65,3 +65,15 @@ button.order-submit { margin-top: 18px; }
 .answer-row { display: flex; gap: 10px; align-items: center; justify-content: space-between; margin: 6px 0; }
 .game-controls { display: flex; gap: 10px; margin-top: 14px; }
 .game-controls button { flex: 1; }
+
+#feedback-panel { margin-top: 14px; border-top: 1px solid #39394e; padding-top: 10px; }
+#feedback-panel .fb-title { font-size: 14px; color: #b8b7cb; margin: 0 0 6px; }
+#feedback-panel .fb-row { display: grid; gap: 8px; margin-top: 8px; }
+#feedback-panel .fb-two { grid-template-columns: 1fr 1fr; }
+#feedback-panel .fb-three { grid-template-columns: repeat(3, 1fr); }
+#feedback-panel .fb-flags { grid-template-columns: 1fr 1fr; }
+#feedback-panel button { margin: 0; min-height: 44px; padding: 8px 6px; font-size: 14px; background: #37374c; color: white; border-color: #4b4b64; }
+#feedback-panel button.on { background: #ffd54f; color: #19151b; border-color: #ffd54f; }
+#feedback-panel .fb-flags button.on, #feedback-panel button.on.negative { background: #e45b67; border-color: #e45b67; color: #12121d; }
+#feedback-panel textarea { width: 100%; margin-top: 8px; padding: 10px; border: 1px solid #68687d; border-radius: 12px; background: #171723; color: white; font: inherit; font-size: 14px; height: 52px; resize: none; }
+#feedback-panel button.fb-send { margin-top: 8px; }

@@ -335,6 +335,61 @@
     return text && text !== 'BUZZ' && text.trim() ? text : null;
   };
   // Pause, quit, contests and votes of a hostless game, kept apart from the question view.
+  // ---- feedback on the question just played: every tap is sent at once, the comment goes with "Prêt" ----
+  const FB_GROUPS = [['good', 'bad'], ['diff1', 'diff2', 'diff3']];
+  const FB_FLAGS = [['wrong_answer', 'Mauvaise réponse'], ['unclear', 'Pas clair'], ['image_problem', 'Problème d’image'],
+    ['seen', 'Déjà vue'], ['boring', 'Ennuyeuse'], ['inappropriate', 'Inapproprié']];
+  let fbQuestion = null, fbPicked = [], fbText = '', fbSentText = '', lastFeedback = '', fbDrawn = false;
+  const sendFeedback = (question, tag, on, text) => send(event('SubmitFeedback', { teamId, questionId: question, tag, on, text: text || '' }));
+  function flushFeedback() {
+    const text = fbText.trim();
+    if (fbQuestion && text && text !== fbSentText && sendFeedback(fbQuestion, 'comment', true, text)) fbSentText = text;
+  }
+  function renderFeedbackPanel() {
+    const panel = $('feedback-panel');
+    const shown = Boolean(teamId && state?.currentQuestion && ['REVEAL_ANSWER', 'WAGER_RESULTS', 'ROUND_SUMMARY'].includes(state.state));
+    const current = shown ? state.currentQuestion.id : null;
+    if (fbQuestion && fbQuestion !== current) {
+      flushFeedback(); fbQuestion = null; fbPicked = []; fbText = ''; fbSentText = ''; lastFeedback = '';
+    }
+    if (!shown) { if (fbDrawn) { panel.replaceChildren(); fbDrawn = false; } return; }
+    fbQuestion = current;
+    const signature = JSON.stringify([current, fbPicked, online() && joined, Boolean(state.hostless)]);
+    if (signature === lastFeedback) return;
+    lastFeedback = signature; fbDrawn = true;
+    const can = online() && joined;
+    const toggle = tag => {
+      const group = FB_GROUPS.find(g => g.includes(tag));
+      const on = !fbPicked.includes(tag);
+      if (on && group) group.filter(other => other !== tag && fbPicked.includes(other)).forEach(other => {
+        fbPicked = fbPicked.filter(x => x !== other); sendFeedback(current, other, false);
+      });
+      fbPicked = on ? fbPicked.concat(tag) : fbPicked.filter(x => x !== tag);
+      sendFeedback(current, tag, on);
+      lastFeedback = ''; renderFeedbackPanel();
+    };
+    const choice = (tag, label, negative) => {
+      const b = button(label, () => toggle(tag), (fbPicked.includes(tag) ? 'on' : '') + (negative ? ' negative' : ''), !can);
+      b.setAttribute('aria-pressed', String(fbPicked.includes(tag)));
+      return b;
+    };
+    const row = (className, ...buttons) => { const r = node('div', null, 'fb-row ' + className); r.append(...buttons); return r; };
+    panel.replaceChildren();
+    panel.append(node('p', 'Votre avis sur cette question', 'fb-title'));
+    panel.append(row('fb-two', choice('good', '👍 Bonne'), choice('bad', '👎 Mauvaise', true)));
+    panel.append(row('fb-three', choice('diff1', '1 Facile'), choice('diff2', '2 Moyen'), choice('diff3', '3 Difficile')));
+    panel.append(row('fb-flags', ...FB_FLAGS.map(([tag, label]) => choice(tag, label))));
+    const area = node('textarea'); area.maxLength = 300; area.value = fbText; area.placeholder = 'Un mot pour expliquer (facultatif)';
+    area.setAttribute('aria-label', 'Commentaire sur la question');
+    panel.append(area);
+    if (!state.hostless) {
+      const submit = button(fbText.trim() && fbText.trim() === fbSentText ? 'ENVOYÉ ✓' : 'ENVOYER', () => {
+        flushFeedback(); submit.textContent = 'ENVOYÉ ✓'; submit.disabled = true;
+      }, 'fb-send', !can || !fbText.trim() || fbText.trim() === fbSentText);
+      area.oninput = () => { fbText = area.value; submit.textContent = 'ENVOYER'; submit.disabled = !can || !fbText.trim(); };
+      panel.append(submit);
+    } else area.oninput = () => { fbText = area.value; };
+  }
   function renderHostlessPanel() {
     const panel = $('hostless-panel');
     if (!state?.hostless || !teamId) { if (lastPanel) { panel.replaceChildren(); lastPanel = ''; } return; }
@@ -410,6 +465,7 @@
     updateJoinButton();
     if (!teamId || !state) return;
     renderHostlessPanel();
+    renderFeedbackPanel();
     const me = state.teams.find(team => team.id === teamId);
     $('team').textContent = state.teamMode && identity?.playerName ? identity.playerName+' · '+(me?.name||identity.teamName) : me?.name || identity?.teamName || '';
     $('score').textContent = (me?.score || 0) + ' pts';
@@ -563,7 +619,7 @@
     }
     if (state.hostless && ['REVEAL_ANSWER', 'WAGER_RESULTS', 'ROUND_SUMMARY'].includes(state.state)) {
       const ready = (state.readyTeamIds || []).includes(teamId);
-      scene.append(button(ready ? 'PRÊT ✓' : 'PRÊT POUR LA SUITE', () => send(event('SetLobbyReady', { teamId, ready: !ready })), ready ? 'selected' : '', !online() || !joined));
+      scene.append(button(ready ? 'PRÊT ✓' : 'PRÊT POUR LA SUITE', () => { flushFeedback(); send(event('SetLobbyReady', { teamId, ready: !ready })); }, ready ? 'selected' : '', !online() || !joined));
       scene.append(node('p', ready ? 'En attente des autres équipes…' : 'La suite commence quand toutes les équipes sont prêtes, ou dans quelques secondes.'));
     }
     if (awaitingQuestion(state) || !state.currentQuestion) {

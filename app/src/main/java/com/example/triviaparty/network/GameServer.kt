@@ -379,7 +379,7 @@ class GameServer(
         if (session in browserPlayers && event !is GameEvent.JoinRoom &&
             event !is GameEvent.UpdateDraftAnswer && event !is GameEvent.LockAnswer && event !is GameEvent.SubmitCategoryWager && event !is GameEvent.VoteCategoryWager && event !is GameEvent.SubmitSubjectVote && event !is GameEvent.PlayerReady && event !is GameEvent.SetLobbyReady && event !is GameEvent.SubmitBuzzAnswer && event !is GameEvent.DeclineAnswer &&
             event !is GameEvent.ContestAnswer && event !is GameEvent.CastContestVote &&
-            event !is GameEvent.QuitGame && event !is GameEvent.PauseGame && event !is GameEvent.ResumeGame) return
+            event !is GameEvent.QuitGame && event !is GameEvent.PauseGame && event !is GameEvent.ResumeGame && event !is GameEvent.SubmitFeedback) return
 
         clientMutationMutex.withLock { when (event) {
             is GameEvent.JoinRoom -> handleJoinRoom(session, event)
@@ -426,6 +426,7 @@ class GameServer(
             is GameEvent.PauseGame -> if(clientSessions[session]==event.teamId) handlePauseGame(event)
             is GameEvent.ResumeGame -> if(clientSessions[session]==event.teamId) handleResumeGame(event)
             is GameEvent.CastContestVote -> if(clientSessions[session]==event.teamId) handleCastContestVote(event)
+            is GameEvent.SubmitFeedback -> if(clientSessions[session]==event.teamId) handleSubmitFeedback(clientPlayerIds[session] ?: event.teamId,event)
             is GameEvent.HostContinueWrittenReview -> if(!clientSessions.containsKey(session)) handleContinueWrittenReview(event)
             is GameEvent.HostJudgeWrittenAnswer -> if(!clientSessions.containsKey(session)) handleWrittenJudgement(event)
             is GameEvent.HostJudgeTextBuzz -> handleHostJudgeTextBuzz(session, event)
@@ -891,6 +892,21 @@ class GameServer(
         if (session.currentQuestion?.id != event.questionId || !session.canContest(event.teamId, event.targetTeamId, clock())) return
         _gameSession.value = session.openContest(UUID.randomUUID().toString(), ContestKind.CONTEST, event.teamId, event.targetTeamId, clock())
         broadcastState()
+    }
+
+    /** Where the players' opinions of questions are kept; read by the host to review the bank. */
+    internal var feedbackLog: FeedbackLog? = importedPackagesDirectory?.parentFile?.let { FeedbackLog(File(it, "feedback-log.jsonl")) }
+    private val feedbackCounts = ConcurrentHashMap<String, Int>()
+
+    fun feedbackLogText(): String = feedbackLog?.readText().orEmpty()
+
+    @Synchronized private fun handleSubmitFeedback(playerId: String, event: GameEvent.SubmitFeedback) {
+        val log = feedbackLog ?: return
+        val entry = _gameSession.value.feedbackEntry(event.teamId, playerId, event.questionId, event.tag, event.on, event.text, clock()) ?: return
+        val key = playerId + "|" + event.questionId
+        val count = feedbackCounts.merge(key, 1, Int::plus) ?: 1
+        if (count > FeedbackTags.MAX_PER_PLAYER_QUESTION) return
+        log.append(json.encodeToString(FeedbackLogEntry.serializer(), entry))
     }
 
     @Synchronized private fun handleCastContestVote(event: GameEvent.CastContestVote) {

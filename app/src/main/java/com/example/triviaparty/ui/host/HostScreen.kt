@@ -190,6 +190,15 @@ fun HostScreen(
             if (castStatus.connected && game?.currentQuestion?.isOralBuzzerQuestion() == true && game.state == GameState.QUESTION_ACTIVE) {
                 HeaderButton("RÉPONSE", onClick = { showPrivateAnswer = true })
             }
+            HeaderButton("AVIS", onClick = {
+                val feedback = server.feedbackLogText()
+                if (feedback.isBlank()) android.widget.Toast.makeText(reviewContext, "Aucun avis de joueur pour l'instant", android.widget.Toast.LENGTH_SHORT).show()
+                else reviewContext.startActivity(android.content.Intent.createChooser(
+                    android.content.Intent(android.content.Intent.ACTION_SEND).setType("text/plain")
+                        .putExtra(android.content.Intent.EXTRA_SUBJECT, "feedback-log.jsonl")
+                        .putExtra(android.content.Intent.EXTRA_TEXT, feedback),
+                    "Avis des joueurs"))
+            })
             HeaderButton("FIN", color = Color(0xFFB74343)) {
                 googleCast.stopCasting()
                 server.stop()

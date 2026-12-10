@@ -110,7 +110,8 @@ test('ordering restores a valid saved private draft on reconnect and disables ed
   const list = () => h.all().find(el => el.className === 'ordering-list');
   assert.equal(list().children[0].children[1].textContent, 'C');
   h.update({ state: 'REVEAL_ANSWER' });
-  assert.equal(h.all().filter(el => el.tag === 'button').every(el => el.disabled), true);
+  const sceneButtons = el => (el.tag === 'button' ? [el] : []).concat(el.children.flatMap(sceneButtons));
+  assert.equal(sceneButtons(h.$('scene')).every(el => el.disabled), true);
 });
 
 test('category wagers are fixed stake buttons that lock on one tap, even above the score', () => {
@@ -168,6 +169,48 @@ test('between questions a hostless game asks each team to tap ready for the next
   assert.equal(ready().textContent, 'PRÊT ✓');
   h.update({ state: 'QUESTION_ACTIVE', readyTeamIds: [] });
   assert.equal(h.all().some(el => el.tag === 'button' && el.textContent.startsWith('PRÊT')), false);
+});
+
+test('after the reveal each phone can rate the question; taps go at once, the comment with the ready button', () => {
+  const h = harness(); h.join();
+  const feedbackEvents = () => h.socket.sent.filter(m => m.type.endsWith('.SubmitFeedback'));
+  const btn = label => h.all().find(el => el.tag === 'button' && el.textContent.includes(label));
+  h.update({ state: 'QUESTION_ACTIVE', currentQuestion: { id: 'q1', type: 'multipleChoice', options: ['A', 'B'] }, hostless: { teamSlots: 2 }, readyTeamIds: [],
+    teams: [{ id: 'a', name: 'Team', score: 0 }, { id: 'b', name: 'Other', score: 0 }] });
+  assert.equal(btn('Bonne'), undefined);
+  h.update({ state: 'REVEAL_ANSWER' });
+  assert.ok(btn('Problème d’image'));
+  btn('Bonne').click();
+  assert.deepEqual([feedbackEvents().at(-1).tag, feedbackEvents().at(-1).on, feedbackEvents().at(-1).questionId], ['good', true, 'q1']);
+  btn('Mauvaise').click();
+  assert.deepEqual(feedbackEvents().slice(-2).map(m => [m.tag, m.on]), [['good', false], ['bad', true]]);
+  btn('Mauvaise').click();
+  assert.deepEqual([feedbackEvents().at(-1).tag, feedbackEvents().at(-1).on], ['bad', false]);
+  btn('2 Moyen').click();
+  const area = h.all().find(el => el.tag === 'textarea');
+  area.value = 'Sydney aussi'; area.oninput();
+  const before = feedbackEvents().length;
+  h.update({ readyTeamIds: ['b'] });                       // another state update keeps the draft
+  assert.equal(h.all().find(el => el.tag === 'textarea').value, 'Sydney aussi');
+  btn('PRÊT').click();
+  const sent = feedbackEvents().slice(before);
+  assert.deepEqual([sent[0].tag, sent[0].text], ['comment', 'Sydney aussi']);
+});
+
+test('a comment typed in a hosted game is sent by its own button, or when the next question starts', () => {
+  const h = harness(); h.join();
+  const feedbackEvents = () => h.socket.sent.filter(m => m.type.endsWith('.SubmitFeedback'));
+  h.update({ state: 'REVEAL_ANSWER', hostless: null, currentQuestion: { id: 'q1', type: 'multipleChoice', options: ['A', 'B'] } });
+  const area = () => h.all().find(el => el.tag === 'textarea');
+  area().value = 'Trop facile'; area().oninput();
+  const send = h.all().find(el => el.tag === 'button' && el.textContent.startsWith('ENVOYER'));
+  send.click();
+  assert.equal(feedbackEvents().length, 1); assert.equal(send.textContent, 'ENVOYÉ ✓');
+  area().value = 'Trop facile, vraiment'; area().oninput();
+  h.update({ state: 'QUESTION_ACTIVE', currentQuestion: { id: 'q2', type: 'multipleChoice', options: ['A', 'B'] } });
+  assert.deepEqual(feedbackEvents().at(-1).questionId, 'q1');
+  assert.equal(feedbackEvents().at(-1).text, 'Trop facile, vraiment');
+  assert.equal(h.all().some(el => el.tag === 'textarea'), false);
 });
 
 test('a hostless game lets a team pass, and lets the team that buzzed type its answer', () => {
