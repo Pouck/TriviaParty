@@ -225,11 +225,10 @@ class QuestionGeneratorTest {
     }
 
     @Test
-    fun titlesGiveAnOddOneOut() {
+    fun titleOddOneOutIsRetired() {
+        // Reviewed as trivial (the options give the answer away): title_groups.json is empty.
         val all = generator.generateAll(Random(17))
-        val titles = all.filter { it.direction == PhrasedQuestion.DIRECTION_TITLES }
-        assertEquals(3, titles.size)
-        assertTrue(titles.all { q -> q.options.distinct().size == 4 })
+        assertEquals(0, all.count { it.direction == PhrasedQuestion.DIRECTION_TITLES })
     }
 
     @Test

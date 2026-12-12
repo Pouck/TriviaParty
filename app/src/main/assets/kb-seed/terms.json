@@ -886,5 +886,197 @@
    2022
   ],
   "prompt": "Qui est monté sur le trône du Canada en 2022 ?"
+ },
+ {
+  "leader": "william-howard-taft",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    1909,
+    1913
+   ]
+  ],
+  "asked": [
+   1910,
+   1912
+  ],
+  "prompt": "Qui était président des États-Unis au début des années 1910 ?"
+ },
+ {
+  "leader": "woodrow-wilson",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    1913,
+    1921
+   ]
+  ],
+  "asked": [
+   1917,
+   1918
+  ],
+  "prompt": "Qui était président des États-Unis pendant la Première Guerre mondiale ?"
+ },
+ {
+  "leader": "herbert-hoover",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    1929,
+    1933
+   ]
+  ],
+  "asked": [
+   1930,
+   1932
+  ],
+  "prompt": "Qui était président des États-Unis au début des années 1930 ?"
+ },
+ {
+  "leader": "harry-s-truman",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    1945,
+    1953
+   ]
+  ],
+  "asked": [
+   1946,
+   1951
+  ],
+  "prompt": "Qui était président des États-Unis à la fin des années 1940 ?"
+ },
+ {
+  "leader": "dwight-d-eisenhower",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    1953,
+    1961
+   ]
+  ],
+  "asked": [
+   1954,
+   1960
+  ],
+  "prompt": "Qui était président des États-Unis dans les années 1950 ?"
+ },
+ {
+  "leader": "richard-nixon",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    1969,
+    1974
+   ]
+  ],
+  "asked": [
+   1970,
+   1973
+  ],
+  "prompt": "Qui était président des États-Unis au début des années 1970 ?"
+ },
+ {
+  "leader": "jimmy-carter",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    1977,
+    1981
+   ]
+  ],
+  "asked": [
+   1977,
+   1980
+  ],
+  "prompt": "Qui était président des États-Unis à la fin des années 1970 ?"
+ },
+ {
+  "leader": "ronald-reagan",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    1981,
+    1989
+   ]
+  ],
+  "asked": [
+   1981,
+   1988
+  ],
+  "prompt": "Qui était président des États-Unis dans les années 1980 ?"
+ },
+ {
+  "leader": "bill-clinton",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    1993,
+    2001
+   ]
+  ],
+  "asked": [
+   1993,
+   2000
+  ],
+  "prompt": "Qui était président des États-Unis dans les années 1990 ?"
+ },
+ {
+  "leader": "george-w-bush",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    2001,
+    2009
+   ]
+  ],
+  "asked": [
+   2001,
+   2008
+  ],
+  "prompt": "Qui était président des États-Unis dans les années 2000 ?"
+ },
+ {
+  "leader": "donald-trump",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    2017,
+    2021
+   ]
+  ],
+  "asked": [
+   2018,
+   2020
+  ],
+  "prompt": "Qui était président des États-Unis à la fin des années 2010 ?"
+ },
+ {
+  "leader": "joe-biden",
+  "country": "etats-unis",
+  "office": "president",
+  "spans": [
+   [
+    2021,
+    2025
+   ]
+  ],
+  "asked": [
+   2021,
+   2024
+  ],
+  "prompt": "Qui était président des États-Unis au début des années 2020 ?"
  }
 ]

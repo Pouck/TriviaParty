@@ -468,3 +468,21 @@ of the answer's name (Chihiro in "Le Voyage de Chihiro") is dropped; successive 
 Map data was checked against Natural Earth (`ne_50m_admin_0_countries`, `ne_50m_populated_places`): French names, continents,
 capitals and landlocked flags agree (differences are deliberate: Gitega, Astana, Guatemala, Ngerulmud; Kazakhstan has only a
 sea border on the Caspian). "Well known" flags and the regional groupings are judgment calls, not checked.
+
+## New question shapes and difficulty
+
+`QuestionGenerator.generateAll` is unchanged (multiple choice of four, plus a `difficulty` on every question). `generateWithShapes` adds:
+
+- **True or false** (`direction = "vrai-faux"`, id `gen:tf:<predicate>:<subject>:<target>:<role>`): a statement shown on its own, with the options Vrai and Faux ("Edward Hopper a peint le tableau « Nighthawks »."). Each relation rule in `phrasing.json` has a `statement` template (`{t} a peint {s}.`), filled by `Phraser.statement`; the rule is chosen from the real fact, so the wording fits even when one name is swapped. One fact in three among those that make a multiple-choice question; half are true. A false one replaces the target with a believable wrong entity (the same `distractors` as multiple choice; the subject only when no target can be found), and its reveal is the true statement, so it corrects what was shown ("Le Pont de l'Øresund se trouve au Danemark."). A verb after a plural name at the start agrees with it ("… ont créé"). The choice is a hash of the fact, so it is stable. About 570 questions. Known weakness: a swapped event can make an absurd statement ("La Prise de la Bastille fait partie du Naufrage du Titanic").
+- **Ordering** (`direction = "classement"`, id `gen:order:<predicate>:<ids>`): four things with an exact date of one kind (artworks, buildings, events, comics), at least 40 years apart for works and buildings and 12 for the rest, listed in a shuffled order; the four choices are four orders ("A → B → C → D"), one right. Only the dated predicates in `ORDER_PROMPTS`; the pool is small (about 20 questions) because few dated facts are exact.
+- **Difficulty** (`difficulty` 1 easy, 2 medium, 3 hard): a first guess. A century is 1, a decade 2, a year 3; a known country on a map 1; reveal-only pictures 1; otherwise how well known the things are (`fame`: number of relations plus 2 for a picture, averaged; at least 6 is easy, at least 3 medium). A true/false question is one level easier than its source. About 45% / 29% / 26% easy / medium / hard. To be corrected by reviews; it is meant for choosing rounds and excluding easy questions. In the sampler page each card has a Facile / Moyenne / Difficile row with the computed level preselected; clicking another one records a correction, exported in the columns "difficulté proposée" and "difficulté selon vous" (empty when the reviewer agreed).
+
+
+## Wrong options after the second sampler review (2026-12-11)
+
+- **Era:** `eraOf` gives every entity a year: a person's birth, else the first dated fact (built, created, took place), else traits. Closeness loses a point per 25 years, and a wrong option more than `MAX_ERA_GAP` (300) years from the answer is not used while anything closer exists. About 45 buildings got a year in `traits_geo.json`.
+- **Circles:** members of the answer's circle are candidates whatever their type (`sameKind`: same type, or both people), and sharing a circle counts +12. New circles: `dirigeants-france`, `dirigeants-royaume-uni`, `batailles`, `monuments-romains`; US presidents completed (terms and entities for Taft to Biden).
+- **Definitions:** `wrong` in `definitions.json` gives hand-written wrong options (three or more) for a clue no other entity resembles.
+- **Complete lists:** `COMPLETE_LISTS` names things whose known answers are all of them (Mount Rushmore): "which of these is not on it" may then use any intruder.
+- **Difficulty:** `difficulty.json` holds the ratings given in the sampler review (id -> 1 to 3); they win over `difficultyOf`. The guess itself agreed with the reviewer on 88 of 176 cards, so it is only a fallback. Odd-one-out and identify-a-picture are one level easier, visual puzzles medium, true/false two levels easier than its source.
+- **Retired:** the title odd-one-out (`title_groups.json` is empty), "Lou !", "Cité libre", the sabre laser definition.

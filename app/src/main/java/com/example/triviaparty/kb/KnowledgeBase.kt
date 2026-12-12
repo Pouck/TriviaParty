@@ -1,6 +1,7 @@
 package com.example.triviaparty.kb
 
 import kotlinx.serialization.builtins.ListSerializer
+import kotlinx.serialization.builtins.MapSerializer
 import kotlinx.serialization.builtins.serializer
 import kotlinx.serialization.json.Json
 
@@ -21,7 +22,9 @@ class KnowledgeBase(
     /** Optional files that exist but could not be read, found while loading (reported by [validate]). */
     val loadProblems: List<String> = emptyList(),
     val maps: List<KbMap> = emptyList(),
-    val traits: List<KbTrait> = emptyList()
+    val traits: List<KbTrait> = emptyList(),
+    /** Difficulty (1 to 3) a reviewer gave to a question, by question id (difficulty.json): wins over the generator's guess. */
+    val difficulties: Map<String, Int> = emptyMap()
 ) {
     val entitiesById: Map<String, KbEntity> = entities.associateBy { it.id }
     val categoriesById: Map<String, KbCategory> = categories.associateBy { it.id }
@@ -39,6 +42,11 @@ class KnowledgeBase(
 
     /** The [KbCircle] of an entity, if it has one. */
     fun circleOf(id: String): String? = circleById[id]
+
+    private val circleMembers: Map<String, List<String>> = circles.associate { it.id to it.members }
+
+    /** The ids in a circle. */
+    fun circleMembers(circleId: String): List<String> = circleMembers[circleId].orEmpty()
 
     private val nameCounts: Map<String, Int> = entities.filter { it.type != "question-anchor" }
         .groupingBy { nameKey(it) }.eachCount()
@@ -178,7 +186,9 @@ class KnowledgeBase(
                 puzzles = puzzles,
                 loadProblems = loadProblems,
                 maps = maps(read, loadProblems),
-                traits = traits(read, loadProblems).filter { it.id !in dropped }.map { it.copy(id = target(it.id)) }.distinctBy { it.id }
+                traits = traits(read, loadProblems).filter { it.id !in dropped }.map { it.copy(id = target(it.id)) }.distinctBy { it.id },
+                difficulties = runCatching { json.decodeFromString(MapSerializer(String.serializer(), Int.serializer()), read("difficulty.json")) }
+                    .getOrDefault(emptyMap())
             )
         }
 

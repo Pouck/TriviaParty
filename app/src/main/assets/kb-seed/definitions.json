@@ -387,7 +387,11 @@
   "clues": [
    "Quel animal nourrit Romulus et Rémus dans la légende ?"
   ],
-  "group": "mammifere"
+  "wrong": [
+   "Ourse",
+   "Chèvre",
+   "Biche"
+  ]
  },
  {
   "id": "des-cochons",
@@ -476,12 +480,6 @@
   ]
  },
  {
-  "id": "un-sabre-laser",
-  "clues": [
-   "Quelle arme lumineuse les Jedi utilisent-ils dans Star Wars ?"
-  ]
- },
- {
   "id": "la-guillotine",
   "clues": [
    "Quel instrument d’exécution devient un symbole de la Révolution française ?"
@@ -555,7 +553,11 @@
   "clues": [
    "Comment appelle-t-on la baguette courbe qui frotte les cordes d’un violon ?"
   ],
-  "group": "cordes"
+  "wrong": [
+   "Plectre",
+   "Chevalet",
+   "Diapason"
+  ]
  },
  {
   "id": "le-jazz",
@@ -738,6 +740,11 @@
   "id": "imax",
   "clues": [
    "Quel système de cinéma sur écran géant Ferguson, Kroitor, Kerr et Shaw développent-ils au Canada, avec une première présentation à Osaka en 1970 ?"
+  ],
+  "wrong": [
+   "Cinérama",
+   "Cinémascope",
+   "Technicolor"
   ]
  },
  {
@@ -1375,6 +1382,11 @@
   "id": "ys",
   "clues": [
    "Quelle ville légendaire bretonne est engloutie sous la mer ?"
+  ],
+  "wrong": [
+   "Atlantide",
+   "Lyonesse",
+   "Camelot"
   ]
  },
  {

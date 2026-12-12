@@ -79,7 +79,8 @@
  {
   "id": "alhambra-building-or-site",
   "country": "espagne",
-  "region": "europe"
+  "region": "europe",
+  "year": 1350
  },
  {
   "id": "allemagne",
@@ -115,7 +116,8 @@
  {
   "id": "angkor-wat",
   "country": "cambodge",
-  "region": "asie"
+  "region": "asie",
+  "year": 1150
  },
  {
   "id": "angola",
@@ -167,7 +169,8 @@
  {
   "id": "arc-de-triomphe",
   "country": "la-france",
-  "region": "europe"
+  "region": "europe",
+  "year": 1836
  },
  {
   "id": "argentine",
@@ -380,7 +383,8 @@
  {
   "id": "bibliotheque-huntington",
   "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "region": "lamerique-du-nord",
+  "year": 1920
  },
  {
   "id": "bichkek",
@@ -394,7 +398,8 @@
  {
   "id": "big-ben",
   "country": "royaume-uni",
-  "region": "europe"
+  "region": "europe",
+  "year": 1859
  },
  {
   "id": "bilbao",
@@ -432,7 +437,8 @@
  {
   "id": "borobudur",
   "country": "indonesie",
-  "region": "asie"
+  "region": "asie",
+  "year": 825
  },
  {
   "id": "bosnie-herzegovine",
@@ -517,7 +523,8 @@
  {
   "id": "burj-khalifa",
   "country": "emirats-arabes-unis",
-  "region": "asie"
+  "region": "asie",
+  "year": 2010
  },
  {
   "id": "burkina-faso",
@@ -606,17 +613,20 @@
  {
   "id": "cathedrale-de-chartres",
   "country": "la-france",
-  "region": "europe"
+  "region": "europe",
+  "year": 1220
  },
  {
   "id": "cathedrale-saint-bavon",
   "country": "belgique",
-  "region": "europe"
+  "region": "europe",
+  "year": 1569
  },
  {
   "id": "centre-pompidou",
   "country": "la-france",
-  "region": "europe"
+  "region": "europe",
+  "year": 1977
  },
  {
   "id": "charleston",
@@ -641,7 +651,8 @@
  {
   "id": "chateau-de-chenonceau",
   "country": "la-france",
-  "region": "europe"
+  "region": "europe",
+  "year": 1521
  },
  {
   "id": "chenonceaux",
@@ -670,12 +681,14 @@
  {
   "id": "chrysler-building",
   "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "region": "lamerique-du-nord",
+  "year": 1930
  },
  {
   "id": "church-of-the-holy-sepulchre",
   "country": "israel",
-  "region": "asie"
+  "region": "asie",
+  "year": 1149
  },
  {
   "id": "chypre",
@@ -751,7 +764,8 @@
  {
   "id": "congres-national-du-bresil",
   "country": "bresil",
-  "region": "lamerique-du-sud"
+  "region": "lamerique-du-sud",
+  "year": 1960
  },
  {
   "id": "connecticut",
@@ -963,12 +977,14 @@
  {
   "id": "eglise-notre-dame-de-bruges",
   "country": "belgique",
-  "region": "europe"
+  "region": "europe",
+  "year": 1300
  },
  {
   "id": "eiffel-tower",
   "country": "la-france",
-  "region": "europe"
+  "region": "europe",
+  "year": 1889
  },
  {
   "id": "emirats-arabes-unis",
@@ -1026,7 +1042,8 @@
  {
   "id": "fallingwater",
   "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "region": "lamerique-du-nord",
+  "year": 1937
  },
  {
   "id": "fidji",
@@ -1054,7 +1071,8 @@
  {
   "id": "forbidden-city-building-or-site",
   "country": "la-chine",
-  "region": "asie"
+  "region": "asie",
+  "year": 1420
  },
  {
   "id": "frankfort",
@@ -1160,7 +1178,8 @@
  {
   "id": "golden-gate-bridge-building-or-site",
   "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "region": "lamerique-du-nord",
+  "year": 1937
  },
  {
   "id": "grand-canyon",
@@ -1180,12 +1199,14 @@
  {
   "id": "great-mosque-of-djenne",
   "country": "mali",
-  "region": "afrique"
+  "region": "afrique",
+  "year": 1907
  },
  {
   "id": "great-wall-of-china",
   "country": "la-chine",
-  "region": "asie"
+  "region": "asie",
+  "year": 1600
  },
  {
   "id": "grece",
@@ -1233,12 +1254,14 @@
  {
   "id": "habitat-67",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "lamerique-du-nord",
+  "year": 1967
  },
  {
   "id": "hagia-sophia",
   "country": "turquie",
-  "region": "asie"
+  "region": "asie",
+  "year": 537
  },
  {
   "id": "haiti",
@@ -1282,7 +1305,8 @@
  {
   "id": "hearst-castle",
   "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "region": "lamerique-du-nord",
+  "year": 1947
  },
  {
   "id": "helena",
@@ -1832,7 +1856,8 @@
  {
   "id": "leaning-tower-of-pisa",
   "country": "italie",
-  "region": "europe"
+  "region": "europe",
+  "year": 1372
  },
  {
   "id": "legypte",
@@ -1965,7 +1990,8 @@
  {
   "id": "loggia-dei-lanzi",
   "country": "italie",
-  "region": "europe"
+  "region": "europe",
+  "year": 1382
  },
  {
   "id": "lome",
@@ -2097,7 +2123,8 @@
  {
   "id": "marina-bay-sands",
   "country": "singapour",
-  "region": "asie"
+  "region": "asie",
+  "year": 2010
  },
  {
   "id": "maroc",
@@ -2152,7 +2179,8 @@
  {
   "id": "metropolis-building",
   "country": "espagne",
-  "region": "europe"
+  "region": "europe",
+  "year": 1911
  },
  {
   "id": "metropolitan-museum-of-art",
@@ -2185,7 +2213,8 @@
  {
   "id": "milan-cathedral",
   "country": "italie",
-  "region": "europe"
+  "region": "europe",
+  "year": 1500
  },
  {
   "id": "milwaukee",
@@ -2296,7 +2325,8 @@
  {
   "id": "monticello",
   "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "region": "lamerique-du-nord",
+  "year": 1809
  },
  {
   "id": "montpelier",
@@ -2482,7 +2512,8 @@
  {
   "id": "neuschwanstein-castle",
   "country": "allemagne",
-  "region": "europe"
+  "region": "europe",
+  "year": 1886
  },
  {
   "id": "neva",
@@ -2631,7 +2662,8 @@
  {
   "id": "oresund-bridge",
   "country": "danemark",
-  "region": "europe"
+  "region": "europe",
+  "year": 2000
  },
  {
   "id": "oriental-pearl-tower",
@@ -2688,17 +2720,20 @@
  {
   "id": "palace-of-versailles",
   "country": "la-france",
-  "region": "europe"
+  "region": "europe",
+  "year": 1682
  },
  {
   "id": "palace-of-westminster",
   "country": "royaume-uni",
-  "region": "europe"
+  "region": "europe",
+  "year": 1870
  },
  {
   "id": "palais-de-buckingham",
   "country": "royaume-uni",
-  "region": "europe"
+  "region": "europe",
+  "year": 1837
  },
  {
   "id": "palaos",
@@ -2725,7 +2760,8 @@
  {
   "id": "pantheon-rome",
   "country": "italie",
-  "region": "europe"
+  "region": "europe",
+  "year": 126
  },
  {
   "id": "papouasie-nouvelle-guinee",
@@ -2748,7 +2784,8 @@
  {
   "id": "parthenon",
   "country": "grece",
-  "region": "europe"
+  "region": "europe",
+  "year": -432
  },
  {
   "id": "pays-bas",
@@ -2854,7 +2891,8 @@
  {
   "id": "potala-palace",
   "country": "la-chine",
-  "region": "asie"
+  "region": "asie",
+  "year": 1694
  },
  {
   "id": "prague",
@@ -2884,7 +2922,8 @@
  {
   "id": "pyramid-of-the-sun-teotihuacan",
   "country": "mexique",
-  "region": "lamerique-du-nord"
+  "region": "lamerique-du-nord",
+  "year": 200
  },
  {
   "id": "pyramides-de-gizeh",
@@ -3015,7 +3054,8 @@
  {
   "id": "sacre-coeur-basilica",
   "country": "la-france",
-  "region": "europe"
+  "region": "europe",
+  "year": 1914
  },
  {
   "id": "saint-basils-cathedral",
@@ -3139,7 +3179,8 @@
  {
   "id": "santa-maria-della-vittoria",
   "country": "italie",
-  "region": "europe"
+  "region": "europe",
+  "year": 1620
  },
  {
   "id": "santa-maria-delle-grazie",
@@ -3228,7 +3269,8 @@
  {
   "id": "sistine-chapel",
   "country": "cite-du-vatican-country",
-  "region": "europe"
+  "region": "europe",
+  "year": 1481
  },
  {
   "id": "skopje",
@@ -3251,7 +3293,8 @@
  {
   "id": "solomon-r-guggenheim-museum",
   "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "region": "lamerique-du-nord",
+  "year": 1959
  },
  {
   "id": "somalie",
@@ -3287,7 +3330,8 @@
  {
   "id": "st-peters-basilica",
   "country": "cite-du-vatican-country",
-  "region": "europe"
+  "region": "europe",
+  "year": 1626
  },
  {
   "id": "stockholm",
@@ -3371,7 +3415,8 @@
  {
   "id": "taj-mahal",
   "country": "linde",
-  "region": "asie"
+  "region": "asie",
+  "year": 1653
  },
  {
   "id": "tallahassee",
@@ -3704,7 +3749,8 @@
  {
   "id": "wat-muang",
   "country": "thailande",
-  "region": "asie"
+  "region": "asie",
+  "year": 2008
  },
  {
   "id": "wellington",
@@ -3787,5 +3833,35 @@
  {
   "id": "zimbabwe",
   "region": "afrique"
+ },
+ {
+  "id": "pont-du-gard",
+  "country": "la-france",
+  "region": "europe"
+ },
+ {
+  "id": "arenes-de-nimes",
+  "country": "la-france",
+  "region": "europe"
+ },
+ {
+  "id": "theatre-antique-d-orange",
+  "country": "la-france",
+  "region": "europe"
+ },
+ {
+  "id": "aqueduc-de-segovie",
+  "country": "espagne",
+  "region": "europe"
+ },
+ {
+  "id": "thermes-de-caracalla",
+  "country": "italie",
+  "region": "europe"
+ },
+ {
+  "id": "colonne-trajane",
+  "country": "italie",
+  "region": "europe"
  }
 ]

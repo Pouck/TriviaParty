@@ -4029,7 +4029,8 @@
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "originalLanguage": "en"
  },
  {
   "id": "role-furiosa-mad-max",
@@ -4039,7 +4040,8 @@
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "originalLanguage": "en"
  },
  {
   "id": "les-quatre-saisons",
@@ -7617,5 +7619,281 @@
    "folklore"
   ],
   "verified": false
+ },
+ {
+  "id": "william-howard-taft",
+  "type": "political-figure",
+  "label": "William Howard Taft",
+  "aliases": [
+   "Taft"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false
+ },
+ {
+  "id": "woodrow-wilson",
+  "type": "political-figure",
+  "label": "Woodrow Wilson",
+  "aliases": [
+   "Wilson"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false
+ },
+ {
+  "id": "herbert-hoover",
+  "type": "political-figure",
+  "label": "Herbert Hoover",
+  "aliases": [
+   "Hoover"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false
+ },
+ {
+  "id": "harry-s-truman",
+  "type": "political-figure",
+  "label": "Harry S. Truman",
+  "aliases": [
+   "Truman"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dwight-d-eisenhower",
+  "type": "political-figure",
+  "label": "Dwight D. Eisenhower",
+  "aliases": [
+   "Eisenhower",
+   "Ike"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false
+ },
+ {
+  "id": "richard-nixon",
+  "type": "political-figure",
+  "label": "Richard Nixon",
+  "aliases": [
+   "Nixon"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false
+ },
+ {
+  "id": "jimmy-carter",
+  "type": "political-figure",
+  "label": "Jimmy Carter",
+  "aliases": [
+   "Carter"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ronald-reagan",
+  "type": "political-figure",
+  "label": "Ronald Reagan",
+  "aliases": [
+   "Reagan"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false
+ },
+ {
+  "id": "bill-clinton",
+  "type": "political-figure",
+  "label": "Bill Clinton",
+  "aliases": [
+   "Clinton"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false
+ },
+ {
+  "id": "george-w-bush",
+  "type": "political-figure",
+  "label": "George W. Bush",
+  "aliases": [
+   "Bush",
+   "George Bush fils"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false
+ },
+ {
+  "id": "donald-trump",
+  "type": "political-figure",
+  "label": "Donald Trump",
+  "aliases": [
+   "Trump"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false
+ },
+ {
+  "id": "joe-biden",
+  "type": "political-figure",
+  "label": "Joe Biden",
+  "aliases": [
+   "Biden"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false
+ },
+ {
+  "id": "pont-du-gard",
+  "type": "building-or-site",
+  "label": "Pont du Gard",
+  "aliases": [],
+  "categoryIds": [
+   "arts",
+   "arts.architecture",
+   "history"
+  ],
+  "verified": false,
+  "labelFr": "Pont du Gard",
+  "article": "le"
+ },
+ {
+  "id": "arenes-de-nimes",
+  "type": "building-or-site",
+  "label": "Arènes de Nîmes",
+  "aliases": [
+   "Amphithéâtre de Nîmes"
+  ],
+  "categoryIds": [
+   "arts",
+   "arts.architecture",
+   "history"
+  ],
+  "verified": false,
+  "labelFr": "Arènes de Nîmes",
+  "article": "les"
+ },
+ {
+  "id": "theatre-antique-d-orange",
+  "type": "building-or-site",
+  "label": "Théâtre antique d’Orange",
+  "aliases": [],
+  "categoryIds": [
+   "arts",
+   "arts.architecture",
+   "history"
+  ],
+  "verified": false,
+  "labelFr": "Théâtre antique d’Orange",
+  "article": "le"
+ },
+ {
+  "id": "aqueduc-de-segovie",
+  "type": "building-or-site",
+  "label": "Aqueduc de Ségovie",
+  "aliases": [],
+  "categoryIds": [
+   "arts",
+   "arts.architecture",
+   "history"
+  ],
+  "verified": false,
+  "labelFr": "Aqueduc de Ségovie",
+  "article": "le"
+ },
+ {
+  "id": "thermes-de-caracalla",
+  "type": "building-or-site",
+  "label": "Thermes de Caracalla",
+  "aliases": [],
+  "categoryIds": [
+   "arts",
+   "arts.architecture",
+   "history"
+  ],
+  "verified": false,
+  "labelFr": "Thermes de Caracalla",
+  "article": "les"
+ },
+ {
+  "id": "colonne-trajane",
+  "type": "building-or-site",
+  "label": "Colonne Trajane",
+  "aliases": [],
+  "categoryIds": [
+   "arts",
+   "arts.architecture",
+   "history"
+  ],
+  "verified": false,
+  "labelFr": "Colonne Trajane",
+  "article": "le"
+ },
+ {
+  "id": "role-hannibal-lecter-silence-des-agneaux",
+  "type": "film-role",
+  "label": "Hannibal Lecter dans Le Silence des agneaux",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "originalLanguage": "en"
+ },
+ {
+  "id": "role-forrest-gump",
+  "type": "film-role",
+  "label": "Forrest Gump dans Forrest Gump",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "originalLanguage": "en"
+ },
+ {
+  "id": "role-jack-dawson-titanic",
+  "type": "film-role",
+  "label": "Jack Dawson dans Titanic",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "originalLanguage": "en"
+ },
+ {
+  "id": "role-ripley-alien",
+  "type": "film-role",
+  "label": "Ellen Ripley dans Alien",
+  "aliases": [],
+  "categoryIds": [
+   "cinema"
+  ],
+  "verified": false,
+  "originalLanguage": "en"
  }
 ]

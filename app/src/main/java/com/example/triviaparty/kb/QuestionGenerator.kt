@@ -43,6 +43,8 @@ data class GeneratedQuestion(
     val map: MapPrompt? = null,
     /** True when showing this picture whole makes the question trivial: ask it uncovered or not at all. */
     val revealOnly: Boolean = false,
+    /** 1 easy, 2 medium, 3 hard (a heuristic, see [QuestionGenerator.difficultyOf]); 0 when not rated. */
+    val difficulty: Int = 0,
 ) {
     val isMultipleChoice: Boolean get() = options.isNotEmpty()
 }
@@ -95,6 +97,14 @@ class QuestionGenerator(
         }
     }
 
+    /** What a work, building or event dates from, for the ones that have no birth year of their own. */
+    private val datedYear: Map<String, Int> by lazy {
+        kb.facts.filter { it.isDated && !it.predicate.startsWith("person.") }.groupBy { it.subjectId }.mapValues { (_, f) -> f.minOf { it.year!! } }
+    }
+
+    /** A year to say how close two things are in time: a person's birth, else when it was made, built or took place. */
+    private fun eraOf(id: String): Int? = kb.traitsById[id]?.year ?: datedYear[id]
+
     private fun isRoot(categoryId: String) = kb.categoriesById[categoryId]?.parentId == null
 
     /** Higher is a better (harder) distractor. */
@@ -106,15 +116,16 @@ class QuestionGenerator(
         }
         if (franchises(answer.id).intersect(franchises(other.id)).isNotEmpty()) score += 4
         // A composer among composers, a Roman god among Roman gods.
-        if (kb.circleOf(answer.id)?.let { it == kb.circleOf(other.id) } == true) score += 7
+        if (kb.circleOf(answer.id)?.let { it == kb.circleOf(other.id) } == true) score += 12
         val shared = answer.categoryIds.intersect(other.categoryIds.toSet())
         if (shared.any { !isRoot(it) }) score += 2 else if (shared.isNotEmpty()) score += 1
         // Asked for a fresco, other frescoes are the believable wrong answers.
         if (!answer.kind.isNullOrBlank() && answer.kind == other.kind) score += 8
         // The same period, the same country: a king among kings of his time, a city among cities of her country.
-        val a = kb.traitsById[answer.id]; val o = kb.traitsById[other.id]
-        if (a?.year != null && o?.year != null) score -= minOf(Math.abs(a.year - o.year) / 25, 40)
-        if (a?.country != null && a.country == o?.country) score += 5
+        val a = kb.traitsById[answer.id]
+        val ya = eraOf(answer.id); val yo = eraOf(other.id)
+        if (ya != null && yo != null) score -= minOf(Math.abs(ya - yo) / 25, 40)
+        if (a?.country != null && a.country == kb.traitsById[other.id]?.country) score += 5
         return score
     }
 
@@ -129,6 +140,11 @@ class QuestionGenerator(
         if (a?.gender != null && a.gender != o?.gender) return false
         if (level < 2 && a?.role != null && a.role != o?.role) return false
         if (level < 1 && a?.region != null && a.region != o?.region && phraser.effectiveType(answer) in PLACE_TYPES) return false
+        // A Roman amphitheatre is not offered among buildings of 1889, nor Louis XIV beside Obama.
+        if (level < 2) {
+            val ya = eraOf(answer.id); val yo = eraOf(other.id)
+            if (ya != null && yo != null && Math.abs(ya - yo) > MAX_ERA_GAP) return false
+        }
         if (level < 2) {
             if (phraser.effectiveType(answer) in PLURAL_PRONE && isPlural(answer) != isPlural(other)) return false
             if (answer.originalLanguage != other.originalLanguage && (answer.originalLanguage == null || other.originalLanguage == null)) return false
@@ -157,7 +173,10 @@ class QuestionGenerator(
         }
         // "Which object belongs to Athena?": an object known to belong to someone else gives itself away.
         val owned = if (fact?.predicate == "belongs_to" && fact.targetId == anchor.id) kb.facts.filter { it.predicate == "belongs_to" }.map { it.subjectId }.toSet() else emptySet()
-        val pool = byType[phraser.effectiveType(answer)].orEmpty()
+        // Members of the answer's circle count whatever their type: "Caton le Jeune" among Romans, typed or not.
+        val circleMates = kb.circleOf(answer.id)?.let { c -> kb.circleMembers(c) }.orEmpty()
+            .mapNotNull { kb.entitiesById[it] }.filter { sameKind(answer, it) }
+        val pool = (byType[phraser.effectiveType(answer)].orEmpty() + circleMates).distinct()
             .filter { it.id !in forbidden && it.id !in owned && normalize(plainName(it)) !in taken && !isPlaceholderName(it) }
             .shuffled(random)
             .sortedByDescending { closeness(answer, it, fact, anchor) }
@@ -169,6 +188,11 @@ class QuestionGenerator(
         }
         return picked
     }
+
+    /** Two people, or two things of one type: what a circle may mix. */
+    private fun sameKind(a: KbEntity, b: KbEntity): Boolean =
+        phraser.effectiveType(a) == phraser.effectiveType(b) ||
+            (kb.traitsById[a.id]?.gender != null && kb.traitsById[b.id]?.gender != null)
 
     private fun pick(pool: List<KbEntity>, limit: Int): List<KbEntity> {
         val picked = mutableListOf<KbEntity>()
@@ -454,11 +478,16 @@ class QuestionGenerator(
         val shown = plainName(entity)
         return definition.clues.mapIndexedNotNull { index, clue ->
             if (containsName(clue, listOf(shown, entity.displayName))) return@mapIndexedNotNull null
-            val wrong = distractors(entity, entity, random, limit = Int.MAX_VALUE)
+            val written = definition.wrong.takeIf { it.size >= choiceCount - 1 }?.shuffled(random)?.take(choiceCount - 1)
+            val wrong = if (written != null) emptyList() else distractors(entity, entity, random, limit = Int.MAX_VALUE)
                 .filter { it.id !in definition.exclude }
                 .sortedByDescending { definition.group != null && groups[it.id] == definition.group }
                 .take(choiceCount - 1)
-            val all = if (wrong.size == choiceCount - 1) (wrong.map { plainName(it) } + shown).shuffled(random) else emptyList()
+            val all = when {
+                written != null -> (written + shown).shuffled(random)
+                wrong.size == choiceCount - 1 -> (wrong.map { plainName(it) } + shown).shuffled(random)
+                else -> emptyList()
+            }
             GeneratedQuestion(
                 id = "gen:define:${entity.id}:$index", prompt = clue, answer = shown,
                 acceptableAnswers = acceptedAnswers(entity, shown, entity.displayName),
@@ -678,8 +707,8 @@ class QuestionGenerator(
      * identification). Choosing among them, and keeping one subject's angles from giving each other
      * away, is the sampler's job, not the pool's.
      */
-    fun generateAll(random: Random = Random.Default): List<GeneratedQuestion> =
-        acceptEveryRightAnswer(kb.facts.filter { it.isRelation }.flatMap { generate(it, random) }, random) +
+    fun generateAll(random: Random = Random.Default): List<GeneratedQuestion> {
+        val base = acceptEveryRightAnswer(kb.facts.filter { it.isRelation }.flatMap { generate(it, random) }, random) +
             kb.facts.filter { it.isDated }.flatMap { generateDated(it, random) } +
             pictureQuestions(random) +
             kb.definitions.flatMap { define(it, random) } +
@@ -688,6 +717,162 @@ class QuestionGenerator(
             kb.questions.filter { it.id in kb.puzzles }.mapNotNull { puzzle(it) } +
             kb.entities.flatMap { riddles(it, random) } +
             mapQuestions(random)
+        return base.map { it.copy(difficulty = difficultyOf(it)) }
+    }
+
+    /**
+     * Everything [generateAll] gives plus the shapes built from its questions or from dates: true or false and
+     * putting four things in order. Kept apart because they are not multiple choice of four, as the rest is.
+     */
+    fun generateWithShapes(random: Random = Random.Default): List<GeneratedQuestion> {
+        val base = generateAll(random)
+        return base + trueFalse(base) + orderings(random).map { it.copy(difficulty = difficultyOf(it)) }
+    }
+
+    // ---------------------------------------------------------------- true or false, ordering, difficulty
+
+    /**
+     * "True or false": a statement shown on its own ("Edward Hopper a peint « Nighthawks »."), with
+     * Vrai and Faux as the options. One fact in three among those that make a multiple-choice question;
+     * half are true, the others name a believable wrong entity in place of one side (one that the
+     * multiple-choice question would offer as a wrong option). The reveal of a false one is the true
+     * statement. The same fact always gives the same statement.
+     */
+    private fun trueFalse(source: List<GeneratedQuestion>): List<GeneratedQuestion> =
+        source.filter { q ->
+            q.fact != null && q.imagePath == null && q.answersNeeded == 1 && q.options.size == choiceCount &&
+                (q.direction == PhrasedQuestion.DIRECTION_TARGET || q.direction == PhrasedQuestion.DIRECTION_SUBJECT) &&
+                !q.angle.contains("intrus") && !q.id.endsWith(":all") &&
+                // "La Prise de la Bastille fait partie du Naufrage du Titanic": a wrong whole is absurd, not false.
+                q.fact!!.predicate != "part_of"
+        }.groupBy { it.fact!! }.mapNotNull { (fact, questions) ->
+            val key = "${fact.predicate}:${fact.subjectId}:${fact.targetId}:${fact.role.orEmpty()}"
+            val h = key.hashCode()
+            if (Math.floorMod(h, 3) != 0) return@mapNotNull null
+            val subject = kb.entitiesById[fact.subjectId] ?: return@mapNotNull null
+            val target = fact.targetId?.let { kb.entitiesById[it] } ?: return@mapNotNull null
+            val trueText = phraser.statement(fact)?.let { agree(it, subject, target) } ?: return@mapNotNull null
+            val truth = Math.floorMod(h / 3, 2) == 0
+            val q = questions.firstOrNull { it.direction == PhrasedQuestion.DIRECTION_TARGET } ?: questions.first()
+            // False: the target replaced by a believable wrong one, so the reveal corrects the thing shown
+            // ("Chambord se trouve en France"); the subject only when no wrong target can be found.
+            val text = if (truth) trueText else {
+                val wrongTarget = distractors(target, subject, Random(h), fact, limit = 1).firstOrNull()
+                val (s, t) = if (wrongTarget != null) subject to wrongTarget else
+                    (distractors(subject, target, Random(h), fact, limit = 1).firstOrNull() ?: return@mapNotNull null) to target
+                phraser.statement(fact, s, t)?.let { agree(it, s, t) } ?: return@mapNotNull null
+            }
+            GeneratedQuestion(
+                id = "gen:tf:$key", prompt = text,
+                answer = if (truth) "Vrai" else "Faux", acceptableAnswers = if (truth) listOf("Vrai", "Oui") else listOf("Faux", "Non"),
+                options = listOf("Vrai", "Faux"), correctIndex = if (truth) 0 else 1,
+                direction = PhrasedQuestion.DIRECTION_TRUE_FALSE, fact = fact,
+                angle = "${fact.predicate}${fact.role?.let { "/$it" }.orEmpty()} vrai-faux",
+                subjectIds = listOf(subject.id, target.id).distinct(),
+                categoryIds = (subject.categoryIds + target.categoryIds).distinct(), showsSubjectTitle = true,
+                reveal = if (truth) q.reveal else trueText,
+                difficulty = maxOf(1, difficultyOf(q) - 2)
+            )
+        }
+
+    /** "Les Pyramides se trouvent…": the verb after a plural name at the start of a statement agrees with it. */
+    private fun agree(text: String, vararg entities: KbEntity): String {
+        val lead = entities.firstOrNull { e ->
+            val named = phraser.named(e)
+            text.startsWith(named.replaceFirstChar { it.uppercase() })
+        } ?: return text
+        if (!isPlural(lead) && !plainName(lead).contains(" et ")) return text
+        val cut = phraser.named(lead).length
+        val rest = text.substring(cut)
+        val verb = PLURAL_VERBS.keys.firstOrNull { rest.startsWith(it) } ?: return text
+        return text.substring(0, cut) + PLURAL_VERBS.getValue(verb) + rest.substring(verb.length)
+    }
+
+    /** How each dated relation is worded when four of them are to be put in order. */
+    private val ORDER_PROMPTS = mapOf(
+        "artwork.creation" to "Classez ces œuvres de la plus ancienne à la plus récente (date de création) :",
+        "building.completed" to "Classez ces édifices du plus ancien au plus récent (date d’achèvement) :",
+        "event.date" to "Classez ces événements du plus ancien au plus récent :",
+        "comics.first_appearance" to "Classez ces séries et personnages de bande dessinée, du plus ancien au plus récent (première apparition) :"
+    )
+
+    /**
+     * "Put these four in order": four things with an exact date of one kind, far enough apart that
+     * nobody needs the year itself. The choices are four orders, one right.
+     */
+    private fun orderings(random: Random): List<GeneratedQuestion> {
+        val out = mutableListOf<GeneratedQuestion>()
+        for ((predicate, lead) in ORDER_PROMPTS) {
+            val items = kb.facts.filter { it.predicate == predicate && it.isDated && !it.approximate && (it.yearEnd ?: 0) == 0 }
+                .mapNotNull { f -> kb.entitiesById[f.subjectId]?.takeIf { !isPlaceholderName(it) && it.id !in NOT_ASKED_DATES }?.let { it to f.year!! } }
+                .filter { (e, _) -> !Regex("""\d{3,4}""").containsMatchIn(plainName(e)) }
+                .distinctBy { it.first.id }.distinctBy { normalize(plainName(it.first)) }
+            if (items.size < 4) continue
+            // Works and buildings are spread over centuries; events and characters need a smaller gap.
+            val gap = if (predicate == "artwork.creation" || predicate == "building.completed") 40 else 12
+            var made = 0
+            val most = if (items.size >= 30) 8 else 5
+            repeat(80) {
+                if (made >= most) return@repeat
+                val picked = items.shuffled(random).take(4).sortedBy { it.second }
+                if ((0 until 3).any { picked[it + 1].second - picked[it].second < gap }) return@repeat
+                val key = picked.joinToString("+") { it.first.id }
+                if (out.any { it.id == "gen:order:$predicate:$key" }) return@repeat
+                val right = picked.map { plainName(it.first) }
+                val answer = right.joinToString(" → ")
+                val orders = linkedSetOf(right)
+                val alternatives = listOf(
+                    listOf(1, 0, 2, 3), listOf(0, 2, 1, 3), listOf(0, 1, 3, 2), listOf(3, 2, 1, 0), listOf(1, 2, 3, 0), listOf(2, 0, 1, 3)
+                ).shuffled(random)
+                for (perm in alternatives) { if (orders.size == choiceCount) break; orders += perm.map { right[it] } }
+                val options = orders.map { it.joinToString(" → ") }.shuffled(random)
+                val shown = picked.map { plainName(it.first) }.shuffled(random)
+                out += GeneratedQuestion(
+                    id = "gen:order:$predicate:$key", prompt = "$lead ${shown.joinToString(", ")}", answer = answer,
+                    acceptableAnswers = listOf(answer), options = options, correctIndex = options.indexOf(answer),
+                    direction = PhrasedQuestion.DIRECTION_ORDER, fact = null, angle = "$predicate (classement)",
+                    subjectIds = picked.map { it.first.id }, categoryIds = picked.flatMap { it.first.categoryIds }.distinct(),
+                    showsSubjectTitle = true
+                )
+                made++
+            }
+        }
+        return out
+    }
+
+    private val pictured: Set<String> by lazy { kb.media.map { it.subjectId }.toSet() }
+
+    /** How much the bank knows about a thing: the more links and a picture, the better known it is likely to be. */
+    private fun fame(id: String): Int =
+        kb.factsBySubject[id].orEmpty().size + kb.relationsByTarget[id].orEmpty().size + if (id in pictured) 2 else 0
+
+    /**
+     * A rough difficulty, 1 (easy) to 3 (hard): from how well known the things in the question are
+     * (see [fame]), or from the shape: a century is easier than a decade, a decade than a year, a country on
+     * a map than a small province. It is a first guess for choosing rounds, to be corrected by reviews.
+     */
+    fun difficultyOf(q: GeneratedQuestion): Int {
+        fun bucket(ids: List<String>): Int {
+            val f = if (ids.isEmpty()) 0 else ids.sumOf(::fame) / ids.size
+            return if (f >= 6) 1 else if (f >= 3) 2 else 3
+        }
+        kb.difficulties[q.id]?.let { return it.coerceIn(1, 3) }
+        return when {
+            q.map != null -> if (q.subjectIds.any { regionById[it]?.tier == "known" }) 1 else 2
+            q.revealOnly -> 1
+            // Reviews: the odd one out and the picture to identify are one level easier than the fame of their subjects says;
+            // a visual puzzle is always a medium one.
+            q.direction == PhrasedQuestion.DIRECTION_PUZZLE -> 2
+            q.angle.contains("intrus") || q.direction == PhrasedQuestion.DIRECTION_IDENTIFY -> maxOf(1, bucket(q.subjectIds) - 1)
+            q.direction == PhrasedQuestion.DIRECTION_DATE -> when {
+                q.id.endsWith(":century") -> 1
+                q.id.endsWith(":decade") -> 2
+                else -> 3
+            }
+            q.direction == PhrasedQuestion.DIRECTION_ORDER -> 2
+            else -> bucket(q.subjectIds)
+        }
+    }
 
     /**
      * A dated fact asked as multiple choice. Policy: from 1800 on, the exact year; before that only
@@ -910,7 +1095,7 @@ class QuestionGenerator(
         val fact = first.fact!!
         val answerIsTarget = first.direction != PhrasedQuestion.DIRECTION_SUBJECT
         val candidates = distractors(right.first(), asked, random, fact, limit = 400).filter {
-            normalize(plainName(it)) !in taken && playsSameRole(it, fact, asked, answerIsTarget)
+            normalize(plainName(it)) !in taken && (asked.id in COMPLETE_LISTS || playsSameRole(it, fact, asked, answerIsTarget))
         }
         // "Which of these is not in North America?": a country of a neighbouring continent, not Nepal.
         val near = NEIGHBOURS[asked.id].orEmpty()
@@ -1018,6 +1203,18 @@ class QuestionGenerator(
         const val MEDIUM = 1
         const val EASY = 2
         /** Things named in the plural without an article: "Guerres de l’opium", "Cochons". */
+        /** Singular verb after a name -> plural, for [agree]. */
+        val PLURAL_VERBS = linkedMapOf(
+            " se trouve " to " se trouvent ", " se déroule " to " se déroulent ", " se rattache " to " se rattachent ",
+            " fait partie " to " font partie ", " a été " to " ont été ", " a " to " ont ", " est " to " sont ",
+            " coule " to " coulent ", " apparaît " to " apparaissent ", " accompagne " to " accompagnent ",
+            " représente " to " représentent ", " appartient " to " appartiennent ", " correspond " to " correspondent ",
+            " règne " to " règnent ", " porte " to " portent ", " relève " to " relèvent "
+        )
+        /** Years between the answer and a wrong option beyond which the option is not believable. */
+        const val MAX_ERA_GAP = 300
+        /** Things whose known answers are all of them (the four presidents of Mount Rushmore): anyone else is an intruder. */
+        val COMPLETE_LISTS = setOf("le-mont-rushmore")
         val PLURAL_PRONE = setOf("event", "animal", "animal-class", "people-group", "invention", "everyday-object", "object", "nickname", "ingredient", "dish", "civilization", "law", "policy")
         val SINGULAR_S = setOf("paris", "corps", "pays", "temps", "bras", "repas", "cours", "souris", "fils", "tennis", "palais", "marais")
         /** Places whose wrong answers come from the same continent; buildings are not: designers work anywhere. */

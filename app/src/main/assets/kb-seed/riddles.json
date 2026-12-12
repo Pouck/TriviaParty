@@ -5622,12 +5622,11 @@
  {
   "id": "la-grande-depression",
   "hard": [
-   "Dans les Prairies, la sécheresse m’a aggravée.",
-   "Le New Deal a été une réponse à mes effets."
+   "Je suis à l’origine du New Deal.",
+   "Je suis alimentée par la sécheresse dans les Prairies."
   ],
   "medium": [
-   "Un krach boursier m’annonce en 1929.",
-   "Le chômage devient massif pendant que je dure."
+   "Plus je dure, plus le chômage devient massif."
   ],
   "easy": [
    "Je suis la grande crise économique des années 1930."

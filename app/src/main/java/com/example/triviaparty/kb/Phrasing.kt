@@ -35,6 +35,8 @@ data class PhrasingRule(
     val oddTarget: String? = null,
     /** True: the plain questions of this relation are never asked (the list of known answers is not complete); only the odd-one-out form. */
     val oddOnly: Boolean = false,
+    /** The relation as a plain statement, for "true or false" ("{t} a peint {s}."). Lab extension. */
+    val statement: String? = null,
     val needsHuman: Boolean = false
 )
 
@@ -72,6 +74,8 @@ data class PhrasedQuestion(val direction: String, val question: String, val answ
         const val DIRECTION_PUZZLE = "puzzle"
         const val DIRECTION_MAP = "carte" // a question about a map: a region, a letter, a neighbour, clues
         const val DIRECTION_IDENTIFY = "identification (image)" // "what is this?", image shown, name asked
+        const val DIRECTION_TRUE_FALSE = "vrai-faux" // a question with a proposed answer: true or false
+        const val DIRECTION_ORDER = "classement" // four things to put in order
         const val DIRECTION_DATE = "année"
         const val DIRECTION_MANUAL = "—"          // needs a hand-written question
     }
@@ -130,6 +134,20 @@ class Phraser(
             fact.predicate in EFFECTIVE_TYPE_PREDICATES) ?: return null
         val template = (if (askedIsTarget) rule.oddSubject else rule.oddTarget)?.takeIf { it.isNotBlank() } ?: return null
         return capitalize(format(template, subject, target, fact.role))
+    }
+
+    /**
+     * The fact as a statement for "true or false". The wording is chosen from the real fact; [subject] or
+     * [target] may be replaced by another entity to make the statement false. Null when the relation has none.
+     */
+    fun statement(fact: KbFact, subject: KbEntity? = null, target: KbEntity? = null): String? {
+        val realSubject = entity(fact.subjectId) ?: return null
+        val realTarget = fact.targetId?.let(entity) ?: return null
+        val rule = pick(rules.relations[fact.predicate] ?: return null, realSubject, realTarget, fact.role,
+            fact.predicate in EFFECTIVE_TYPE_PREDICATES) ?: return null
+        if (rule.needsHuman || rule.oddOnly) return null
+        val template = rule.statement?.takeIf { it.isNotBlank() } ?: return null
+        return capitalize(format(template, subject ?: realSubject, target ?: realTarget, fact.role))
     }
 
     /** The "Qui suis-je ?" clue a relation gives about its target or its subject; null when there is none. */

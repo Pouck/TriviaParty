@@ -7693,5 +7693,131 @@
   "predicate": "leader_of",
   "targetId": "canada",
   "role": "roi"
+ },
+ {
+  "subjectId": "william-howard-taft",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "woodrow-wilson",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "herbert-hoover",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "harry-s-truman",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "dwight-d-eisenhower",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "richard-nixon",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "jimmy-carter",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "ronald-reagan",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "bill-clinton",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "george-w-bush",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "donald-trump",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "joe-biden",
+  "predicate": "leader_of",
+  "targetId": "etats-unis",
+  "role": "président",
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "pont-du-gard",
+  "predicate": "building.completed",
+  "year": 50,
+  "approximate": true,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "arenes-de-nimes",
+  "predicate": "building.completed",
+  "year": 100,
+  "approximate": true,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "theatre-antique-d-orange",
+  "predicate": "building.completed",
+  "year": 25,
+  "approximate": true,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "aqueduc-de-segovie",
+  "predicate": "building.completed",
+  "year": 100,
+  "approximate": true,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "thermes-de-caracalla",
+  "predicate": "building.completed",
+  "year": 216,
+  "approximate": true,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "colonne-trajane",
+  "predicate": "building.completed",
+  "year": 113,
+  "approximate": true,
+  "basis": "knowledge"
  }
 ]

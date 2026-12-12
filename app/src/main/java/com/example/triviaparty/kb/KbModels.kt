@@ -86,7 +86,9 @@ data class KbDefinition(
     val id: String,
     val clues: List<String> = emptyList(),
     val group: String? = null,
-    val exclude: List<String> = emptyList()
+    val exclude: List<String> = emptyList(),
+    /** Wrong options written by hand (three or more), for a clue whose answer no other entity resembles. */
+    val wrong: List<String> = emptyList()
 )
 
 /**

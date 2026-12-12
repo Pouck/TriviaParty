@@ -367,23 +367,10 @@
   "id": "dirigeants-europe",
   "members": [
    "angela-merkel",
-   "boris-johnson",
-   "charles-de-gaulle",
-   "emmanuel-macron",
-   "francois-hollande",
-   "francois-mitterrand",
-   "georges-pompidou",
    "giuseppe-garibaldi",
-   "jacques-chirac",
    "lech-walesa",
-   "margaret-thatcher",
    "mikhail-gorbatchev",
-   "neville-chamberlain",
-   "nicolas-sarkozy",
-   "tony-blair",
-   "valery-giscard-destaing",
-   "volodymyr-zelenskyy",
-   "winston-churchill"
+   "volodymyr-zelenskyy"
   ]
  },
  {
@@ -748,11 +735,23 @@
   "members": [
    "abraham-lincoln",
    "barack-obama",
+   "bill-clinton",
+   "donald-trump",
+   "dwight-d-eisenhower",
    "franklin-d-roosevelt",
+   "george-w-bush",
    "george-washington",
+   "harry-s-truman",
+   "herbert-hoover",
+   "jimmy-carter",
+   "joe-biden",
    "john-f-kennedy",
+   "richard-nixon",
+   "ronald-reagan",
    "theodore-roosevelt",
-   "thomas-jefferson"
+   "thomas-jefferson",
+   "william-howard-taft",
+   "woodrow-wilson"
   ]
  },
  {
@@ -958,6 +957,51 @@
    "lancelot",
    "merlin",
    "perceval"
+  ]
+ },
+ {
+  "id": "dirigeants-france",
+  "members": [
+   "charles-de-gaulle",
+   "emmanuel-macron",
+   "francois-hollande",
+   "francois-mitterrand",
+   "georges-pompidou",
+   "jacques-chirac",
+   "nicolas-sarkozy",
+   "valery-giscard-destaing"
+  ]
+ },
+ {
+  "id": "dirigeants-royaume-uni",
+  "members": [
+   "boris-johnson",
+   "margaret-thatcher",
+   "neville-chamberlain",
+   "tony-blair",
+   "winston-churchill"
+  ]
+ },
+ {
+  "id": "monuments-romains",
+  "members": [
+   "aqueduc-de-segovie",
+   "arenes-de-nimes",
+   "colonne-trajane",
+   "colosseum-building-or-site",
+   "pantheon-rome",
+   "pont-du-gard",
+   "theatre-antique-d-orange",
+   "thermes-de-caracalla"
+  ]
+ },
+ {
+  "id": "batailles",
+  "members": [
+   "bataille-dantietam",
+   "bataille-de-marignan",
+   "la-bataille-de-verdun",
+   "waterloo"
   ]
  }
 ]

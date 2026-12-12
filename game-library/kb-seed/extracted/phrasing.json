@@ -16,7 +16,8 @@
      ]
     },
     "target": "Qui a lancé {s} ?",
-    "subject": "Quelle politique a été lancée par {t} ?"
+    "subject": "Quelle politique a été lancée par {t} ?",
+    "statement": "{t} a lancé {s}."
    },
    {
     "when": {
@@ -25,7 +26,8 @@
      ]
     },
     "target": "Qui a dessiné les jardins {de_s} ?",
-    "subject": "Quel château a des jardins dessinés par {t} ?"
+    "subject": "Quel château a des jardins dessinés par {t} ?",
+    "statement": "{t} a dessiné les jardins {de_s}."
    },
    {
     "when": {
@@ -34,7 +36,8 @@
      ]
     },
     "target": "Quelle civilisation a construit {s} ?",
-    "subject": "Quel site a été construit par {t} ?"
+    "subject": "Quel site a été construit par {t} ?",
+    "statement": "On doit {s} {a_t}."
    },
    {
     "when": {
@@ -47,7 +50,8 @@
     },
     "target": "Qui a composé la musique {de_s} ?",
     "subject": "Quel film a une musique composée par {t} ?",
-    "oddSubject": "Lequel de ces films n’a pas une musique composée par {t} ?"
+    "oddSubject": "Lequel de ces films n’a pas une musique composée par {t} ?",
+    "statement": "{t} a composé la musique {de_s}."
    },
    {
     "when": {
@@ -59,7 +63,8 @@
     "subject": "Quel film a été réalisé par {t} ?",
     "choice": "Lequel de ces films a été réalisé par {t} ?",
     "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
-    "oddSubject": "Lequel de ces films n’a pas été réalisé par {t} ?"
+    "oddSubject": "Lequel de ces films n’a pas été réalisé par {t} ?",
+    "statement": "{t} a réalisé {s}."
    },
    {
     "when": {
@@ -75,7 +80,8 @@
     },
     "target": "Quel groupe a enregistré {s} ?",
     "subject": "Quelle chanson a été enregistrée par {t} ?",
-    "oddSubject": "Laquelle de ces chansons n’a pas été enregistrée par {t} ?"
+    "oddSubject": "Laquelle de ces chansons n’a pas été enregistrée par {t} ?",
+    "statement": "{s} a été enregistrée par {t}."
    },
    {
     "when": {
@@ -88,7 +94,8 @@
     },
     "target": "Quel artiste a chanté {s} ?",
     "subject": "Quelle chanson a été chantée par {t} ?",
-    "oddSubject": "Laquelle de ces chansons n’a pas été chantée par {t} ?"
+    "oddSubject": "Laquelle de ces chansons n’a pas été chantée par {t} ?",
+    "statement": "{s} a été chantée par {t}."
    },
    {
     "when": {
@@ -99,7 +106,8 @@
     "target": "Qui a composé {s} ?",
     "subject": "Quelle œuvre a été composée par {t} ?",
     "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
-    "oddSubject": "Laquelle de ces œuvres n’a pas été composée par {t} ?"
+    "oddSubject": "Laquelle de ces œuvres n’a pas été composée par {t} ?",
+    "statement": "{t} a composé {s}."
    },
    {
     "when": {
@@ -111,7 +119,8 @@
      ]
     },
     "target": "Quel groupe a composé les chansons {de_s} ?",
-    "subject": "Quelle comédie musicale utilise les chansons {de_t} ?"
+    "subject": "Quelle comédie musicale utilise les chansons {de_t} ?",
+    "statement": "{s} reprend les chansons {de_t}."
    },
    {
     "when": {
@@ -122,7 +131,8 @@
     "target": "Qui a composé la musique {de_s} ?",
     "subject": "Quelle comédie musicale a été composée par {t} ?",
     "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
-    "oddSubject": "Laquelle de ces comédies musicales n’a pas été composée par {t} ?"
+    "oddSubject": "Laquelle de ces comédies musicales n’a pas été composée par {t} ?",
+    "statement": "{t} a composé la musique {de_s}."
    },
    {
     "when": {
@@ -131,7 +141,8 @@
      ]
     },
     "target": "Qui a promulgué {s} ?",
-    "subject": "Quel texte de loi a été promulgué par {t} ?"
+    "subject": "Quel texte de loi a été promulgué par {t} ?",
+    "statement": "{t} a promulgué {s}."
    },
    {
     "when": {
@@ -142,7 +153,8 @@
     "target": "Qui a inventé {s} ?",
     "subject": "Quelle invention est due {a_t} ?",
     "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
-    "oddSubject": "Laquelle de ces inventions n’est pas due {a_t} ?"
+    "oddSubject": "Laquelle de ces inventions n’est pas due {a_t} ?",
+    "statement": "On doit {s} {a_t}."
    },
    {
     "when": {
@@ -153,7 +165,8 @@
     "target": "Qui a créé le duo {s} ?",
     "subject": "Quel duo a été créé par {t} ?",
     "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
-    "oddSubject": "Lequel de ces personnages n’a pas été créé par {t} ?"
+    "oddSubject": "Lequel de ces personnages n’a pas été créé par {t} ?",
+    "statement": "{t} a créé le duo {s}."
    },
    {
     "when": {
@@ -164,7 +177,8 @@
      "ownKind": true
     },
     "target": "Qui est l’auteur {de_s} ?",
-    "subject": "{quel_s} est l’œuvre {de_t} ?"
+    "subject": "{quel_s} est l’œuvre {de_t} ?",
+    "statement": "{s} est l’œuvre {de_t}."
    },
    {
     "when": {
@@ -176,7 +190,8 @@
     "subject": "Quel tableau a été peint par {t} ?",
     "choice": "Lequel de ces tableaux est {de_t} ?",
     "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
-    "oddSubject": "Lequel de ces tableaux n’est pas {de_t} ?"
+    "oddSubject": "Lequel de ces tableaux n’est pas {de_t} ?",
+    "statement": "{t} a peint {s}."
    },
    {
     "when": {
@@ -188,7 +203,8 @@
     "subject": "Quelle sculpture est l’œuvre {de_t} ?",
     "choice": "Laquelle de ces sculptures est {de_t} ?",
     "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
-    "oddSubject": "Laquelle de ces sculptures n’est pas {de_t} ?"
+    "oddSubject": "Laquelle de ces sculptures n’est pas {de_t} ?",
+    "statement": "{s} est l’œuvre {de_t}."
    },
    {
     "when": {
@@ -203,7 +219,8 @@
     "subject": "Quel édifice a été conçu par {t} ?",
     "choice": "Lequel de ces édifices a été conçu par {t} ?",
     "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
-    "oddSubject": "Lequel de ces édifices n’a pas été conçu par {t} ?"
+    "oddSubject": "Lequel de ces édifices n’a pas été conçu par {t} ?",
+    "statement": "{t} a conçu {s}."
    },
    {
     "when": {
@@ -213,7 +230,8 @@
     },
     "target": "Quel artiste a enregistré {s} ?",
     "subject": "Quel album a été enregistré par {t} ?",
-    "oddSubject": "Lequel de ces albums n’a pas été enregistré par {t} ?"
+    "oddSubject": "Lequel de ces albums n’a pas été enregistré par {t} ?",
+    "statement": "{s} a été enregistré par {t}."
    },
    {
     "when": {
@@ -227,7 +245,8 @@
     "target": "Qui a écrit {s} ?",
     "subject": "Quel conte a été écrit par {t} ?",
     "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
-    "oddSubject": "Lequel de ces contes n’a pas été écrit par {t} ?"
+    "oddSubject": "Lequel de ces contes n’a pas été écrit par {t} ?",
+    "statement": "{t} a écrit {s}."
    },
    {
     "when": {
@@ -238,7 +257,8 @@
     "target": "Qui a écrit {s} ?",
     "subject": "Quel livre a été écrit par {t} ?",
     "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
-    "oddSubject": "Lequel de ces livres n’a pas été écrit par {t} ?"
+    "oddSubject": "Lequel de ces livres n’a pas été écrit par {t} ?",
+    "statement": "{t} a écrit {s}."
    },
    {
     "when": {
@@ -249,7 +269,8 @@
     "target": "Qui a composé {s} ?",
     "subject": "Quelle chanson a été composée par {t} ?",
     "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
-    "oddSubject": "Laquelle de ces chansons n’a pas été composée par {t} ?"
+    "oddSubject": "Laquelle de ces chansons n’a pas été composée par {t} ?",
+    "statement": "{t} a composé {s}."
    },
    {
     "when": {
@@ -260,7 +281,8 @@
     "target": "Qui a rédigé {s} ?",
     "subject": "Quel texte a été rédigé par {t} ?",
     "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
-    "oddSubject": "Lequel de ces textes n’a pas été rédigé par {t} ?"
+    "oddSubject": "Lequel de ces textes n’a pas été rédigé par {t} ?",
+    "statement": "{t} a rédigé {s}."
    },
    {
     "when": {
@@ -270,7 +292,8 @@
     },
     "target": "Qui a prononcé {s} ?",
     "subject": "Quel discours a été prononcé par {t} ?",
-    "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?"
+    "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
+    "statement": "{t} a prononcé {s}."
    },
    {
     "when": {
@@ -285,7 +308,8 @@
     "subject": "Quel personnage a été créé par {t} ?",
     "choice": "Lequel de ces personnages a été créé par {t} ?",
     "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
-    "oddSubject": "Lequel de ces personnages n’a pas été créé par {t} ?"
+    "oddSubject": "Lequel de ces personnages n’a pas été créé par {t} ?",
+    "statement": "{t} a créé le personnage {s}."
    },
    {
     "when": {
@@ -295,13 +319,15 @@
     },
     "target": "Qui a créé la série {s} ?",
     "subject": "Quelle série a été créée par {t} ?",
-    "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?"
+    "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
+    "statement": "{t} a créé la série {s}."
    },
    {
     "when": {},
     "target": "Qui est l’auteur {de_s} ?",
     "subject": "Quelle œuvre est {de_t} ?",
-    "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?"
+    "oddTarget": "Lequel de ces créateurs n’a pas participé à la création {de_s} ?",
+    "statement": "{s} est l’œuvre {de_t}."
    }
   ],
   "located_in": [
@@ -313,7 +339,8 @@
     },
     "target": "À quel lieu la légende {de_s} est-elle liée ?",
     "subject": "Quelle créature légendaire est liée {a_t} ?",
-    "oddSubject": "Laquelle de ces créatures légendaires n’est pas liée {a_t} ?"
+    "oddSubject": "Laquelle de ces créatures légendaires n’est pas liée {a_t} ?",
+    "statement": "La légende {de_s} est liée {a_t}."
    },
    {
     "when": {
@@ -327,7 +354,8 @@
     "target": "Sur quelle île se trouve {s} ?",
     "subject": "Quelle ville se trouve sur {t} ?",
     "oddSubject": "Laquelle de ces villes ne se trouve pas sur {t} ?",
-    "oddTarget": "Sur laquelle de ces îles ne situe-t-on pas {s} ?"
+    "oddTarget": "Sur laquelle de ces îles ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve sur {t}."
    },
    {
     "when": {
@@ -338,7 +366,8 @@
     "target": "Sur quelle île se trouve {s} ?",
     "subject": "Quel lieu se trouve sur {t} ?",
     "oddSubject": "Lequel de ces lieux ne se trouve pas sur {t} ?",
-    "oddTarget": "Sur laquelle de ces îles ne situe-t-on pas {s} ?"
+    "oddTarget": "Sur laquelle de ces îles ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve sur {t}."
    },
    {
     "when": {
@@ -352,7 +381,8 @@
     "target": "Sur quel continent situe-t-on {s} ?",
     "subject": "Quel pays se trouve {loc_t} ?",
     "oddSubject": "Lequel de ces pays ne se trouve pas {loc_t} ?",
-    "oddTarget": "Sur lequel de ces continents ne situe-t-on pas {s} ?"
+    "oddTarget": "Sur lequel de ces continents ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -363,7 +393,8 @@
     "target": "Sur quel continent situe-t-on {s} ?",
     "subject": "Quel lieu se trouve {loc_t} ?",
     "oddSubject": "Lequel de ces lieux ne se trouve pas {loc_t} ?",
-    "oddTarget": "Sur lequel de ces continents ne situe-t-on pas {s} ?"
+    "oddTarget": "Sur lequel de ces continents ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -377,7 +408,8 @@
     "target": "Dans quelle chaîne de montagnes se trouve {s} ?",
     "subject": "Quel sommet se trouve dans {t} ?",
     "oddSubject": "Lequel de ces sommets ne se trouve pas dans {t} ?",
-    "oddTarget": "Dans laquelle de ces chaînes de montagnes ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans laquelle de ces chaînes de montagnes ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve dans {t}."
    },
    {
     "when": {
@@ -391,7 +423,8 @@
     "target": "Dans quel pays situe-t-on {s} ?",
     "subject": "Quelle chaîne de montagnes situe-t-on {loc_t} ?",
     "oddSubject": "Laquelle de ces chaînes de montagnes ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans lequel de ces pays ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans lequel de ces pays ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -402,7 +435,8 @@
     "target": "Où situe-t-on {s} ?",
     "subject": "Quelle chaîne de montagnes situe-t-on {loc_t} ?",
     "oddSubject": "Laquelle de ces chaînes de montagnes ne se trouve pas {loc_t} ?",
-    "oddTarget": "Où ne situe-t-on pas {s} ?"
+    "oddTarget": "Où ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -417,7 +451,8 @@
     "target": "Dans quelle région coule {s} ?",
     "subject": "Quel cours d’eau coule {loc_t} ?",
     "oddSubject": "Lequel de ces cours d’eau ne coule pas {loc_t} ?",
-    "oddTarget": "Dans laquelle de ces régions ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans laquelle de ces régions ne situe-t-on pas {s} ?",
+    "statement": "{s} coule {loc_t}."
    },
    {
     "when": {
@@ -431,7 +466,8 @@
     "target": "Dans quel pays se trouve {s} ?",
     "subject": "Quelle ville se trouve {loc_t} ?",
     "oddSubject": "Laquelle de ces villes ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans lequel de ces pays ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans lequel de ces pays ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -445,7 +481,8 @@
     "target": "Dans quelle ville se trouve {s} ?",
     "subject": "Quelle ville se trouve {loc_t} ?",
     "oddSubject": "Laquelle de ces villes ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans laquelle de ces villes ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans laquelle de ces villes ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -460,7 +497,8 @@
     "target": "Dans quelle région se trouve {s} ?",
     "subject": "Quelle ville se trouve {loc_t} ?",
     "oddSubject": "Laquelle de ces villes ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans laquelle de ces régions ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans laquelle de ces régions ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -471,7 +509,8 @@
     "target": "Où se trouve {s} ?",
     "subject": "Quelle ville se trouve {loc_t} ?",
     "oddSubject": "Laquelle de ces villes ne se trouve pas {loc_t} ?",
-    "oddTarget": "Où ne situe-t-on pas {s} ?"
+    "oddTarget": "Où ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -485,7 +524,8 @@
     "target": "Dans quel pays se trouve {s} ?",
     "subject": "Quel musée se trouve {loc_t} ?",
     "oddSubject": "Lequel de ces musées ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans lequel de ces pays ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans lequel de ces pays ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -499,7 +539,8 @@
     "target": "Dans quelle ville se trouve {s} ?",
     "subject": "Quel musée se trouve {loc_t} ?",
     "oddSubject": "Lequel de ces musées ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans laquelle de ces villes ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans laquelle de ces villes ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -514,7 +555,8 @@
     "target": "Dans quelle région se trouve {s} ?",
     "subject": "Quel musée se trouve {loc_t} ?",
     "oddSubject": "Lequel de ces musées ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans laquelle de ces régions ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans laquelle de ces régions ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -525,7 +567,8 @@
     "target": "Où se trouve {s} ?",
     "subject": "Quel musée se trouve {loc_t} ?",
     "oddSubject": "Lequel de ces musées ne se trouve pas {loc_t} ?",
-    "oddTarget": "Où ne situe-t-on pas {s} ?"
+    "oddTarget": "Où ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -542,7 +585,8 @@
     "target": "Dans quel pays se trouve {s} ?",
     "subject": "Quel site se trouve {loc_t} ?",
     "oddSubject": "Lequel de ces sites ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans lequel de ces pays ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans lequel de ces pays ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -559,7 +603,8 @@
     "target": "Dans quelle ville se trouve {s} ?",
     "subject": "Quel site se trouve {loc_t} ?",
     "oddSubject": "Lequel de ces sites ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans laquelle de ces villes ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans laquelle de ces villes ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -577,7 +622,8 @@
     "target": "Dans quelle région se trouve {s} ?",
     "subject": "Quel site se trouve {loc_t} ?",
     "oddSubject": "Lequel de ces sites ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans laquelle de ces régions ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans laquelle de ces régions ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -591,7 +637,8 @@
     "target": "Où se trouve {s} ?",
     "subject": "Quel site se trouve {loc_t} ?",
     "oddSubject": "Lequel de ces sites ne se trouve pas {loc_t} ?",
-    "oddTarget": "Où ne situe-t-on pas {s} ?"
+    "oddTarget": "Où ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -606,7 +653,8 @@
     "target": "Dans quel pays se trouve {s} ?",
     "subject": "Quelle institution se trouve {loc_t} ?",
     "oddSubject": "Laquelle de ces institutions ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans lequel de ces pays ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans lequel de ces pays ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -621,7 +669,8 @@
     "target": "Dans quelle ville se trouve {s} ?",
     "subject": "Quelle institution se trouve {loc_t} ?",
     "oddSubject": "Laquelle de ces institutions ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans laquelle de ces villes ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans laquelle de ces villes ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -637,7 +686,8 @@
     "target": "Dans quelle région se trouve {s} ?",
     "subject": "Quelle institution se trouve {loc_t} ?",
     "oddSubject": "Laquelle de ces institutions ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans laquelle de ces régions ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans laquelle de ces régions ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -649,7 +699,8 @@
     "target": "Où se trouve {s} ?",
     "subject": "Quelle institution se trouve {loc_t} ?",
     "oddSubject": "Laquelle de ces institutions ne se trouve pas {loc_t} ?",
-    "oddTarget": "Où ne situe-t-on pas {s} ?"
+    "oddTarget": "Où ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -663,7 +714,8 @@
     "target": "Dans quel pays se trouve {s} ?",
     "subject": "Quel événement a eu lieu {loc_t} ?",
     "oddSubject": "Lequel de ces événements n’a pas eu lieu {loc_t} ?",
-    "oddTarget": "Dans lequel de ces pays ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans lequel de ces pays ne situe-t-on pas {s} ?",
+    "statement": "{s} a eu lieu {loc_t}."
    },
    {
     "when": {
@@ -677,7 +729,8 @@
     "target": "Dans quelle ville se trouve {s} ?",
     "subject": "Quel événement a eu lieu {loc_t} ?",
     "oddSubject": "Lequel de ces événements n’a pas eu lieu {loc_t} ?",
-    "oddTarget": "Dans laquelle de ces villes ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans laquelle de ces villes ne situe-t-on pas {s} ?",
+    "statement": "{s} a eu lieu {loc_t}."
    },
    {
     "when": {
@@ -692,7 +745,8 @@
     "target": "Dans quelle région se trouve {s} ?",
     "subject": "Quel événement a eu lieu {loc_t} ?",
     "oddSubject": "Lequel de ces événements n’a pas eu lieu {loc_t} ?",
-    "oddTarget": "Dans laquelle de ces régions ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans laquelle de ces régions ne situe-t-on pas {s} ?",
+    "statement": "{s} a eu lieu {loc_t}."
    },
    {
     "when": {
@@ -703,7 +757,8 @@
     "target": "Où se trouve {s} ?",
     "subject": "Quel événement a eu lieu {loc_t} ?",
     "oddSubject": "Lequel de ces événements n’a pas eu lieu {loc_t} ?",
-    "oddTarget": "Où ne situe-t-on pas {s} ?"
+    "oddTarget": "Où ne situe-t-on pas {s} ?",
+    "statement": "{s} a eu lieu {loc_t}."
    },
    {
     "when": {
@@ -714,7 +769,8 @@
     "target": "Dans quel pays se trouve {s} ?",
     "subject": "Quel lieu se trouve {loc_t} ?",
     "oddSubject": "Lequel de ces lieux ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans lequel de ces pays ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans lequel de ces pays ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -725,7 +781,8 @@
     "target": "Dans quelle ville se trouve {s} ?",
     "subject": "Quel lieu se trouve {loc_t} ?",
     "oddSubject": "Lequel de ces lieux ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans laquelle de ces villes ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans laquelle de ces villes ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {
@@ -737,14 +794,16 @@
     "target": "Dans quelle région se trouve {s} ?",
     "subject": "Quel lieu se trouve {loc_t} ?",
     "oddSubject": "Lequel de ces lieux ne se trouve pas {loc_t} ?",
-    "oddTarget": "Dans laquelle de ces régions ne situe-t-on pas {s} ?"
+    "oddTarget": "Dans laquelle de ces régions ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    },
    {
     "when": {},
     "target": "Où se trouve {s} ?",
     "subject": "Quel lieu se trouve {loc_t} ?",
     "oddSubject": "Lequel de ces lieux ne se trouve pas {loc_t} ?",
-    "oddTarget": "Où ne situe-t-on pas {s} ?"
+    "oddTarget": "Où ne situe-t-on pas {s} ?",
+    "statement": "{s} se trouve {loc_t}."
    }
   ],
   "housed_in": [
@@ -755,12 +814,14 @@
      ]
     },
     "target": "Dans quel musée peut-on voir {s} ?",
-    "subject": "Quelle œuvre peut-on voir {loc_t} ?"
+    "subject": "Quelle œuvre peut-on voir {loc_t} ?",
+    "statement": "On peut voir {s} {loc_t}."
    },
    {
     "when": {},
     "target": "Où peut-on voir {s} ?",
-    "subject": "Quelle œuvre peut-on voir {loc_t} ?"
+    "subject": "Quelle œuvre peut-on voir {loc_t} ?",
+    "statement": "On peut voir {s} {loc_t}."
    }
   ],
   "in_style": [
@@ -774,12 +835,14 @@
      ]
     },
     "target": "Quel style architectural caractérise {s} ?",
-    "subject": "Quel édifice relève {de_t} ?"
+    "subject": "Quel édifice relève {de_t} ?",
+    "statement": "{s} relève {de_t}."
    },
    {
     "when": {},
     "target": "À quel mouvement artistique se rattache {s} ?",
-    "subject": "Quelle œuvre relève {de_t} ?"
+    "subject": "Quelle œuvre relève {de_t} ?",
+    "statement": "{s} se rattache {a_t}."
    }
   ],
   "depicts": [
@@ -791,7 +854,8 @@
     },
     "target": "Quel animal voit-on dans {s} ?",
     "subject": "Dans quelle œuvre voit-on {t} ?",
-    "oddSubject": "Dans laquelle de ces œuvres ne voit-on pas {t} ?"
+    "oddSubject": "Dans laquelle de ces œuvres ne voit-on pas {t} ?",
+    "statement": "On voit {t} dans {s}."
    },
    {
     "when": {
@@ -804,33 +868,39 @@
     },
     "target": "Quel lieu est représenté dans {s} ?",
     "subject": "Quelle œuvre représente {t} ?",
-    "oddSubject": "Laquelle de ces œuvres ne représente pas {t} ?"
+    "oddSubject": "Laquelle de ces œuvres ne représente pas {t} ?",
+    "statement": "{s} représente {t}."
    },
    {
     "when": {},
     "target": "Que représente {s} ?",
-    "subject": "Quelle œuvre représente {t} ?"
+    "subject": "Quelle œuvre représente {t} ?",
+    "statement": "{s} représente {t}.",
+    "oddTarget": "Lequel de ces personnages ne figure pas sur {s} ?"
    }
   ],
   "friend_of": [
    {
     "when": {},
     "target": "Quel personnage est un proche {de_s} ?",
-    "subject": "Quel personnage est un proche {de_t} ?"
+    "subject": "Quel personnage est un proche {de_t} ?",
+    "statement": "{s} et {t} sont amis."
    }
   ],
   "enemy_of": [
    {
     "when": {},
     "target": "Qui est l’ennemi {de_s} ?",
-    "subject": "Qui est l’ennemi {de_t} ?"
+    "subject": "Qui est l’ennemi {de_t} ?",
+    "statement": "{t} est l’ennemi {de_s}."
    }
   ],
   "rival_of": [
    {
     "when": {},
     "target": "Qui est le rival {de_s} ?",
-    "subject": "Qui est le rival {de_t} ?"
+    "subject": "Qui est le rival {de_t} ?",
+    "statement": "{t} est le rival {de_s}."
    }
   ],
   "companion_of": [
@@ -845,20 +915,23 @@
      ]
     },
     "target": "À qui appartient {role_def} {s_bare} ?",
-    "subject": "Comment s’appelle {role_def} {de_t} ?"
+    "subject": "Comment s’appelle {role_def} {de_t} ?",
+    "statement": "{role_def} {de_t} s’appelle {s_bare}."
    },
    {
     "when": {},
     "target": "{s} accompagne quel personnage ?",
     "subject": "Qui accompagne {t} ?",
-    "oddSubject": "Lequel de ces personnages n’accompagne pas {t} ?"
+    "oddSubject": "Lequel de ces personnages n’accompagne pas {t} ?",
+    "statement": "{s} accompagne {t}."
    }
   ],
   "parent_of": [
    {
     "when": {},
     "target": "Qui est un enfant {de_s} ?",
-    "subject": "Qui est un parent {de_t} ?"
+    "subject": "Qui est un parent {de_t} ?",
+    "statement": "{t} est un enfant {de_s}."
    }
   ],
   "spouse_of": [
@@ -872,7 +945,8 @@
      ]
     },
     "target": "Qui est le conjoint {de_s} ?",
-    "subject": "Qui est la conjointe {de_t} ?"
+    "subject": "Qui est la conjointe {de_t} ?",
+    "statement": "{t} est le conjoint {de_s}."
    },
    {
     "when": {
@@ -884,26 +958,30 @@
      ]
     },
     "target": "Qui est la conjointe {de_s} ?",
-    "subject": "Qui est le conjoint {de_t} ?"
+    "subject": "Qui est le conjoint {de_t} ?",
+    "statement": "{t} est la conjointe {de_s}."
    },
    {
     "when": {},
     "target": "Qui est le conjoint {de_s} ?",
-    "subject": "Qui est le conjoint {de_t} ?"
+    "subject": "Qui est le conjoint {de_t} ?",
+    "statement": "{t} est le conjoint {de_s}."
    }
   ],
   "mentor_of": [
    {
     "when": {},
     "target": "De qui {s} est-il le mentor ?",
-    "subject": "Qui est le mentor {de_t} ?"
+    "subject": "Qui est le mentor {de_t} ?",
+    "statement": "{s} est le mentor {de_t}."
    }
   ],
   "partner_of": [
    {
     "when": {},
     "target": "Qui est le partenaire {de_s} ?",
-    "subject": "Qui est le partenaire {de_t} ?"
+    "subject": "Qui est le partenaire {de_t} ?",
+    "statement": "{t} est le partenaire {de_s}."
    }
   ],
   "member_of": [
@@ -923,7 +1001,8 @@
      ]
     },
     "target": "Dans quel groupe {s} est-il {role_art} ?",
-    "subject": "Qui est {role_art} {de_t} ?"
+    "subject": "Qui est {role_art} {de_t} ?",
+    "statement": "{s} est {role_art} {de_t}."
    },
    {
     "when": {
@@ -932,14 +1011,16 @@
      ]
     },
     "target": "Dans quel groupe {s} est-elle {role_art} ?",
-    "subject": "Qui est {role_art} {de_t} ?"
+    "subject": "Qui est {role_art} {de_t} ?",
+    "statement": "{s} est {role_art} {de_t}."
    },
    {
     "when": {},
     "target": "De quel groupe fait partie {s} ?",
     "subject": "Qui fait partie {de_t} ?",
     "oddSubject": "Lequel de ces personnages ne fait pas partie {de_t} ?",
-    "oddTarget": "De quel groupe ne fait pas partie {s} ?"
+    "oddTarget": "De quel groupe ne fait pas partie {s} ?",
+    "statement": "{s} fait partie {de_t}."
    }
   ],
   "leader_of": [
@@ -951,7 +1032,8 @@
      ]
     },
     "target": "{s} a été {role} de quelle région ?",
-    "subject": "Qui a été {role} {de_t} ?"
+    "subject": "Qui a été {role} {de_t} ?",
+    "statement": "{s} a été {role} {de_t}."
    },
    {
     "when": {
@@ -961,7 +1043,8 @@
      ]
     },
     "target": "{s} a été {role} de quel peuple ?",
-    "subject": "Qui a été {role} {de_t} ?"
+    "subject": "Qui a été {role} {de_t} ?",
+    "statement": "{s} a été {role} {de_t}."
    },
    {
     "when": {
@@ -970,7 +1053,8 @@
      ]
     },
     "target": "{s} a été {role} de quelle île ?",
-    "subject": "Qui a été {role} {de_t} ?"
+    "subject": "Qui a été {role} {de_t} ?",
+    "statement": "{s} a été {role} {de_t}."
    },
    {
     "when": {
@@ -980,19 +1064,22 @@
      ]
     },
     "target": "{s} a été {role} de quel pays ?",
-    "subject": "Qui a été {role} {de_t} ?"
+    "subject": "Qui a été {role} {de_t} ?",
+    "statement": "{s} a été {role} {de_t}."
    },
    {
     "when": {},
     "target": "{s} a été {role} de quel pays ou groupe ?",
-    "subject": "Qui a été {role} {de_t} ?"
+    "subject": "Qui a été {role} {de_t} ?",
+    "statement": "{s} a été {role} {de_t}."
    }
   ],
   "same_person_as": [
    {
     "when": {},
     "target": "Quelle est l’autre identité {de_s} ?",
-    "subject": "Quelle est l’autre identité {de_t} ?"
+    "subject": "Quelle est l’autre identité {de_t} ?",
+    "statement": "{t} est l’autre identité {de_s}."
    }
   ],
   "appears_in": [
@@ -1003,14 +1090,16 @@
      ]
     },
     "target": "Dans quelle œuvre apparaît la famille {s_bare} ?",
-    "subject": "Quelle famille est au centre {de_t} ?"
+    "subject": "Quelle famille est au centre {de_t} ?",
+    "statement": "La famille {s_bare} apparaît dans {t}."
    },
    {
     "when": {},
     "target": "Dans quelle œuvre apparaît {s} ?",
     "subject": "Quel personnage apparaît dans {t} ?",
     "oddSubject": "Lequel de ces personnages n’apparaît pas dans {t} ?",
-    "oddTarget": "Dans laquelle de ces œuvres n’apparaît pas {s} ?"
+    "oddTarget": "Dans laquelle de ces œuvres n’apparaît pas {s} ?",
+    "statement": "{s} apparaît dans {t}."
    }
   ],
   "part_of_franchise": [
@@ -1021,12 +1110,14 @@
      ]
     },
     "target": "De quelle grande franchise fait partie {s} ?",
-    "subject": "Quel personnage fait partie de l’univers {de_t} ?"
+    "subject": "Quel personnage fait partie de l’univers {de_t} ?",
+    "statement": "{s} fait partie de l’univers {de_t}."
    },
    {
     "when": {},
     "target": "De quelle série fait partie {s} ?",
-    "subject": "Quel personnage fait partie de l’univers {de_t} ?"
+    "subject": "Quel personnage fait partie de l’univers {de_t} ?",
+    "statement": "{s} fait partie de l’univers {de_t}."
    }
   ],
   "capital_of": [
@@ -1038,7 +1129,8 @@
      ]
     },
     "target": "De quelle province ou de quel territoire {s} est-elle la capitale ?",
-    "subject": "Quelle est la capitale {de_t} ?"
+    "subject": "Quelle est la capitale {de_t} ?",
+    "statement": "{s} est la capitale {de_t}."
    },
    {
     "when": {
@@ -1047,7 +1139,8 @@
      ]
     },
     "target": "De quel pays {s} est-elle la capitale ?",
-    "subject": "Quelle est la capitale {de_t} ?"
+    "subject": "Quelle est la capitale {de_t} ?",
+    "statement": "{s} est la capitale {de_t}."
    },
    {
     "when": {
@@ -1057,12 +1150,14 @@
      ]
     },
     "target": "De quel peuple {s} est-elle la capitale ?",
-    "subject": "Quelle est la capitale {de_t} ?"
+    "subject": "Quelle est la capitale {de_t} ?",
+    "statement": "{s} est la capitale {de_t}."
    },
    {
     "when": {},
     "target": "De quel pays ou peuple {s} est-elle la capitale ?",
-    "subject": "Quelle est la capitale {de_t} ?"
+    "subject": "Quelle est la capitale {de_t} ?",
+    "statement": "{s} est la capitale {de_t}."
    }
   ],
   "named_after": [
@@ -1074,89 +1169,102 @@
      ]
     },
     "target": "Quel personnage a donné son nom à la série {s_bare} ?",
-    "subject": "Quelle série porte le nom {de_t} ?"
+    "subject": "Quelle série porte le nom {de_t} ?",
+    "statement": "La série {s_bare} porte le nom {de_t}."
    },
    {
     "when": {},
     "target": "Quelle personnalité a donné son nom {a_s} ?",
-    "subject": "Quel lieu porte le nom {de_t} ?"
+    "subject": "Quel lieu porte le nom {de_t} ?",
+    "statement": "{s} porte le nom {de_t}."
    }
   ],
   "founded_by": [
    {
     "when": {},
     "target": "Qui a fondé {s} ?",
-    "subject": "Qu’a fondé {t} ?"
+    "subject": "Qu’a fondé {t} ?",
+    "statement": "{t} a fondé {s}."
    }
   ],
   "commissioned_by": [
    {
     "when": {},
     "target": "Qui a commandé {s} ?",
-    "subject": "Quel édifice a été commandé par {t} ?"
+    "subject": "Quel édifice a été commandé par {t} ?",
+    "statement": "{t} a commandé {s}."
    }
   ],
   "built_for": [
    {
     "when": {},
     "target": "Pour quel événement a-t-on construit {s} ?",
-    "subject": "Qu’a-t-on construit pour {t} ?"
+    "subject": "Qu’a-t-on construit pour {t} ?",
+    "statement": "On a construit {s} pour {t}."
    }
   ],
   "made_for": [
    {
     "when": {},
     "target": "Pour quel événement a-t-on réalisé {s} ?",
-    "subject": "Quelle œuvre a été réalisée pour {t} ?"
+    "subject": "Quelle œuvre a été réalisée pour {t} ?",
+    "statement": "On a réalisé {s} pour {t}."
    }
   ],
   "built_under": [
    {
     "when": {},
     "target": "Sous quel règne a-t-on construit {s} ?",
-    "subject": "Quel édifice a été construit sous {t} ?"
+    "subject": "Quel édifice a été construit sous {t} ?",
+    "statement": "On a construit {s} sous {t}."
    }
   ],
   "inaugurated_by": [
    {
     "when": {},
     "target": "Qui a inauguré {s} ?",
-    "subject": "Qu’a inauguré {t} ?"
+    "subject": "Qu’a inauguré {t} ?",
+    "statement": "{t} a inauguré {s}."
    }
   ],
   "residence_of": [
    {
     "when": {},
     "target": "Quel souverain a résidé {loc_s} ?",
-    "subject": "Quel lieu fut la résidence {de_t} ?"
+    "subject": "Quel lieu fut la résidence {de_t} ?",
+    "statement": "{t} a résidé {loc_s}."
    }
   ],
   "given_by": [
    {
     "when": {},
     "target": "Quel pays a offert {s} ?",
-    "subject": "Qu’a offert {t} ?"
+    "subject": "Qu’a offert {t} ?",
+    "statement": "{t} a offert {s}."
    }
   ],
   "killed": [
    {
     "when": {},
     "target": "Qui a été tué par {s} ?",
-    "subject": "Qui a tué {t} ?"
+    "subject": "Qui a tué {t} ?",
+    "statement": "{s} a tué {t}."
    }
   ],
   "successor_of": [
    {
     "when": {},
     "target": "Qui était le prédécesseur {de_s} ?",
-    "subject": "Qui a succédé {a_t} ?"
+    "subject": "Qui a succédé {a_t} ?",
+    "statement": "{s} a succédé {a_t}."
    }
   ],
   "symbol_of": [
    {
     "when": {},
     "target": "{s} est le symbole de quel pays ?",
-    "subject": "Quel symbole représente {t} ?"
+    "subject": "Quel symbole représente {t} ?",
+    "statement": "{s} est un symbole {de_t}."
    }
   ],
   "part_of": [
@@ -1168,12 +1276,14 @@
      ]
     },
     "target": "Dans quelle œuvre trouve-t-on {s} ?",
-    "subject": "Quel morceau trouve-t-on dans {t} ?"
+    "subject": "Quel morceau trouve-t-on dans {t} ?",
+    "statement": "On trouve {s} dans {t}."
    },
    {
     "when": {},
     "target": "De quel ensemble fait partie {s} ?",
-    "subject": "Qu’est-ce qui fait partie {de_t} ?"
+    "subject": "Qu’est-ce qui fait partie {de_t} ?",
+    "statement": "{s} fait partie {de_t}."
    }
   ],
   "born_in": [
@@ -1187,7 +1297,8 @@
      ]
     },
     "target": "De quelle planète {s} est-il originaire ?",
-    "subject": "Quel personnage est originaire {de_t} ?"
+    "subject": "Quel personnage est originaire {de_t} ?",
+    "statement": "{s} est originaire {de_t}."
    },
    {
     "when": {
@@ -1196,12 +1307,14 @@
      ]
     },
     "target": "De quel pays {s} est-il originaire ?",
-    "subject": "Quel personnage est originaire {de_t} ?"
+    "subject": "Quel personnage est originaire {de_t} ?",
+    "statement": "{s} est originaire {de_t}."
    },
    {
     "when": {},
     "target": "Quel est le lieu de naissance {de_s} ?",
-    "subject": "Quelle personnalité est née {loc_t} ?"
+    "subject": "Quelle personnalité est née {loc_t} ?",
+    "statement": "Le lieu de naissance {de_s} est {t}."
    }
   ],
   "related_to": [
@@ -1220,21 +1333,24 @@
      ]
     },
     "target": "Sur quelle rivière se trouve {s} ?",
-    "subject": "Quel édifice se trouve sur {t} ?"
+    "subject": "Quel édifice se trouve sur {t} ?",
+    "statement": "{s} se trouve sur {t}."
    },
    {
     "when": {},
     "target": "Sur quel fleuve se trouve {s} ?",
     "subject": "Quelle ville se trouve sur {t} ?",
     "oddSubject": "Laquelle de ces villes ne se trouve pas sur {t} ?",
-    "oddTarget": "Sur lequel de ces fleuves ne se trouve pas {s} ?"
+    "oddTarget": "Sur lequel de ces fleuves ne se trouve pas {s} ?",
+    "statement": "{s} se trouve sur {t}."
    }
   ],
   "near": [
    {
     "when": {},
     "target": "Près de quelle ville se trouve {s} ?",
-    "subject": "Quel lieu se trouve près {de_t} ?"
+    "subject": "Quel lieu se trouve près {de_t} ?",
+    "statement": "{s} se trouve près {de_t}."
    }
   ],
   "borders": [
@@ -1285,7 +1401,8 @@
    {
     "when": {},
     "target": "Qui a incarné {s} ?",
-    "subject": "Quel personnage a été incarné par {t} ?"
+    "subject": "Quel personnage a été incarné par {t} ?",
+    "statement": "{t} a incarné {s}."
    }
   ],
   "set_in": [
@@ -1298,7 +1415,8 @@
     "target": "Dans quel lieu fictif se déroule {s} ?",
     "subject": "Quelle œuvre a pour cadre {t} ?",
     "oddSubject": "Laquelle de ces œuvres n’a pas pour cadre {t} ?",
-    "oddTarget": "Dans lequel de ces lieux ne se déroule pas {s} ?"
+    "oddTarget": "Dans lequel de ces lieux ne se déroule pas {s} ?",
+    "statement": "{s} se déroule dans {t}."
    },
    {
     "when": {
@@ -1307,7 +1425,8 @@
      ]
     },
     "target": "Dans l’univers de quelle civilisation se déroule {s} ?",
-    "subject": "Quelle œuvre se déroule dans l’univers {de_t} ?"
+    "subject": "Quelle œuvre se déroule dans l’univers {de_t} ?",
+    "statement": "{s} se déroule dans l’univers {de_t}."
    },
    {
     "when": {
@@ -1317,7 +1436,8 @@
     },
     "target": "Dans quelle chaîne de montagnes se déroule en partie {s} ?",
     "subject": "Quelle œuvre se déroule en partie dans {t} ?",
-    "oddTarget": "Dans lequel de ces lieux ne se déroule pas {s} ?"
+    "oddTarget": "Dans lequel de ces lieux ne se déroule pas {s} ?",
+    "statement": "{s} se déroule en partie dans {t}."
    },
    {
     "when": {
@@ -1332,19 +1452,22 @@
     "target": "Où se déroule {s} ?",
     "subject": "Quelle œuvre se déroule {loc_t} ?",
     "oddSubject": "Laquelle de ces œuvres ne se déroule pas {loc_t} ?",
-    "oddTarget": "Dans lequel de ces lieux ne se déroule pas {s} ?"
+    "oddTarget": "Dans lequel de ces lieux ne se déroule pas {s} ?",
+    "statement": "{s} se déroule {loc_t}."
    },
    {
     "when": {},
     "target": "Où se déroule {s} ?",
-    "subject": "Quelle œuvre se déroule dans {t} ?"
+    "subject": "Quelle œuvre se déroule dans {t} ?",
+    "statement": "{s} se déroule dans {t}."
    }
   ],
   "belongs_to": [
    {
     "when": {},
     "target": "À qui appartient {s} ?",
-    "subject": "Quel objet appartient {a_t} ?"
+    "subject": "Quel objet appartient {a_t} ?",
+    "statement": "{s} appartient {a_t}."
    }
   ],
   "sibling_of": [
@@ -1355,19 +1478,22 @@
      ]
     },
     "target": "Qui est le frère {de_s} ?",
-    "subject": "Qui est le frère {de_t} ?"
+    "subject": "Qui est le frère {de_t} ?",
+    "statement": "{t} est le frère {de_s}."
    },
    {
     "when": {},
     "target": "Qui est le frère ou la sœur {de_s} ?",
-    "subject": "Qui est le frère ou la sœur {de_t} ?"
+    "subject": "Qui est le frère ou la sœur {de_t} ?",
+    "statement": "{s} et {t} sont de la même fratrie."
    }
   ],
   "genre": [
    {
     "when": {},
     "target": "À quel genre appartient {s} ?",
-    "subject": "Quel jeu vidéo appartient au genre {t} ?"
+    "subject": "Quel jeu vidéo appartient au genre {t} ?",
+    "statement": "{s} appartient au genre {t}."
    }
   ],
   "equivalent_of": [
@@ -1378,7 +1504,8 @@
      ]
     },
     "target": "Quelle divinité grecque correspond {a_s} ?",
-    "subject": "Quelle divinité romaine correspond {a_t} ?"
+    "subject": "Quelle divinité romaine correspond {a_t} ?",
+    "statement": "{t} correspond {a_s}."
    },
    {
     "when": {
@@ -1387,7 +1514,8 @@
      ]
     },
     "target": "Quel héros grec correspond {a_s} ?",
-    "subject": "Quel héros romain correspond {a_t} ?"
+    "subject": "Quel héros romain correspond {a_t} ?",
+    "statement": "{t} correspond {a_s}."
    },
    {
     "when": {
@@ -1396,7 +1524,8 @@
      ]
     },
     "target": "Quel pays actuel correspond {a_s} ?",
-    "subject": "Quel ancien territoire correspond {a_t} ?"
+    "subject": "Quel ancien territoire correspond {a_t} ?",
+    "statement": "{t} correspond {a_s}."
    }
   ],
   "seat_of": [
@@ -1407,19 +1536,22 @@
      ]
     },
     "target": "Quel souverain règne {loc_s} ?",
-    "subject": "Quel lieu est le siège de la cour {de_t} ?"
+    "subject": "Quel lieu est le siège de la cour {de_t} ?",
+    "statement": "{t} règne {loc_s}."
    },
    {
     "when": {},
     "target": "De quel souverain {s} est-il le siège ?",
-    "subject": "Quel lieu est le siège de la cour {de_t} ?"
+    "subject": "Quel lieu est le siège de la cour {de_t} ?",
+    "statement": "{s} est le siège de la cour {de_t}."
    }
   ],
   "won_by": [
    {
     "when": {},
     "target": "Qui a remporté {s} ?",
-    "subject": "Quelle bataille a été remportée par {t} ?"
+    "subject": "Quelle bataille a été remportée par {t} ?",
+    "statement": "{t} a remporté {s}."
    }
   ],
   "nicknamed": [
@@ -1427,7 +1559,8 @@
     "when": {},
     "target": "Quel surnom porte {s} ?",
     "subject": "Qui est surnommé {t} ?",
-    "oddSubject": "Lequel de ces artistes n’est pas surnommé {t} ?"
+    "oddSubject": "Lequel de ces artistes n’est pas surnommé {t} ?",
+    "statement": "On surnomme {s} {t}."
    }
   ]
  },

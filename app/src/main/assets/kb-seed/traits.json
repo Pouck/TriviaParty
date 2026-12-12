@@ -3465,5 +3465,101 @@
  {
   "id": "zeus",
   "gender": "m"
+ },
+ {
+  "id": "william-howard-taft",
+  "gender": "m",
+  "year": 1857
+ },
+ {
+  "id": "woodrow-wilson",
+  "gender": "m",
+  "year": 1856
+ },
+ {
+  "id": "herbert-hoover",
+  "gender": "m",
+  "year": 1874
+ },
+ {
+  "id": "harry-s-truman",
+  "gender": "m",
+  "year": 1884
+ },
+ {
+  "id": "dwight-d-eisenhower",
+  "gender": "m",
+  "year": 1890
+ },
+ {
+  "id": "richard-nixon",
+  "gender": "m",
+  "year": 1913
+ },
+ {
+  "id": "jimmy-carter",
+  "gender": "m",
+  "year": 1924
+ },
+ {
+  "id": "ronald-reagan",
+  "gender": "m",
+  "year": 1911
+ },
+ {
+  "id": "bill-clinton",
+  "gender": "m",
+  "year": 1946
+ },
+ {
+  "id": "george-w-bush",
+  "gender": "m",
+  "year": 1946
+ },
+ {
+  "id": "donald-trump",
+  "gender": "m",
+  "year": 1946
+ },
+ {
+  "id": "joe-biden",
+  "gender": "m",
+  "year": 1942
+ },
+ {
+  "id": "role-gandalf-seigneur-des-anneaux",
+  "gender": "m"
+ },
+ {
+  "id": "role-furiosa-mad-max",
+  "gender": "f"
+ },
+ {
+  "id": "role-lefort-grande-vadrouille",
+  "gender": "m"
+ },
+ {
+  "id": "role-philippe-intouchables",
+  "gender": "m"
+ },
+ {
+  "id": "role-godefroy-visiteurs",
+  "gender": "m"
+ },
+ {
+  "id": "role-hannibal-lecter-silence-des-agneaux",
+  "gender": "m"
+ },
+ {
+  "id": "role-forrest-gump",
+  "gender": "m"
+ },
+ {
+  "id": "role-jack-dawson-titanic",
+  "gender": "m"
+ },
+ {
+  "id": "role-ripley-alien",
+  "gender": "f"
  }
 ]
