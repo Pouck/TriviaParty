@@ -370,7 +370,7 @@ class QuestionGenerator(
     /** Four shapes of question per region of every map: which one is it, which letter, which neighbour, "Qui suis-je ?". */
     fun mapQuestions(random: Random = Random.Default): List<GeneratedQuestion> = kb.maps.flatMap { mapQuestions(it, random) }
 
-    private val TERRITORIES = setOf("le-nunavut", "le-yukon", "les-territoires-du-nord-ouest")
+    private val TERRITORIES = setOf("nunavut", "yukon", "northwest-territories")
 
     fun mapQuestions(map: KbMap, random: Random = Random.Default): List<GeneratedQuestion> {
         val regions = map.regions.filter { kb.entitiesById[it.id] != null }
@@ -498,6 +498,21 @@ class QuestionGenerator(
             )
         }
     }
+
+    /** A hand-found hook (see [KbHook]) as a multiple-choice question; the options all have the answer's kind. */
+    fun hook(hook: KbHook, random: Random = Random.Default): GeneratedQuestion {
+        val options = (hook.wrong.shuffled(random).take(choiceCount - 1) + hook.answer).shuffled(random)
+        return GeneratedQuestion(
+            id = "gen:hook:${hook.id}", prompt = hook.prompt, answer = hook.answer,
+            acceptableAnswers = (listOf(hook.answer) + hook.accept).distinct(),
+            options = options, correctIndex = options.indexOf(hook.answer),
+            direction = PhrasedQuestion.DIRECTION_DEFINITION, fact = null, angle = "hook/${hook.pattern}",
+            subjectIds = hook.about, categoryIds = hook.categories, showsSubjectTitle = true,
+            reveal = hook.note?.let { "${hook.answer} : $it" }
+        )
+    }
+
+    private val hookDifficulty: Map<String, Int> = kb.hooks.associate { "gen:hook:${it.id}" to it.difficulty }
 
     private val riddlesById: Map<String, List<KbRiddle>> = kb.riddles.groupBy { it.id }
 
@@ -712,6 +727,7 @@ class QuestionGenerator(
             kb.facts.filter { it.isDated }.flatMap { generateDated(it, random) } +
             pictureQuestions(random) +
             kb.definitions.flatMap { define(it, random) } +
+            kb.hooks.map { hook(it, random) } +
             kb.titleGroups.mapNotNull { titleIntruder(it, random) } +
             kb.terms.mapNotNull { term(it, random) } +
             kb.questions.filter { it.id in kb.puzzles }.mapNotNull { puzzle(it) } +
@@ -857,6 +873,7 @@ class QuestionGenerator(
             return if (f >= 6) 1 else if (f >= 3) 2 else 3
         }
         kb.difficulties[q.id]?.let { return it.coerceIn(1, 3) }
+        hookDifficulty[q.id]?.let { return it.coerceIn(1, 3) }
         return when {
             q.map != null -> if (q.subjectIds.any { regionById[it]?.tier == "known" }) 1 else 2
             q.revealOnly -> 1
@@ -886,7 +903,7 @@ class QuestionGenerator(
         val phrased = phraser.questions(fact).firstOrNull { it.direction == PhrasedQuestion.DIRECTION_DATE } ?: return emptyList()
         // The precise year of an artwork or a building is trivia only for specialists: never ask it. The
         // famous ones get their decade instead, the others nothing from 1800 on (before, the century).
-        val artOrBuilding = subject.type in setOf("painting", "sculpture", "building-or-site") && fact.predicate in ART_DATES && subject.id != "la-voie-maritime-du-saint-laurent"
+        val artOrBuilding = subject.type in setOf("painting", "sculpture", "building-or-site") && fact.predicate in ART_DATES && subject.id != "saint-lawrence-seaway"
         val famousWork = subject.id in FAMOUS_WORKS
         // Lesser-known Canadian dates: the decade is enough; people and mandates only matter to specialists.
         if (subject.id in NOT_ASKED_DATES) return emptyList()
@@ -1194,9 +1211,9 @@ class QuestionGenerator(
         const val ANY_OFFICE = "ruler"
         const val MIN_CLUES = 4
         val NEIGHBOURS = mapOf(
-            "lamerique-du-nord" to setOf("lamerique-du-sud"), "lamerique-du-sud" to setOf("lamerique-du-nord"),
-            "europe" to setOf("asie", "afrique"), "asie" to setOf("europe", "oceanie", "afrique"),
-            "afrique" to setOf("europe", "asie"), "oceanie" to setOf("asie")
+            "north-america" to setOf("south-america"), "south-america" to setOf("north-america"),
+            "europe" to setOf("asia", "africa"), "asia" to setOf("europe", "oceania", "africa"),
+            "africa" to setOf("europe", "asia"), "oceania" to setOf("asia")
         )
         val YEAR = Regex("""\b(1\d{3}|20\d{2})\b""")
         const val HARD = 0
@@ -1214,7 +1231,7 @@ class QuestionGenerator(
         /** Years between the answer and a wrong option beyond which the option is not believable. */
         const val MAX_ERA_GAP = 300
         /** Things whose known answers are all of them (the four presidents of Mount Rushmore): anyone else is an intruder. */
-        val COMPLETE_LISTS = setOf("le-mont-rushmore")
+        val COMPLETE_LISTS = setOf("mount-rushmore")
         val PLURAL_PRONE = setOf("event", "animal", "animal-class", "people-group", "invention", "everyday-object", "object", "nickname", "ingredient", "dish", "civilization", "law", "policy")
         val SINGULAR_S = setOf("paris", "corps", "pays", "temps", "bras", "repas", "cours", "souris", "fils", "tennis", "palais", "marais")
         /** Places whose wrong answers come from the same continent; buildings are not: designers work anywhere. */
@@ -1226,17 +1243,17 @@ class QuestionGenerator(
 
         /** Artworks and buildings whose year a general audience can plausibly know. */
         val FAMOUS_WORKS = setOf(
-            "the-scream", "la-persistance-de-la-memoire", "guernica", "the-starry-night", "liberty-leading-the-people",
-            "impression-sunrise", "sunflowers", "the-great-wave-off-kanagawa", "the-raft-of-the-medusa", "the-kiss",
-            "the-coronation-of-napoleon", "nighthawks", "la-sagrada-familia", "brooklyn-bridge", "empire-state-building",
-            "la-statue-de-la-liberte", "christ-the-redeemer"
+            "the-scream", "the-persistence-of-memory", "guernica", "the-starry-night", "liberty-leading-the-people",
+            "impression-sunrise", "sunflowers", "the-great-wave-off-kanagawa", "the-raft-of-the-medusa", "the-kiss-klimt",
+            "the-coronation-of-napoleon", "nighthawks", "sagrada-familia", "brooklyn-bridge", "empire-state-building",
+            "statue-of-liberty", "christ-the-redeemer"
         )
 
         /** Dated facts whose exact year is too specialized, but whose decade is a fair question. */
         val DECADE_ONLY_DATES = setOf(
-            "la-politique-nationale", "laffaire-personne", "la-loi-du-service-militaire", "le-statut-de-westminster",
-            "la-voie-maritime-du-saint-laurent", "laffaire-king-byng", "la-commission-laurendeau-dunton",
-            "the-maple-leaf-forever", "lile-du-prince-edouard"
+            "national-policy", "persons-case", "military-service-act", "statute-of-westminster-1931",
+            "saint-lawrence-seaway", "king-byng-affair", "laurendeau-dunton-commission",
+            "the-maple-leaf-forever", "prince-edward-island"
         )
 
         /** Dated facts not worth a question: a birth year or a short mandate is a specialist's detail. */

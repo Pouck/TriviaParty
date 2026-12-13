@@ -1,48 +1,38 @@
 [
  {
-  "subjectId": "alger",
+  "subjectId": "algiers",
   "predicate": "capital_of",
-  "targetId": "lalgerie"
+  "targetId": "algeria"
  },
  {
-  "subjectId": "lalgerie",
+  "subjectId": "algeria",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
-  "subjectId": "caire",
+  "subjectId": "cairo",
   "predicate": "capital_of",
-  "targetId": "legypte"
+  "targetId": "egypt"
  },
  {
   "subjectId": "tripoli",
   "predicate": "capital_of",
-  "targetId": "libye"
+  "targetId": "libya"
  },
  {
-  "subjectId": "libye",
+  "subjectId": "libya",
   "predicate": "located_in",
-  "targetId": "afrique"
- },
- {
-  "subjectId": "rabat",
-  "predicate": "capital_of",
-  "targetId": "maroc"
- },
- {
-  "subjectId": "maroc",
-  "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "tunis",
   "predicate": "capital_of",
-  "targetId": "tunisie"
+  "targetId": "tunisia"
  },
  {
-  "subjectId": "tunisie",
+  "subjectId": "tunisia",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "porto-novo",
@@ -52,7 +42,7 @@
  {
   "subjectId": "benin",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "ouagadougou",
@@ -62,37 +52,37 @@
  {
   "subjectId": "burkina-faso",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "praia",
   "predicate": "capital_of",
-  "targetId": "cap-vert"
+  "targetId": "cape-verde"
  },
  {
-  "subjectId": "cap-vert",
+  "subjectId": "cape-verde",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "yamoussoukro",
   "predicate": "capital_of",
-  "targetId": "cote-d-ivoire"
+  "targetId": "ivory-coast"
  },
  {
-  "subjectId": "cote-d-ivoire",
+  "subjectId": "ivory-coast",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "banjul",
   "predicate": "capital_of",
-  "targetId": "gambie"
+  "targetId": "the-gambia"
  },
  {
-  "subjectId": "gambie",
+  "subjectId": "the-gambia",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "accra",
@@ -102,27 +92,27 @@
  {
   "subjectId": "ghana",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "conakry",
   "predicate": "capital_of",
-  "targetId": "guinee"
+  "targetId": "guinea"
  },
  {
-  "subjectId": "guinee",
+  "subjectId": "guinea",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "bissau",
   "predicate": "capital_of",
-  "targetId": "guinee-bissau"
+  "targetId": "guinea-bissau"
  },
  {
-  "subjectId": "guinee-bissau",
+  "subjectId": "guinea-bissau",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "monrovia",
@@ -132,7 +122,7 @@
  {
   "subjectId": "liberia",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "bamako",
@@ -140,19 +130,14 @@
   "targetId": "mali"
  },
  {
-  "subjectId": "mali",
-  "predicate": "located_in",
-  "targetId": "afrique"
- },
- {
   "subjectId": "nouakchott",
   "predicate": "capital_of",
-  "targetId": "mauritanie"
+  "targetId": "mauritania"
  },
  {
-  "subjectId": "mauritanie",
+  "subjectId": "mauritania",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "niamey",
@@ -162,7 +147,7 @@
  {
   "subjectId": "niger",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "abuja",
@@ -172,7 +157,7 @@
  {
   "subjectId": "nigeria",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "dakar",
@@ -182,7 +167,7 @@
  {
   "subjectId": "senegal",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "freetown",
@@ -192,7 +177,7 @@
  {
   "subjectId": "sierra-leone",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "lome",
@@ -202,67 +187,62 @@
  {
   "subjectId": "togo",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "yaounde",
   "predicate": "capital_of",
-  "targetId": "cameroun"
+  "targetId": "cameroon"
  },
  {
-  "subjectId": "cameroun",
+  "subjectId": "cameroon",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "bangui",
   "predicate": "capital_of",
-  "targetId": "republique-centrafricaine"
+  "targetId": "central-african-republic"
  },
  {
-  "subjectId": "republique-centrafricaine",
+  "subjectId": "central-african-republic",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
-  "subjectId": "n-djamena",
+  "subjectId": "ndjamena",
   "predicate": "capital_of",
-  "targetId": "tchad"
+  "targetId": "chad"
  },
  {
-  "subjectId": "tchad",
+  "subjectId": "chad",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "brazzaville",
   "predicate": "capital_of",
-  "targetId": "republique-du-congo"
+  "targetId": "republic-of-the-congo"
  },
  {
-  "subjectId": "republique-du-congo",
+  "subjectId": "republic-of-the-congo",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "kinshasa",
   "predicate": "capital_of",
-  "targetId": "republique-democratique-du-congo"
- },
- {
-  "subjectId": "republique-democratique-du-congo",
-  "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "democratic-republic-of-the-congo"
  },
  {
   "subjectId": "malabo",
   "predicate": "capital_of",
-  "targetId": "guinee-equatoriale"
+  "targetId": "equatorial-guinea"
  },
  {
-  "subjectId": "guinee-equatoriale",
+  "subjectId": "equatorial-guinea",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "libreville",
@@ -272,17 +252,17 @@
  {
   "subjectId": "gabon",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "sao-tome",
   "predicate": "capital_of",
-  "targetId": "sao-tome-et-principe"
+  "targetId": "sao-tome-and-principe"
  },
  {
-  "subjectId": "sao-tome-et-principe",
+  "subjectId": "sao-tome-and-principe",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "gitega",
@@ -292,37 +272,32 @@
  {
   "subjectId": "burundi",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "asmara",
   "predicate": "capital_of",
-  "targetId": "erythree"
+  "targetId": "eritrea"
  },
  {
-  "subjectId": "erythree",
+  "subjectId": "eritrea",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
-  "subjectId": "addis-abeba",
+  "subjectId": "addis-ababa",
   "predicate": "capital_of",
-  "targetId": "ethiopie"
+  "targetId": "ethiopia"
  },
  {
-  "subjectId": "ethiopie",
+  "subjectId": "ethiopia",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "nairobi",
   "predicate": "capital_of",
   "targetId": "kenya"
- },
- {
-  "subjectId": "kenya",
-  "predicate": "located_in",
-  "targetId": "afrique"
  },
  {
   "subjectId": "kigali",
@@ -332,57 +307,47 @@
  {
   "subjectId": "rwanda",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
-  "subjectId": "djouba",
+  "subjectId": "juba",
   "predicate": "capital_of",
-  "targetId": "soudan-du-sud"
+  "targetId": "south-sudan"
  },
  {
-  "subjectId": "soudan-du-sud",
+  "subjectId": "south-sudan",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "mogadiscio",
   "predicate": "capital_of",
-  "targetId": "somalie"
+  "targetId": "somalia"
  },
  {
-  "subjectId": "somalie",
+  "subjectId": "somalia",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "khartoum",
   "predicate": "capital_of",
-  "targetId": "soudan"
+  "targetId": "sudan"
  },
  {
-  "subjectId": "soudan",
+  "subjectId": "sudan",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "dodoma",
   "predicate": "capital_of",
-  "targetId": "tanzanie"
- },
- {
-  "subjectId": "tanzanie",
-  "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "tanzania"
  },
  {
   "subjectId": "kampala",
   "predicate": "capital_of",
-  "targetId": "ouganda"
- },
- {
-  "subjectId": "ouganda",
-  "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "uganda"
  },
  {
   "subjectId": "luanda",
@@ -392,7 +357,7 @@
  {
   "subjectId": "angola",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "gaborone",
@@ -402,7 +367,7 @@
  {
   "subjectId": "botswana",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "moroni",
@@ -412,7 +377,7 @@
  {
   "subjectId": "comores",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "mbabane",
@@ -422,7 +387,7 @@
  {
   "subjectId": "eswatini",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "maseru",
@@ -432,7 +397,7 @@
  {
   "subjectId": "lesotho",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "antananarivo",
@@ -442,7 +407,7 @@
  {
   "subjectId": "madagascar",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "lilongwe",
@@ -452,17 +417,17 @@
  {
   "subjectId": "malawi",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "port-louis",
   "predicate": "capital_of",
-  "targetId": "maurice"
+  "targetId": "mauritius"
  },
  {
-  "subjectId": "maurice",
+  "subjectId": "mauritius",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "maputo",
@@ -472,37 +437,32 @@
  {
   "subjectId": "mozambique",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "windhoek",
   "predicate": "capital_of",
-  "targetId": "namibie"
+  "targetId": "namibia"
  },
  {
-  "subjectId": "namibie",
+  "subjectId": "namibia",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "pretoria",
   "predicate": "capital_of",
-  "targetId": "afrique-du-sud"
- },
- {
-  "subjectId": "afrique-du-sud",
-  "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "south-africa"
  },
  {
   "subjectId": "lusaka",
   "predicate": "capital_of",
-  "targetId": "zambie"
+  "targetId": "zambia"
  },
  {
-  "subjectId": "zambie",
+  "subjectId": "zambia",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "harare",
@@ -512,205 +472,150 @@
  {
   "subjectId": "zimbabwe",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "tirana",
   "predicate": "capital_of",
-  "targetId": "albanie"
+  "targetId": "albania"
  },
  {
-  "subjectId": "albanie",
+  "subjectId": "albania",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "andorre-la-vieille",
+  "subjectId": "andorra-la-vella",
   "predicate": "capital_of",
-  "targetId": "andorre"
+  "targetId": "andorra"
  },
  {
-  "subjectId": "andorre",
-  "predicate": "located_in",
-  "targetId": "europe"
- },
- {
-  "subjectId": "vienne",
+  "subjectId": "vienna",
   "predicate": "capital_of",
-  "targetId": "autriche"
- },
- {
-  "subjectId": "autriche",
-  "predicate": "located_in",
-  "targetId": "europe"
+  "targetId": "austria"
  },
  {
   "subjectId": "minsk",
   "predicate": "capital_of",
-  "targetId": "bielorussie"
+  "targetId": "belarus"
  },
  {
-  "subjectId": "bielorussie",
+  "subjectId": "belarus",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "bruxelles",
+  "subjectId": "brussels",
   "predicate": "capital_of",
-  "targetId": "belgique"
- },
- {
-  "subjectId": "belgique",
-  "predicate": "located_in",
-  "targetId": "europe"
+  "targetId": "belgium"
  },
  {
   "subjectId": "sarajevo",
   "predicate": "capital_of",
-  "targetId": "bosnie-herzegovine"
+  "targetId": "bosnia-and-herzegovina"
  },
  {
-  "subjectId": "bosnie-herzegovine",
+  "subjectId": "bosnia-and-herzegovina",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
   "subjectId": "sofia",
   "predicate": "capital_of",
-  "targetId": "bulgarie"
+  "targetId": "bulgaria"
  },
  {
-  "subjectId": "bulgarie",
+  "subjectId": "bulgaria",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
   "subjectId": "zagreb",
   "predicate": "capital_of",
-  "targetId": "croatie"
+  "targetId": "croatia"
  },
  {
-  "subjectId": "croatie",
+  "subjectId": "croatia",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
   "subjectId": "prague",
   "predicate": "capital_of",
-  "targetId": "tchequie"
+  "targetId": "czechia"
  },
  {
-  "subjectId": "tchequie",
-  "predicate": "located_in",
-  "targetId": "europe"
- },
- {
-  "subjectId": "copenhague",
+  "subjectId": "copenhagen",
   "predicate": "capital_of",
-  "targetId": "danemark"
- },
- {
-  "subjectId": "danemark",
-  "predicate": "located_in",
-  "targetId": "europe"
+  "targetId": "denmark"
  },
  {
   "subjectId": "tallinn",
   "predicate": "capital_of",
-  "targetId": "estonie"
+  "targetId": "estonia"
  },
  {
-  "subjectId": "estonie",
+  "subjectId": "estonia",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
   "subjectId": "helsinki",
   "predicate": "capital_of",
-  "targetId": "finlande"
+  "targetId": "finland"
  },
  {
-  "subjectId": "finlande",
+  "subjectId": "finland",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
   "subjectId": "paris",
   "predicate": "capital_of",
-  "targetId": "la-france"
- },
- {
-  "subjectId": "la-france",
-  "predicate": "located_in",
-  "targetId": "europe"
+  "targetId": "france"
  },
  {
   "subjectId": "berlin",
   "predicate": "capital_of",
-  "targetId": "allemagne"
+  "targetId": "germany"
  },
  {
-  "subjectId": "allemagne",
-  "predicate": "located_in",
-  "targetId": "europe"
- },
- {
-  "subjectId": "athenes",
+  "subjectId": "athens",
   "predicate": "capital_of",
-  "targetId": "grece"
- },
- {
-  "subjectId": "grece",
-  "predicate": "located_in",
-  "targetId": "europe"
+  "targetId": "greece"
  },
  {
   "subjectId": "budapest",
   "predicate": "capital_of",
-  "targetId": "hongrie"
- },
- {
-  "subjectId": "hongrie",
-  "predicate": "located_in",
-  "targetId": "europe"
+  "targetId": "hungary"
  },
  {
   "subjectId": "reykjavik",
   "predicate": "capital_of",
-  "targetId": "islande"
+  "targetId": "iceland"
  },
  {
-  "subjectId": "islande",
+  "subjectId": "iceland",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
   "subjectId": "dublin",
   "predicate": "capital_of",
-  "targetId": "irlande"
- },
- {
-  "subjectId": "irlande",
-  "predicate": "located_in",
-  "targetId": "europe"
+  "targetId": "ireland"
  },
  {
   "subjectId": "rome",
   "predicate": "capital_of",
-  "targetId": "italie"
- },
- {
-  "subjectId": "italie",
-  "predicate": "located_in",
-  "targetId": "europe"
+  "targetId": "italy"
  },
  {
   "subjectId": "riga",
   "predicate": "capital_of",
-  "targetId": "lettonie"
+  "targetId": "latvia"
  },
  {
-  "subjectId": "lettonie",
+  "subjectId": "latvia",
   "predicate": "located_in",
   "targetId": "europe"
  },
@@ -727,40 +632,40 @@
  {
   "subjectId": "vilnius",
   "predicate": "capital_of",
-  "targetId": "lituanie"
+  "targetId": "lithuania"
  },
  {
-  "subjectId": "lituanie",
+  "subjectId": "lithuania",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
   "subjectId": "skopje",
   "predicate": "capital_of",
-  "targetId": "macedoine-du-nord"
+  "targetId": "north-macedonia"
  },
  {
-  "subjectId": "macedoine-du-nord",
+  "subjectId": "north-macedonia",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "valette",
+  "subjectId": "valletta",
   "predicate": "capital_of",
-  "targetId": "malte"
+  "targetId": "malta"
  },
  {
-  "subjectId": "malte",
+  "subjectId": "malta",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
   "subjectId": "chisinau",
   "predicate": "capital_of",
-  "targetId": "moldavie"
+  "targetId": "moldova"
  },
  {
-  "subjectId": "moldavie",
+  "subjectId": "moldova",
   "predicate": "located_in",
   "targetId": "europe"
  },
@@ -777,192 +682,152 @@
  {
   "subjectId": "amsterdam",
   "predicate": "capital_of",
-  "targetId": "pays-bas"
- },
- {
-  "subjectId": "pays-bas",
-  "predicate": "located_in",
-  "targetId": "europe"
+  "targetId": "netherlands"
  },
  {
   "subjectId": "oslo",
   "predicate": "capital_of",
-  "targetId": "norvege"
+  "targetId": "norway"
  },
  {
-  "subjectId": "norvege",
-  "predicate": "located_in",
-  "targetId": "europe"
- },
- {
-  "subjectId": "varsovie",
+  "subjectId": "warsaw",
   "predicate": "capital_of",
-  "targetId": "pologne"
+  "targetId": "poland"
  },
  {
-  "subjectId": "pologne",
-  "predicate": "located_in",
-  "targetId": "europe"
- },
- {
-  "subjectId": "lisbonne",
+  "subjectId": "lisbon",
   "predicate": "capital_of",
   "targetId": "portugal"
  },
  {
-  "subjectId": "portugal",
-  "predicate": "located_in",
-  "targetId": "europe"
- },
- {
-  "subjectId": "bucarest",
+  "subjectId": "bucharest",
   "predicate": "capital_of",
-  "targetId": "roumanie"
+  "targetId": "romania"
  },
  {
-  "subjectId": "roumanie",
+  "subjectId": "romania",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
   "subjectId": "belgrade",
   "predicate": "capital_of",
-  "targetId": "serbie"
+  "targetId": "serbia"
  },
  {
-  "subjectId": "serbie",
+  "subjectId": "serbia",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
   "subjectId": "bratislava",
   "predicate": "capital_of",
-  "targetId": "slovaquie"
+  "targetId": "slovakia"
  },
  {
-  "subjectId": "slovaquie",
+  "subjectId": "slovakia",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
   "subjectId": "ljubljana",
   "predicate": "capital_of",
-  "targetId": "slovenie"
+  "targetId": "slovenia"
  },
  {
-  "subjectId": "slovenie",
+  "subjectId": "slovenia",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
   "subjectId": "madrid",
   "predicate": "capital_of",
-  "targetId": "espagne"
- },
- {
-  "subjectId": "espagne",
-  "predicate": "located_in",
-  "targetId": "europe"
+  "targetId": "spain"
  },
  {
   "subjectId": "stockholm",
   "predicate": "capital_of",
-  "targetId": "suede"
+  "targetId": "sweden"
  },
  {
-  "subjectId": "suede",
-  "predicate": "located_in",
-  "targetId": "europe"
- },
- {
-  "subjectId": "berne",
+  "subjectId": "bern",
   "predicate": "capital_of",
-  "targetId": "suisse"
+  "targetId": "switzerland"
  },
  {
-  "subjectId": "suisse",
+  "subjectId": "switzerland",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "kiev",
+  "subjectId": "kyiv",
   "predicate": "capital_of",
   "targetId": "ukraine"
  },
  {
-  "subjectId": "ukraine",
-  "predicate": "located_in",
-  "targetId": "europe"
- },
- {
   "subjectId": "london",
   "predicate": "capital_of",
-  "targetId": "royaume-uni"
- },
- {
-  "subjectId": "royaume-uni",
-  "predicate": "located_in",
-  "targetId": "europe"
+  "targetId": "united-kingdom"
  },
  {
   "subjectId": "nicosie",
   "predicate": "capital_of",
-  "targetId": "chypre"
+  "targetId": "cyprus"
  },
  {
   "subjectId": "moscow",
   "predicate": "capital_of",
-  "targetId": "la-russie"
+  "targetId": "russia"
  },
  {
-  "subjectId": "kaboul",
+  "subjectId": "kabul",
   "predicate": "capital_of",
   "targetId": "afghanistan"
  },
  {
   "subjectId": "afghanistan",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "erevan",
+  "subjectId": "yerevan",
   "predicate": "capital_of",
-  "targetId": "armenie"
+  "targetId": "armenia"
  },
  {
-  "subjectId": "bakou",
+  "subjectId": "baku",
   "predicate": "capital_of",
-  "targetId": "azerbaidjan"
+  "targetId": "azerbaijan"
  },
  {
   "subjectId": "manama",
   "predicate": "capital_of",
-  "targetId": "bahrein"
+  "targetId": "bahrain"
  },
  {
-  "subjectId": "bahrein",
+  "subjectId": "bahrain",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "dacca",
+  "subjectId": "dhaka",
   "predicate": "capital_of",
   "targetId": "bangladesh"
  },
  {
   "subjectId": "bangladesh",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "thimphou",
+  "subjectId": "thimphu",
   "predicate": "capital_of",
-  "targetId": "bhoutan"
+  "targetId": "bhutan"
  },
  {
-  "subjectId": "bhoutan",
+  "subjectId": "bhutan",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "bandar-seri-begawan",
@@ -972,67 +837,47 @@
  {
   "subjectId": "brunei",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "phnom-penh",
   "predicate": "capital_of",
-  "targetId": "cambodge"
+  "targetId": "cambodia"
  },
  {
-  "subjectId": "cambodge",
-  "predicate": "located_in",
-  "targetId": "asie"
- },
- {
-  "subjectId": "pekin",
+  "subjectId": "beijing",
   "predicate": "capital_of",
-  "targetId": "la-chine"
+  "targetId": "china"
  },
  {
-  "subjectId": "la-chine",
-  "predicate": "located_in",
-  "targetId": "asie"
- },
- {
-  "subjectId": "tbilissi",
+  "subjectId": "tbilisi",
   "predicate": "capital_of",
-  "targetId": "georgie"
+  "targetId": "georgia-country"
  },
  {
   "subjectId": "new-delhi",
   "predicate": "capital_of",
-  "targetId": "linde"
- },
- {
-  "subjectId": "linde",
-  "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "india"
  },
  {
   "subjectId": "jakarta",
   "predicate": "capital_of",
-  "targetId": "indonesie"
+  "targetId": "indonesia"
  },
  {
-  "subjectId": "teheran",
+  "subjectId": "tehran",
   "predicate": "capital_of",
   "targetId": "iran"
  },
  {
   "subjectId": "iran",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "bagdad",
+  "subjectId": "baghdad",
   "predicate": "capital_of",
-  "targetId": "irak"
- },
- {
-  "subjectId": "irak",
-  "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "iraq"
  },
  {
   "subjectId": "jerusalem",
@@ -1040,29 +885,19 @@
   "targetId": "israel"
  },
  {
-  "subjectId": "israel",
-  "predicate": "located_in",
-  "targetId": "asie"
- },
- {
   "subjectId": "tokyo",
   "predicate": "capital_of",
-  "targetId": "le-japon"
- },
- {
-  "subjectId": "le-japon",
-  "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "japan"
  },
  {
   "subjectId": "amman",
   "predicate": "capital_of",
-  "targetId": "jordanie"
+  "targetId": "jordan"
  },
  {
-  "subjectId": "jordanie",
+  "subjectId": "jordan",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "astana",
@@ -1070,14 +905,14 @@
   "targetId": "kazakhstan"
  },
  {
-  "subjectId": "bichkek",
+  "subjectId": "bishkek",
   "predicate": "capital_of",
-  "targetId": "kirghizistan"
+  "targetId": "kyrgyzstan"
  },
  {
-  "subjectId": "kirghizistan",
+  "subjectId": "kyrgyzstan",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "vientiane",
@@ -1087,27 +922,22 @@
  {
   "subjectId": "laos",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "beyrouth",
+  "subjectId": "beirut",
   "predicate": "capital_of",
-  "targetId": "liban"
+  "targetId": "lebanon"
  },
  {
-  "subjectId": "liban",
+  "subjectId": "lebanon",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "kuala-lumpur",
   "predicate": "capital_of",
-  "targetId": "malaisie"
- },
- {
-  "subjectId": "malaisie",
-  "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "malaysia"
  },
  {
   "subjectId": "male",
@@ -1117,57 +947,57 @@
  {
   "subjectId": "maldives",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "oulan-bator",
+  "subjectId": "ulaanbaatar",
   "predicate": "capital_of",
-  "targetId": "mongolie"
+  "targetId": "mongolia"
  },
  {
-  "subjectId": "mongolie",
+  "subjectId": "mongolia",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "naypyidaw",
   "predicate": "capital_of",
-  "targetId": "birmanie"
+  "targetId": "myanmar"
  },
  {
-  "subjectId": "birmanie",
+  "subjectId": "myanmar",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "katmandou",
+  "subjectId": "kathmandu",
   "predicate": "capital_of",
   "targetId": "nepal"
  },
  {
   "subjectId": "nepal",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "pyongyang",
   "predicate": "capital_of",
-  "targetId": "coree-du-nord"
+  "targetId": "north-korea"
  },
  {
-  "subjectId": "coree-du-nord",
+  "subjectId": "north-korea",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "mascate",
+  "subjectId": "muscat",
   "predicate": "capital_of",
   "targetId": "oman"
  },
  {
   "subjectId": "oman",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "islamabad",
@@ -1175,19 +1005,14 @@
   "targetId": "pakistan"
  },
  {
-  "subjectId": "pakistan",
-  "predicate": "located_in",
-  "targetId": "asie"
- },
- {
-  "subjectId": "manille",
+  "subjectId": "manila",
   "predicate": "capital_of",
   "targetId": "philippines"
  },
  {
   "subjectId": "philippines",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "doha",
@@ -1197,27 +1022,27 @@
  {
   "subjectId": "qatar",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "riyad",
+  "subjectId": "riyadh",
   "predicate": "capital_of",
-  "targetId": "arabie-saoudite"
+  "targetId": "saudi-arabia"
  },
  {
-  "subjectId": "arabie-saoudite",
+  "subjectId": "saudi-arabia",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "seoul",
   "predicate": "capital_of",
-  "targetId": "coree-du-sud"
+  "targetId": "south-korea"
  },
  {
-  "subjectId": "coree-du-sud",
+  "subjectId": "south-korea",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "colombo",
@@ -1225,19 +1050,14 @@
   "targetId": "sri-lanka"
  },
  {
-  "subjectId": "sri-lanka",
-  "predicate": "located_in",
-  "targetId": "asie"
- },
- {
-  "subjectId": "damas",
+  "subjectId": "damascus",
   "predicate": "capital_of",
-  "targetId": "syrie"
+  "targetId": "syria"
  },
  {
-  "subjectId": "syrie",
+  "subjectId": "syria",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "taipei",
@@ -1245,44 +1065,39 @@
   "targetId": "taiwan"
  },
  {
-  "subjectId": "taiwan",
-  "predicate": "located_in",
-  "targetId": "asie"
- },
- {
-  "subjectId": "douchanbe",
+  "subjectId": "dushanbe",
   "predicate": "capital_of",
-  "targetId": "tadjikistan"
+  "targetId": "tajikistan"
  },
  {
-  "subjectId": "tadjikistan",
+  "subjectId": "tajikistan",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "bangkok",
   "predicate": "capital_of",
-  "targetId": "thailande"
+  "targetId": "thailand"
  },
  {
-  "subjectId": "thailande",
+  "subjectId": "thailand",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "dili",
   "predicate": "capital_of",
-  "targetId": "timor-oriental"
+  "targetId": "east-timor"
  },
  {
-  "subjectId": "timor-oriental",
+  "subjectId": "east-timor",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "ankara",
   "predicate": "capital_of",
-  "targetId": "turquie"
+  "targetId": "turkey"
  },
  {
   "subjectId": "achgabat",
@@ -1292,37 +1107,27 @@
  {
   "subjectId": "turkmenistan",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "abou-dabi",
+  "subjectId": "abu-dhabi",
   "predicate": "capital_of",
-  "targetId": "emirats-arabes-unis"
+  "targetId": "united-arab-emirates"
  },
  {
-  "subjectId": "emirats-arabes-unis",
-  "predicate": "located_in",
-  "targetId": "asie"
- },
- {
-  "subjectId": "tachkent",
+  "subjectId": "tashkent",
   "predicate": "capital_of",
-  "targetId": "ouzbekistan"
+  "targetId": "uzbekistan"
  },
  {
-  "subjectId": "ouzbekistan",
+  "subjectId": "uzbekistan",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "hanoi",
   "predicate": "capital_of",
-  "targetId": "viet-nam"
- },
- {
-  "subjectId": "viet-nam",
-  "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "vietnam"
  },
  {
   "subjectId": "sanaa",
@@ -1332,7 +1137,7 @@
  {
   "subjectId": "yemen",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "ottawa",
@@ -1340,29 +1145,14 @@
   "targetId": "canada"
  },
  {
-  "subjectId": "canada",
-  "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
- },
- {
-  "subjectId": "washington",
+  "subjectId": "washington-city",
   "predicate": "capital_of",
-  "targetId": "etats-unis"
- },
- {
-  "subjectId": "etats-unis",
-  "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "united-states"
  },
  {
   "subjectId": "mexico-city",
   "predicate": "capital_of",
-  "targetId": "mexique"
- },
- {
-  "subjectId": "mexique",
-  "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "mexico"
  },
  {
   "subjectId": "belmopan",
@@ -1372,7 +1162,7 @@
  {
   "subjectId": "belize",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
   "subjectId": "san-jose",
@@ -1382,17 +1172,17 @@
  {
   "subjectId": "costa-rica",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
   "subjectId": "san-salvador",
   "predicate": "capital_of",
-  "targetId": "salvador"
+  "targetId": "el-salvador"
  },
  {
-  "subjectId": "salvador",
+  "subjectId": "el-salvador",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
   "subjectId": "tegucigalpa",
@@ -1402,7 +1192,7 @@
  {
   "subjectId": "honduras",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
   "subjectId": "managua",
@@ -1412,17 +1202,17 @@
  {
   "subjectId": "nicaragua",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
-  "subjectId": "saint-john-s",
+  "subjectId": "st-johns-antigua",
   "predicate": "capital_of",
-  "targetId": "antigua-et-barbuda"
+  "targetId": "antigua-and-barbuda"
  },
  {
-  "subjectId": "antigua-et-barbuda",
+  "subjectId": "antigua-and-barbuda",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
   "subjectId": "nassau",
@@ -1432,57 +1222,52 @@
  {
   "subjectId": "bahamas",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
   "subjectId": "bridgetown",
   "predicate": "capital_of",
-  "targetId": "barbade"
+  "targetId": "barbados"
  },
  {
-  "subjectId": "barbade",
+  "subjectId": "barbados",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
-  "subjectId": "havane",
+  "subjectId": "havana",
   "predicate": "capital_of",
   "targetId": "cuba"
  },
  {
-  "subjectId": "cuba",
-  "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
- },
- {
   "subjectId": "roseau",
   "predicate": "capital_of",
-  "targetId": "dominique"
+  "targetId": "dominica"
  },
  {
-  "subjectId": "dominique",
+  "subjectId": "dominica",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
-  "subjectId": "saint-domingue",
+  "subjectId": "santo-domingo",
   "predicate": "capital_of",
-  "targetId": "republique-dominicaine"
+  "targetId": "dominican-republic"
  },
  {
-  "subjectId": "republique-dominicaine",
+  "subjectId": "dominican-republic",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
-  "subjectId": "saint-georges",
+  "subjectId": "st-georges",
   "predicate": "capital_of",
-  "targetId": "grenade-country"
+  "targetId": "grenada"
  },
  {
-  "subjectId": "grenade-country",
+  "subjectId": "grenada",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
   "subjectId": "port-au-prince",
@@ -1492,107 +1277,92 @@
  {
   "subjectId": "haiti",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
   "subjectId": "kingston",
   "predicate": "capital_of",
-  "targetId": "jamaique"
+  "targetId": "jamaica"
  },
  {
-  "subjectId": "jamaique",
+  "subjectId": "jamaica",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
   "subjectId": "basseterre",
   "predicate": "capital_of",
-  "targetId": "saint-christophe-et-nieves"
+  "targetId": "saint-kitts-and-nevis"
  },
  {
-  "subjectId": "saint-christophe-et-nieves",
+  "subjectId": "saint-kitts-and-nevis",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
   "subjectId": "castries",
   "predicate": "capital_of",
-  "targetId": "sainte-lucie"
+  "targetId": "saint-lucia"
  },
  {
-  "subjectId": "sainte-lucie",
+  "subjectId": "saint-lucia",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
   "subjectId": "kingstown",
   "predicate": "capital_of",
-  "targetId": "saint-vincent-et-les-grenadines"
+  "targetId": "saint-vincent-and-the-grenadines"
  },
  {
-  "subjectId": "saint-vincent-et-les-grenadines",
+  "subjectId": "saint-vincent-and-the-grenadines",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
-  "subjectId": "port-d-espagne",
+  "subjectId": "port-of-spain",
   "predicate": "capital_of",
-  "targetId": "trinite-et-tobago"
+  "targetId": "trinidad-and-tobago"
  },
  {
-  "subjectId": "trinite-et-tobago",
+  "subjectId": "trinidad-and-tobago",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
   "subjectId": "buenos-aires",
   "predicate": "capital_of",
-  "targetId": "argentine"
- },
- {
-  "subjectId": "argentine",
-  "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
+  "targetId": "argentina"
  },
  {
   "subjectId": "brasilia",
   "predicate": "capital_of",
-  "targetId": "bresil"
+  "targetId": "brazil"
  },
  {
-  "subjectId": "bresil",
-  "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
- },
- {
-  "subjectId": "santiago-du-chili",
+  "subjectId": "santiago",
   "predicate": "capital_of",
-  "targetId": "chili"
- },
- {
-  "subjectId": "chili",
-  "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
+  "targetId": "chile"
  },
  {
   "subjectId": "bogota",
   "predicate": "capital_of",
-  "targetId": "colombie"
+  "targetId": "colombia"
  },
  {
-  "subjectId": "colombie",
+  "subjectId": "colombia",
   "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
+  "targetId": "south-america"
  },
  {
   "subjectId": "quito",
   "predicate": "capital_of",
-  "targetId": "lequateur"
+  "targetId": "ecuador"
  },
  {
-  "subjectId": "lequateur",
+  "subjectId": "ecuador",
   "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
+  "targetId": "south-america"
  },
  {
   "subjectId": "georgetown",
@@ -1602,7 +1372,7 @@
  {
   "subjectId": "guyana",
   "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
+  "targetId": "south-america"
  },
  {
   "subjectId": "asuncion",
@@ -1612,17 +1382,12 @@
  {
   "subjectId": "paraguay",
   "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
+  "targetId": "south-america"
  },
  {
   "subjectId": "lima",
   "predicate": "capital_of",
-  "targetId": "le-perou"
- },
- {
-  "subjectId": "le-perou",
-  "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
+  "targetId": "peru"
  },
  {
   "subjectId": "paramaribo",
@@ -1632,7 +1397,7 @@
  {
   "subjectId": "suriname",
   "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
+  "targetId": "south-america"
  },
  {
   "subjectId": "montevideo",
@@ -1642,7 +1407,7 @@
  {
   "subjectId": "uruguay",
   "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
+  "targetId": "south-america"
  },
  {
   "subjectId": "caracas",
@@ -1652,57 +1417,47 @@
  {
   "subjectId": "venezuela",
   "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
- },
- {
-  "subjectId": "canberra",
-  "predicate": "capital_of",
-  "targetId": "laustralie"
- },
- {
-  "subjectId": "laustralie",
-  "predicate": "located_in",
-  "targetId": "oceanie"
+  "targetId": "south-america"
  },
  {
   "subjectId": "wellington",
   "predicate": "capital_of",
-  "targetId": "nouvelle-zelande"
+  "targetId": "new-zealand"
  },
  {
-  "subjectId": "nouvelle-zelande",
+  "subjectId": "new-zealand",
   "predicate": "located_in",
-  "targetId": "oceanie"
+  "targetId": "oceania"
  },
  {
   "subjectId": "port-moresby",
   "predicate": "capital_of",
-  "targetId": "papouasie-nouvelle-guinee"
+  "targetId": "papua-new-guinea"
  },
  {
-  "subjectId": "papouasie-nouvelle-guinee",
+  "subjectId": "papua-new-guinea",
   "predicate": "located_in",
-  "targetId": "oceanie"
+  "targetId": "oceania"
  },
  {
   "subjectId": "suva",
   "predicate": "capital_of",
-  "targetId": "fidji"
+  "targetId": "fiji"
  },
  {
-  "subjectId": "fidji",
+  "subjectId": "fiji",
   "predicate": "located_in",
-  "targetId": "oceanie"
+  "targetId": "oceania"
  },
  {
   "subjectId": "honiara",
   "predicate": "capital_of",
-  "targetId": "iles-salomon"
+  "targetId": "solomon-islands"
  },
  {
-  "subjectId": "iles-salomon",
+  "subjectId": "solomon-islands",
   "predicate": "located_in",
-  "targetId": "oceanie"
+  "targetId": "oceania"
  },
  {
   "subjectId": "port-vila",
@@ -1712,7 +1467,7 @@
  {
   "subjectId": "vanuatu",
   "predicate": "located_in",
-  "targetId": "oceanie"
+  "targetId": "oceania"
  },
  {
   "subjectId": "apia",
@@ -1722,17 +1477,17 @@
  {
   "subjectId": "samoa",
   "predicate": "located_in",
-  "targetId": "oceanie"
+  "targetId": "oceania"
  },
  {
-  "subjectId": "nuku-alofa",
+  "subjectId": "nukualofa",
   "predicate": "capital_of",
   "targetId": "tonga"
  },
  {
   "subjectId": "tonga",
   "predicate": "located_in",
-  "targetId": "oceanie"
+  "targetId": "oceania"
  },
  {
   "subjectId": "funafuti",
@@ -1742,17 +1497,17 @@
  {
   "subjectId": "tuvalu",
   "predicate": "located_in",
-  "targetId": "oceanie"
+  "targetId": "oceania"
  },
  {
-  "subjectId": "tarawa-sud",
+  "subjectId": "south-tarawa",
   "predicate": "capital_of",
   "targetId": "kiribati"
  },
  {
   "subjectId": "kiribati",
   "predicate": "located_in",
-  "targetId": "oceanie"
+  "targetId": "oceania"
  },
  {
   "subjectId": "yaren",
@@ -1762,37 +1517,37 @@
  {
   "subjectId": "nauru",
   "predicate": "located_in",
-  "targetId": "oceanie"
+  "targetId": "oceania"
  },
  {
   "subjectId": "ngerulmud",
   "predicate": "capital_of",
-  "targetId": "palaos"
+  "targetId": "palau"
  },
  {
-  "subjectId": "palaos",
+  "subjectId": "palau",
   "predicate": "located_in",
-  "targetId": "oceanie"
+  "targetId": "oceania"
  },
  {
   "subjectId": "majuro",
   "predicate": "capital_of",
-  "targetId": "iles-marshall"
+  "targetId": "marshall-islands"
  },
  {
-  "subjectId": "iles-marshall",
+  "subjectId": "marshall-islands",
   "predicate": "located_in",
-  "targetId": "oceanie"
+  "targetId": "oceania"
  },
  {
   "subjectId": "palikir",
   "predicate": "capital_of",
-  "targetId": "micronesie"
+  "targetId": "micronesia"
  },
  {
-  "subjectId": "micronesie",
+  "subjectId": "micronesia",
   "predicate": "located_in",
-  "targetId": "oceanie"
+  "targetId": "oceania"
  },
  {
   "subjectId": "montgomery",
@@ -1805,7 +1560,7 @@
   "targetId": "alaska"
  },
  {
-  "subjectId": "phoenix",
+  "subjectId": "phoenix-city",
   "predicate": "capital_of",
   "targetId": "arizona"
  },
@@ -1817,7 +1572,7 @@
  {
   "subjectId": "sacramento",
   "predicate": "capital_of",
-  "targetId": "californie"
+  "targetId": "california"
  },
  {
   "subjectId": "denver",
@@ -1837,17 +1592,17 @@
  {
   "subjectId": "tallahassee",
   "predicate": "capital_of",
-  "targetId": "floride"
+  "targetId": "florida"
  },
  {
   "subjectId": "atlanta",
   "predicate": "capital_of",
-  "targetId": "etat-de-georgie"
+  "targetId": "georgia-us-state"
  },
  {
   "subjectId": "honolulu",
   "predicate": "capital_of",
-  "targetId": "hawai"
+  "targetId": "hawaii"
  },
  {
   "subjectId": "boise",
@@ -1882,7 +1637,7 @@
  {
   "subjectId": "baton-rouge",
   "predicate": "capital_of",
-  "targetId": "louisiane"
+  "targetId": "louisiana"
  },
  {
   "subjectId": "augusta",
@@ -1947,7 +1702,7 @@
  {
   "subjectId": "santa-fe",
   "predicate": "capital_of",
-  "targetId": "nouveau-mexique"
+  "targetId": "new-mexico"
  },
  {
   "subjectId": "albany",
@@ -1957,12 +1712,12 @@
  {
   "subjectId": "raleigh",
   "predicate": "capital_of",
-  "targetId": "caroline-du-nord"
+  "targetId": "north-carolina"
  },
  {
   "subjectId": "bismarck",
   "predicate": "capital_of",
-  "targetId": "dakota-du-nord"
+  "targetId": "north-dakota"
  },
  {
   "subjectId": "columbus",
@@ -1982,7 +1737,7 @@
  {
   "subjectId": "harrisburg",
   "predicate": "capital_of",
-  "targetId": "pennsylvanie"
+  "targetId": "pennsylvania"
  },
  {
   "subjectId": "providence",
@@ -1992,12 +1747,12 @@
  {
   "subjectId": "columbia",
   "predicate": "capital_of",
-  "targetId": "caroline-du-sud"
+  "targetId": "south-carolina"
  },
  {
-  "subjectId": "pierre-city",
+  "subjectId": "pierre",
   "predicate": "capital_of",
-  "targetId": "dakota-du-sud"
+  "targetId": "south-dakota"
  },
  {
   "subjectId": "nashville",
@@ -2022,7 +1777,7 @@
  {
   "subjectId": "richmond",
   "predicate": "capital_of",
-  "targetId": "virginie"
+  "targetId": "virginia"
  },
  {
   "subjectId": "olympia-city",
@@ -2032,7 +1787,7 @@
  {
   "subjectId": "charleston",
   "predicate": "capital_of",
-  "targetId": "virginie-occidentale"
+  "targetId": "west-virginia"
  },
  {
   "subjectId": "madison",
@@ -2050,11 +1805,6 @@
   "targetId": "alberta"
  },
  {
-  "subjectId": "victoria",
-  "predicate": "capital_of",
-  "targetId": "la-colombie-britannique"
- },
- {
   "subjectId": "winnipeg",
   "predicate": "capital_of",
   "targetId": "manitoba"
@@ -2062,27 +1812,22 @@
  {
   "subjectId": "fredericton",
   "predicate": "capital_of",
-  "targetId": "le-nouveau-brunswick"
+  "targetId": "new-brunswick"
  },
  {
-  "subjectId": "st-john-s",
+  "subjectId": "st-johns-newfoundland",
   "predicate": "capital_of",
-  "targetId": "terre-neuve-aujourdhui-terre-neuve-et-labrador"
+  "targetId": "newfoundland-and-labrador"
  },
  {
   "subjectId": "halifax",
   "predicate": "capital_of",
-  "targetId": "nouvelle-ecosse"
+  "targetId": "nova-scotia"
  },
  {
   "subjectId": "yellowknife",
   "predicate": "capital_of",
-  "targetId": "les-territoires-du-nord-ouest"
- },
- {
-  "subjectId": "iqaluit",
-  "predicate": "capital_of",
-  "targetId": "le-nunavut"
+  "targetId": "northwest-territories"
  },
  {
   "subjectId": "toronto",
@@ -2092,12 +1837,12 @@
  {
   "subjectId": "charlottetown",
   "predicate": "capital_of",
-  "targetId": "lile-du-prince-edouard"
+  "targetId": "prince-edward-island"
  },
  {
-  "subjectId": "quebec",
+  "subjectId": "quebec-city",
   "predicate": "capital_of",
-  "targetId": "le-quebec"
+  "targetId": "quebec"
  },
  {
   "subjectId": "regina",
@@ -2107,6 +1852,6 @@
  {
   "subjectId": "whitehorse",
   "predicate": "capital_of",
-  "targetId": "le-yukon"
+  "targetId": "yukon"
  }
 ]

@@ -39,7 +39,7 @@
  },
  {
   "path": "media/8699357a4f3dc01e49af8af3.jpg",
-  "subjectId": "golden-gate-bridge-building-or-site",
+  "subjectId": "golden-gate-bridge",
   "questionIds": [
    "architecture-san-francisco",
    "architecture-le-golden-gate-bridge"
@@ -54,7 +54,7 @@
  },
  {
   "path": "media/6a3450691badd174d73c1d9f.jpg",
-  "subjectId": "le-perou",
+  "subjectId": "machu-picchu",
   "questionIds": [
    "architecture-le-perou",
    "architecture-le-site-du-machu-picchu"
@@ -62,7 +62,7 @@
  },
  {
   "path": "media/2e10d1e34df83290b4297094.jpg",
-  "subjectId": "la-chine",
+  "subjectId": "great-wall-of-china",
   "questionIds": [
    "architecture-la-chine",
    "architecture-la-grande-muraille-de-chine"
@@ -70,7 +70,7 @@
  },
  {
   "path": "media/935e1b1b14488059c9aad3cc.jpg",
-  "subjectId": "lile-de-paques",
+  "subjectId": "moai",
   "questionIds": [
    "architecture-lile-de-paques",
    "arts-les-moai"
@@ -78,7 +78,7 @@
  },
  {
   "path": "media/b6c788b97809e95884377619.jpg",
-  "subjectId": "shah-jahan",
+  "subjectId": "taj-mahal",
   "questionIds": [
    "architecture-shah-jahan",
    "architecture-le-taj-mahal",
@@ -87,7 +87,7 @@
  },
  {
   "path": "media/7c145f514f775472708aed3c.jpg",
-  "subjectId": "cambodge",
+  "subjectId": "angkor-wat",
   "questionIds": [
    "architecture-cambodge",
    "architecture-angkor-vat"
@@ -95,7 +95,7 @@
  },
  {
   "path": "media/4a4187890b0580c8b2ea862b.jpg",
-  "subjectId": "ming-et-qing",
+  "subjectId": "forbidden-city",
   "questionIds": [
    "architecture-ming-et-qing",
    "architecture-la-cite-interdite",
@@ -104,7 +104,7 @@
  },
  {
   "path": "media/b51df54e43c39c0aec749c66.jpg",
-  "subjectId": "spectacles-et-combats",
+  "subjectId": "colosseum",
   "questionIds": [
    "architecture-spectacles-et-combats",
    "architecture-le-colisee",
@@ -113,7 +113,7 @@
  },
  {
   "path": "media/4f3f030b75015f4921a02505.jpg",
-  "subjectId": "un-clocher",
+  "subjectId": "leaning-tower-of-pisa",
   "questionIds": [
    "architecture-un-clocher",
    "architecture-la-tour-penchee-de-pise"
@@ -121,7 +121,7 @@
  },
  {
   "path": "media/08580910839f9dfced02bcdf.jpg",
-  "subjectId": "grenade",
+  "subjectId": "alhambra",
   "questionIds": [
    "architecture-grenade",
    "architecture-lalhambra",
@@ -130,7 +130,7 @@
  },
  {
   "path": "media/f692bbd28f3d0ef99dce4064.jpg",
-  "subjectId": "jorn-utzon",
+  "subjectId": "sydney-opera-house",
   "questionIds": [
    "architecture-jorn-utzon",
    "architecture-lopera-de-sydney",
@@ -146,7 +146,7 @@
  },
  {
   "path": "media/cfd214f98eb1a86e1d01e439.jpg",
-  "subjectId": "frank-lloyd-wright",
+  "subjectId": "solomon-r-guggenheim-museum",
   "questionIds": [
    "architecture-frank-lloyd-wright",
    "architecture-le-musee-guggenheim-de-new-york"
@@ -168,7 +168,7 @@
  },
  {
   "path": "media/e21d8f6817cc5c203745cdc0.jpg",
-  "subjectId": "notre-dame-de-paris-building-or-site",
+  "subjectId": "notre-dame-de-paris",
   "questionIds": [
    "architecture-notre-dame-de-paris"
   ]
@@ -189,7 +189,7 @@
  },
  {
   "path": "media/8d385812125d9ad812afe970.jpg",
-  "subjectId": "laocoon",
+  "subjectId": "laocoon-and-his-sons",
   "questionIds": [
    "arts-laocoon",
    "arts-laocoon-et-ses-fils"
@@ -204,7 +204,7 @@
  },
  {
   "path": "media/19170a76808466244878e757.jpg",
-  "subjectId": "gustav-klimt",
+  "subjectId": "the-kiss-klimt",
   "questionIds": [
    "arts-gustav-klimt",
    "arts-le-baiser-de-gustav-klimt"
@@ -219,14 +219,14 @@
  },
  {
   "path": "media/dd136286dc6f416fe79596da.jpg",
-  "subjectId": "edward-hopper",
+  "subjectId": "nighthawks",
   "questionIds": [
    "arts-edward-hopper"
   ]
  },
  {
   "path": "media/79c369d759ba02dfd2e4a06d.jpg",
-  "subjectId": "edouard-manet",
+  "subjectId": "olympia-painting",
   "questionIds": [
    "arts-edouard-manet",
    "arts-olympia-dedouard-manet"
@@ -242,7 +242,7 @@
  },
  {
   "path": "media/41affcacb483273ff48d5ead.jpg",
-  "subjectId": "edgar-degas",
+  "subjectId": "little-dancer-of-fourteen-years",
   "questionIds": [
    "arts-edgar-degas",
    "arts-la-petite-danseuse-de-quatorze-ans"
@@ -250,7 +250,7 @@
  },
  {
   "path": "media/4f7cdbc1da4cc4a2a9920ae6.jpg",
-  "subjectId": "auguste-renoir",
+  "subjectId": "bal-du-moulin-de-la-galette",
   "questionIds": [
    "arts-auguste-renoir",
    "arts-bal-du-moulin-de-la-galette"
@@ -258,14 +258,14 @@
  },
  {
   "path": "media/a2759458dbc9cf1150ddc8b5.jpg",
-  "subjectId": "vincent-van-gogh",
+  "subjectId": "the-starry-night",
   "questionIds": [
    "arts-vincent-van-gogh-1"
   ]
  },
  {
   "path": "media/be7710ade6b8486af612211c.jpg",
-  "subjectId": "theodore-gericault",
+  "subjectId": "the-raft-of-the-medusa",
   "questionIds": [
    "arts-theodore-gericault",
    "arts-le-radeau-de-la-meduse"
@@ -280,14 +280,14 @@
  },
  {
   "path": "media/6f1a0c80ad62afda389c5f3a.jpg",
-  "subjectId": "johannes-vermeer",
+  "subjectId": "girl-with-a-pearl-earring",
   "questionIds": [
    "arts-johannes-vermeer"
   ]
  },
  {
   "path": "media/9165f9a4b826063ad548ced7.jpg",
-  "subjectId": "grant-wood",
+  "subjectId": "american-gothic",
   "questionIds": [
    "arts-grant-wood",
    "arts-american-gothic"
@@ -302,14 +302,14 @@
  },
  {
   "path": "media/d9f3f5f2d7680959c38c9537.jpg",
-  "subjectId": "diego-velazquez",
+  "subjectId": "las-meninas",
   "questionIds": [
    "arts-diego-velazquez"
   ]
  },
  {
   "path": "media/b38a8b6f0c3b439505f37b35.jpg",
-  "subjectId": "rembrandt",
+  "subjectId": "the-night-watch",
   "questionIds": [
    "arts-rembrandt",
    "arts-la-ronde-de-nuit"
@@ -317,7 +317,7 @@
  },
  {
   "path": "media/c561a581c8179fe18270e947.jpg",
-  "subjectId": "limpressionnisme",
+  "subjectId": "impression-sunrise",
   "questionIds": [
    "arts-limpressionnisme",
    "arts-impression-soleil-levant"
@@ -325,7 +325,7 @@
  },
  {
   "path": "media/dbca2f16b195f6e83feb98d4.jpg",
-  "subjectId": "le-moma-a-new-york",
+  "subjectId": "the-starry-night",
   "questionIds": [
    "arts-le-moma-a-new-york",
    "arts-la-nuit-etoilee"
@@ -333,7 +333,7 @@
  },
  {
   "path": "media/7dcafd61444d9f0c8d263aab.jpg",
-  "subjectId": "leonard-de-vinci",
+  "subjectId": "mona-lisa",
   "questionIds": [
    "arts-leonard-de-vinci",
    "arts-la-joconde"
@@ -348,7 +348,7 @@
  },
  {
   "path": "media/9c0c5fd8f63a6d89143bbae0.jpg",
-  "subjectId": "marguerite-therese",
+  "subjectId": "las-meninas",
   "questionIds": [
    "arts-marguerite-therese",
    "arts-les-menines"
@@ -356,7 +356,7 @@
  },
  {
   "path": "media/4e3463e3c43e19d123d8c5e6.jpg",
-  "subjectId": "michelangelo",
+  "subjectId": "david",
   "questionIds": [
    "arts-michel-ange",
    "arts-le-david-de-michel-ange"
@@ -364,7 +364,7 @@
  },
  {
   "path": "media/1034d2a003e7f1220e0f0598.jpg",
-  "subjectId": "le-louvre",
+  "subjectId": "venus-de-milo",
   "questionIds": [
    "arts-le-louvre",
    "arts-la-venus-de-milo"
@@ -372,7 +372,7 @@
  },
  {
   "path": "media/8db2c8e633d7e34aa360d00a.jpg",
-  "subjectId": "nike",
+  "subjectId": "winged-victory-of-samothrace",
   "questionIds": [
    "arts-nike",
    "arts-la-victoire-de-samothrace"
@@ -380,7 +380,7 @@
  },
  {
   "path": "media/309da28ef6f2f50238dda475.jpg",
-  "subjectId": "hokusai",
+  "subjectId": "the-great-wave-off-kanagawa",
   "questionIds": [
    "arts-hokusai",
    "arts-la-grande-vague-de-kanagawa"
@@ -395,7 +395,7 @@
  },
  {
   "path": "media/0b4ced252683fab1a89c4e85.jpg",
-  "subjectId": "auguste-rodin",
+  "subjectId": "the-thinker",
   "questionIds": [
    "arts-auguste-rodin-2",
    "arts-le-penseur-de-rodin"
@@ -467,70 +467,70 @@
  },
  {
   "path": "media/83ed365f35fe7401e1647c42.png",
-  "subjectId": "assoupi",
+  "subjectId": "dozing",
   "questionIds": [
    "langue-francaise-assoupi"
   ]
  },
  {
   "path": "media/e8b6e7cfc7d21935195bde44.png",
-  "subjectId": "assurer",
+  "subjectId": "to-ensure",
   "questionIds": [
    "langue-francaise-assurer"
   ]
  },
  {
   "path": "media/4ae62e66b0c5dc3b5498e9b9.png",
-  "subjectId": "demonter",
+  "subjectId": "to-dismantle",
   "questionIds": [
    "langue-francaise-demonter"
   ]
  },
  {
   "path": "media/53ad602b4a1cf506400721dc.png",
-  "subjectId": "derouter",
+  "subjectId": "to-divert",
   "questionIds": [
    "langue-francaise-derouter"
   ]
  },
  {
   "path": "media/dca5f0c50bbf4e61cc23da6a.png",
-  "subjectId": "entrecouper",
+  "subjectId": "to-interrupt",
   "questionIds": [
    "langue-francaise-entrecouper"
   ]
  },
  {
   "path": "media/c0bc5b4faa0b769d5c1611a0.png",
-  "subjectId": "gambader",
+  "subjectId": "to-frolic",
   "questionIds": [
    "langue-francaise-gambader"
   ]
  },
  {
   "path": "media/10541d08c648a3554906004f.png",
-  "subjectId": "grommeler",
+  "subjectId": "to-grumble",
   "questionIds": [
    "langue-francaise-grommeler"
   ]
  },
  {
   "path": "media/f57abd841d69f65d5743f86f.png",
-  "subjectId": "raccourcir",
+  "subjectId": "to-shorten",
   "questionIds": [
    "langue-francaise-raccourcir"
   ]
  },
  {
   "path": "media/820fda2c40350f48ce74879a.png",
-  "subjectId": "souhaiter",
+  "subjectId": "to-wish",
   "questionIds": [
    "langue-francaise-souhaiter"
   ]
  },
  {
   "path": "media/ae97ddb2b31126db24b60b52.png",
-  "subjectId": "epancher",
+  "subjectId": "to-pour-out",
   "questionIds": [
    "langue-francaise-epancher"
   ]
@@ -544,14 +544,14 @@
  },
  {
   "path": "media/2fe9503a13bf6db5a307a6e5.png",
-  "subjectId": "andorre-la-vieille",
+  "subjectId": "andorra-la-vella",
   "questionIds": [
    "geographie-andorre-la-vieille"
   ]
  },
  {
   "path": "media/01b64189910bb3994d8ba646.png",
-  "subjectId": "beyrouth",
+  "subjectId": "beirut",
   "questionIds": [
    "geographie-beyrouth"
   ]
@@ -565,7 +565,7 @@
  },
  {
   "path": "media/6281db1d7b06098e1670018f.png",
-  "subjectId": "bucarest",
+  "subjectId": "bucharest",
   "questionIds": [
    "geographie-bucarest"
   ]
@@ -579,7 +579,7 @@
  },
  {
   "path": "media/37aec070cf6f4251396f3b12.png",
-  "subjectId": "lisbonne",
+  "subjectId": "lisbon",
   "questionIds": [
    "geographie-lisbonne-1"
   ]
@@ -607,252 +607,252 @@
  },
  {
   "path": "media/06c6e823c9aa112e23b93038.png",
-  "subjectId": "singapour",
+  "subjectId": "singapore",
   "questionIds": [
    "geographie-singapour"
   ]
  },
  {
   "path": "media/55c8b932e2982da892a8c54b.png",
-  "subjectId": "sucre",
+  "subjectId": "sugar",
   "questionIds": [
    "geographie-sucre"
   ]
  },
  {
   "path": "media/018df688ae482739d7bccf07.png",
-  "subjectId": "varsovie",
+  "subjectId": "warsaw",
   "questionIds": [
    "geographie-varsovie"
   ]
  },
  {
   "path": "media/b8f2cd5cbe9598e7a50da5b8.png",
-  "subjectId": "arrete-ton-char",
+  "subjectId": "stop-your-chariot",
   "questionIds": [
    "langue-francaise-arrete-ton-char"
   ]
  },
  {
   "path": "media/c8278757b3f2f229d3730e75.png",
-  "subjectId": "avoir-du-coeur-au-ventre",
+  "subjectId": "to-have-heart-in-the-belly",
   "questionIds": [
    "langue-francaise-avoir-du-coeur-au-ventre"
   ]
  },
  {
   "path": "media/a42ec85ee99dff5bddf97f8e.png",
-  "subjectId": "avoir-un-chat-dans-la-gorge",
+  "subjectId": "to-have-a-cat-in-the-throat",
   "questionIds": [
    "langue-francaise-avoir-un-chat-dans-la-gorge"
   ]
  },
  {
   "path": "media/1ad96fd52c7cff739ab39011.png",
-  "subjectId": "bete-comme-ses-pieds",
+  "subjectId": "dumb-as-his-feet",
   "questionIds": [
    "langue-francaise-bete-comme-ses-pieds"
   ]
  },
  {
   "path": "media/faebce25259c5a549610fcb0.png",
-  "subjectId": "cest-pas-la-mer-a-boire",
+  "subjectId": "its-not-the-sea-to-drink",
   "questionIds": [
    "langue-francaise-cest-pas-la-mer-a-boire"
   ]
  },
  {
   "path": "media/1e9af252692bd76186b0a69f.png",
-  "subjectId": "couter-les-yeux-de-la-tete",
+  "subjectId": "to-cost-the-eyes-out-of-ones-head",
   "questionIds": [
    "langue-francaise-couter-les-yeux-de-la-tete"
   ]
  },
  {
   "path": "media/ee734181403ffc7950350844.png",
-  "subjectId": "devorer-des-yeux",
+  "subjectId": "to-devour-with-ones-eyes",
   "questionIds": [
    "langue-francaise-devorer-des-yeux"
   ]
  },
  {
   "path": "media/ad4a223ddabafb647924d3b9.png",
-  "subjectId": "filer-a-langlaise",
+  "subjectId": "to-slip-away-english-style",
   "questionIds": [
    "langue-francaise-filer-a-langlaise"
   ]
  },
  {
   "path": "media/692ec6b38cc69020a7650edd.png",
-  "subjectId": "jeter-un-oeil",
+  "subjectId": "to-have-a-look",
   "questionIds": [
    "langue-francaise-jeter-un-oeil"
   ]
  },
  {
   "path": "media/e5702cb32eaef875a38cb3f9.png",
-  "subjectId": "lhabit-ne-fait-pas-le-moine",
+  "subjectId": "the-habit-does-not-make-the-monk",
   "questionIds": [
    "langue-francaise-lhabit-ne-fait-pas-le-moine"
   ]
  },
  {
   "path": "media/05d4b732c5ceb009c7f1888d.png",
-  "subjectId": "la-goutte-qui-fait-deborder-le-vase",
+  "subjectId": "the-drop-that-makes-the-vase-overflow",
   "questionIds": [
    "langue-francaise-la-goutte-qui-fait-deborder-le-vase"
   ]
  },
  {
   "path": "media/a1e24aa0ae8105d5d84edbdd.png",
-  "subjectId": "laver-son-linge-sale-en-famille",
+  "subjectId": "to-wash-ones-dirty-laundry-among-the-family",
   "questionIds": [
    "langue-francaise-laver-son-linge-sale-en-famille"
   ]
  },
  {
   "path": "media/ceb85ea1076e6643be5491af.png",
-  "subjectId": "le-jeu-en-vaut-la-chandelle",
+  "subjectId": "the-game-is-worth-the-candle",
   "questionIds": [
    "langue-francaise-le-jeu-en-vaut-la-chandelle"
   ]
  },
  {
   "path": "media/53c96a7d2394c38cde584c6b.png",
-  "subjectId": "le-silence-est-dor",
+  "subjectId": "silence-is-golden",
   "questionIds": [
    "langue-francaise-le-silence-est-dor"
   ]
  },
  {
   "path": "media/9ebc64eb1fb4204a11158a5f.png",
-  "subjectId": "mettre-les-bouchees-doubles",
+  "subjectId": "to-double-down",
   "questionIds": [
    "langue-francaise-mettre-les-bouchees-doubles"
   ]
  },
  {
   "path": "media/56bf9e66405630b3cf0b53ae.png",
-  "subjectId": "mieux-vaut-rire-que-pleurer",
+  "subjectId": "better-to-laugh-than-to-cry",
   "questionIds": [
    "langue-francaise-mieux-vaut-rire-que-pleurer"
   ]
  },
  {
   "path": "media/df0760cc9755d49d600cc84e.png",
-  "subjectId": "ne-pas-y-aller-par-quatre-chemins",
+  "subjectId": "not-to-beat-around-the-bush",
   "questionIds": [
    "langue-francaise-ne-pas-y-aller-par-quatre-chemins"
   ]
  },
  {
   "path": "media/cfd4ce48ec99c9d5376f30ed.png",
-  "subjectId": "pas-de-quoi-fouetter-un-chat",
+  "subjectId": "nothing-to-make-a-fuss-about",
   "questionIds": [
    "langue-francaise-pas-de-quoi-fouetter-un-chat"
   ]
  },
  {
   "path": "media/dec3f7d99aff21e05afd70ce.png",
-  "subjectId": "avoir-les-yeux-plus-gros-que-le-ventre",
+  "subjectId": "to-have-eyes-bigger-than-the-stomach",
   "questionIds": [
    "langue-francaise-avoir-les-yeux-plus-gros-que-le-ventre"
   ]
  },
  {
   "path": "media/a457200260d5f729c0257fb3.png",
-  "subjectId": "poser-un-lapin",
+  "subjectId": "to-stand-someone-up",
   "questionIds": [
    "langue-francaise-poser-un-lapin"
   ]
  },
  {
   "path": "media/9616bf96e1f809551a776a8a.png",
-  "subjectId": "quand-les-poules-auront-des-dents",
+  "subjectId": "when-hens-have-teeth",
   "questionIds": [
    "langue-francaise-quand-les-poules-auront-des-dents"
   ]
  },
  {
   "path": "media/0aa6c8ac2d40b705b24f8448.png",
-  "subjectId": "qui-dort-dine",
+  "subjectId": "he-who-sleeps-dines",
   "questionIds": [
    "langue-francaise-qui-dort-dine"
   ]
  },
  {
   "path": "media/e498f8b93b047b528a3430e2.png",
-  "subjectId": "qui-va-piano-va-sano",
+  "subjectId": "he-who-goes-slowly-goes-safely",
   "questionIds": [
    "langue-francaise-qui-va-piano-va-sano"
   ]
  },
  {
   "path": "media/2a2ae7cf16f208a4aa76d9bb.png",
-  "subjectId": "raconter-des-salades",
+  "subjectId": "to-tell-tall-tales",
   "questionIds": [
    "langue-francaise-raconter-des-salades"
   ]
  },
  {
   "path": "media/99665980a56a8f53e45776c4.png",
-  "subjectId": "sans-queue-ni-tete",
+  "subjectId": "without-rhyme-or-reason",
   "questionIds": [
    "langue-francaise-sans-queue-ni-tete"
   ]
  },
  {
   "path": "media/904b2b00ea2e75215065fba2.png",
-  "subjectId": "sauter-du-coq-a-lane",
+  "subjectId": "to-jump-from-one-subject-to-another",
   "questionIds": [
    "langue-francaise-sauter-du-coq-a-lane"
   ]
  },
  {
   "path": "media/0dcf4eff505c21902e924d3a.png",
-  "subjectId": "se-faire-rouler-dans-la-farine",
+  "subjectId": "to-be-duped",
   "questionIds": [
    "langue-francaise-se-faire-rouler-dans-la-farine"
   ]
  },
  {
   "path": "media/2aaa0498814f136c82babb5d.png",
-  "subjectId": "se-meler-de-ses-oignons",
+  "subjectId": "to-mind-your-own-business",
   "questionIds": [
    "langue-francaise-se-meler-de-ses-oignons"
   ]
  },
  {
   "path": "media/38a71123621c32654b22c01e.png",
-  "subjectId": "tire-a-quatre-epingles",
+  "subjectId": "pinned-up-with-four-pins",
   "questionIds": [
    "langue-francaise-tire-a-quatre-epingles"
   ]
  },
  {
   "path": "media/0531502d8d08cf41b7d7e885.png",
-  "subjectId": "tomber-dans-les-pommes",
+  "subjectId": "to-fall-in-the-apples",
   "questionIds": [
    "langue-francaise-tomber-dans-les-pommes"
   ]
  },
  {
   "path": "media/289a0cc9da01476f9ed86314.png",
-  "subjectId": "tourner-autour-du-pot",
+  "subjectId": "to-go-around-the-pot",
   "questionIds": [
    "langue-francaise-tourner-autour-du-pot"
   ]
  },
  {
   "path": "media/e4178502f717041ff02eb102.png",
-  "subjectId": "une-faim-de-loup",
+  "subjectId": "a-wolfs-hunger",
   "questionIds": [
    "langue-francaise-une-faim-de-loup"
   ]
  },
  {
   "path": "media/98e3c04746731c9500864418.png",
-  "subjectId": "etre-haut-comme-trois-pommes",
+  "subjectId": "to-be-three-apples-high",
   "questionIds": [
    "langue-francaise-etre-haut-comme-trois-pommes"
   ]
@@ -866,35 +866,35 @@
  },
  {
   "path": "media/4eb37dca191a97731095bca6.png",
-  "subjectId": "lappel-de-la-foret",
+  "subjectId": "the-call-of-the-wild",
   "questionIds": [
    "litterature-lappel-de-la-foret"
   ]
  },
  {
   "path": "media/05f0679e7ae55c81587b5589.png",
-  "subjectId": "lodyssee",
+  "subjectId": "the-odyssey",
   "questionIds": [
    "litterature-lodyssee"
   ]
  },
  {
   "path": "media/9ed26fbea589fc977b78988a.png",
-  "subjectId": "le-decameron",
+  "subjectId": "the-decameron",
   "questionIds": [
    "litterature-le-decameron"
   ]
  },
  {
   "path": "media/e1416056e7fe05c4b333113b.png",
-  "subjectId": "le-meilleur-des-mondes",
+  "subjectId": "brave-new-world",
   "questionIds": [
    "litterature-le-meilleur-des-mondes"
   ]
  },
  {
   "path": "media/86ad4e9890a606566d6acfcd.png",
-  "subjectId": "les-mille-et-une-nuits",
+  "subjectId": "one-thousand-and-one-nights",
   "questionIds": [
    "litterature-les-mille-et-une-nuits"
   ]
@@ -908,42 +908,42 @@
  },
  {
   "path": "media/384abb0d870de92ab20c88a5.png",
-  "subjectId": "les-quatre-filles-du-docteur-march",
+  "subjectId": "little-women",
   "questionIds": [
    "litterature-les-quatre-filles-du-docteur-march"
   ]
  },
  {
   "path": "media/772851924e95e4ef0d4cc209.png",
-  "subjectId": "orgueil-et-prejuges",
+  "subjectId": "pride-and-prejudice",
   "questionIds": [
    "litterature-orgueil-et-prejuges"
   ]
  },
  {
   "path": "media/d3cca3a4dbffa9e6c217608e.png",
-  "subjectId": "pour-qui-sonne-le-glas",
+  "subjectId": "for-whom-the-bell-tolls",
   "questionIds": [
    "litterature-pour-qui-sonne-le-glas"
   ]
  },
  {
   "path": "media/8d4e246fa2db8aed7d07f383.png",
-  "subjectId": "a-la-recherche-du-temps-perdu",
+  "subjectId": "in-search-of-lost-time",
   "questionIds": [
    "litterature-a-la-recherche-du-temps-perdu-1"
   ]
  },
  {
   "path": "media/7070489fd266f032bb8196eb.png",
-  "subjectId": "cyclope",
+  "subjectId": "cyclops",
   "questionIds": [
    "logique-et-enigmes-cyclope"
   ]
  },
  {
   "path": "media/83b84301c02e14b37a68203c.png",
-  "subjectId": "grand-prix-de-formule-1",
+  "subjectId": "formula-one-grand-prix",
   "questionIds": [
    "logique-et-enigmes-grand-prix-de-formule-1"
   ]
@@ -957,91 +957,91 @@
  },
  {
   "path": "media/54526cd051bc90f526580f1d.png",
-  "subjectId": "moufette",
+  "subjectId": "skunk",
   "questionIds": [
    "logique-et-enigmes-moufette"
   ]
  },
  {
   "path": "media/dc38c3ddbcec7508d6e1fd9e.png",
-  "subjectId": "panthere",
+  "subjectId": "panther",
   "questionIds": [
    "logique-et-enigmes-panthere"
   ]
  },
  {
   "path": "media/dd6d7e4d7c94af3bd98999bf.png",
-  "subjectId": "pharaon",
+  "subjectId": "pharaoh",
   "questionIds": [
    "logique-et-enigmes-pharaon"
   ]
  },
  {
   "path": "media/a36b60fd6c3412fe3e34add6.png",
-  "subjectId": "ordinateur",
+  "subjectId": "computer",
   "questionIds": [
    "logique-et-enigmes-ordinateur"
   ]
  },
  {
   "path": "media/5c596e0d2df8e0f306a58254.png",
-  "subjectId": "shampoing",
+  "subjectId": "shampoo",
   "questionIds": [
    "logique-et-enigmes-shampoing"
   ]
  },
  {
   "path": "media/8b60227f3c4fbbba16f9acc8.png",
-  "subjectId": "arc-en-ciel-fictional-character",
+  "subjectId": "rainbow",
   "questionIds": [
    "logique-et-enigmes-arc-en-ciel"
   ]
  },
  {
   "path": "media/eafdd2b624636786db5af411.png",
-  "subjectId": "ascenseur",
+  "subjectId": "elevator",
   "questionIds": [
    "logique-et-enigmes-ascenseur"
   ]
  },
  {
   "path": "media/9d132f4a1991a6237b7f928b.png",
-  "subjectId": "cafe-au-lait",
+  "subjectId": "coffee-with-milk",
   "questionIds": [
    "logique-et-enigmes-cafe-au-lait"
   ]
  },
  {
   "path": "media/43d27dba07626bdcaeace165.png",
-  "subjectId": "caravane",
+  "subjectId": "caravan",
   "questionIds": [
    "logique-et-enigmes-caravane"
   ]
  },
  {
   "path": "media/a51c7e53848f2b37392a25b1.png",
-  "subjectId": "carnaval",
+  "subjectId": "carnival",
   "questionIds": [
    "logique-et-enigmes-carnaval"
   ]
  },
  {
   "path": "media/d0a8971f60baab346e5b93ad.png",
-  "subjectId": "champignon",
+  "subjectId": "mushroom",
   "questionIds": [
    "logique-et-enigmes-champignon"
   ]
  },
  {
   "path": "media/be6ab48ee73f9d362ab35b97.png",
-  "subjectId": "gribouillis",
+  "subjectId": "scribble",
   "questionIds": [
    "logique-et-enigmes-gribouillis"
   ]
  },
  {
   "path": "media/0200c21610492646e02c1a12.png",
-  "subjectId": "immeuble",
+  "subjectId": "building",
   "questionIds": [
    "logique-et-enigmes-immeuble"
   ]
@@ -1055,35 +1055,35 @@
  },
  {
   "path": "media/2a22282e781b399ea4c52726.png",
-  "subjectId": "pierre",
+  "subjectId": "stone",
   "questionIds": [
    "logique-et-enigmes-pierre"
   ]
  },
  {
   "path": "media/3b845dab1de18a77db0d9de5.png",
-  "subjectId": "avoir-les-deux-pieds-dans-la-meme-bottine",
+  "subjectId": "to-have-both-feet-in-the-same-boot",
   "questionIds": [
    "langue-francaise-avoir-les-deux-pieds-dans-la-meme"
   ]
  },
  {
   "path": "media/6da0d69d61d424d23b98c97c.png",
-  "subjectId": "capote",
+  "subjectId": "capsized",
   "questionIds": [
    "langue-francaise-capote"
   ]
  },
  {
   "path": "media/82899bb9b05da9f96d50987a.png",
-  "subjectId": "dispendieux",
+  "subjectId": "expensive",
   "questionIds": [
    "langue-francaise-dispendieux"
   ]
  },
  {
   "path": "media/8c153458f93bd3fdcaaabb82.png",
-  "subjectId": "lache-pas-la-patate",
+  "subjectId": "dont-let-go-of-the-potato",
   "questionIds": [
    "langue-francaise-lache-pas-la-patate"
   ]
@@ -1104,56 +1104,56 @@
  },
  {
   "path": "media/4e73309938eda293f6afb81a.png",
-  "subjectId": "pas-de-chicanes-dans-la-cabane",
+  "subjectId": "no-quarrels-in-the-cabin",
   "questionIds": [
    "langue-francaise-pas-de-chicanes-dans-la-cabane"
   ]
  },
  {
   "path": "media/650a2a32f4811d40ebf484c3.png",
-  "subjectId": "sacrer-son-camp",
+  "subjectId": "to-clear-off",
   "questionIds": [
    "langue-francaise-sacrer-son-camp"
   ]
  },
  {
   "path": "media/4211dbb25a7ff5b359e9fb24.png",
-  "subjectId": "se-dorer-la-couenne-au-soleil",
+  "subjectId": "to-bask-in-the-sun",
   "questionIds": [
    "langue-francaise-se-dorer-la-couenne-au-soleil"
   ]
  },
  {
   "path": "media/76ca37af037c4822ac5b8065.png",
-  "subjectId": "se-faire-passer-un-sapin",
+  "subjectId": "to-get-a-telling-off",
   "questionIds": [
    "langue-francaise-se-faire-passer-un-sapin"
   ]
  },
  {
   "path": "media/2d8bffd0bad71d9b191f9b4e.png",
-  "subjectId": "tire-toi-une-buche",
+  "subjectId": "pull-up-a-log",
   "questionIds": [
    "langue-francaise-tire-toi-une-buche"
   ]
  },
  {
   "path": "media/aa15e034655620999e118be4.png",
-  "subjectId": "tomber-des-clous",
+  "subjectId": "to-fall-from-the-nails",
   "questionIds": [
    "langue-francaise-tomber-des-clous"
   ]
  },
  {
   "path": "media/ba263630036e32f6510191f5.png",
-  "subjectId": "etre-dans-les-patates",
+  "subjectId": "to-be-in-the-potatoes",
   "questionIds": [
    "langue-francaise-etre-dans-les-patates"
   ]
  },
  {
   "path": "media/59cc60766000a9c190f2597f.png",
-  "subjectId": "etre-vite-sur-ses-patins",
+  "subjectId": "to-be-quick-on-ones-skates",
   "questionIds": [
    "langue-francaise-etre-vite-sur-ses-patins"
   ]
@@ -1167,7 +1167,7 @@
  },
  {
   "path": "media/29e0a7d15931d08b5d725d56.png",
-  "subjectId": "ho-chi-minh-ville",
+  "subjectId": "ho-chi-minh-city",
   "questionIds": [
    "geographie-ho-chi-minh-ville"
   ]
@@ -1251,7 +1251,7 @@
  },
  {
   "path": "media/caesar-arles-user-choice.png",
-  "subjectId": "buste-darles-presume-representer-jules-cesar",
+  "subjectId": "julius-caesar",
   "questionIds": [
    "histoire-jules-cesar"
   ]
@@ -1377,7 +1377,7 @@
  },
  {
   "path": "media/eed428553bf2400671b3c7f0.png",
-  "subjectId": "addis-abeba",
+  "subjectId": "addis-ababa",
   "questionIds": [
    "geographie-addis-abeba"
   ]
@@ -1391,7 +1391,7 @@
  },
  {
   "path": "media/580b401add1467942dfb44ab.png",
-  "subjectId": "kaboul",
+  "subjectId": "kabul",
   "questionIds": [
    "geographie-kaboul"
   ]
@@ -1450,7 +1450,7 @@
  },
  {
   "path": "media/24aed2d248d8df83941ef7da.jpg",
-  "subjectId": "legypte-antique",
+  "subjectId": "giza-pyramid-complex",
   "questionIds": [
    "histoire-legypte-antique",
    "geographie-gizeh-pres-du-caire"
@@ -1486,7 +1486,7 @@
  },
  {
   "path": "media/c5b430cd28c1a7a5ed53e19c.png",
-  "subjectId": "milou",
+  "subjectId": "snowy",
   "questionIds": [
    "bd-et-manga-milou"
   ]
@@ -1514,14 +1514,14 @@
  },
  {
   "path": "media/02eab6b3d75c20f098a43ee4.png",
-  "subjectId": "capitaine-haddock",
+  "subjectId": "captain-haddock",
   "questionIds": [
    "bd-et-manga-haddock"
   ]
  },
  {
   "path": "media/a821a165cf5bc6069ebbf9ba.jpg",
-  "subjectId": "la-guitare",
+  "subjectId": "guitar",
   "questionIds": [
    "musique-la-guitare-1",
    "musique-une-guitare",
@@ -1531,7 +1531,7 @@
  },
  {
   "path": "media/73510d1d66c8be7b714951e1.jpg",
-  "subjectId": "tchaikovski",
+  "subjectId": "mute-swan",
   "questionIds": [
    "musique-tchaikovski",
    "nature-le-cygne-tubercule"
@@ -1553,21 +1553,21 @@
  },
  {
   "path": "media/3d166b9eadf2765aad6d94ed.jpg",
-  "subjectId": "une-baguette",
+  "subjectId": "a-baguette",
   "questionIds": [
    "cuisine-une-baguette"
   ]
  },
  {
   "path": "media/f69be190457230612327f6db.jpg",
-  "subjectId": "le-tiramisu",
+  "subjectId": "tiramisu",
   "questionIds": [
    "cuisine-le-tiramisu"
   ]
  },
  {
   "path": "media/d3ef26009ee9992f8b123373.jpg",
-  "subjectId": "la-feve-de-cacao",
+  "subjectId": "cocoa-bean",
   "questionIds": [
    "cuisine-la-feve-de-cacao"
   ]
@@ -1595,7 +1595,7 @@
  },
  {
   "path": "media/2f8b4886e8ce181eae71c909.jpg",
-  "subjectId": "cinderella",
+  "subjectId": "cinderella-fictional-character",
   "questionIds": [
    "cinema-cendrillon"
   ]
@@ -1616,7 +1616,7 @@
  },
  {
   "path": "media/3c38098406fc1a038a46ccb8.jpg",
-  "subjectId": "jacques-cartier",
+  "subjectId": "saint-lawrence-river",
   "questionIds": [
    "histoire-jacques-cartier",
    "geographie-le-fleuve-saint-laurent"
@@ -1632,7 +1632,7 @@
  },
  {
   "path": "media/9382dea90a6021c3acafc527.png",
-  "subjectId": "lantarctique",
+  "subjectId": "antarctica",
   "questionIds": [
    "geographie-lantarctique",
    "histoire-roald-amundsen"
@@ -1647,14 +1647,14 @@
  },
  {
   "path": "media/f5c085aad6741e0cb03ef684.png",
-  "subjectId": "saint-marin",
+  "subjectId": "san-marino",
   "questionIds": [
    "geographie-saint-marin"
   ]
  },
  {
   "path": "media/2e63036c1ef8fd58e8172b86.jpg",
-  "subjectId": "le-mont-rushmore",
+  "subjectId": "mount-rushmore",
   "questionIds": [
    "histoire-le-mont-rushmore"
   ]
@@ -1682,7 +1682,7 @@
  },
  {
   "path": "media/fdd7117dcc74a01c6cb3b45f.jpg",
-  "subjectId": "le-mur-de-berlin",
+  "subjectId": "berlin-wall",
   "questionIds": [
    "histoire-le-mur-de-berlin"
   ]
@@ -1703,14 +1703,14 @@
  },
  {
   "path": "media/a8a4ca7a7a832c050aeed815.jpg",
-  "subjectId": "un-papillon",
+  "subjectId": "a-butterfly",
   "questionIds": [
    "nature-un-papillon"
   ]
  },
  {
   "path": "media/87fe62b2ffc5a9104bb3c3c0.jpg",
-  "subjectId": "un-accordeon",
+  "subjectId": "an-accordion",
   "questionIds": [
    "musique-un-accordeon"
   ]
@@ -1731,7 +1731,7 @@
  },
  {
   "path": "media/638edd8d6550c4f7bab544ed.png",
-  "subjectId": "quatre",
+  "subjectId": "four",
   "questionIds": [
    "logique-et-enigmes-quatre"
   ]
@@ -1773,7 +1773,7 @@
  },
  {
   "path": "media/3eb22f2e9ebef7bf7ca21a3c.jpg",
-  "subjectId": "ostrich-close-up",
+  "subjectId": "ostrich",
   "questionIds": [
    "nature-lautruche"
   ]
@@ -1787,7 +1787,7 @@
  },
  {
   "path": "media/bfe0e27b64422613a5bb6dc3.png",
-  "subjectId": "les-beatles",
+  "subjectId": "the-beatles",
   "questionIds": [
    "musique-les-beatles"
   ]
@@ -1857,7 +1857,7 @@
  },
  {
   "path": "media/10915677d6b12f36022a7589.png",
-  "subjectId": "panoramix",
+  "subjectId": "getafix",
   "questionIds": [
    "bd-et-manga-panoramix"
   ]
@@ -1871,7 +1871,7 @@
  },
  {
   "path": "media/gaston-universe.png",
-  "subjectId": "gaston-lagaffe",
+  "subjectId": "gaston-lagaffe-fictional-character",
   "questionIds": [
    "bd-et-manga-gaston-lagaffe"
   ]
@@ -1885,14 +1885,14 @@
  },
  {
   "path": "media/64e51b13ff1b8d7f68453ea7.jpg",
-  "subjectId": "une-pizza",
+  "subjectId": "a-pizza",
   "questionIds": [
    "cuisine-une-pizza"
   ]
  },
  {
   "path": "media/9540c3deff43dfe048692dce.jpg",
-  "subjectId": "le-sushi",
+  "subjectId": "sushi",
   "questionIds": [
    "cuisine-le-sushi"
   ]
@@ -1906,7 +1906,7 @@
  },
  {
   "path": "media/475f0691d0cefb06e57f95f5.jpg",
-  "subjectId": "coccinella-septempunctata",
+  "subjectId": "seven-spot-ladybird",
   "questionIds": [
    "nature-une-coccinelle"
   ]
@@ -1920,14 +1920,14 @@
  },
  {
   "path": "media/4a528bcb0547e2f92fe62cfe.png",
-  "subjectId": "un-violon",
+  "subjectId": "a-violin",
   "questionIds": [
    "musique-un-violon"
   ]
  },
  {
   "path": "media/45e12a9ab4751fe4b000aa2a.jpg",
-  "subjectId": "une-harpe",
+  "subjectId": "a-harp",
   "questionIds": [
    "musique-une-harpe"
   ]
@@ -2074,7 +2074,7 @@
  },
  {
   "path": "media/e3df25c2d318d12876e16fe2.jpg",
-  "subjectId": "sonic",
+  "subjectId": "hedgehog",
   "questionIds": [
    "jeux-video-sonic",
    "nature-le-herisson"
@@ -2110,7 +2110,7 @@
  },
  {
   "path": "media/a13829fb9974025194906d9a.jpg",
-  "subjectId": "horse-in-tall-grass",
+  "subjectId": "horse",
   "questionIds": [
    "nature-le-cheval"
   ]
@@ -2124,14 +2124,14 @@
  },
  {
   "path": "media/sperm-whale-noaa-profile.png",
-  "subjectId": "cachalot",
+  "subjectId": "sperm-whale",
   "questionIds": [
    "nature-le-cachalot"
   ]
  },
  {
   "path": "media/9f07126c25a85eaf442eec09.jpg",
-  "subjectId": "forest",
+  "subjectId": "amazon-rainforest",
   "questionIds": [
    "geographie-la-foret-amazonienne"
   ]
@@ -2348,7 +2348,7 @@
  },
  {
   "path": "media/a96b3b7d8a0a4e91acb50d94.jpg",
-  "subjectId": "hong-kong-skyline-jpg",
+  "subjectId": "hong-kong",
   "questionIds": [
    "geographie-hong-kong"
   ]
@@ -2383,7 +2383,7 @@
  },
  {
   "path": "media/06eb6b3faca17a792e6e364f.jpg",
-  "subjectId": "becassine",
+  "subjectId": "becassine-fictional-character",
   "questionIds": [
    "bd-et-manga-becassine"
   ]
@@ -2404,7 +2404,7 @@
  },
  {
   "path": "media/goofy-single.png",
-  "subjectId": "dingo",
+  "subjectId": "goofy",
   "questionIds": [
    "personnages-disney-dingo"
   ]
@@ -2488,7 +2488,7 @@
  },
  {
   "path": "media/joy-single.jpg",
-  "subjectId": "joie",
+  "subjectId": "joy",
   "questionIds": [
    "personnages-pixar-joie"
   ]
@@ -2551,7 +2551,7 @@
  },
  {
   "path": "media/30509d5e975f19a09a5c2b87.webp",
-  "subjectId": "shazam",
+  "subjectId": "captain-marvel",
   "questionIds": [
    "heros-marvel-captain-marvel"
   ]
@@ -2726,7 +2726,7 @@
  },
  {
   "path": "media/mr-incredible-single.jpg",
-  "subjectId": "m-indestructible",
+  "subjectId": "mr-incredible",
   "questionIds": [
    "personnages-pixar-m-indestructible"
   ]
@@ -3272,7 +3272,7 @@
  },
  {
   "path": "media/3232fd8fa595360d8b0067e4.jpg",
-  "subjectId": "metropolis-building",
+  "subjectId": "edificio-metropolis",
   "questionIds": [
    "architecture-metropolis-building"
   ]
@@ -3335,14 +3335,14 @@
  },
  {
   "path": "media/d48cbd50638a1006c02d5699.jpg",
-  "subjectId": "sacre-coeur-basilica",
+  "subjectId": "basilica-of-the-sacre-c-ur",
   "questionIds": [
    "architecture-sacre-coeur-basilica"
   ]
  },
  {
   "path": "media/625747269e430a0e6fe391f0.jpg",
-  "subjectId": "oresund-bridge",
+  "subjectId": "resund-bridge",
   "questionIds": [
    "architecture-oresund-bridge"
   ]
@@ -3587,7 +3587,7 @@
  },
  {
   "path": "media/bec26a6733acf97b8524312a.jpg",
-  "subjectId": "pantheon-rome",
+  "subjectId": "pantheon",
   "questionIds": [
    "architecture-pantheon-rome"
   ]
@@ -3615,7 +3615,7 @@
  },
  {
   "path": "media/ba5c7435cf1e875ed660885e.jpg",
-  "subjectId": "medusa",
+  "subjectId": "medusa-painting",
   "questionIds": [
    "arts-medusa"
   ]
@@ -3636,7 +3636,7 @@
  },
  {
   "path": "media/6556836348b6f2b65ad5c262.png",
-  "subjectId": "professeur-tournesol",
+  "subjectId": "professor-calculus",
   "questionIds": [
    "bd-et-manga-professeur-tournesol"
   ]
@@ -3664,7 +3664,7 @@
  },
  {
   "path": "media/a5adf01be7647a09d3b29f86.png",
-  "subjectId": "tchang",
+  "subjectId": "chang",
   "questionIds": [
    "bd-et-manga-tchang"
   ]
@@ -3734,14 +3734,14 @@
  },
  {
   "path": "media/d8a26cdfbf2e134435871df6.png",
-  "subjectId": "idefix",
+  "subjectId": "dogmatix",
   "questionIds": [
    "bd-et-manga-idefix"
   ]
  },
  {
   "path": "media/7e53603f9e687f261f078a35.png",
-  "subjectId": "falbala",
+  "subjectId": "panacea",
   "questionIds": [
    "bd-et-manga-falbala"
   ]
@@ -3776,7 +3776,7 @@
  },
  {
   "path": "media/e94f84a62b618d6830c9fe9b.jpg",
-  "subjectId": "krilin",
+  "subjectId": "krillin",
   "questionIds": [
    "bd-et-manga-krilin"
   ]
@@ -3825,7 +3825,7 @@
  },
  {
   "path": "media/0e072d93ee8ec44ed7f270cd.jpg",
-  "subjectId": "tortue-geniale",
+  "subjectId": "master-roshi",
   "questionIds": [
    "bd-et-manga-tortue-geniale"
   ]
@@ -4259,21 +4259,21 @@
  },
  {
   "path": "media/084ed4c5169d03dc913953f3.jpg",
-  "subjectId": "goat-portrait",
+  "subjectId": "goat",
   "questionIds": [
    "nature-la-chevre"
   ]
  },
  {
   "path": "media/d2dc587b95859a10f317fa42.jpg",
-  "subjectId": "domestic-cat-portrait",
+  "subjectId": "domestic-cat",
   "questionIds": [
    "nature-le-chat"
   ]
  },
  {
   "path": "media/42c88135fa5d804765ab7b68.jpg",
-  "subjectId": "mallard-drake",
+  "subjectId": "mallard",
   "questionIds": [
    "nature-le-canard-colvert"
   ]
@@ -4301,7 +4301,7 @@
  },
  {
   "path": "media/5c3c2be0b26efde18af8d57b.jpg",
-  "subjectId": "mikhail-gorbatchev",
+  "subjectId": "mikhail-gorbachev",
   "questionIds": [
    "histoire-mikhail-gorbatchev"
   ]
@@ -4315,63 +4315,63 @@
  },
  {
   "path": "media/solar-eclipse.jpg",
-  "subjectId": "eclipse-solaire-totale-du-8-avril-2024",
+  "subjectId": "solar-eclipse-of-april-8-2024",
   "questionIds": [
    "nature-une-eclipse-solaire-totale"
   ]
  },
  {
   "path": "media/kilauea.jpg",
-  "subjectId": "eruption-du-kilauea",
+  "subjectId": "eruption-of-kilauea",
   "questionIds": [
    "nature-une-eruption-volcanique"
   ]
  },
  {
   "path": "media/geyser.jpg",
-  "subjectId": "eruption-du-geyser-old-faithful",
+  "subjectId": "eruption-of-old-faithful-geyser",
   "questionIds": [
    "nature-le-geyser-old-faithful"
   ]
  },
  {
   "path": "media/smurfette.png",
-  "subjectId": "la-schtroumpfette",
+  "subjectId": "smurfette",
   "questionIds": [
    "bd-et-manga-la-schtroumpfette"
   ]
  },
  {
   "path": "media/grand-smurf.png",
-  "subjectId": "le-grand-schtroumpf",
+  "subjectId": "papa-smurf",
   "questionIds": [
    "bd-et-manga-le-grand-schtroumpf"
   ]
  },
  {
   "path": "media/tornado-touchdown.jpg",
-  "subjectId": "tornade-pres-de-cheyenne-wyoming",
+  "subjectId": "tornado-near-cheyenne-wyoming",
   "questionIds": [
    "nature-une-tornade"
   ]
  },
  {
   "path": "media/glacier-calving.jpg",
-  "subjectId": "velage-du-glacier-columbia",
+  "subjectId": "calving-of-the-columbia-glacier",
   "questionIds": [
    "nature-le-velage-dun-glacier"
   ]
  },
  {
   "path": "media/lunar-eclipse.jpg",
-  "subjectId": "eclipse-lunaire-totale-a-san-jose",
+  "subjectId": "total-lunar-eclipse-in-san-jose",
   "questionIds": [
    "nature-une-eclipse-lunaire-totale"
   ]
  },
  {
   "path": "media/wildfire.jpg",
-  "subjectId": "feu-de-foret-dans-le-parc-national-olympic",
+  "subjectId": "wildfire-in-olympic-national-park",
   "questionIds": [
    "nature-un-feu-de-foret"
   ]
@@ -4385,14 +4385,14 @@
  },
  {
   "path": "media/petit-tonnerre.jpg",
-  "subjectId": "petit-tonnerre",
+  "subjectId": "little-thunder",
   "questionIds": [
    "bd-et-manga-petit-tonnerre"
   ]
  },
  {
   "path": "media/arc-en-ciel.jpg",
-  "subjectId": "arc-en-ciel-fictional-character",
+  "subjectId": "rainbow",
   "questionIds": [
    "bd-et-manga-arc-en-ciel"
   ]
@@ -4420,7 +4420,7 @@
  },
  {
   "path": "media/hurricane-beryl.jpg",
-  "subjectId": "louragan-beryl-vu-depuis-la-station-spatiale-internationale",
+  "subjectId": "hurricane-beryl",
   "questionIds": [
    "nature-un-ouragan"
   ]
@@ -4434,7 +4434,7 @@
  },
  {
   "path": "media/basile.jpg",
-  "subjectId": "basile",
+  "subjectId": "basil",
   "questionIds": [
    "bd-et-manga-basile"
   ]
@@ -4448,14 +4448,14 @@
  },
  {
   "path": "media/boule-bill.jpg",
-  "subjectId": "boule-et-bill-fictional-character-pair",
+  "subjectId": "billy-and-buddy-fictional-character-pair",
   "questionIds": [
    "bd-et-manga-boule-et-bill"
   ]
  },
  {
   "path": "media/valerian-characters.png",
-  "subjectId": "valerian-et-laureline-fictional-character-pair",
+  "subjectId": "valerian-and-laureline-fictional-character-pair",
   "questionIds": [
    "bd-et-manga-valerian-et-laureline"
   ]
@@ -4476,21 +4476,21 @@
  },
  {
   "path": "media/calvin-hobbes.jpg",
-  "subjectId": "calvin-et-hobbes-fictional-character-pair",
+  "subjectId": "calvin-and-hobbes-fictional-character-pair",
   "questionIds": [
    "bd-et-manga-calvin-et-hobbes"
   ]
  },
  {
   "path": "media/spirou-fantasio.jpg",
-  "subjectId": "spirou-et-fantasio-fictional-character-pair",
+  "subjectId": "spirou-and-fantasio-fictional-character-pair",
   "questionIds": [
    "bd-et-manga-spirou-et-fantasio"
   ]
  },
  {
   "path": "media/johan-pirlouit.jpg",
-  "subjectId": "johan-et-pirlouit-fictional-character-pair",
+  "subjectId": "johan-and-peewit-fictional-character-pair",
   "questionIds": [
    "bd-et-manga-johan-et-pirlouit"
   ]
@@ -4504,7 +4504,7 @@
  },
  {
   "path": "media/benoit-brisefer-peyo.png",
-  "subjectId": "benoit-brisefer-fictional-character",
+  "subjectId": "benny-breakiron-fictional-character",
   "questionIds": [
    "bd-et-manga-benoit-brisefer"
   ]
@@ -4553,7 +4553,7 @@
  },
  {
   "path": "media/pirlouit-peyo.png",
-  "subjectId": "pirlouit",
+  "subjectId": "peewit",
   "questionIds": [
    "bd-et-manga-pirlouit"
   ]
@@ -4595,14 +4595,14 @@
  },
  {
   "path": "media/le-scorpion-marini-2dg.jpg",
-  "subjectId": "le-scorpion-fictional-character",
+  "subjectId": "the-scorpion-fictional-character",
   "questionIds": [
    "bd-et-manga-le-scorpion"
   ]
  },
  {
   "path": "media/conan-buscema-2dg.jpg",
-  "subjectId": "conan-le-barbare",
+  "subjectId": "conan-the-barbarian-fictional-character",
   "questionIds": [
    "bd-et-manga-conan"
   ]
@@ -4616,14 +4616,14 @@
  },
  {
   "path": "media/bill-solo-pinterest.jpg",
-  "subjectId": "bill",
+  "subjectId": "buddy",
   "questionIds": [
    "bd-et-manga-bill"
   ]
  },
  {
   "path": "media/boule-solo-dargaud.png",
-  "subjectId": "boule",
+  "subjectId": "billy",
   "questionIds": [
    "bd-et-manga-boule"
   ]
@@ -4644,7 +4644,7 @@
  },
  {
   "path": "media/achille-talon-cutout.png",
-  "subjectId": "achille-talon-fictional-character",
+  "subjectId": "achilles-talon-fictional-character",
   "questionIds": [
    "bd-et-manga-achille-talon"
   ]

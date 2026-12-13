@@ -1,18 +1,18 @@
 [
  {
-  "id": "addis-abeba",
+  "id": "addis-ababa",
   "type": "city",
   "aliases": []
  },
  {
-  "id": "afrique-du-sud",
+  "id": "south-africa",
   "type": "country",
   "aliases": [
    "RSA"
   ]
  },
  {
-  "id": "allemagne",
+  "id": "germany",
   "type": "country",
   "aliases": []
  },
@@ -22,32 +22,32 @@
   "aliases": []
  },
  {
-  "id": "andorre",
+  "id": "andorra",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "andorre-la-vieille",
+  "id": "andorra-la-vella",
   "type": "city",
   "aliases": []
  },
  {
-  "id": "argentine",
+  "id": "argentina",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "athenes",
+  "id": "athens",
   "type": "city",
   "aliases": []
  },
  {
-  "id": "autriche",
+  "id": "austria",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "bagdad",
+  "id": "baghdad",
   "type": "city",
   "aliases": []
  },
@@ -57,7 +57,7 @@
   "aliases": []
  },
  {
-  "id": "belgique",
+  "id": "belgium",
   "type": "country",
   "aliases": []
  },
@@ -67,7 +67,7 @@
   "aliases": []
  },
  {
-  "id": "beyrouth",
+  "id": "beirut",
   "type": "city",
   "aliases": []
  },
@@ -82,17 +82,17 @@
   "aliases": []
  },
  {
-  "id": "bresil",
+  "id": "brazil",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "bruxelles",
+  "id": "brussels",
   "type": "city",
   "aliases": []
  },
  {
-  "id": "bucarest",
+  "id": "bucharest",
   "type": "city",
   "aliases": []
  },
@@ -102,7 +102,7 @@
   "aliases": []
  },
  {
-  "id": "cambodge",
+  "id": "cambodia",
   "type": "country",
   "aliases": []
  },
@@ -122,12 +122,12 @@
   "aliases": []
  },
  {
-  "id": "chili",
+  "id": "chile",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "copenhague",
+  "id": "copenhagen",
   "type": "city",
   "aliases": []
  },
@@ -137,7 +137,7 @@
   "aliases": []
  },
  {
-  "id": "danemark",
+  "id": "denmark",
   "type": "country",
   "aliases": []
  },
@@ -147,19 +147,19 @@
   "aliases": []
  },
  {
-  "id": "emirats-arabes-unis",
+  "id": "united-arab-emirates",
   "type": "country",
   "aliases": [
    "EAU"
   ]
  },
  {
-  "id": "espagne",
+  "id": "spain",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "etats-unis",
+  "id": "united-states",
   "type": "country",
   "aliases": [
    "USA",
@@ -167,12 +167,12 @@
   ]
  },
  {
-  "id": "grece",
+  "id": "greece",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "hongrie",
+  "id": "hungary",
   "type": "country",
   "aliases": []
  },
@@ -192,14 +192,14 @@
   "aliases": []
  },
  {
-  "id": "irak",
+  "id": "iraq",
   "type": "country",
   "aliases": [
    "Iraq"
   ]
  },
  {
-  "id": "irlande",
+  "id": "ireland",
   "type": "country",
   "aliases": [
    "Eire"
@@ -211,7 +211,7 @@
   "aliases": []
  },
  {
-  "id": "italie",
+  "id": "italy",
   "type": "country",
   "aliases": []
  },
@@ -221,7 +221,7 @@
   "aliases": []
  },
  {
-  "id": "kaboul",
+  "id": "kabul",
   "type": "city",
   "aliases": []
  },
@@ -246,82 +246,82 @@
   "aliases": []
  },
  {
-  "id": "la-chine",
+  "id": "china",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "la-colombie-britannique",
+  "id": "british-columbia",
   "type": "province",
   "aliases": []
  },
  {
-  "id": "la-france",
+  "id": "france",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "la-russie",
+  "id": "russia",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "lalgerie",
+  "id": "algeria",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "laustralie",
+  "id": "australia",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "le-japon",
+  "id": "japan",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "le-nouveau-brunswick",
+  "id": "new-brunswick",
   "type": "province",
   "aliases": []
  },
  {
-  "id": "le-nunavut",
+  "id": "nunavut",
   "type": "province",
   "aliases": []
  },
  {
-  "id": "le-perou",
+  "id": "peru",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "le-quebec",
+  "id": "quebec",
   "type": "province",
   "aliases": []
  },
  {
-  "id": "le-yukon",
+  "id": "yukon",
   "type": "province",
   "aliases": []
  },
  {
-  "id": "legypte",
+  "id": "egypt",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "lequateur",
+  "id": "ecuador",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "les-territoires-du-nord-ouest",
+  "id": "northwest-territories",
   "type": "province",
   "aliases": []
  },
  {
-  "id": "lile-du-prince-edouard",
+  "id": "prince-edward-island",
   "type": "province",
   "aliases": []
  },
@@ -331,12 +331,12 @@
   "aliases": []
  },
  {
-  "id": "linde",
+  "id": "india",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "lisbonne",
+  "id": "lisbon",
   "type": "city",
   "aliases": []
  },
@@ -356,7 +356,7 @@
   "aliases": []
  },
  {
-  "id": "malaisie",
+  "id": "malaysia",
   "type": "country",
   "aliases": [
    "Malaysia"
@@ -368,7 +368,7 @@
   "aliases": []
  },
  {
-  "id": "maroc",
+  "id": "morocco",
   "type": "country",
   "aliases": []
  },
@@ -378,7 +378,7 @@
   "aliases": []
  },
  {
-  "id": "mexique",
+  "id": "mexico",
   "type": "country",
   "aliases": []
  },
@@ -398,7 +398,7 @@
   "aliases": []
  },
  {
-  "id": "norvege",
+  "id": "norway",
   "type": "country",
   "aliases": []
  },
@@ -418,7 +418,7 @@
   "aliases": []
  },
  {
-  "id": "ouganda",
+  "id": "uganda",
   "type": "country",
   "aliases": []
  },
@@ -433,24 +433,24 @@
   "aliases": []
  },
  {
-  "id": "pays-bas",
+  "id": "netherlands",
   "type": "country",
   "aliases": [
    "Hollande"
   ]
  },
  {
-  "id": "pekin",
+  "id": "beijing",
   "type": "city",
   "aliases": []
  },
  {
-  "id": "pennsylvanie",
+  "id": "pennsylvania",
   "type": "region",
   "aliases": []
  },
  {
-  "id": "pologne",
+  "id": "poland",
   "type": "country",
   "aliases": []
  },
@@ -475,7 +475,7 @@
   "aliases": []
  },
  {
-  "id": "republique-democratique-du-congo",
+  "id": "democratic-republic-of-the-congo",
   "type": "country",
   "aliases": [
    "Congo (RDC)",
@@ -495,7 +495,7 @@
   "aliases": []
  },
  {
-  "id": "royaume-uni",
+  "id": "united-kingdom",
   "type": "country",
   "aliases": [
    "Angleterre",
@@ -505,7 +505,7 @@
   ]
  },
  {
-  "id": "saint-marin",
+  "id": "san-marino",
   "type": "country",
   "aliases": [
    "San Marino"
@@ -517,7 +517,7 @@
   "aliases": []
  },
  {
-  "id": "santiago-du-chili",
+  "id": "santiago",
   "type": "city",
   "aliases": []
  },
@@ -527,7 +527,7 @@
   "aliases": []
  },
  {
-  "id": "singapour",
+  "id": "singapore",
   "type": "country",
   "aliases": [
    "Singapore"
@@ -541,7 +541,7 @@
   ]
  },
  {
-  "id": "suede",
+  "id": "sweden",
   "type": "country",
   "aliases": []
  },
@@ -556,19 +556,19 @@
   "aliases": []
  },
  {
-  "id": "tanzanie",
+  "id": "tanzania",
   "type": "country",
   "aliases": []
  },
  {
-  "id": "tchequie",
+  "id": "czechia",
   "type": "country",
   "aliases": [
    "République tchèque"
   ]
  },
  {
-  "id": "terre-neuve-aujourdhui-terre-neuve-et-labrador",
+  "id": "newfoundland-and-labrador",
   "type": "province",
   "aliases": []
  },
@@ -583,7 +583,7 @@
   "aliases": []
  },
  {
-  "id": "turquie",
+  "id": "turkey",
   "type": "country",
   "aliases": []
  },
@@ -593,7 +593,7 @@
   "aliases": []
  },
  {
-  "id": "varsovie",
+  "id": "warsaw",
   "type": "city",
   "aliases": []
  },
@@ -603,19 +603,19 @@
   "aliases": []
  },
  {
-  "id": "vienne",
+  "id": "vienna",
   "type": "city",
   "aliases": []
  },
  {
-  "id": "viet-nam",
+  "id": "vietnam",
   "type": "country",
   "aliases": [
    "Vietnam"
   ]
  },
  {
-  "id": "washington",
+  "id": "washington-city",
   "type": "city",
   "aliases": []
  },

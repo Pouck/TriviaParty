@@ -12,7 +12,7 @@
   "role": "sculptor"
  },
  {
-  "subjectId": "captain-marvel-carol-danvers",
+  "subjectId": "captain-marvel",
   "predicate": "part_of_franchise",
   "targetId": "marvel"
  },
@@ -43,55 +43,49 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/La_Vocation_de_saint_Matthieu_(Le_Caravage)"
  },
  {
-  "subjectId": "lou",
-  "predicate": "comics.first_appearance",
-  "year": 2004,
-  "sourceUrl": "https://fr.wikipedia.org/wiki/Lou_!"
- },
- {
-  "subjectId": "golden-gate-bridge-building-or-site",
+  "subjectId": "golden-gate-bridge",
   "predicate": "located_in",
   "targetId": "san-francisco"
  },
  {
-  "subjectId": "sydney-opera-house-building-or-site",
+  "subjectId": "sydney-opera-house",
   "predicate": "located_in",
   "targetId": "sydney"
  },
  {
-  "subjectId": "colosseum-building-or-site",
+  "subjectId": "colosseum",
   "predicate": "located_in",
   "targetId": "rome"
  },
  {
-  "subjectId": "pantheon-rome",
+  "subjectId": "pantheon",
   "predicate": "located_in",
   "targetId": "rome"
  },
  {
-  "subjectId": "alhambra-building-or-site",
+  "subjectId": "alhambra",
   "predicate": "located_in",
-  "targetId": "grenade"
+  "targetId": "granada"
  },
  {
-  "subjectId": "forbidden-city-building-or-site",
+  "subjectId": "forbidden-city",
   "predicate": "located_in",
-  "targetId": "pekin"
+  "targetId": "beijing"
  },
  {
   "subjectId": "beijing-national-stadium",
   "predicate": "located_in",
-  "targetId": "pekin"
+  "targetId": "beijing"
  },
  {
-  "subjectId": "milou",
+  "subjectId": "snowy",
   "predicate": "companion_of",
   "targetId": "tintin-fictional-character",
   "role": "chien",
   "basis": "stated"
  },
  {
-  "subjectId": "capitaine-haddock",
+  "subjectId": "captain-haddock",
   "predicate": "friend_of",
   "targetId": "tintin-fictional-character",
   "role": "capitaine",
@@ -104,21 +98,21 @@
   "basis": "stated"
  },
  {
-  "subjectId": "tchang",
+  "subjectId": "chang",
   "predicate": "friend_of",
   "targetId": "tintin-fictional-character",
   "basis": "stated"
  },
  {
-  "subjectId": "tchang",
+  "subjectId": "chang",
   "predicate": "appears_in",
-  "targetId": "le-lotus-bleu",
+  "targetId": "the-blue-lotus",
   "basis": "stated"
  },
  {
   "subjectId": "rascar-capac",
   "predicate": "appears_in",
-  "targetId": "les-sept-boules-de-cristal",
+  "targetId": "the-seven-crystal-balls",
   "basis": "stated"
  },
  {
@@ -136,7 +130,7 @@
   "basis": "stated"
  },
  {
-  "subjectId": "idefix",
+  "subjectId": "dogmatix",
   "predicate": "companion_of",
   "targetId": "obelix",
   "role": "chien",
@@ -169,7 +163,7 @@
   "basis": "stated"
  },
  {
-  "subjectId": "les-dalton",
+  "subjectId": "the-daltons",
   "predicate": "enemy_of",
   "targetId": "lucky-luke-fictional-character",
   "role": "affrontent souvent",
@@ -177,7 +171,7 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Les_Dalton_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d'animation)"
  },
  {
-  "subjectId": "les-dalton",
+  "subjectId": "the-daltons",
   "predicate": "part_of_franchise",
   "targetId": "lucky-luke-franchise",
   "basis": "stated",
@@ -186,21 +180,21 @@
  {
   "subjectId": "joe-dalton",
   "predicate": "member_of",
-  "targetId": "les-dalton",
+  "targetId": "the-daltons",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Les_Dalton_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d'animation)"
  },
  {
   "subjectId": "averell-dalton",
   "predicate": "member_of",
-  "targetId": "les-dalton",
+  "targetId": "the-daltons",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Les_Dalton_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d'animation)"
  },
  {
   "subjectId": "gargamel",
   "predicate": "enemy_of",
-  "targetId": "les-schtroumpfs-franchise",
+  "targetId": "the-smurfs",
   "basis": "stated"
  },
  {
@@ -211,22 +205,16 @@
   "basis": "stated"
  },
  {
-  "subjectId": "le-grand-schtroumpf",
+  "subjectId": "papa-smurf",
   "predicate": "leader_of",
-  "targetId": "les-schtroumpfs-franchise",
+  "targetId": "the-smurfs",
   "role": "chef du village",
   "basis": "stated"
  },
  {
-  "subjectId": "les-schtroumpfs-franchise",
+  "subjectId": "the-smurfs",
   "predicate": "created_by",
   "targetId": "peyo",
-  "basis": "stated"
- },
- {
-  "subjectId": "marsupilami-fictional-character",
-  "predicate": "created_by",
-  "targetId": "franquin",
   "basis": "stated"
  },
  {
@@ -246,70 +234,70 @@
  {
   "subjectId": "monkey-d-luffy",
   "predicate": "member_of",
-  "targetId": "equipage-au-chapeau-de-paille",
+  "targetId": "straw-hat-pirates",
   "role": "capitaine",
   "basis": "stated"
  },
  {
   "subjectId": "roronoa-zoro",
   "predicate": "member_of",
-  "targetId": "equipage-au-chapeau-de-paille",
+  "targetId": "straw-hat-pirates",
   "role": "épéiste",
   "basis": "stated"
  },
  {
   "subjectId": "nami",
   "predicate": "member_of",
-  "targetId": "equipage-au-chapeau-de-paille",
+  "targetId": "straw-hat-pirates",
   "role": "navigatrice",
   "basis": "stated"
  },
  {
   "subjectId": "usopp",
   "predicate": "member_of",
-  "targetId": "equipage-au-chapeau-de-paille",
+  "targetId": "straw-hat-pirates",
   "role": "tireur d’élite",
   "basis": "stated"
  },
  {
   "subjectId": "sanji",
   "predicate": "member_of",
-  "targetId": "equipage-au-chapeau-de-paille",
+  "targetId": "straw-hat-pirates",
   "role": "cuisinier",
   "basis": "stated"
  },
  {
   "subjectId": "tony-tony-chopper",
   "predicate": "member_of",
-  "targetId": "equipage-au-chapeau-de-paille",
+  "targetId": "straw-hat-pirates",
   "role": "médecin",
   "basis": "stated"
  },
  {
   "subjectId": "nico-robin",
   "predicate": "member_of",
-  "targetId": "equipage-au-chapeau-de-paille",
+  "targetId": "straw-hat-pirates",
   "role": "archéologue",
   "basis": "stated"
  },
  {
   "subjectId": "franky",
   "predicate": "member_of",
-  "targetId": "equipage-au-chapeau-de-paille",
+  "targetId": "straw-hat-pirates",
   "role": "charpentier naval",
   "basis": "stated"
  },
  {
   "subjectId": "brook",
   "predicate": "member_of",
-  "targetId": "equipage-au-chapeau-de-paille",
+  "targetId": "straw-hat-pirates",
   "role": "musicien",
   "basis": "stated"
  },
  {
   "subjectId": "jinbe",
   "predicate": "member_of",
-  "targetId": "equipage-au-chapeau-de-paille",
+  "targetId": "straw-hat-pirates",
   "role": "timonier",
   "basis": "stated"
  },
@@ -355,7 +343,7 @@
   "basis": "stated"
  },
  {
-  "subjectId": "krilin",
+  "subjectId": "krillin",
   "predicate": "friend_of",
   "targetId": "son-goku",
   "role": "compagnon d’entraînement",
@@ -394,15 +382,15 @@
   "basis": "stated"
  },
  {
-  "subjectId": "tortue-geniale",
+  "subjectId": "master-roshi",
   "predicate": "mentor_of",
   "targetId": "son-goku",
   "basis": "stated"
  },
  {
-  "subjectId": "tortue-geniale",
+  "subjectId": "master-roshi",
   "predicate": "mentor_of",
-  "targetId": "krilin",
+  "targetId": "krillin",
   "basis": "stated"
  },
  {
@@ -433,7 +421,7 @@
  {
   "subjectId": "ai-haibara",
   "predicate": "member_of",
-  "targetId": "organisation-des-hommes-en-noir",
+  "targetId": "black-organization",
   "role": "ancienne membre",
   "basis": "stated"
  },
@@ -478,14 +466,14 @@
  {
   "subjectId": "rei-furuya",
   "predicate": "member_of",
-  "targetId": "organisation-des-hommes-en-noir",
+  "targetId": "black-organization",
   "role": "infiltré",
   "basis": "stated"
  },
  {
   "subjectId": "gin",
   "predicate": "member_of",
-  "targetId": "organisation-des-hommes-en-noir",
+  "targetId": "black-organization",
   "role": "membre influent",
   "basis": "stated"
  },
@@ -499,20 +487,20 @@
  {
   "subjectId": "vodka",
   "predicate": "member_of",
-  "targetId": "organisation-des-hommes-en-noir",
+  "targetId": "black-organization",
   "basis": "stated"
  },
  {
   "subjectId": "vermouth",
   "predicate": "member_of",
-  "targetId": "organisation-des-hommes-en-noir",
+  "targetId": "black-organization",
   "role": "membre de haut rang",
   "basis": "stated"
  },
  {
   "subjectId": "kir",
   "predicate": "member_of",
-  "targetId": "organisation-des-hommes-en-noir",
+  "targetId": "black-organization",
   "role": "espionne infiltrée",
   "basis": "stated"
  },
@@ -537,38 +525,38 @@
   "basis": "stated"
  },
  {
-  "subjectId": "yakari",
+  "subjectId": "yakari-franchise",
   "predicate": "created_by",
   "targetId": "job",
   "basis": "stated"
  },
  {
-  "subjectId": "yakari",
+  "subjectId": "yakari-franchise",
   "predicate": "created_by",
   "targetId": "derib",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Yakari_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d'animation%2C_2005)"
  },
  {
-  "subjectId": "thorgal",
+  "subjectId": "thorgal-franchise",
   "predicate": "created_by",
   "targetId": "jean-van-hamme",
   "basis": "stated"
  },
  {
-  "subjectId": "thorgal",
+  "subjectId": "thorgal-franchise",
   "predicate": "created_by",
   "targetId": "grzegorz-rosinski",
   "basis": "stated"
  },
  {
-  "subjectId": "leonard",
+  "subjectId": "leonard-franchise",
   "predicate": "created_by",
   "targetId": "turk",
   "basis": "stated"
  },
  {
-  "subjectId": "leonard",
+  "subjectId": "leonard-franchise",
   "predicate": "created_by",
   "targetId": "bob-de-groot",
   "basis": "stated"
@@ -591,7 +579,7 @@
  {
   "subjectId": "pikachu",
   "predicate": "companion_of",
-  "targetId": "sacha",
+  "targetId": "ash-ketchum",
   "basis": "stated"
  },
  {
@@ -615,7 +603,7 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/M%C3%A9lusine_(f%C3%A9e)"
  },
  {
-  "subjectId": "exposition-universelle-de-1889",
+  "subjectId": "1889-exposition-universelle",
   "predicate": "event.date",
   "year": 1889,
   "basis": "stated"
@@ -623,14 +611,14 @@
  {
   "subjectId": "eiffel-tower",
   "predicate": "built_for",
-  "targetId": "exposition-universelle-de-1889",
+  "targetId": "1889-exposition-universelle",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Tour_Eiffel"
  },
  {
-  "subjectId": "le-mont-saint-michel",
+  "subjectId": "mont-saint-michel",
   "predicate": "located_in",
-  "targetId": "la-france",
+  "targetId": "france",
   "basis": "stated"
  },
  {
@@ -652,15 +640,15 @@
   "basis": "stated"
  },
  {
-  "subjectId": "la-sagrada-familia",
+  "subjectId": "sagrada-familia",
   "predicate": "located_in",
-  "targetId": "barcelone",
+  "targetId": "barcelona",
   "basis": "stated"
  },
  {
-  "subjectId": "barcelone",
+  "subjectId": "barcelona",
   "predicate": "located_in",
-  "targetId": "espagne",
+  "targetId": "spain",
   "basis": "stated"
  },
  {
@@ -670,7 +658,7 @@
   "basis": "stated"
  },
  {
-  "subjectId": "palais-de-buckingham",
+  "subjectId": "buckingham-palace",
   "predicate": "located_in",
   "targetId": "london",
   "basis": "stated",
@@ -679,7 +667,7 @@
  {
   "subjectId": "marina-bay-sands",
   "predicate": "located_in",
-  "targetId": "singapour",
+  "targetId": "singapore",
   "basis": "stated"
  },
  {
@@ -697,7 +685,7 @@
  {
   "subjectId": "chrysler-building",
   "predicate": "in_style",
-  "targetId": "lart-deco",
+  "targetId": "art-deco",
   "basis": "stated"
  },
  {
@@ -709,56 +697,56 @@
  {
   "subjectId": "machu-picchu",
   "predicate": "located_in",
-  "targetId": "le-perou",
+  "targetId": "peru",
   "basis": "stated"
  },
  {
-  "subjectId": "la-grande-pyramide-de-kheops",
+  "subjectId": "great-pyramid-of-giza",
   "predicate": "located_in",
-  "targetId": "legypte",
+  "targetId": "egypt",
   "basis": "stated"
  },
  {
   "subjectId": "great-wall-of-china",
   "predicate": "located_in",
-  "targetId": "la-chine",
+  "targetId": "china",
   "basis": "stated"
  },
  {
-  "subjectId": "la-statue-de-la-liberte",
+  "subjectId": "statue-of-liberty",
   "predicate": "given_by",
-  "targetId": "la-france",
+  "targetId": "france",
   "basis": "stated"
  },
  {
   "subjectId": "moai",
   "predicate": "located_in",
-  "targetId": "lile-de-paques",
+  "targetId": "easter-island",
   "basis": "stated"
  },
  {
-  "subjectId": "acropole",
+  "subjectId": "acropolis-of-athens",
   "predicate": "located_in",
-  "targetId": "athenes",
+  "targetId": "athens",
   "basis": "stated"
  },
  {
   "subjectId": "parthenon",
   "predicate": "located_in",
-  "targetId": "athenes",
+  "targetId": "athens",
   "basis": "stated"
  },
  {
   "subjectId": "petra",
   "predicate": "capital_of",
-  "targetId": "les-nabateens",
+  "targetId": "nabataeans",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/P%C3%A9tra"
  },
  {
   "subjectId": "borobudur",
   "predicate": "related_to",
-  "targetId": "le-bouddhisme",
+  "targetId": "buddhism",
   "role": "tradition religieuse",
   "basis": "stated"
  },
@@ -771,14 +759,14 @@
  {
   "subjectId": "chateau-de-chenonceau",
   "predicate": "related_to",
-  "targetId": "le-cher",
+  "targetId": "cher",
   "role": "sa galerie enjambe la rivière",
   "basis": "stated"
  },
  {
-  "subjectId": "cathedrale-de-chartres",
+  "subjectId": "chartres-cathedral",
   "predicate": "in_style",
-  "targetId": "gothique",
+  "targetId": "gothic-architecture",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Chartres"
  },
@@ -801,7 +789,7 @@
   "basis": "stated"
  },
  {
-  "subjectId": "congres-national-du-bresil",
+  "subjectId": "national-congress-of-brazil",
   "predicate": "created_by",
   "targetId": "oscar-niemeyer",
   "role": "architecte",
@@ -809,26 +797,26 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Congr%C3%A8s_national_du_Br%C3%A9sil"
  },
  {
-  "subjectId": "congres-national-du-bresil",
+  "subjectId": "national-congress-of-brazil",
   "predicate": "located_in",
   "targetId": "brasilia",
   "basis": "stated"
  },
  {
-  "subjectId": "colosseum-building-or-site",
+  "subjectId": "colosseum",
   "predicate": "inauguration",
   "year": 80,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Colis%C3%A9e"
  },
  {
-  "subjectId": "colosseum-building-or-site",
+  "subjectId": "colosseum",
   "predicate": "built_under",
-  "targetId": "vespasien",
+  "targetId": "vespasian",
   "basis": "stated"
  },
  {
-  "subjectId": "colosseum-building-or-site",
+  "subjectId": "colosseum",
   "predicate": "inaugurated_by",
   "targetId": "titus",
   "basis": "stated",
@@ -857,12 +845,12 @@
  {
   "subjectId": "angkor-wat",
   "predicate": "related_to",
-  "targetId": "vishnou",
+  "targetId": "vishnu",
   "role": "consacré à",
   "basis": "stated"
  },
  {
-  "subjectId": "sydney-opera-house-building-or-site",
+  "subjectId": "sydney-opera-house",
   "predicate": "design.competition",
   "year": 1957,
   "basis": "stated",
@@ -871,31 +859,31 @@
  {
   "subjectId": "fallingwater",
   "predicate": "commissioned_by",
-  "targetId": "famille-kaufmann",
+  "targetId": "kaufmann-family",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Maison_sur_la_cascade"
  },
  {
   "subjectId": "fallingwater",
   "predicate": "located_in",
-  "targetId": "pennsylvanie",
+  "targetId": "pennsylvania",
   "basis": "stated"
  },
  {
-  "subjectId": "notre-dame-de-paris-building-or-site",
+  "subjectId": "notre-dame-de-paris",
   "predicate": "related_to",
   "targetId": "victor-hugo",
   "role": "rendue célèbre par",
   "basis": "stated"
  },
  {
-  "subjectId": "la-sagrada-familia",
+  "subjectId": "sagrada-familia",
   "predicate": "construction.start",
   "year": 1882,
   "basis": "stated"
  },
  {
-  "subjectId": "la-sagrada-familia",
+  "subjectId": "sagrada-familia",
   "predicate": "created_by",
   "targetId": "antoni-gaudi",
   "role": "architecte (reprend en 1883)",
@@ -916,28 +904,28 @@
   "basis": "stated"
  },
  {
-  "subjectId": "le-chateau-de-chambord",
+  "subjectId": "chateau-de-chambord",
   "predicate": "construction.start",
   "year": 1519,
   "basis": "stated"
  },
  {
-  "subjectId": "le-chateau-de-chambord",
+  "subjectId": "chateau-de-chambord",
   "predicate": "commissioned_by",
-  "targetId": "francois-ier",
+  "targetId": "francis-i-of-france",
   "basis": "stated"
  },
  {
-  "subjectId": "le-chateau-de-chambord",
+  "subjectId": "chateau-de-chambord",
   "predicate": "in_style",
   "targetId": "renaissance",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord"
  },
  {
-  "subjectId": "alhambra-building-or-site",
+  "subjectId": "alhambra",
   "predicate": "related_to",
-  "targetId": "dynastie-nasride",
+  "targetId": "nasrid-dynasty",
   "role": "héritage de",
   "basis": "stated"
  },
@@ -950,14 +938,14 @@
  {
   "subjectId": "hagia-sophia",
   "predicate": "commissioned_by",
-  "targetId": "justinien",
+  "targetId": "justinian-i",
   "role": "reconstruite au VIe siècle",
   "basis": "stated"
  },
  {
   "subjectId": "hagia-sophia",
   "predicate": "in_style",
-  "targetId": "architecture-byzantine",
+  "targetId": "byzantine-architecture",
   "basis": "stated"
  },
  {
@@ -995,7 +983,7 @@
  {
   "subjectId": "shanghai",
   "predicate": "located_in",
-  "targetId": "la-chine",
+  "targetId": "china",
   "basis": "knowledge"
  },
  {
@@ -1052,7 +1040,7 @@
  {
   "subjectId": "san-simeon",
   "predicate": "located_in",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "basis": "knowledge"
  },
  {
@@ -1071,7 +1059,7 @@
  {
   "subjectId": "graz",
   "predicate": "located_in",
-  "targetId": "autriche",
+  "targetId": "austria",
   "basis": "knowledge"
  },
  {
@@ -1129,7 +1117,7 @@
  {
   "subjectId": "casa-mila",
   "predicate": "located_in",
-  "targetId": "barcelone",
+  "targetId": "barcelona",
   "basis": "knowledge"
  },
  {
@@ -1155,7 +1143,7 @@
  {
   "subjectId": "kuala-lumpur",
   "predicate": "located_in",
-  "targetId": "malaisie",
+  "targetId": "malaysia",
   "basis": "knowledge"
  },
  {
@@ -1194,13 +1182,13 @@
  {
   "subjectId": "antwerp-port-house",
   "predicate": "located_in",
-  "targetId": "anvers",
+  "targetId": "antwerp",
   "basis": "knowledge"
  },
  {
-  "subjectId": "anvers",
+  "subjectId": "antwerp",
   "predicate": "located_in",
-  "targetId": "belgique",
+  "targetId": "belgium",
   "basis": "knowledge"
  },
  {
@@ -1218,9 +1206,9 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Capitainerie_du_port_d'Anvers"
  },
  {
-  "subjectId": "forbidden-city-building-or-site",
+  "subjectId": "forbidden-city",
   "predicate": "located_in",
-  "targetId": "la-chine",
+  "targetId": "china",
   "basis": "knowledge"
  },
  {
@@ -1230,13 +1218,13 @@
   "basis": "knowledge"
  },
  {
-  "subjectId": "sacre-coeur-basilica",
+  "subjectId": "basilica-of-the-sacre-c-ur",
   "predicate": "located_in",
   "targetId": "paris",
   "basis": "knowledge"
  },
  {
-  "subjectId": "sacre-coeur-basilica",
+  "subjectId": "basilica-of-the-sacre-c-ur",
   "predicate": "created_by",
   "targetId": "paul-abadie",
   "role": "architecte",
@@ -1251,7 +1239,7 @@
  {
   "subjectId": "milwaukee",
   "predicate": "located_in",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "basis": "knowledge"
  },
  {
@@ -1276,7 +1264,7 @@
  {
   "subjectId": "prague",
   "predicate": "located_in",
-  "targetId": "tchequie",
+  "targetId": "czechia",
   "basis": "knowledge"
  },
  {
@@ -1328,7 +1316,7 @@
  {
   "subjectId": "moscow",
   "predicate": "located_in",
-  "targetId": "la-russie",
+  "targetId": "russia",
   "basis": "knowledge"
  },
  {
@@ -1347,13 +1335,13 @@
  {
   "subjectId": "milan",
   "predicate": "located_in",
-  "targetId": "italie",
+  "targetId": "italy",
   "basis": "knowledge"
  },
  {
   "subjectId": "casa-batllo",
   "predicate": "located_in",
-  "targetId": "barcelone",
+  "targetId": "barcelona",
   "basis": "knowledge"
  },
  {
@@ -1379,7 +1367,7 @@
  {
   "subjectId": "utrecht",
   "predicate": "located_in",
-  "targetId": "pays-bas",
+  "targetId": "netherlands",
   "basis": "knowledge"
  },
  {
@@ -1404,7 +1392,7 @@
  {
   "subjectId": "bilbao",
   "predicate": "located_in",
-  "targetId": "espagne",
+  "targetId": "spain",
   "basis": "knowledge"
  },
  {
@@ -1429,7 +1417,7 @@
  {
   "subjectId": "berlin",
   "predicate": "located_in",
-  "targetId": "allemagne",
+  "targetId": "germany",
   "basis": "knowledge"
  },
  {
@@ -1454,7 +1442,7 @@
  {
   "subjectId": "tokyo",
   "predicate": "located_in",
-  "targetId": "le-japon",
+  "targetId": "japan",
   "basis": "knowledge"
  },
  {
@@ -1472,13 +1460,13 @@
  {
   "subjectId": "lincoln-memorial",
   "predicate": "located_in",
-  "targetId": "washington",
+  "targetId": "washington-city",
   "basis": "knowledge"
  },
  {
-  "subjectId": "washington",
+  "subjectId": "washington-city",
   "predicate": "located_in",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "basis": "knowledge"
  },
  {
@@ -1503,7 +1491,7 @@
  {
   "subjectId": "saint-louis",
   "predicate": "located_in",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "basis": "knowledge"
  },
  {
@@ -1534,13 +1522,13 @@
  {
   "subjectId": "potala-palace",
   "predicate": "located_in",
-  "targetId": "lhassa",
+  "targetId": "lhasa",
   "basis": "knowledge"
  },
  {
-  "subjectId": "lhassa",
+  "subjectId": "lhasa",
   "predicate": "located_in",
-  "targetId": "la-chine",
+  "targetId": "china",
   "basis": "knowledge"
  },
  {
@@ -1552,7 +1540,7 @@
  {
   "subjectId": "teotihuacan",
   "predicate": "located_in",
-  "targetId": "mexique",
+  "targetId": "mexico",
   "basis": "knowledge"
  },
  {
@@ -1564,7 +1552,7 @@
  {
   "subjectId": "istanbul",
   "predicate": "located_in",
-  "targetId": "turquie",
+  "targetId": "turkey",
   "basis": "knowledge"
  },
  {
@@ -1589,7 +1577,7 @@
  {
   "subjectId": "budapest",
   "predicate": "located_in",
-  "targetId": "hongrie",
+  "targetId": "hungary",
   "basis": "knowledge"
  },
  {
@@ -1614,13 +1602,13 @@
  {
   "subjectId": "oslo",
   "predicate": "located_in",
-  "targetId": "norvege",
+  "targetId": "norway",
   "basis": "knowledge"
  },
  {
   "subjectId": "oslo-opera-house",
   "predicate": "created_by",
-  "targetId": "snohetta",
+  "targetId": "sn-hetta",
   "role": "architecte",
   "basis": "knowledge"
  },
@@ -1633,11 +1621,11 @@
  {
   "subjectId": "belem-tower",
   "predicate": "located_in",
-  "targetId": "lisbonne",
+  "targetId": "lisbon",
   "basis": "knowledge"
  },
  {
-  "subjectId": "lisbonne",
+  "subjectId": "lisbon",
   "predicate": "located_in",
   "targetId": "portugal",
   "basis": "knowledge"
@@ -1665,7 +1653,7 @@
  {
   "subjectId": "empire-state-building",
   "predicate": "created_by",
-  "targetId": "shreve-lamb-harmon",
+  "targetId": "shreve-lamb-and-harmon",
   "role": "architecte",
   "basis": "knowledge"
  },
@@ -1721,9 +1709,9 @@
   "basis": "knowledge"
  },
  {
-  "subjectId": "colosseum-building-or-site",
+  "subjectId": "colosseum",
   "predicate": "located_in",
-  "targetId": "italie",
+  "targetId": "italy",
   "basis": "knowledge"
  },
  {
@@ -1735,7 +1723,7 @@
  {
   "subjectId": "schwangau",
   "predicate": "located_in",
-  "targetId": "allemagne",
+  "targetId": "germany",
   "basis": "knowledge"
  },
  {
@@ -1748,7 +1736,7 @@
  {
   "subjectId": "charlottesville",
   "predicate": "located_in",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "basis": "knowledge"
  },
  {
@@ -1761,25 +1749,25 @@
  {
   "subjectId": "london",
   "predicate": "located_in",
-  "targetId": "royaume-uni",
+  "targetId": "united-kingdom",
   "basis": "knowledge"
  },
  {
   "subjectId": "new-york-city",
   "predicate": "located_in",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "basis": "knowledge"
  },
  {
   "subjectId": "paris",
   "predicate": "located_in",
-  "targetId": "la-france",
+  "targetId": "france",
   "basis": "knowledge"
  },
  {
   "subjectId": "dubai",
   "predicate": "located_in",
-  "targetId": "emirats-arabes-unis",
+  "targetId": "united-arab-emirates",
   "basis": "knowledge"
  },
  {
@@ -1789,13 +1777,13 @@
   "basis": "knowledge"
  },
  {
-  "subjectId": "athenes",
+  "subjectId": "athens",
   "predicate": "located_in",
-  "targetId": "grece",
+  "targetId": "greece",
   "basis": "knowledge"
  },
  {
-  "subjectId": "le-baiser",
+  "subjectId": "the-kiss-rodin",
   "predicate": "created_by",
   "targetId": "auguste-rodin",
   "role": "sculpteur",
@@ -1810,7 +1798,7 @@
  {
   "subjectId": "florence",
   "predicate": "located_in",
-  "targetId": "italie",
+  "targetId": "italy",
   "basis": "stated"
  },
  {
@@ -1822,7 +1810,7 @@
  {
   "subjectId": "le-havre",
   "predicate": "located_in",
-  "targetId": "la-france",
+  "targetId": "france",
   "basis": "stated"
  },
  {
@@ -1834,11 +1822,11 @@
  {
   "subjectId": "mount-fuji",
   "predicate": "located_in",
-  "targetId": "le-japon",
+  "targetId": "japan",
   "basis": "stated"
  },
  {
-  "subjectId": "la-statue-de-la-liberte",
+  "subjectId": "statue-of-liberty",
   "predicate": "created_by",
   "targetId": "frederic-auguste-bartholdi",
   "role": "sculpteur",
@@ -1847,24 +1835,24 @@
  {
   "subjectId": "guernica",
   "predicate": "made_for",
-  "targetId": "exposition-internationale-de-paris-1937",
+  "targetId": "1937-international-exposition",
   "basis": "stated"
  },
  {
   "subjectId": "las-meninas",
   "predicate": "depicts",
-  "targetId": "marguerite-therese",
+  "targetId": "margarita-teresa-of-spain",
   "role": "l’infante au centre",
   "basis": "stated"
  },
  {
-  "subjectId": "les-nympheas-de-monet",
+  "subjectId": "water-lilies",
   "predicate": "housed_in",
-  "targetId": "le-musee-de-lorangerie",
+  "targetId": "musee-de-lorangerie",
   "basis": "stated"
  },
  {
-  "subjectId": "le-musee-de-lorangerie",
+  "subjectId": "musee-de-lorangerie",
   "predicate": "located_in",
   "targetId": "paris",
   "basis": "stated"
@@ -1872,7 +1860,7 @@
  {
   "subjectId": "impression-sunrise",
   "predicate": "in_style",
-  "targetId": "limpressionnisme",
+  "targetId": "impressionism",
   "role": "lui a donné son nom",
   "basis": "stated"
  },
@@ -1889,15 +1877,15 @@
   "basis": "stated"
  },
  {
-  "subjectId": "la-persistance-de-la-memoire",
+  "subjectId": "the-persistence-of-memory",
   "predicate": "in_style",
-  "targetId": "surrealisme",
+  "targetId": "surrealism",
   "basis": "stated"
  },
  {
   "subjectId": "venus-de-milo",
   "predicate": "housed_in",
-  "targetId": "le-louvre",
+  "targetId": "louvre",
   "basis": "stated"
  },
  {
@@ -1909,11 +1897,11 @@
  {
   "subjectId": "apollo-and-daphne",
   "predicate": "created_by",
-  "targetId": "le-bernin",
+  "targetId": "bernini",
   "basis": "stated"
  },
  {
-  "subjectId": "la-statue-de-la-liberte",
+  "subjectId": "statue-of-liberty",
   "predicate": "inauguration",
   "year": 1886,
   "basis": "stated"
@@ -1921,7 +1909,7 @@
  {
   "subjectId": "the-burghers-of-calais",
   "predicate": "related_to",
-  "targetId": "guerre-de-cent-ans",
+  "targetId": "hundred-years-war",
   "role": "évoque un siège pendant",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Les_Bourgeois_de_Calais"
@@ -1933,13 +1921,13 @@
   "basis": "stated"
  },
  {
-  "subjectId": "le-david-en-bronze-de-donatello",
+  "subjectId": "david-donatello",
   "predicate": "housed_in",
-  "targetId": "musee-du-bargello",
+  "targetId": "bargello",
   "basis": "stated"
  },
  {
-  "subjectId": "le-david-en-bronze-de-donatello",
+  "subjectId": "david-donatello",
   "predicate": "in_style",
   "targetId": "renaissance",
   "basis": "stated"
@@ -1947,17 +1935,17 @@
  {
   "subjectId": "the-scream",
   "predicate": "in_style",
-  "targetId": "expressionnisme",
+  "targetId": "expressionism",
   "basis": "knowledge"
  },
  {
   "subjectId": "guernica",
   "predicate": "housed_in",
-  "targetId": "musee-reina-sofia",
+  "targetId": "museo-reina-sofia",
   "basis": "knowledge"
  },
  {
-  "subjectId": "musee-reina-sofia",
+  "subjectId": "museo-reina-sofia",
   "predicate": "located_in",
   "targetId": "madrid",
   "basis": "knowledge"
@@ -1965,7 +1953,7 @@
  {
   "subjectId": "guernica",
   "predicate": "in_style",
-  "targetId": "cubisme",
+  "targetId": "cubism",
   "basis": "knowledge"
  },
  {
@@ -1997,7 +1985,7 @@
  {
   "subjectId": "sunflowers",
   "predicate": "in_style",
-  "targetId": "post-impressionnisme",
+  "targetId": "post-impressionism",
   "basis": "knowledge"
  },
  {
@@ -2009,11 +1997,11 @@
  {
   "subjectId": "liberty-leading-the-people",
   "predicate": "housed_in",
-  "targetId": "le-louvre",
+  "targetId": "louvre",
   "basis": "knowledge"
  },
  {
-  "subjectId": "le-louvre",
+  "subjectId": "louvre",
   "predicate": "located_in",
   "targetId": "paris",
   "basis": "knowledge"
@@ -2021,18 +2009,18 @@
  {
   "subjectId": "liberty-leading-the-people",
   "predicate": "in_style",
-  "targetId": "romantisme",
+  "targetId": "romanticism",
   "basis": "knowledge"
  },
  {
   "subjectId": "the-birth-of-venus-by-sandro-botticelli",
   "predicate": "housed_in",
-  "targetId": "galerie-des-offices",
+  "targetId": "uffizi-gallery",
   "basis": "knowledge",
   "sourceUrl": "https://fr.wikipedia.org/wiki/La_Naissance_de_V%C3%A9nus_(Botticelli)"
  },
  {
-  "subjectId": "galerie-des-offices",
+  "subjectId": "uffizi-gallery",
   "predicate": "located_in",
   "targetId": "florence",
   "basis": "knowledge"
@@ -2059,7 +2047,7 @@
  {
   "subjectId": "the-birth-of-venus-by-alexandre-cabanel",
   "predicate": "in_style",
-  "targetId": "academisme",
+  "targetId": "academic-art",
   "basis": "knowledge"
  },
  {
@@ -2071,7 +2059,7 @@
  {
   "subjectId": "the-birth-of-venus-by-william-adolphe-bouguereau",
   "predicate": "in_style",
-  "targetId": "academisme",
+  "targetId": "academic-art",
   "basis": "knowledge"
  },
  {
@@ -2083,18 +2071,18 @@
  {
   "subjectId": "mauritshuis",
   "predicate": "located_in",
-  "targetId": "la-haye",
+  "targetId": "the-hague",
   "basis": "knowledge"
  },
  {
   "subjectId": "girl-with-a-pearl-earring",
   "predicate": "in_style",
-  "targetId": "age-dor-neerlandais",
+  "targetId": "dutch-golden-age",
   "basis": "knowledge",
   "sourceUrl": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
  },
  {
-  "subjectId": "la-persistance-de-la-memoire",
+  "subjectId": "the-persistence-of-memory",
   "predicate": "housed_in",
   "targetId": "moma",
   "basis": "knowledge"
@@ -2127,11 +2115,11 @@
  {
   "subjectId": "nighthawks",
   "predicate": "in_style",
-  "targetId": "realisme-americain",
+  "targetId": "american-realism",
   "basis": "knowledge"
  },
  {
-  "subjectId": "the-kiss",
+  "subjectId": "the-kiss-klimt",
   "predicate": "housed_in",
   "targetId": "belvedere",
   "basis": "knowledge",
@@ -2140,12 +2128,12 @@
  {
   "subjectId": "belvedere",
   "predicate": "located_in",
-  "targetId": "vienne",
+  "targetId": "vienna",
   "basis": "knowledge",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Vienne_(Autriche)"
  },
  {
-  "subjectId": "the-kiss",
+  "subjectId": "the-kiss-klimt",
   "predicate": "in_style",
   "targetId": "art-nouveau",
   "basis": "knowledge"
@@ -2159,7 +2147,7 @@
  {
   "subjectId": "bal-du-moulin-de-la-galette",
   "predicate": "in_style",
-  "targetId": "limpressionnisme",
+  "targetId": "impressionism",
   "basis": "knowledge",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Bal_du_moulin_de_la_Galette_(Renoir)"
  },
@@ -2172,7 +2160,7 @@
  {
   "subjectId": "american-gothic",
   "predicate": "in_style",
-  "targetId": "regionalisme-americain",
+  "targetId": "regionalism",
   "basis": "knowledge"
  },
  {
@@ -2190,7 +2178,7 @@
  {
   "subjectId": "mona-lisa",
   "predicate": "housed_in",
-  "targetId": "le-louvre",
+  "targetId": "louvre",
   "basis": "knowledge"
  },
  {
@@ -2210,11 +2198,11 @@
  {
   "subjectId": "las-meninas",
   "predicate": "housed_in",
-  "targetId": "musee-du-prado",
+  "targetId": "prado-museum",
   "basis": "knowledge"
  },
  {
-  "subjectId": "musee-du-prado",
+  "subjectId": "prado-museum",
   "predicate": "located_in",
   "targetId": "madrid",
   "basis": "knowledge"
@@ -2228,31 +2216,31 @@
  {
   "subjectId": "the-starry-night",
   "predicate": "in_style",
-  "targetId": "post-impressionnisme",
+  "targetId": "post-impressionism",
   "basis": "knowledge"
  },
  {
-  "subjectId": "olympia",
+  "subjectId": "olympia-painting",
   "predicate": "housed_in",
   "targetId": "musee-dorsay",
   "basis": "knowledge"
  },
  {
-  "subjectId": "olympia",
+  "subjectId": "olympia-painting",
   "predicate": "in_style",
-  "targetId": "realisme",
+  "targetId": "realism",
   "basis": "knowledge"
  },
  {
   "subjectId": "the-raft-of-the-medusa",
   "predicate": "housed_in",
-  "targetId": "le-louvre",
+  "targetId": "louvre",
   "basis": "knowledge"
  },
  {
   "subjectId": "the-raft-of-the-medusa",
   "predicate": "in_style",
-  "targetId": "romantisme",
+  "targetId": "romanticism",
   "basis": "knowledge"
  },
  {
@@ -2270,7 +2258,7 @@
  {
   "subjectId": "the-night-watch",
   "predicate": "in_style",
-  "targetId": "age-dor-neerlandais",
+  "targetId": "dutch-golden-age",
   "basis": "knowledge",
   "sourceUrl": "https://fr.wikipedia.org/wiki/La_Ronde_de_nuit"
  },
@@ -2290,13 +2278,13 @@
  {
   "subjectId": "the-school-of-athens",
   "predicate": "housed_in",
-  "targetId": "musees-du-vatican",
+  "targetId": "vatican-museums",
   "basis": "knowledge"
  },
  {
-  "subjectId": "musees-du-vatican",
+  "subjectId": "vatican-museums",
   "predicate": "located_in",
-  "targetId": "cite-du-vatican",
+  "targetId": "vatican-city",
   "basis": "knowledge"
  },
  {
@@ -2330,25 +2318,25 @@
  {
   "subjectId": "saturn-devouring-his-son",
   "predicate": "housed_in",
-  "targetId": "musee-du-prado",
+  "targetId": "prado-museum",
   "basis": "knowledge"
  },
  {
   "subjectId": "saturn-devouring-his-son",
   "predicate": "in_style",
-  "targetId": "romantisme",
+  "targetId": "romanticism",
   "basis": "knowledge"
  },
  {
   "subjectId": "the-garden-of-earthly-delights",
   "predicate": "housed_in",
-  "targetId": "musee-du-prado",
+  "targetId": "prado-museum",
   "basis": "knowledge"
  },
  {
   "subjectId": "water-lilies",
   "predicate": "in_style",
-  "targetId": "limpressionnisme",
+  "targetId": "impressionism",
   "basis": "knowledge"
  },
  {
@@ -2411,7 +2399,7 @@
  {
   "subjectId": "a-sunday-afternoon-on-the-island-of-la-grande-jatte",
   "predicate": "in_style",
-  "targetId": "pointillisme",
+  "targetId": "pointillism",
   "basis": "knowledge"
  },
  {
@@ -2424,7 +2412,7 @@
  {
   "subjectId": "primavera",
   "predicate": "housed_in",
-  "targetId": "galerie-des-offices",
+  "targetId": "uffizi-gallery",
   "basis": "knowledge"
  },
  {
@@ -2449,7 +2437,7 @@
  {
   "subjectId": "irises",
   "predicate": "in_style",
-  "targetId": "post-impressionnisme",
+  "targetId": "post-impressionism",
   "basis": "knowledge"
  },
  {
@@ -2461,13 +2449,13 @@
  {
   "subjectId": "the-oath-of-the-horatii",
   "predicate": "housed_in",
-  "targetId": "le-louvre",
+  "targetId": "louvre",
   "basis": "knowledge"
  },
  {
   "subjectId": "the-oath-of-the-horatii",
   "predicate": "in_style",
-  "targetId": "neoclassicisme",
+  "targetId": "neoclassicism",
   "basis": "knowledge",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Le_Serment_des_Horaces"
  },
@@ -2486,7 +2474,7 @@
  {
   "subjectId": "the-death-of-socrates",
   "predicate": "in_style",
-  "targetId": "neoclassicisme",
+  "targetId": "neoclassicism",
   "basis": "knowledge",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Death_of_Socrates"
  },
@@ -2499,13 +2487,13 @@
  {
   "subjectId": "lady-with-an-ermine",
   "predicate": "housed_in",
-  "targetId": "musee-czartoryski",
+  "targetId": "czartoryski-museum",
   "basis": "knowledge"
  },
  {
-  "subjectId": "musee-czartoryski",
+  "subjectId": "czartoryski-museum",
   "predicate": "located_in",
-  "targetId": "cracovie",
+  "targetId": "krakow",
   "basis": "knowledge"
  },
  {
@@ -2518,13 +2506,13 @@
  {
   "subjectId": "the-third-of-may-1808",
   "predicate": "housed_in",
-  "targetId": "musee-du-prado",
+  "targetId": "prado-museum",
   "basis": "knowledge"
  },
  {
   "subjectId": "the-third-of-may-1808",
   "predicate": "in_style",
-  "targetId": "romantisme",
+  "targetId": "romanticism",
   "basis": "knowledge"
  },
  {
@@ -2572,7 +2560,7 @@
  {
   "subjectId": "the-virgin-and-child-with-saint-anne",
   "predicate": "housed_in",
-  "targetId": "le-louvre",
+  "targetId": "louvre",
   "basis": "knowledge"
  },
  {
@@ -2591,7 +2579,7 @@
  {
   "subjectId": "kunsthistorisches-museum",
   "predicate": "located_in",
-  "targetId": "vienne",
+  "targetId": "vienna",
   "basis": "knowledge"
  },
  {
@@ -2621,19 +2609,19 @@
  {
   "subjectId": "the-death-of-marat",
   "predicate": "housed_in",
-  "targetId": "musees-royaux-des-beaux-arts-de-belgique",
+  "targetId": "royal-museums-of-fine-arts-of-belgium",
   "basis": "knowledge"
  },
  {
-  "subjectId": "musees-royaux-des-beaux-arts-de-belgique",
+  "subjectId": "royal-museums-of-fine-arts-of-belgium",
   "predicate": "located_in",
-  "targetId": "bruxelles",
+  "targetId": "brussels",
   "basis": "knowledge"
  },
  {
   "subjectId": "the-death-of-marat",
   "predicate": "in_style",
-  "targetId": "neoclassicisme",
+  "targetId": "neoclassicism",
   "basis": "knowledge",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Death_of_Marat"
  },
@@ -2662,7 +2650,7 @@
   "basis": "knowledge"
  },
  {
-  "subjectId": "musee-du-bargello",
+  "subjectId": "bargello",
   "predicate": "located_in",
   "targetId": "florence",
   "basis": "knowledge"
@@ -2670,7 +2658,7 @@
  {
   "subjectId": "laocoon-and-his-sons",
   "predicate": "housed_in",
-  "targetId": "musees-du-vatican",
+  "targetId": "vatican-museums",
   "basis": "knowledge",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9es_du_Vatican"
  },
@@ -2708,13 +2696,13 @@
  {
   "subjectId": "manneken-pis",
   "predicate": "located_in",
-  "targetId": "bruxelles",
+  "targetId": "brussels",
   "basis": "knowledge"
  },
  {
   "subjectId": "the-little-mermaid",
   "predicate": "located_in",
-  "targetId": "copenhague",
+  "targetId": "copenhagen",
   "basis": "knowledge"
  },
  {
@@ -2773,20 +2761,20 @@
   "basis": "knowledge"
  },
  {
-  "subjectId": "la-statue-de-la-liberte",
+  "subjectId": "statue-of-liberty",
   "predicate": "located_in",
   "targetId": "new-york-city",
   "basis": "knowledge"
  },
  {
-  "subjectId": "le-canadien-pacifique",
+  "subjectId": "canadian-pacific",
   "predicate": "completed",
   "year": 1885,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Canadien_Pacifique"
  },
  {
-  "subjectId": "le-quebec",
+  "subjectId": "quebec",
   "predicate": "located_in",
   "targetId": "canada",
   "basis": "stated"
@@ -2804,45 +2792,45 @@
   "basis": "stated"
  },
  {
-  "subjectId": "la-guerre-de-1812",
+  "subjectId": "war-of-1812",
   "predicate": "event.date",
   "year": 1812,
   "basis": "stated"
  },
  {
-  "subjectId": "la-forteresse-de-louisbourg",
+  "subjectId": "fortress-of-louisbourg",
   "predicate": "captured",
   "year": 1745,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Forteresse_de_Louisbourg"
  },
  {
-  "subjectId": "le-senat-du-canada",
+  "subjectId": "senate-of-canada",
   "predicate": "part_of",
-  "targetId": "parlement-du-canada",
+  "targetId": "parliament-of-canada",
   "basis": "stated"
  },
  {
-  "subjectId": "la-reine-victoria",
+  "subjectId": "queen-victoria",
   "predicate": "leader_of",
   "targetId": "canada",
   "role": "souveraine lors de la Confédération (1867)",
   "basis": "stated"
  },
  {
-  "subjectId": "confederation-canadienne",
+  "subjectId": "canadian-confederation",
   "predicate": "event.date",
   "year": 1867,
   "basis": "stated"
  },
  {
-  "subjectId": "ruee-vers-lor-du-klondike",
+  "subjectId": "klondike-gold-rush",
   "predicate": "located_in",
-  "targetId": "le-yukon",
+  "targetId": "yukon",
   "basis": "stated"
  },
  {
-  "subjectId": "ruee-vers-lor-du-klondike",
+  "subjectId": "klondike-gold-rush",
   "predicate": "event.date",
   "year": 1896,
   "basis": "stated"
@@ -2855,20 +2843,20 @@
   "basis": "stated"
  },
  {
-  "subjectId": "jean-cabot",
+  "subjectId": "john-cabot",
   "predicate": "voyage",
   "year": 1497,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Jean_Cabot"
  },
  {
-  "subjectId": "terre-neuve-aujourdhui-terre-neuve-et-labrador",
+  "subjectId": "newfoundland-and-labrador",
   "predicate": "joined.confederation",
   "year": 1949,
   "basis": "stated"
  },
  {
-  "subjectId": "lile-du-prince-edouard",
+  "subjectId": "prince-edward-island",
   "predicate": "joined.confederation",
   "year": 1873,
   "basis": "stated",
@@ -2887,15 +2875,15 @@
   "basis": "stated"
  },
  {
-  "subjectId": "naufrage-du-titanic",
+  "subjectId": "sinking-of-the-titanic",
   "predicate": "related_to",
-  "targetId": "terre-neuve",
+  "targetId": "newfoundland",
   "role": "coule au large de",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Titanic"
  },
  {
-  "subjectId": "naufrage-du-titanic",
+  "subjectId": "sinking-of-the-titanic",
   "predicate": "event.date",
   "year": 1912,
   "basis": "stated",
@@ -2904,7 +2892,7 @@
  {
   "subjectId": "port-royal",
   "predicate": "founded_by",
-  "targetId": "pierre-dugua-de-mons",
+  "targetId": "pierre-dugua-sieur-de-mons",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Pierre_Dugua_de_Mons"
  },
@@ -2915,7 +2903,7 @@
   "basis": "stated"
  },
  {
-  "subjectId": "lacte-de-quebec",
+  "subjectId": "quebec-act",
   "predicate": "event.date",
   "year": 1774,
   "basis": "stated"
@@ -2928,77 +2916,77 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Louis-Hippolyte_La_Fontaine"
  },
  {
-  "subjectId": "la-politique-nationale",
+  "subjectId": "national-policy",
   "predicate": "created_by",
   "targetId": "john-a-macdonald",
   "basis": "stated"
  },
  {
-  "subjectId": "la-politique-nationale",
+  "subjectId": "national-policy",
   "predicate": "event.date",
   "year": 1879,
   "basis": "stated",
   "sourceUrl": "https://en.wikipedia.org/wiki/National_Policy"
  },
  {
-  "subjectId": "laffaire-personne",
+  "subjectId": "persons-case",
   "predicate": "event.date",
   "year": 1929,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Edwards_c._Canada_(P.g.)"
  },
  {
-  "subjectId": "la-crete-de-vimy",
+  "subjectId": "battle-of-vimy-ridge",
   "predicate": "event.date",
   "year": 1917,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Cr%C3%AAte_de_Vimy"
  },
  {
-  "subjectId": "la-loi-du-service-militaire",
+  "subjectId": "military-service-act",
   "predicate": "created_by",
   "targetId": "robert-borden",
   "basis": "stated"
  },
  {
-  "subjectId": "la-loi-du-service-militaire",
+  "subjectId": "military-service-act",
   "predicate": "event.date",
   "year": 1917,
   "basis": "stated"
  },
  {
-  "subjectId": "le-statut-de-westminster",
+  "subjectId": "statute-of-westminster-1931",
   "predicate": "event.date",
   "year": 1931,
   "basis": "stated"
  },
  {
-  "subjectId": "la-voie-maritime-du-saint-laurent",
+  "subjectId": "saint-lawrence-seaway",
   "predicate": "related_to",
   "targetId": "montreal",
   "role": "relie",
   "basis": "stated"
  },
  {
-  "subjectId": "la-voie-maritime-du-saint-laurent",
+  "subjectId": "saint-lawrence-seaway",
   "predicate": "inauguration",
   "year": 1959,
   "basis": "stated"
  },
  {
-  "subjectId": "laffaire-king-byng",
+  "subjectId": "king-byng-affair",
   "predicate": "event.date",
   "year": 1926,
   "basis": "stated"
  },
  {
-  "subjectId": "laccord-de-libre-echange-canadaetats-unis",
+  "subjectId": "canada-united-states-free-trade-agreement",
   "predicate": "event.date",
   "year": 1989,
   "basis": "stated"
  },
  {
-  "subjectId": "le-nunavut",
+  "subjectId": "nunavut",
   "predicate": "founded",
   "year": 1999,
   "basis": "stated"
@@ -3012,19 +3000,19 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Woodrow_Stanley_Lloyd"
  },
  {
-  "subjectId": "la-commission-laurendeau-dunton",
+  "subjectId": "laurendeau-dunton-commission",
   "predicate": "founded",
   "year": 1963,
   "basis": "stated"
  },
  {
-  "subjectId": "drapeau-du-canada",
+  "subjectId": "flag-of-canada",
   "predicate": "inauguration",
   "year": 1965,
   "basis": "stated"
  },
  {
-  "subjectId": "drapeau-du-canada",
+  "subjectId": "flag-of-canada",
   "predicate": "symbol_of",
   "targetId": "canada",
   "role": "drapeau",
@@ -3033,37 +3021,37 @@
  {
   "subjectId": "rene-levesque",
   "predicate": "leader_of",
-  "targetId": "le-quebec",
+  "targetId": "quebec",
   "role": "premier ministre",
   "basis": "stated"
  },
  {
   "subjectId": "rene-levesque",
   "predicate": "related_to",
-  "targetId": "referendum-de-1980-sur-la-souverainete-association",
+  "targetId": "1980-quebec-referendum",
   "role": "chef du camp du Oui",
   "basis": "stated"
  },
  {
-  "subjectId": "referendum-de-1980-sur-la-souverainete-association",
+  "subjectId": "1980-quebec-referendum",
   "predicate": "event.date",
   "year": 1980,
   "basis": "stated"
  },
  {
-  "subjectId": "la-charte-canadienne-des-droits-et-libertes",
+  "subjectId": "canadian-charter-of-rights-and-freedoms",
   "predicate": "part_of",
-  "targetId": "loi-constitutionnelle-de-1982",
+  "targetId": "constitution-act-1982",
   "basis": "stated"
  },
  {
-  "subjectId": "loi-constitutionnelle-de-1982",
+  "subjectId": "constitution-act-1982",
   "predicate": "event.date",
   "year": 1982,
   "basis": "stated"
  },
  {
-  "subjectId": "laccord-du-lac-meech",
+  "subjectId": "meech-lake-accord",
   "predicate": "event.date",
   "year": 1987,
   "basis": "stated",
@@ -3115,17 +3103,10 @@
  {
   "subjectId": "lester-b-pearson",
   "predicate": "leader_of",
-  "targetId": "assemblee-generale-des-nations-unies",
+  "targetId": "united-nations-general-assembly",
   "role": "président (1952)",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Lester_B._Pearson"
- },
- {
-  "subjectId": "pierre-trudeau",
-  "predicate": "member_of",
-  "targetId": "cite-libre",
-  "role": "cofondateur",
-  "basis": "stated"
  },
  {
   "subjectId": "terry-fox",
@@ -3146,7 +3127,7 @@
   "basis": "stated"
  },
  {
-  "subjectId": "linsuline",
+  "subjectId": "insulin",
   "predicate": "related_to",
   "targetId": "frederick-banting",
   "role": "travaux à Toronto",
@@ -3154,7 +3135,7 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Insuline"
  },
  {
-  "subjectId": "linsuline",
+  "subjectId": "insulin",
   "predicate": "related_to",
   "targetId": "charles-best",
   "role": "travaux à Toronto",
@@ -3162,7 +3143,7 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Insuline"
  },
  {
-  "subjectId": "linsuline",
+  "subjectId": "insulin",
   "predicate": "related_to",
   "targetId": "john-macleod",
   "role": "travaux à Toronto",
@@ -3170,7 +3151,7 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Insuline"
  },
  {
-  "subjectId": "linsuline",
+  "subjectId": "insulin",
   "predicate": "related_to",
   "targetId": "james-collip",
   "role": "travaux à Toronto",
@@ -3178,60 +3159,60 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Insuline"
  },
  {
-  "subjectId": "socrate",
+  "subjectId": "socrates",
   "predicate": "mentor_of",
-  "targetId": "platon",
+  "targetId": "plato",
   "role": "maître",
   "basis": "stated"
  },
  {
-  "subjectId": "academie",
+  "subjectId": "platonic-academy",
   "predicate": "founded_by",
-  "targetId": "platon",
+  "targetId": "plato",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie"
  },
  {
-  "subjectId": "academie",
+  "subjectId": "platonic-academy",
   "predicate": "located_in",
-  "targetId": "athenes",
+  "targetId": "athens",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie"
  },
  {
-  "subjectId": "platon",
+  "subjectId": "plato",
   "predicate": "mentor_of",
-  "targetId": "aristote",
+  "targetId": "aristotle",
   "basis": "stated"
  },
  {
-  "subjectId": "lycee",
+  "subjectId": "lyceum",
   "predicate": "founded_by",
-  "targetId": "aristote",
+  "targetId": "aristotle",
   "basis": "stated"
  },
  {
-  "subjectId": "lycee",
+  "subjectId": "lyceum",
   "predicate": "located_in",
-  "targetId": "athenes",
+  "targetId": "athens",
   "basis": "stated"
  },
  {
-  "subjectId": "delphes",
+  "subjectId": "delphi",
   "predicate": "located_in",
-  "targetId": "mont-parnasse",
+  "targetId": "mount-parnassus",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Delphes"
  },
  {
-  "subjectId": "philippe-ii",
+  "subjectId": "philip-ii-of-macedon",
   "predicate": "parent_of",
-  "targetId": "alexandre-le-grand",
+  "targetId": "alexander-the-great",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Philippe_II_(roi_d'Espagne)"
  },
  {
-  "subjectId": "acropole",
+  "subjectId": "acropolis-of-athens",
   "predicate": "related_to",
   "targetId": "pericles",
   "role": "reconstruite au siècle de",
@@ -3239,81 +3220,81 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Acropole_d'Ath%C3%A8nes"
  },
  {
-  "subjectId": "acropole",
+  "subjectId": "acropolis-of-athens",
   "predicate": "destruction",
   "year": -480,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Acropole_d'Ath%C3%A8nes"
  },
  {
-  "subjectId": "la-colonne-trajane",
+  "subjectId": "trajans-column",
   "predicate": "related_to",
-  "targetId": "daces",
+  "targetId": "dacians",
   "role": "commémore les campagnes contre",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Colonne_Trajane"
  },
  {
-  "subjectId": "auguste",
+  "subjectId": "augustus",
   "predicate": "successor_of",
-  "targetId": "buste-darles-presume-representer-jules-cesar",
+  "targetId": "julius-caesar",
   "role": "héritier adoptif",
   "basis": "stated"
  },
  {
   "subjectId": "crassus",
   "predicate": "partner_of",
-  "targetId": "buste-darles-presume-representer-jules-cesar",
+  "targetId": "julius-caesar",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Crassus"
  },
  {
-  "subjectId": "buste-darles-presume-representer-jules-cesar",
+  "subjectId": "julius-caesar",
   "predicate": "partner_of",
-  "targetId": "pompee",
+  "targetId": "pompey",
   "basis": "stated"
  },
  {
-  "subjectId": "buste-darles-presume-representer-jules-cesar",
+  "subjectId": "julius-caesar",
   "predicate": "partner_of",
   "targetId": "crassus",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Jules_C%C3%A9sar"
  },
  {
-  "subjectId": "antonin-le-pieux",
+  "subjectId": "antoninus-pius",
   "predicate": "successor_of",
-  "targetId": "hadrien",
+  "targetId": "hadrian",
   "role": "adopté par",
   "basis": "stated"
  },
  {
-  "subjectId": "caton-le-jeune",
+  "subjectId": "cato-the-younger",
   "predicate": "enemy_of",
-  "targetId": "buste-darles-presume-representer-jules-cesar",
+  "targetId": "julius-caesar",
   "basis": "stated"
  },
  {
   "subjectId": "cleopatra",
   "predicate": "related_to",
-  "targetId": "buste-darles-presume-representer-jules-cesar",
+  "targetId": "julius-caesar",
   "basis": "stated"
  },
  {
   "subjectId": "cleopatra",
   "predicate": "related_to",
-  "targetId": "marc-antoine",
+  "targetId": "mark-antony",
   "basis": "stated"
  },
  {
-  "subjectId": "declaration-dindependance-des-etats-unis",
+  "subjectId": "united-states-declaration-of-independence",
   "predicate": "created_by",
   "targetId": "thomas-jefferson",
   "role": "principal rédacteur",
   "basis": "stated"
  },
  {
-  "subjectId": "declaration-dindependance-des-etats-unis",
+  "subjectId": "united-states-declaration-of-independence",
   "predicate": "event.date",
   "year": 1776,
   "basis": "stated"
@@ -3321,61 +3302,61 @@
  {
   "subjectId": "sacagawea",
   "predicate": "member_of",
-  "targetId": "expedition-de-lewis-et-clark",
+  "targetId": "lewis-and-clark-expedition",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Sacagawea"
  },
  {
-  "subjectId": "proclamation-demancipation",
+  "subjectId": "emancipation-proclamation",
   "predicate": "related_to",
-  "targetId": "bataille-dantietam",
+  "targetId": "battle-of-antietam",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Proclamation_d'%C3%A9mancipation"
  },
  {
-  "subjectId": "proclamation-demancipation",
+  "subjectId": "emancipation-proclamation",
   "predicate": "created_by",
   "targetId": "abraham-lincoln",
   "basis": "stated"
  },
  {
-  "subjectId": "proclamation-demancipation",
+  "subjectId": "emancipation-proclamation",
   "predicate": "event.date",
   "year": 1862,
   "basis": "stated"
  },
  {
-  "subjectId": "washington",
+  "subjectId": "washington-city",
   "predicate": "named_after",
   "targetId": "george-washington",
   "basis": "stated"
  },
  {
-  "subjectId": "discours-de-gettysburg",
+  "subjectId": "gettysburg-address",
   "predicate": "created_by",
   "targetId": "abraham-lincoln",
   "basis": "stated"
  },
  {
-  "subjectId": "18e-amendement",
+  "subjectId": "eighteenth-amendment-to-the-united-states-constitution",
   "predicate": "event.date",
   "year": 1919,
   "basis": "stated"
  },
  {
-  "subjectId": "la-convention-de-seneca-falls",
+  "subjectId": "seneca-falls-convention",
   "predicate": "located_in",
-  "targetId": "etat-de-new-york",
+  "targetId": "new-york",
   "basis": "stated"
  },
  {
-  "subjectId": "la-convention-de-seneca-falls",
+  "subjectId": "seneca-falls-convention",
   "predicate": "event.date",
   "year": 1848,
   "basis": "stated"
  },
  {
-  "subjectId": "la-grande-depression",
+  "subjectId": "great-depression",
   "predicate": "event.date",
   "year": 1929,
   "basis": "stated"
@@ -3383,7 +3364,7 @@
  {
   "subjectId": "apollo-11",
   "predicate": "related_to",
-  "targetId": "la-lune",
+  "targetId": "moon",
   "role": "premier pas humain",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Apollo_11"
@@ -3439,7 +3420,7 @@
  {
   "subjectId": "carcassonne",
   "predicate": "related_to",
-  "targetId": "croisade-des-albigeois",
+  "targetId": "albigensian-crusade",
   "role": "assiégée en 1209",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Carcassonne"
@@ -3452,26 +3433,26 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Carcassonne"
  },
  {
-  "subjectId": "notre-dame-de-paris-building-or-site",
+  "subjectId": "notre-dame-de-paris",
   "predicate": "construction.start",
   "year": 1163,
   "basis": "stated"
  },
  {
-  "subjectId": "notre-dame-de-paris-building-or-site",
+  "subjectId": "notre-dame-de-paris",
   "predicate": "in_style",
-  "targetId": "gothique",
+  "targetId": "gothic-architecture",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris_(roman)"
  },
  {
-  "subjectId": "la-sorbonne",
+  "subjectId": "sorbonne",
   "predicate": "named_after",
   "targetId": "robert-de-sorbon",
   "basis": "stated"
  },
  {
-  "subjectId": "jeanne-darc",
+  "subjectId": "joan-of-arc",
   "predicate": "related_to",
   "targetId": "orleans",
   "role": "lève le siège en 1429",
@@ -3479,28 +3460,28 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Jeanne_d'Arc"
  },
  {
-  "subjectId": "jeanne-darc",
+  "subjectId": "joan-of-arc",
   "predicate": "born_in",
   "targetId": "domremy",
   "role": "originaire de",
   "basis": "stated"
  },
  {
-  "subjectId": "la-peste-noire",
+  "subjectId": "black-death",
   "predicate": "event.date",
   "year": 1348,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Peste_noire"
  },
  {
-  "subjectId": "essais",
+  "subjectId": "essays",
   "predicate": "publication",
   "year": 1580,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Essais_(Montaigne)"
  },
  {
-  "subjectId": "essais",
+  "subjectId": "essays",
   "predicate": "created_by",
   "targetId": "michel-de-montaigne",
   "basis": "stated"
@@ -3518,79 +3499,79 @@
   "basis": "stated"
  },
  {
-  "subjectId": "francois-ier",
+  "subjectId": "francis-i-of-france",
   "predicate": "related_to",
-  "targetId": "leonard-de-vinci",
+  "targetId": "leonardo-da-vinci",
   "role": "accueille au Clos Lucé",
   "basis": "stated"
  },
  {
-  "subjectId": "catherine-de-medicis",
+  "subjectId": "catherine-de-medici",
   "predicate": "spouse_of",
-  "targetId": "henri-ii",
+  "targetId": "henry-ii-of-france",
   "basis": "stated"
  },
  {
-  "subjectId": "catherine-de-medicis",
+  "subjectId": "catherine-de-medici",
   "predicate": "parent_of",
-  "targetId": "francois-ii",
+  "targetId": "francis-ii-of-france",
   "basis": "stated"
  },
  {
-  "subjectId": "catherine-de-medicis",
+  "subjectId": "catherine-de-medici",
   "predicate": "parent_of",
   "targetId": "charles-ix",
   "basis": "stated"
  },
  {
-  "subjectId": "catherine-de-medicis",
+  "subjectId": "catherine-de-medici",
   "predicate": "parent_of",
-  "targetId": "henri-iii",
+  "targetId": "henry-iii-of-france",
   "basis": "stated"
  },
  {
-  "subjectId": "le-louvre",
+  "subjectId": "louvre",
   "predicate": "commissioned_by",
-  "targetId": "francois-ier",
+  "targetId": "francis-i-of-france",
   "role": "transformation du palais",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Louvre"
  },
  {
-  "subjectId": "le-louvre",
+  "subjectId": "louvre",
   "predicate": "in_style",
   "targetId": "renaissance",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Louvre"
  },
  {
-  "subjectId": "bataille-de-marignan",
+  "subjectId": "battle-of-marignano",
   "predicate": "related_to",
-  "targetId": "francois-ier",
+  "targetId": "francis-i-of-france",
   "role": "victoire",
   "basis": "stated"
  },
  {
-  "subjectId": "bataille-de-marignan",
+  "subjectId": "battle-of-marignano",
   "predicate": "event.date",
   "year": 1515,
   "basis": "stated"
  },
  {
-  "subjectId": "le-congres-de-vienne",
+  "subjectId": "congress-of-vienna",
   "predicate": "event.date",
   "year": 1814,
   "yearEnd": 1815,
   "basis": "stated"
  },
  {
-  "subjectId": "le-canal-de-suez",
+  "subjectId": "suez-canal",
   "predicate": "inauguration",
   "year": 1869,
   "basis": "stated"
  },
  {
-  "subjectId": "conference-de-berlin",
+  "subjectId": "berlin-conference",
   "predicate": "event.date",
   "year": 1884,
   "yearEnd": 1885,
@@ -3599,112 +3580,112 @@
  {
   "subjectId": "hong-xiuquan",
   "predicate": "leader_of",
-  "targetId": "la-revolte-des-taiping",
+  "targetId": "taiping-rebellion",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Hong_Xiuquan"
  },
  {
   "subjectId": "giuseppe-garibaldi",
   "predicate": "leader_of",
-  "targetId": "expedition-des-mille",
+  "targetId": "expedition-of-the-thousand",
   "basis": "stated"
  },
  {
-  "subjectId": "expedition-des-mille",
+  "subjectId": "expedition-of-the-thousand",
   "predicate": "event.date",
   "year": 1860,
   "basis": "stated"
  },
  {
-  "subjectId": "la-societe-des-nations",
+  "subjectId": "league-of-nations",
   "predicate": "founded",
   "year": 1920,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_des_Nations"
  },
  {
-  "subjectId": "lech-walesa",
+  "subjectId": "lech-wa-esa",
   "predicate": "leader_of",
-  "targetId": "solidarnosc",
+  "targetId": "solidarity",
   "basis": "stated"
  },
  {
-  "subjectId": "lech-walesa",
+  "subjectId": "lech-wa-esa",
   "predicate": "leader_of",
-  "targetId": "pologne",
+  "targetId": "poland",
   "role": "président (1990)",
   "basis": "stated"
  },
  {
-  "subjectId": "la-bataille-de-verdun",
+  "subjectId": "battle-of-verdun",
   "predicate": "event.date",
   "year": 1916,
   "basis": "stated"
  },
  {
-  "subjectId": "le-plan-marshall",
+  "subjectId": "marshall-plan",
   "predicate": "founded",
   "year": 1948,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Plan_Marshall"
  },
  {
-  "subjectId": "iouri-gagarine",
+  "subjectId": "yuri-gagarin",
   "predicate": "first.spaceflight",
   "year": 1961,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Youri_Gagarine"
  },
  {
-  "subjectId": "la-glasnost",
+  "subjectId": "glasnost",
   "predicate": "created_by",
-  "targetId": "mikhail-gorbatchev",
+  "targetId": "mikhail-gorbachev",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Glasnost"
  },
  {
-  "subjectId": "pyramides-de-gizeh",
+  "subjectId": "giza-pyramid-complex",
   "predicate": "created_by",
-  "targetId": "legypte-antique",
+  "targetId": "ancient-egypt",
   "basis": "stated"
  },
  {
-  "subjectId": "imprimerie-a-caracteres-mobiles",
+  "subjectId": "movable-type-printing",
   "predicate": "created_by",
-  "targetId": "gutenberg",
+  "targetId": "johannes-gutenberg",
   "basis": "stated"
  },
  {
-  "subjectId": "la-revolution-francaise",
+  "subjectId": "french-revolution",
   "predicate": "event.date",
   "year": 1789,
   "basis": "stated"
  },
  {
-  "subjectId": "christophe-colomb",
+  "subjectId": "christopher-columbus",
   "predicate": "voyage",
   "year": 1492,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Christophe_Colomb_(film%2C_1949)"
  },
  {
-  "subjectId": "christophe-colomb",
+  "subjectId": "christopher-columbus",
   "predicate": "related_to",
-  "targetId": "espagne",
+  "targetId": "spain",
   "role": "part d’Espagne",
   "basis": "stated"
  },
  {
-  "subjectId": "vasco-de-gama",
+  "subjectId": "vasco-da-gama",
   "predicate": "voyage",
   "year": 1498,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Vasco_de_Gama"
  },
  {
-  "subjectId": "vasco-de-gama",
+  "subjectId": "vasco-da-gama",
   "predicate": "related_to",
-  "targetId": "calicut",
+  "targetId": "kozhikode",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Vasco_de_Gama"
  },
@@ -3732,7 +3713,7 @@
  {
   "subjectId": "marco-polo",
   "predicate": "related_to",
-  "targetId": "kubilai-khan",
+  "targetId": "kublai-khan",
   "role": "séjourne à sa cour",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Marco_Polo"
@@ -3752,7 +3733,7 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Roald_Amundsen"
  },
  {
-  "subjectId": "fernand-de-magellan",
+  "subjectId": "ferdinand-magellan",
   "predicate": "related_to",
   "targetId": "juan-sebastian-elcano",
   "role": "expédition menée à terme par",
@@ -3760,14 +3741,14 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Fernand_de_Magellan"
  },
  {
-  "subjectId": "fernand-de-magellan",
+  "subjectId": "ferdinand-magellan",
   "predicate": "circumnavigation",
   "year": 1522,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Fernand_de_Magellan"
  },
  {
-  "subjectId": "la-bastille",
+  "subjectId": "bastille",
   "predicate": "captured",
   "year": 1789,
   "basis": "stated",
@@ -3776,7 +3757,7 @@
  {
   "subjectId": "napoleon",
   "predicate": "born_in",
-  "targetId": "corse",
+  "targetId": "corsica",
   "basis": "stated"
  },
  {
@@ -3789,7 +3770,7 @@
  {
   "subjectId": "napoleon",
   "predicate": "related_to",
-  "targetId": "waterloo",
+  "targetId": "battle-of-waterloo",
   "role": "vaincu à",
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier"
@@ -3801,7 +3782,7 @@
   "basis": "stated"
  },
  {
-  "subjectId": "ledit-de-nantes",
+  "subjectId": "edict-of-nantes",
   "predicate": "event.date",
   "year": 1598,
   "basis": "stated"
@@ -3809,7 +3790,7 @@
  {
   "subjectId": "charles-de-gaulle",
   "predicate": "leader_of",
-  "targetId": "france-libre",
+  "targetId": "free-france",
   "role": "chef",
   "basis": "stated"
  },
@@ -3821,14 +3802,14 @@
   "sourceUrl": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle"
  },
  {
-  "subjectId": "le-mur-de-berlin",
+  "subjectId": "berlin-wall",
   "predicate": "fall",
   "year": 1989,
   "basis": "stated",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Mur_de_Berlin"
  },
  {
-  "subjectId": "lonu",
+  "subjectId": "the-un",
   "predicate": "founded",
   "year": 1945,
   "basis": "stated"
@@ -3836,7 +3817,7 @@
  {
   "subjectId": "nelson-mandela",
   "predicate": "leader_of",
-  "targetId": "afrique-du-sud",
+  "targetId": "south-africa",
   "role": "président (1994)",
   "basis": "stated"
  },
@@ -3850,7 +3831,7 @@
  {
   "subjectId": "la-marseillaise",
   "predicate": "created_by",
-  "targetId": "rouget-de-lisle",
+  "targetId": "claude-joseph-rouget-de-lisle",
   "basis": "stated"
  },
  {
@@ -3862,14 +3843,14 @@
  {
   "subjectId": "la-marseillaise",
   "predicate": "symbol_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "hymne national (1795)",
   "basis": "stated"
  },
  {
-  "subjectId": "maximilien-de-robespierre",
+  "subjectId": "maximilien-robespierre",
   "predicate": "member_of",
-  "targetId": "le-club-des-jacobins",
+  "targetId": "jacobin-club",
   "basis": "stated"
  },
  {
@@ -3885,7 +3866,7 @@
   "basis": "stated"
  },
  {
-  "subjectId": "le-comite-de-salut-public",
+  "subjectId": "committee-of-public-safety",
   "predicate": "founded",
   "year": 1793,
   "basis": "stated"
@@ -3906,21 +3887,21 @@
  {
   "subjectId": "franklin-d-roosevelt",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président",
   "basis": "stated"
  },
  {
   "subjectId": "winston-churchill",
   "predicate": "leader_of",
-  "targetId": "royaume-uni",
+  "targetId": "united-kingdom",
   "role": "premier ministre",
   "basis": "stated"
  },
  {
   "subjectId": "elizabeth-ii",
   "predicate": "leader_of",
-  "targetId": "royaume-uni",
+  "targetId": "united-kingdom",
   "role": "reine (1952–2022)",
   "basis": "stated"
  },
@@ -3934,7 +3915,7 @@
  {
   "subjectId": "barack-obama",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président (2009–2017)",
   "basis": "stated"
  },
@@ -3955,14 +3936,14 @@
  {
   "subjectId": "angela-merkel",
   "predicate": "leader_of",
-  "targetId": "allemagne",
+  "targetId": "germany",
   "role": "chancelière",
   "basis": "stated"
  },
  {
   "subjectId": "jawaharlal-nehru",
   "predicate": "leader_of",
-  "targetId": "linde",
+  "targetId": "india",
   "role": "premier ministre",
   "basis": "stated"
  },
@@ -3976,28 +3957,28 @@
  {
   "subjectId": "ho-chi-minh",
   "predicate": "leader_of",
-  "targetId": "viet-nam",
+  "targetId": "vietnam",
   "role": "président",
   "basis": "stated"
  },
  {
   "subjectId": "eva-peron",
   "predicate": "leader_of",
-  "targetId": "argentine",
+  "targetId": "argentina",
   "role": "dirigeante politique",
   "basis": "stated"
  },
  {
   "subjectId": "mustafa-kemal-ataturk",
   "predicate": "leader_of",
-  "targetId": "turquie",
+  "targetId": "turkey",
   "role": "fondateur et premier président",
   "basis": "stated"
  },
  {
   "subjectId": "deng-xiaoping",
   "predicate": "leader_of",
-  "targetId": "la-chine",
+  "targetId": "china",
   "role": "dirigeant politique",
   "basis": "stated"
  },
@@ -4011,7 +3992,7 @@
  {
   "subjectId": "emmanuel-macron",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "président",
   "basis": "stated"
  },
@@ -4032,35 +4013,35 @@
  {
   "subjectId": "margaret-thatcher",
   "predicate": "leader_of",
-  "targetId": "royaume-uni",
+  "targetId": "united-kingdom",
   "role": "première ministre (1979–1990)",
   "basis": "stated"
  },
  {
   "subjectId": "indira-gandhi",
   "predicate": "leader_of",
-  "targetId": "linde",
+  "targetId": "india",
   "role": "première ministre",
   "basis": "stated"
  },
  {
-  "subjectId": "mikhail-gorbatchev",
+  "subjectId": "mikhail-gorbachev",
   "predicate": "leader_of",
-  "targetId": "union-sovietique",
+  "targetId": "soviet-union",
   "role": "dernier dirigeant",
   "basis": "stated"
  },
  {
   "subjectId": "john-f-kennedy",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président (1961–1963)",
   "basis": "stated"
  },
  {
   "subjectId": "mao-zedong",
   "predicate": "leader_of",
-  "targetId": "parti-communiste-chinois",
+  "targetId": "chinese-communist-party",
   "role": "président",
   "basis": "stated"
  },
@@ -4084,28 +4065,28 @@
   "basis": "knowledge"
  },
  {
-  "subjectId": "le-mont-rushmore",
+  "subjectId": "mount-rushmore",
   "predicate": "depicts",
   "targetId": "george-washington",
   "basis": "knowledge",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Mont_Rushmore"
  },
  {
-  "subjectId": "le-mont-rushmore",
+  "subjectId": "mount-rushmore",
   "predicate": "depicts",
   "targetId": "thomas-jefferson",
   "basis": "knowledge",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Mont_Rushmore"
  },
  {
-  "subjectId": "le-mont-rushmore",
+  "subjectId": "mount-rushmore",
   "predicate": "depicts",
   "targetId": "abraham-lincoln",
   "basis": "knowledge",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Mont_Rushmore"
  },
  {
-  "subjectId": "le-mont-rushmore",
+  "subjectId": "mount-rushmore",
   "predicate": "depicts",
   "targetId": "theodore-roosevelt",
   "basis": "knowledge",
@@ -4114,7 +4095,7 @@
  {
   "subjectId": "louis-xiv",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "roi",
   "basis": "knowledge",
   "sourceUrl": "https://fr.wikipedia.org/wiki/Louis_XIV"
@@ -4122,21 +4103,21 @@
  {
   "subjectId": "napoleon",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "empereur",
   "basis": "knowledge"
  },
  {
   "subjectId": "louis-xvi",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "roi",
   "basis": "knowledge"
  },
  {
-  "subjectId": "le-chateau-de-chambord",
+  "subjectId": "chateau-de-chambord",
   "predicate": "located_in",
-  "targetId": "la-france",
+  "targetId": "france",
   "basis": "knowledge"
  },
  {
@@ -4146,25 +4127,25 @@
   "role": "auteur"
  },
  {
-  "subjectId": "la-compagnie-de-la-baie-dhudson",
+  "subjectId": "hudsons-bay-company",
   "predicate": "founded",
   "year": 1670
  },
  {
   "subjectId": "louis-riel",
   "predicate": "leader_of",
-  "targetId": "gouvernement-provisoire-riviere-rouge",
+  "targetId": "provisional-government-of-the-red-river",
   "role": "président"
  },
  {
   "subjectId": "orleans",
   "predicate": "on_river",
-  "targetId": "la-loire"
+  "targetId": "loire"
  },
  {
   "subjectId": "borghese-gladiator",
   "predicate": "created_by",
-  "targetId": "agasias-ephese",
+  "targetId": "agasias-of-ephesus",
   "sourceUrl": "https://www.wikidata.org/wiki/Q185392"
  },
  {
@@ -4248,19 +4229,19 @@
  {
   "subjectId": "worker-and-kolkhoz-woman",
   "predicate": "created_by",
-  "targetId": "vera-moukhina",
+  "targetId": "vera-mukhina",
   "sourceUrl": "https://www.wikidata.org/wiki/Q627114"
  },
  {
   "subjectId": "manneken-pis",
   "predicate": "created_by",
-  "targetId": "jerome-duquesnoy",
+  "targetId": "jerome-duquesnoy-the-elder",
   "sourceUrl": "https://www.wikidata.org/wiki/Q152072"
  },
  {
   "subjectId": "ecstasy-of-saint-teresa",
   "predicate": "created_by",
-  "targetId": "le-bernin",
+  "targetId": "bernini",
   "sourceUrl": "https://www.wikidata.org/wiki/Q1333433"
  },
  {
@@ -4282,7 +4263,7 @@
   "sourceUrl": "https://www.wikidata.org/wiki/Q548679"
  },
  {
-  "subjectId": "golden-gate-bridge-building-or-site",
+  "subjectId": "golden-gate-bridge",
   "predicate": "created_by",
   "targetId": "joseph-strauss",
   "sourceUrl": "https://www.wikidata.org/wiki/Q44440"
@@ -4290,7 +4271,7 @@
  {
   "subjectId": "parthenon",
   "predicate": "created_by",
-  "targetId": "ictinos",
+  "targetId": "ictinus",
   "sourceUrl": "https://www.wikidata.org/wiki/Q10288"
  },
  {
@@ -4302,13 +4283,13 @@
  {
   "subjectId": "hagia-sophia",
   "predicate": "created_by",
-  "targetId": "anthemius-de-tralles",
+  "targetId": "anthemius-of-tralles",
   "sourceUrl": "https://www.wikidata.org/wiki/Q12506"
  },
  {
   "subjectId": "hagia-sophia",
   "predicate": "created_by",
-  "targetId": "isidore-de-milet",
+  "targetId": "isidore-of-miletus",
   "sourceUrl": "https://www.wikidata.org/wiki/Q12506"
  },
  {
@@ -4326,7 +4307,7 @@
  {
   "subjectId": "taj-mahal",
   "predicate": "created_by",
-  "targetId": "ahmad-lahauri",
+  "targetId": "ustad-ahmad-lahauri",
   "sourceUrl": "https://www.wikidata.org/wiki/Q9141"
  },
  {
@@ -4338,7 +4319,7 @@
  {
   "subjectId": "borghese-gladiator",
   "predicate": "housed_in",
-  "targetId": "le-louvre",
+  "targetId": "louvre",
   "sourceUrl": "https://www.wikidata.org/wiki/Q185392"
  },
  {
@@ -4348,21 +4329,21 @@
   "sourceUrl": "https://www.wikidata.org/wiki/Q167605"
  },
  {
-  "subjectId": "medusa",
+  "subjectId": "medusa-painting",
   "predicate": "housed_in",
-  "targetId": "galerie-des-offices",
+  "targetId": "uffizi-gallery",
   "sourceUrl": "https://www.wikidata.org/wiki/Q2293905"
  },
  {
   "subjectId": "the-surrender-of-breda",
   "predicate": "housed_in",
-  "targetId": "musee-du-prado",
+  "targetId": "prado-museum",
   "sourceUrl": "https://www.wikidata.org/wiki/Q1133420"
  },
  {
   "subjectId": "the-blue-boy",
   "predicate": "housed_in",
-  "targetId": "bibliotheque-huntington",
+  "targetId": "huntington-library",
   "sourceUrl": "https://www.wikidata.org/wiki/Q604761"
  },
  {
@@ -4380,7 +4361,7 @@
  {
   "subjectId": "madonna-of-bruges",
   "predicate": "housed_in",
-  "targetId": "eglise-notre-dame-de-bruges",
+  "targetId": "church-of-our-lady-bruges",
   "sourceUrl": "https://www.wikidata.org/wiki/Q567833"
  },
  {
@@ -4392,31 +4373,31 @@
  {
   "subjectId": "grande-odalisque",
   "predicate": "housed_in",
-  "targetId": "le-louvre",
+  "targetId": "louvre",
   "sourceUrl": "https://www.wikidata.org/wiki/Q1978815"
  },
  {
   "subjectId": "the-coronation-of-napoleon",
   "predicate": "housed_in",
-  "targetId": "le-louvre",
+  "targetId": "louvre",
   "sourceUrl": "https://www.wikidata.org/wiki/Q1231009"
  },
  {
   "subjectId": "the-massacre-at-chios",
   "predicate": "housed_in",
-  "targetId": "le-louvre",
+  "targetId": "louvre",
   "sourceUrl": "https://www.wikidata.org/wiki/Q2290433"
  },
  {
   "subjectId": "saint-john-the-baptist",
   "predicate": "housed_in",
-  "targetId": "le-louvre",
+  "targetId": "louvre",
   "sourceUrl": "https://www.wikidata.org/wiki/Q783215"
  },
  {
   "subjectId": "winged-victory-of-samothrace",
   "predicate": "housed_in",
-  "targetId": "le-louvre",
+  "targetId": "louvre",
   "sourceUrl": "https://www.wikidata.org/wiki/Q216402"
  },
  {
@@ -4434,25 +4415,25 @@
  {
   "subjectId": "the-potato-eaters",
   "predicate": "housed_in",
-  "targetId": "musee-van-gogh",
+  "targetId": "van-gogh-museum",
   "sourceUrl": "https://www.wikidata.org/wiki/Q154469"
  },
  {
   "subjectId": "wheatfield-with-crows",
   "predicate": "housed_in",
-  "targetId": "musee-van-gogh",
+  "targetId": "van-gogh-museum",
   "sourceUrl": "https://www.wikidata.org/wiki/Q634122"
  },
  {
   "subjectId": "annunciation",
   "predicate": "housed_in",
-  "targetId": "galerie-des-offices",
+  "targetId": "uffizi-gallery",
   "sourceUrl": "https://www.wikidata.org/wiki/Q1217213"
  },
  {
   "subjectId": "venus-of-urbino",
   "predicate": "housed_in",
-  "targetId": "galerie-des-offices",
+  "targetId": "uffizi-gallery",
   "sourceUrl": "https://www.wikidata.org/wiki/Q727875"
  },
  {
@@ -4464,7 +4445,7 @@
  {
   "subjectId": "return-of-the-prodigal-son",
   "predicate": "housed_in",
-  "targetId": "musee-de-lermitage",
+  "targetId": "hermitage-museum",
   "sourceUrl": "https://www.wikidata.org/wiki/Q512755"
  },
  {
@@ -4476,7 +4457,7 @@
  {
   "subjectId": "the-dog",
   "predicate": "housed_in",
-  "targetId": "musee-du-prado",
+  "targetId": "prado-museum",
   "sourceUrl": "https://www.wikidata.org/wiki/Q500936"
  },
  {
@@ -4488,13 +4469,13 @@
  {
   "subjectId": "the-scream",
   "predicate": "housed_in",
-  "targetId": "musee-national-de-norvege",
+  "targetId": "national-museum-of-norway",
   "sourceUrl": "https://www.wikidata.org/wiki/Q18891156"
  },
  {
   "subjectId": "ghent-altarpiece",
   "predicate": "housed_in",
-  "targetId": "cathedrale-saint-bavon",
+  "targetId": "st-bavos-cathedral",
   "sourceUrl": "https://www.wikidata.org/wiki/Q734834"
  },
  {
@@ -4512,25 +4493,25 @@
  {
   "subjectId": "apollo-and-daphne",
   "predicate": "housed_in",
-  "targetId": "galerie-borghese",
+  "targetId": "galleria-borghese",
   "sourceUrl": "https://www.wikidata.org/wiki/Q945850"
  },
  {
   "subjectId": "barberini-faun",
   "predicate": "housed_in",
-  "targetId": "glyptotheque-de-munich",
+  "targetId": "glyptothek",
   "sourceUrl": "https://www.wikidata.org/wiki/Q681431"
  },
  {
   "subjectId": "transfiguration",
   "predicate": "housed_in",
-  "targetId": "pinacotheque-vaticane",
+  "targetId": "vatican-pinacoteca",
   "sourceUrl": "https://www.wikidata.org/wiki/Q2344437"
  },
  {
   "subjectId": "venus-of-willendorf",
   "predicate": "housed_in",
-  "targetId": "museum-histoire-naturelle-de-vienne",
+  "targetId": "natural-history-museum-vienna",
   "sourceUrl": "https://www.wikidata.org/wiki/Q131397"
  },
  {
@@ -4548,19 +4529,19 @@
  {
   "subjectId": "cafe-terrace-at-night",
   "predicate": "housed_in",
-  "targetId": "musee-kroller-muller",
+  "targetId": "kroller-muller-museum",
   "sourceUrl": "https://www.wikidata.org/wiki/Q1025704"
  },
  {
   "subjectId": "where-do-we-come-from-what-are-we-where-are-we-going",
   "predicate": "housed_in",
-  "targetId": "musee-des-beaux-arts-de-boston",
+  "targetId": "museum-of-fine-arts-boston",
   "sourceUrl": "https://www.wikidata.org/wiki/Q890678"
  },
  {
   "subjectId": "ivan-the-terrible-and-his-son-ivan-on-november-16-1581",
   "predicate": "housed_in",
-  "targetId": "galerie-tretiakov",
+  "targetId": "tretyakov-gallery",
   "sourceUrl": "https://www.wikidata.org/wiki/Q4195595"
  },
  {
@@ -4572,7 +4553,7 @@
  {
   "subjectId": "adams-memorial",
   "predicate": "housed_in",
-  "targetId": "cimetiere-de-rock-creek",
+  "targetId": "rock-creek-cemetery",
   "sourceUrl": "https://www.wikidata.org/wiki/Q351935"
  },
  {
@@ -4584,11 +4565,11 @@
  {
   "subjectId": "the-veiled-virgin",
   "predicate": "housed_in",
-  "targetId": "couvent-de-la-presentation",
+  "targetId": "presentation-convent-st-johns",
   "sourceUrl": "https://www.wikidata.org/wiki/Q7772129"
  },
  {
-  "subjectId": "le-baiser",
+  "subjectId": "the-kiss-rodin",
   "predicate": "housed_in",
   "targetId": "musee-rodin",
   "sourceUrl": "https://www.wikidata.org/wiki/Q2418237"
@@ -4600,7 +4581,7 @@
   "sourceUrl": "https://www.wikidata.org/wiki/Q9141"
  },
  {
-  "subjectId": "notre-dame-de-paris-building-or-site",
+  "subjectId": "notre-dame-de-paris",
   "predicate": "located_in",
   "targetId": "paris",
   "sourceUrl": "https://www.wikidata.org/wiki/Q2981"
@@ -4614,7 +4595,7 @@
  {
   "subjectId": "leaning-tower-of-pisa",
   "predicate": "located_in",
-  "targetId": "pise",
+  "targetId": "pisa",
   "sourceUrl": "https://www.wikidata.org/wiki/Q39054"
  },
  {
@@ -4632,11 +4613,11 @@
  {
   "subjectId": "st-peters-basilica",
   "predicate": "located_in",
-  "targetId": "cite-du-vatican",
+  "targetId": "vatican-city",
   "sourceUrl": "https://www.wikidata.org/wiki/Q12512"
  },
  {
-  "subjectId": "cathedrale-de-chartres",
+  "subjectId": "chartres-cathedral",
   "predicate": "located_in",
   "targetId": "chartres",
   "sourceUrl": "https://www.wikidata.org/wiki/Q180274"
@@ -4650,19 +4631,19 @@
  {
   "subjectId": "angkor-wat",
   "predicate": "located_in",
-  "targetId": "cambodge",
+  "targetId": "cambodia",
   "sourceUrl": "https://www.wikidata.org/wiki/Q43473"
  },
  {
-  "subjectId": "oresund-bridge",
+  "subjectId": "resund-bridge",
   "predicate": "located_in",
-  "targetId": "danemark",
+  "targetId": "denmark",
   "sourceUrl": "https://www.wikidata.org/wiki/Q297871"
  },
  {
-  "subjectId": "oresund-bridge",
+  "subjectId": "resund-bridge",
   "predicate": "located_in",
-  "targetId": "suede",
+  "targetId": "sweden",
   "sourceUrl": "https://www.wikidata.org/wiki/Q297871"
  },
  {
@@ -4811,112 +4792,107 @@
   "year": 1992
  },
  {
-  "subjectId": "la-grande-pyramide-de-kheops",
+  "subjectId": "great-pyramid-of-giza",
   "predicate": "part_of",
-  "targetId": "pyramides-de-gizeh"
- },
- {
-  "subjectId": "pyramides-de-gizeh",
-  "predicate": "located_in",
   "targetId": "giza-pyramid-complex"
  },
  {
   "subjectId": "giza-pyramid-complex",
   "predicate": "located_in",
-  "targetId": "legypte"
+  "targetId": "egypt"
  },
  {
-  "subjectId": "saint-petersbourg",
+  "subjectId": "saint-petersburg",
   "predicate": "located_in",
-  "targetId": "la-russie"
+  "targetId": "russia"
  },
  {
   "subjectId": "dublin",
   "predicate": "located_in",
-  "targetId": "irlande"
+  "targetId": "ireland"
  },
  {
   "subjectId": "perth",
   "predicate": "located_in",
-  "targetId": "laustralie"
+  "targetId": "australia"
  },
  {
   "subjectId": "kinshasa",
   "predicate": "located_in",
-  "targetId": "republique-democratique-du-congo"
+  "targetId": "democratic-republic-of-the-congo"
  },
  {
-  "subjectId": "bagdad",
+  "subjectId": "baghdad",
   "predicate": "located_in",
-  "targetId": "irak"
+  "targetId": "iraq"
  },
  {
-  "subjectId": "palerme",
+  "subjectId": "palermo",
   "predicate": "located_in",
-  "targetId": "italie"
+  "targetId": "italy"
  },
  {
   "subjectId": "honolulu",
   "predicate": "located_in",
-  "targetId": "etats-unis"
+  "targetId": "united-states"
  },
  {
   "subjectId": "naples",
   "predicate": "located_in",
-  "targetId": "italie"
+  "targetId": "italy"
  },
  {
-  "subjectId": "le-cap",
+  "subjectId": "cape-town",
   "predicate": "located_in",
-  "targetId": "afrique-du-sud"
+  "targetId": "south-africa"
  },
  {
   "subjectId": "seattle",
   "predicate": "located_in",
-  "targetId": "etats-unis"
+  "targetId": "united-states"
  },
  {
-  "subjectId": "santiago-du-chili",
+  "subjectId": "santiago",
   "predicate": "located_in",
-  "targetId": "chili"
+  "targetId": "chile"
  },
  {
   "subjectId": "rome",
   "predicate": "located_in",
-  "targetId": "italie"
+  "targetId": "italy"
  },
  {
-  "subjectId": "vienne",
+  "subjectId": "vienna",
   "predicate": "located_in",
-  "targetId": "autriche"
+  "targetId": "austria"
  },
  {
   "subjectId": "rio-de-janeiro",
   "predicate": "located_in",
-  "targetId": "bresil"
+  "targetId": "brazil"
  },
  {
   "subjectId": "rabat",
   "predicate": "located_in",
-  "targetId": "maroc"
+  "targetId": "morocco"
  },
  {
   "subjectId": "canberra",
   "predicate": "located_in",
-  "targetId": "laustralie"
+  "targetId": "australia"
  },
  {
   "subjectId": "iqaluit",
   "predicate": "located_in",
-  "targetId": "le-nunavut"
+  "targetId": "nunavut"
  },
  {
   "subjectId": "victoria",
   "predicate": "located_in",
-  "targetId": "la-colombie-britannique"
+  "targetId": "british-columbia"
  },
  {
-  "subjectId": "le-grand-sudbury",
+  "subjectId": "greater-sudbury",
   "predicate": "located_in",
   "targetId": "ontario"
  },
@@ -4928,15 +4904,15 @@
  {
   "subjectId": "rome",
   "predicate": "on_river",
-  "targetId": "tibre"
+  "targetId": "tiber"
  },
  {
   "subjectId": "london",
   "predicate": "on_river",
-  "targetId": "tamise"
+  "targetId": "thames"
  },
  {
-  "subjectId": "vienne",
+  "subjectId": "vienna",
   "predicate": "on_river",
   "targetId": "danube"
  },
@@ -4946,7 +4922,7 @@
   "targetId": "danube"
  },
  {
-  "subjectId": "saint-petersbourg",
+  "subjectId": "saint-petersburg",
   "predicate": "on_river",
   "targetId": "neva"
  },
@@ -4963,12 +4939,12 @@
  {
   "subjectId": "shanghai",
   "predicate": "on_river",
-  "targetId": "huangpu"
+  "targetId": "huangpu-river"
  },
  {
-  "subjectId": "lisbonne",
+  "subjectId": "lisbon",
   "predicate": "on_river",
-  "targetId": "tage"
+  "targetId": "tagus"
  },
  {
   "subjectId": "kinshasa",
@@ -4976,29 +4952,29 @@
   "targetId": "congo"
  },
  {
-  "subjectId": "bagdad",
+  "subjectId": "baghdad",
   "predicate": "on_river",
-  "targetId": "tigre"
+  "targetId": "tigris"
  },
  {
   "subjectId": "iqaluit",
   "predicate": "capital_of",
-  "targetId": "le-nunavut"
+  "targetId": "nunavut"
  },
  {
   "subjectId": "victoria",
   "predicate": "capital_of",
-  "targetId": "la-colombie-britannique"
+  "targetId": "british-columbia"
  },
  {
   "subjectId": "rabat",
   "predicate": "capital_of",
-  "targetId": "maroc"
+  "targetId": "morocco"
  },
  {
   "subjectId": "canberra",
   "predicate": "capital_of",
-  "targetId": "laustralie"
+  "targetId": "australia"
  },
  {
   "subjectId": "tokyo",
@@ -5011,19 +4987,19 @@
   "targetId": "oahu"
  },
  {
-  "subjectId": "palerme",
+  "subjectId": "palermo",
   "predicate": "located_in",
-  "targetId": "sicile"
+  "targetId": "sicily"
  },
  {
   "subjectId": "cabot-trail",
   "predicate": "located_in",
-  "targetId": "lile-du-cap-breton"
+  "targetId": "cape-breton-island"
  },
  {
-  "subjectId": "mont-thor",
+  "subjectId": "mount-thor",
   "predicate": "located_in",
-  "targetId": "lile-de-baffin"
+  "targetId": "baffin-island"
  },
  {
   "subjectId": "cabot-trail",
@@ -5031,29 +5007,29 @@
   "targetId": "canada"
  },
  {
-  "subjectId": "mont-thor",
+  "subjectId": "mount-thor",
   "predicate": "located_in",
   "targetId": "canada"
  },
  {
-  "subjectId": "le-mackenzie",
+  "subjectId": "mackenzie-river",
   "predicate": "located_in",
-  "targetId": "les-territoires-du-nord-ouest"
+  "targetId": "northwest-territories"
  },
  {
-  "subjectId": "le-grand-lac-de-lours",
+  "subjectId": "great-bear-lake",
   "predicate": "located_in",
-  "targetId": "les-territoires-du-nord-ouest"
+  "targetId": "northwest-territories"
  },
  {
-  "subjectId": "le-bouclier-canadien",
+  "subjectId": "canadian-shield",
   "predicate": "located_in",
   "targetId": "canada"
  },
  {
   "subjectId": "mont-rainier",
   "predicate": "located_in",
-  "targetId": "etat-de-washington"
+  "targetId": "washington-region"
  },
  {
   "subjectId": "corcovado",
@@ -5061,94 +5037,94 @@
   "targetId": "rio-de-janeiro"
  },
  {
-  "subjectId": "vesuve",
+  "subjectId": "mount-vesuvius",
   "predicate": "located_in",
-  "targetId": "italie"
+  "targetId": "italy"
  },
  {
-  "subjectId": "apennins",
+  "subjectId": "apennine-mountains",
   "predicate": "located_in",
-  "targetId": "italie"
- },
- {
-  "subjectId": "pyrenees",
-  "predicate": "located_in",
-  "targetId": "la-france"
+  "targetId": "italy"
  },
  {
   "subjectId": "pyrenees",
   "predicate": "located_in",
-  "targetId": "espagne"
+  "targetId": "france"
  },
  {
   "subjectId": "pyrenees",
   "predicate": "located_in",
-  "targetId": "andorre"
+  "targetId": "spain"
  },
  {
-  "subjectId": "oural",
+  "subjectId": "pyrenees",
   "predicate": "located_in",
-  "targetId": "la-russie"
+  "targetId": "andorra"
  },
  {
-  "subjectId": "oural",
+  "subjectId": "ural-mountains",
+  "predicate": "located_in",
+  "targetId": "russia"
+ },
+ {
+  "subjectId": "ural-mountains",
   "predicate": "located_in",
   "targetId": "kazakhstan"
  },
  {
-  "subjectId": "lac-victoria",
+  "subjectId": "lake-victoria",
   "predicate": "located_in",
-  "targetId": "tanzanie"
+  "targetId": "tanzania"
  },
  {
-  "subjectId": "lac-victoria",
+  "subjectId": "lake-victoria",
   "predicate": "located_in",
-  "targetId": "ouganda"
+  "targetId": "uganda"
  },
  {
-  "subjectId": "lac-victoria",
+  "subjectId": "lake-victoria",
   "predicate": "located_in",
   "targetId": "kenya"
  },
  {
   "subjectId": "tupungato",
   "predicate": "located_in",
-  "targetId": "chili"
+  "targetId": "chile"
  },
  {
   "subjectId": "tupungato",
   "predicate": "located_in",
-  "targetId": "argentine"
+  "targetId": "argentina"
  },
  {
   "subjectId": "mount-everest",
   "predicate": "located_in",
-  "targetId": "lhimalaya"
+  "targetId": "himalayas"
  },
  {
-  "subjectId": "forest",
+  "subjectId": "amazon-rainforest",
   "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
+  "targetId": "south-america"
  },
  {
-  "subjectId": "montagne-de-la-table",
+  "subjectId": "table-mountain",
   "predicate": "located_in",
-  "targetId": "afrique-du-sud"
+  "targetId": "south-africa"
  },
  {
   "subjectId": "sri-lanka",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "vesuve",
+  "subjectId": "mount-vesuvius",
   "predicate": "near",
   "targetId": "naples"
  },
  {
-  "subjectId": "montagne-de-la-table",
+  "subjectId": "table-mountain",
   "predicate": "near",
-  "targetId": "le-cap"
+  "targetId": "cape-town"
  },
  {
   "subjectId": "mont-rainier",
@@ -5158,65 +5134,65 @@
  {
   "subjectId": "tupungato",
   "predicate": "near",
-  "targetId": "santiago-du-chili"
+  "targetId": "santiago"
  },
  {
-  "subjectId": "allemagne",
+  "subjectId": "germany",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "autriche",
+  "subjectId": "austria",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "belgique",
+  "subjectId": "belgium",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "danemark",
+  "subjectId": "denmark",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "espagne",
+  "subjectId": "spain",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "grece",
+  "subjectId": "greece",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "hongrie",
+  "subjectId": "hungary",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "italie",
+  "subjectId": "italy",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "la-france",
+  "subjectId": "france",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "norvege",
+  "subjectId": "norway",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "pays-bas",
+  "subjectId": "netherlands",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "pologne",
+  "subjectId": "poland",
   "predicate": "located_in",
   "targetId": "europe"
  },
@@ -5226,17 +5202,17 @@
   "targetId": "europe"
  },
  {
-  "subjectId": "royaume-uni",
+  "subjectId": "united-kingdom",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "suede",
+  "subjectId": "sweden",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "tchequie",
+  "subjectId": "czechia",
   "predicate": "located_in",
   "targetId": "europe"
  },
@@ -5246,319 +5222,319 @@
   "targetId": "europe"
  },
  {
-  "subjectId": "irlande",
+  "subjectId": "ireland",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "andorre",
+  "subjectId": "andorra",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "la-russie",
+  "subjectId": "russia",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "turquie",
+  "subjectId": "turkey",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "cambodge",
+  "subjectId": "cambodia",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "emirats-arabes-unis",
+  "subjectId": "united-arab-emirates",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "israel",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "la-chine",
+  "subjectId": "china",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "le-japon",
+  "subjectId": "japan",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "linde",
+  "subjectId": "india",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "malaisie",
+  "subjectId": "malaysia",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "pakistan",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "taiwan",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "viet-nam",
+  "subjectId": "vietnam",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "irak",
+  "subjectId": "iraq",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "kazakhstan",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "la-russie",
+  "subjectId": "russia",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "turquie",
+  "subjectId": "turkey",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "afrique-du-sud",
+  "subjectId": "south-africa",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
-  "subjectId": "legypte",
+  "subjectId": "egypt",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "mali",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
-  "subjectId": "maroc",
+  "subjectId": "morocco",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
-  "subjectId": "tanzanie",
+  "subjectId": "tanzania",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
-  "subjectId": "ouganda",
+  "subjectId": "uganda",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "kenya",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
-  "subjectId": "republique-democratique-du-congo",
+  "subjectId": "democratic-republic-of-the-congo",
   "predicate": "located_in",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
   "subjectId": "canada",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
   "subjectId": "cuba",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
-  "subjectId": "etats-unis",
+  "subjectId": "united-states",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
-  "subjectId": "mexique",
+  "subjectId": "mexico",
   "predicate": "located_in",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
-  "subjectId": "argentine",
+  "subjectId": "argentina",
   "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
+  "targetId": "south-america"
  },
  {
-  "subjectId": "le-perou",
+  "subjectId": "peru",
   "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
+  "targetId": "south-america"
  },
  {
-  "subjectId": "chili",
+  "subjectId": "chile",
   "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
+  "targetId": "south-america"
  },
  {
-  "subjectId": "bresil",
+  "subjectId": "brazil",
   "predicate": "located_in",
-  "targetId": "lamerique-du-sud"
+  "targetId": "south-america"
  },
  {
-  "subjectId": "laustralie",
+  "subjectId": "australia",
   "predicate": "located_in",
-  "targetId": "oceanie"
+  "targetId": "oceania"
  },
  {
-  "subjectId": "locean-arctique",
+  "subjectId": "arctic-ocean",
   "predicate": "borders",
   "targetId": "canada"
  },
  {
-  "subjectId": "locean-atlantique",
+  "subjectId": "atlantic-ocean",
   "predicate": "borders",
   "targetId": "canada"
  },
  {
-  "subjectId": "locean-pacifique",
+  "subjectId": "pacific-ocean",
   "predicate": "borders",
   "targetId": "canada"
  },
  {
-  "subjectId": "la-mediterranee",
+  "subjectId": "mediterranean-sea",
   "predicate": "borders",
   "targetId": "europe"
  },
  {
-  "subjectId": "la-mediterranee",
+  "subjectId": "mediterranean-sea",
   "predicate": "borders",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
-  "subjectId": "la-mediterranee",
+  "subjectId": "mediterranean-sea",
   "predicate": "borders",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "mer-du-nord",
+  "subjectId": "north-sea",
   "predicate": "borders",
-  "targetId": "royaume-uni"
+  "targetId": "united-kingdom"
  },
  {
-  "subjectId": "mer-du-nord",
+  "subjectId": "north-sea",
   "predicate": "borders",
-  "targetId": "norvege"
+  "targetId": "norway"
  },
  {
-  "subjectId": "mer-du-nord",
+  "subjectId": "north-sea",
   "predicate": "borders",
-  "targetId": "danemark"
+  "targetId": "denmark"
  },
  {
-  "subjectId": "mer-du-nord",
+  "subjectId": "north-sea",
   "predicate": "borders",
-  "targetId": "allemagne"
+  "targetId": "germany"
  },
  {
-  "subjectId": "mer-du-nord",
+  "subjectId": "north-sea",
   "predicate": "borders",
-  "targetId": "pays-bas"
+  "targetId": "netherlands"
  },
  {
-  "subjectId": "mer-du-nord",
+  "subjectId": "north-sea",
   "predicate": "borders",
-  "targetId": "belgique"
+  "targetId": "belgium"
  },
  {
-  "subjectId": "mer-du-nord",
+  "subjectId": "north-sea",
   "predicate": "borders",
-  "targetId": "la-france"
+  "targetId": "france"
  },
  {
-  "subjectId": "mer-du-nord",
+  "subjectId": "north-sea",
   "predicate": "borders",
-  "targetId": "suede"
+  "targetId": "sweden"
  },
  {
-  "subjectId": "legypte",
+  "subjectId": "egypt",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "locean-atlantique",
+  "subjectId": "atlantic-ocean",
   "predicate": "borders",
   "targetId": "europe"
  },
  {
-  "subjectId": "locean-atlantique",
+  "subjectId": "atlantic-ocean",
   "predicate": "borders",
-  "targetId": "afrique"
+  "targetId": "africa"
  },
  {
-  "subjectId": "locean-atlantique",
+  "subjectId": "atlantic-ocean",
   "predicate": "borders",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
-  "subjectId": "locean-atlantique",
+  "subjectId": "atlantic-ocean",
   "predicate": "borders",
-  "targetId": "lamerique-du-sud"
+  "targetId": "south-america"
  },
  {
-  "subjectId": "locean-pacifique",
+  "subjectId": "pacific-ocean",
   "predicate": "borders",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "locean-pacifique",
+  "subjectId": "pacific-ocean",
   "predicate": "borders",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
-  "subjectId": "locean-pacifique",
+  "subjectId": "pacific-ocean",
   "predicate": "borders",
-  "targetId": "lamerique-du-sud"
+  "targetId": "south-america"
  },
  {
-  "subjectId": "locean-pacifique",
+  "subjectId": "pacific-ocean",
   "predicate": "borders",
-  "targetId": "oceanie"
+  "targetId": "oceania"
  },
  {
-  "subjectId": "locean-arctique",
+  "subjectId": "arctic-ocean",
   "predicate": "borders",
   "targetId": "europe"
  },
  {
-  "subjectId": "locean-arctique",
+  "subjectId": "arctic-ocean",
   "predicate": "borders",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
-  "subjectId": "locean-arctique",
+  "subjectId": "arctic-ocean",
   "predicate": "borders",
-  "targetId": "lamerique-du-nord"
+  "targetId": "north-america"
  },
  {
-  "subjectId": "union-sovietique",
+  "subjectId": "soviet-union",
   "predicate": "located_in",
   "targetId": "europe"
  },
  {
-  "subjectId": "union-sovietique",
+  "subjectId": "soviet-union",
   "predicate": "located_in",
-  "targetId": "asie"
+  "targetId": "asia"
  },
  {
   "subjectId": "the-great-gatsby",
@@ -5567,7 +5543,7 @@
   "role": "écrivain"
  },
  {
-  "subjectId": "le-vieil-homme-et-la-mer",
+  "subjectId": "the-old-man-and-the-sea",
   "predicate": "created_by",
   "targetId": "ernest-hemingway",
   "role": "écrivain"
@@ -5585,7 +5561,7 @@
   "role": "écrivain"
  },
  {
-  "subjectId": "orgueil-et-prejuges",
+  "subjectId": "pride-and-prejudice",
   "predicate": "created_by",
   "targetId": "jane-austen",
   "role": "écrivain"
@@ -5621,19 +5597,19 @@
   "role": "écrivain"
  },
  {
-  "subjectId": "dune-roman",
+  "subjectId": "dune",
   "predicate": "created_by",
   "targetId": "frank-herbert",
   "role": "écrivain"
  },
  {
-  "subjectId": "vingt-mille-lieues-sous-les-mers",
+  "subjectId": "twenty-thousand-leagues-under-the-seas",
   "predicate": "created_by",
   "targetId": "jules-verne",
   "role": "écrivain"
  },
  {
-  "subjectId": "les-aventures-de-tom-sawyer",
+  "subjectId": "the-adventures-of-tom-sawyer",
   "predicate": "created_by",
   "targetId": "mark-twain",
   "role": "écrivain"
@@ -5644,7 +5620,7 @@
   "targetId": "mark-twain"
  },
  {
-  "subjectId": "capitaine-nemo",
+  "subjectId": "captain-nemo",
   "predicate": "created_by",
   "targetId": "jules-verne"
  },
@@ -5665,9 +5641,9 @@
   "role": "compositeur"
  },
  {
-  "subjectId": "concertos-brandebourgeois",
+  "subjectId": "brandenburg-concertos",
   "predicate": "created_by",
-  "targetId": "jean-sebastien-bach",
+  "targetId": "johann-sebastian-bach",
   "role": "compositeur"
  },
  {
@@ -5683,7 +5659,7 @@
   "role": "compositeur"
  },
  {
-  "subjectId": "the-phantom-of-the-opera",
+  "subjectId": "the-phantom-of-the-opera-musical",
   "predicate": "created_by",
   "targetId": "andrew-lloyd-webber",
   "role": "compositeur"
@@ -5727,28 +5703,28 @@
  {
   "subjectId": "mick-jagger",
   "predicate": "member_of",
-  "targetId": "rolling-stones",
+  "targetId": "the-rolling-stones",
   "role": "chanteur principal"
  },
  {
   "subjectId": "star-lord",
   "predicate": "member_of",
-  "targetId": "les-gardiens-de-la-galaxie"
+  "targetId": "guardians-of-the-galaxy"
  },
  {
   "subjectId": "gamora",
   "predicate": "member_of",
-  "targetId": "les-gardiens-de-la-galaxie"
+  "targetId": "guardians-of-the-galaxy"
  },
  {
   "subjectId": "rocket-raccoon",
   "predicate": "member_of",
-  "targetId": "les-gardiens-de-la-galaxie"
+  "targetId": "guardians-of-the-galaxy"
  },
  {
   "subjectId": "groot",
   "predicate": "member_of",
-  "targetId": "les-gardiens-de-la-galaxie"
+  "targetId": "guardians-of-the-galaxy"
  },
  {
   "subjectId": "parasite",
@@ -5757,13 +5733,13 @@
   "role": "réalisateur"
  },
  {
-  "subjectId": "le-fabuleux-destin-damelie-poulain",
+  "subjectId": "amelie",
   "predicate": "created_by",
   "targetId": "jean-pierre-jeunet",
   "role": "réalisateur"
  },
  {
-  "subjectId": "le-bon-la-brute-et-le-truand",
+  "subjectId": "the-good-the-bad-and-the-ugly",
   "predicate": "created_by",
   "targetId": "sergio-leone",
   "role": "réalisateur"
@@ -5775,33 +5751,33 @@
   "role": "réalisateur"
  },
  {
-  "subjectId": "2001-lodyssee-de-lespace",
+  "subjectId": "2001-a-space-odyssey",
   "predicate": "created_by",
   "targetId": "stanley-kubrick",
   "role": "réalisateur"
  },
  {
-  "subjectId": "role-lefort-grande-vadrouille",
+  "subjectId": "stanislas-lefort-in-la-grande-vadrouille",
   "predicate": "played_by",
   "targetId": "louis-de-funes"
  },
  {
-  "subjectId": "role-philippe-intouchables",
+  "subjectId": "philippe-in-the-intouchables",
   "predicate": "played_by",
   "targetId": "francois-cluzet"
  },
  {
-  "subjectId": "role-godefroy-visiteurs",
+  "subjectId": "godfrey-de-montmirail-in-the-visitors",
   "predicate": "played_by",
   "targetId": "jean-reno"
  },
  {
-  "subjectId": "role-gandalf-seigneur-des-anneaux",
+  "subjectId": "gandalf-in-the-lord-of-the-rings",
   "predicate": "played_by",
   "targetId": "ian-mckellen"
  },
  {
-  "subjectId": "role-furiosa-mad-max",
+  "subjectId": "furiosa-in-mad-max-fury-road",
   "predicate": "played_by",
   "targetId": "charlize-theron"
  },
@@ -5818,37 +5794,37 @@
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "idefix",
+  "subjectId": "dogmatix",
   "predicate": "created_by",
   "targetId": "rene-goscinny",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "idefix",
+  "subjectId": "dogmatix",
   "predicate": "created_by",
   "targetId": "albert-uderzo",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "panoramix",
+  "subjectId": "getafix",
   "predicate": "created_by",
   "targetId": "rene-goscinny",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "panoramix",
+  "subjectId": "getafix",
   "predicate": "created_by",
   "targetId": "albert-uderzo",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "falbala",
+  "subjectId": "panacea",
   "predicate": "created_by",
   "targetId": "rene-goscinny",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "falbala",
+  "subjectId": "panacea",
   "predicate": "created_by",
   "targetId": "albert-uderzo",
   "role": "créateur(s) de la série"
@@ -5866,43 +5842,43 @@
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "les-quatre-saisons",
+  "subjectId": "the-four-seasons",
   "predicate": "created_by",
   "targetId": "antonio-vivaldi",
   "role": "compositeur"
  },
  {
-  "subjectId": "le-lac-des-cygnes",
+  "subjectId": "swan-lake",
   "predicate": "created_by",
-  "targetId": "tchaikovski",
+  "targetId": "tchaikovsky",
   "role": "compositeur"
  },
  {
-  "subjectId": "requiem-de-mozart",
-  "predicate": "created_by",
-  "targetId": "mozart",
-  "role": "compositeur"
- },
- {
-  "subjectId": "ode-a-la-joie",
-  "predicate": "created_by",
-  "targetId": "ludwig-van-beethoven",
-  "role": "compositeur"
- },
- {
-  "subjectId": "lettre-a-elise",
-  "predicate": "created_by",
-  "targetId": "ludwig-van-beethoven",
-  "role": "compositeur"
- },
- {
-  "subjectId": "la-flute-enchantee",
+  "subjectId": "requiem",
   "predicate": "created_by",
   "targetId": "mozart",
   "role": "compositeur"
  },
  {
-  "subjectId": "une-petite-musique-de-nuit",
+  "subjectId": "ode-to-joy",
+  "predicate": "created_by",
+  "targetId": "ludwig-van-beethoven",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "fur-elise",
+  "predicate": "created_by",
+  "targetId": "ludwig-van-beethoven",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "the-magic-flute",
+  "predicate": "created_by",
+  "targetId": "mozart",
+  "role": "compositeur"
+ },
+ {
+  "subjectId": "eine-kleine-nachtmusik",
   "predicate": "created_by",
   "targetId": "mozart",
   "role": "compositeur"
@@ -5914,9 +5890,9 @@
   "role": "compositeur"
  },
  {
-  "subjectId": "casse-noisette",
+  "subjectId": "the-nutcracker",
   "predicate": "created_by",
-  "targetId": "tchaikovski",
+  "targetId": "tchaikovsky",
   "role": "compositeur"
  },
  {
@@ -5944,37 +5920,37 @@
   "role": "compositeur"
  },
  {
-  "subjectId": "madame-butterfly",
+  "subjectId": "madama-butterfly",
   "predicate": "created_by",
   "targetId": "giacomo-puccini",
   "role": "compositeur"
  },
  {
-  "subjectId": "le-barbier-de-seville",
+  "subjectId": "the-barber-of-seville",
   "predicate": "created_by",
   "targetId": "gioachino-rossini",
   "role": "compositeur"
  },
  {
-  "subjectId": "le-carnaval-des-animaux",
+  "subjectId": "the-carnival-of-the-animals",
   "predicate": "created_by",
   "targetId": "camille-saint-saens",
   "role": "compositeur"
  },
  {
-  "subjectId": "tableaux-dune-exposition",
+  "subjectId": "pictures-at-an-exhibition",
   "predicate": "created_by",
   "targetId": "modeste-moussorgski",
   "role": "compositeur"
  },
  {
-  "subjectId": "symphonie-du-nouveau-monde",
+  "subjectId": "new-world-symphony",
   "predicate": "created_by",
   "targetId": "antonin-dvorak",
   "role": "compositeur"
  },
  {
-  "subjectId": "la-moldau",
+  "subjectId": "the-moldau",
   "predicate": "created_by",
   "targetId": "bedrich-smetana",
   "role": "compositeur"
@@ -5986,7 +5962,7 @@
   "role": "compositeur"
  },
  {
-  "subjectId": "le-sacre-du-printemps",
+  "subjectId": "the-rite-of-spring",
   "predicate": "created_by",
   "targetId": "igor-stravinsky",
   "role": "compositeur"
@@ -5998,33 +5974,33 @@
   "role": "compositeur"
  },
  {
-  "subjectId": "toccata-et-fugue-en-re-mineur",
+  "subjectId": "toccata-and-fugue-in-d-minor",
   "predicate": "created_by",
-  "targetId": "jean-sebastien-bach",
+  "targetId": "johann-sebastian-bach",
   "role": "compositeur"
  },
  {
-  "subjectId": "orphee-aux-enfers",
+  "subjectId": "orpheus-in-the-underworld",
   "predicate": "created_by",
   "targetId": "jacques-offenbach",
   "role": "compositeur"
  },
  {
-  "subjectId": "le-beau-danube-bleu",
+  "subjectId": "the-blue-danube",
   "predicate": "created_by",
-  "targetId": "johann-strauss-fils",
+  "targetId": "johann-strauss-ii",
   "role": "compositeur"
  },
  {
-  "subjectId": "canon-en-re",
+  "subjectId": "pachelbels-canon",
   "predicate": "created_by",
   "targetId": "johann-pachelbel",
   "role": "compositeur"
  },
  {
-  "subjectId": "le-messie",
+  "subjectId": "messiah",
   "predicate": "created_by",
-  "targetId": "georg-friedrich-haendel",
+  "targetId": "george-frideric-handel",
   "role": "compositeur"
  },
  {
@@ -6094,7 +6070,7 @@
   "role": "écrivain"
  },
  {
-  "subjectId": "emma-roman",
+  "subjectId": "emma",
   "predicate": "created_by",
   "targetId": "jane-austen",
   "role": "écrivain"
@@ -6106,19 +6082,19 @@
   "role": "écrivain"
  },
  {
-  "subjectId": "le-portrait-de-dorian-gray",
+  "subjectId": "the-picture-of-dorian-gray",
   "predicate": "created_by",
   "targetId": "oscar-wilde",
   "role": "écrivain"
  },
  {
-  "subjectId": "1984-roman",
+  "subjectId": "1984",
   "predicate": "created_by",
   "targetId": "george-orwell",
   "role": "écrivain"
  },
  {
-  "subjectId": "alice-au-pays-des-merveilles",
+  "subjectId": "alices-adventures-in-wonderland",
   "predicate": "created_by",
   "targetId": "lewis-carroll",
   "role": "écrivain"
@@ -6130,25 +6106,25 @@
   "role": "écrivain"
  },
  {
-  "subjectId": "les-trois-mousquetaires",
+  "subjectId": "the-three-musketeers",
   "predicate": "created_by",
   "targetId": "alexandre-dumas",
   "role": "écrivain"
  },
  {
-  "subjectId": "le-rouge-et-le-noir",
+  "subjectId": "the-red-and-the-black",
   "predicate": "created_by",
   "targetId": "stendhal",
   "role": "écrivain"
  },
  {
-  "subjectId": "la-comedie-humaine",
+  "subjectId": "the-human-comedy",
   "predicate": "created_by",
   "targetId": "honore-de-balzac",
   "role": "écrivain"
  },
  {
-  "subjectId": "le-pere-goriot",
+  "subjectId": "pere-goriot",
   "predicate": "created_by",
   "targetId": "honore-de-balzac",
   "role": "écrivain"
@@ -6166,7 +6142,7 @@
   "role": "écrivain"
  },
  {
-  "subjectId": "la-peste-camus",
+  "subjectId": "the-plague",
   "predicate": "created_by",
   "targetId": "albert-camus",
   "role": "écrivain"
@@ -6178,7 +6154,7 @@
   "role": "écrivain"
  },
  {
-  "subjectId": "notre-dame-de-paris-roman",
+  "subjectId": "the-hunchback-of-notre-dame",
   "predicate": "created_by",
   "targetId": "victor-hugo",
   "role": "écrivain"
@@ -6190,21 +6166,21 @@
   "role": "écrivain"
  },
  {
-  "subjectId": "bonheur-doccasion",
+  "subjectId": "the-tin-flute",
   "predicate": "created_by",
   "targetId": "gabrielle-roy",
   "role": "écrivain"
  },
  {
-  "subjectId": "le-fantome-de-lopera",
+  "subjectId": "the-phantom-of-the-opera-book",
   "predicate": "created_by",
   "targetId": "gaston-leroux",
   "role": "écrivain"
  },
  {
-  "subjectId": "le-seigneur-des-anneaux",
+  "subjectId": "the-lord-of-the-rings",
   "predicate": "created_by",
-  "targetId": "jrr-tolkien",
+  "targetId": "j-r-r-tolkien",
   "role": "écrivain"
  },
  {
@@ -6215,37 +6191,37 @@
  {
   "subjectId": "dorian-gray",
   "predicate": "appears_in",
-  "targetId": "le-portrait-de-dorian-gray"
+  "targetId": "the-picture-of-dorian-gray"
  },
  {
   "subjectId": "winston-smith",
   "predicate": "appears_in",
-  "targetId": "1984-roman"
+  "targetId": "1984"
  },
  {
   "subjectId": "alice",
   "predicate": "appears_in",
-  "targetId": "alice-au-pays-des-merveilles"
+  "targetId": "alices-adventures-in-wonderland"
  },
  {
   "subjectId": "dartagnan",
   "predicate": "appears_in",
-  "targetId": "les-trois-mousquetaires"
+  "targetId": "the-three-musketeers"
  },
  {
   "subjectId": "erik",
   "predicate": "appears_in",
-  "targetId": "le-fantome-de-lopera"
+  "targetId": "the-phantom-of-the-opera-book"
  },
  {
   "subjectId": "erik",
   "predicate": "appears_in",
-  "targetId": "the-phantom-of-the-opera"
+  "targetId": "the-phantom-of-the-opera-musical"
  },
  {
   "subjectId": "eugene-de-rastignac",
   "predicate": "appears_in",
-  "targetId": "le-pere-goriot"
+  "targetId": "pere-goriot"
  },
  {
   "subjectId": "charles-bovary",
@@ -6255,12 +6231,12 @@
  {
   "subjectId": "bernard-rieux",
   "predicate": "appears_in",
-  "targetId": "la-peste-camus"
+  "targetId": "the-plague"
  },
  {
   "subjectId": "roland",
   "predicate": "appears_in",
-  "targetId": "la-chanson-de-roland"
+  "targetId": "the-song-of-roland"
  },
  {
   "subjectId": "jean-valjean",
@@ -6270,12 +6246,12 @@
  {
   "subjectId": "quasimodo",
   "predicate": "appears_in",
-  "targetId": "notre-dame-de-paris-roman"
+  "targetId": "the-hunchback-of-notre-dame"
  },
  {
   "subjectId": "emma-woodhouse",
   "predicate": "appears_in",
-  "targetId": "emma-roman"
+  "targetId": "emma"
  },
  {
   "subjectId": "emma-bovary",
@@ -6283,27 +6259,27 @@
   "targetId": "madame-bovary"
  },
  {
-  "subjectId": "frodon",
+  "subjectId": "frodo-baggins",
   "predicate": "appears_in",
-  "targetId": "le-seigneur-des-anneaux"
+  "targetId": "the-lord-of-the-rings"
  },
  {
   "subjectId": "gollum",
   "predicate": "appears_in",
-  "targetId": "le-seigneur-des-anneaux"
+  "targetId": "the-lord-of-the-rings"
  },
  {
   "subjectId": "harry-potter",
   "predicate": "created_by",
-  "targetId": "jk-rowling"
+  "targetId": "j-k-rowling"
  },
  {
   "subjectId": "harry-potter",
   "predicate": "set_in",
-  "targetId": "poudlard"
+  "targetId": "hogwarts"
  },
  {
-  "subjectId": "le-seigneur-des-anneaux",
+  "subjectId": "the-lord-of-the-rings",
   "predicate": "set_in",
   "targetId": "mordor"
  },
@@ -6350,12 +6326,12 @@
  {
   "subjectId": "dracula",
   "predicate": "set_in",
-  "targetId": "les-carpates"
+  "targetId": "carpathian-mountains"
  },
  {
   "subjectId": "bon-cop-bad-cop",
   "predicate": "set_in",
-  "targetId": "le-quebec"
+  "targetId": "quebec"
  },
  {
   "subjectId": "bon-cop-bad-cop",
@@ -6370,21 +6346,21 @@
  {
   "subjectId": "bachir-lazhar",
   "predicate": "born_in",
-  "targetId": "lalgerie"
+  "targetId": "algeria"
  },
  {
-  "subjectId": "gladiator-film",
+  "subjectId": "gladiator",
   "predicate": "created_by",
   "targetId": "ridley-scott",
   "role": "réalisateur"
  },
  {
-  "subjectId": "gladiator-film",
+  "subjectId": "gladiator",
   "predicate": "set_in",
-  "targetId": "lempire-romain"
+  "targetId": "roman-empire"
  },
  {
-  "subjectId": "le-parrain",
+  "subjectId": "the-godfather",
   "predicate": "created_by",
   "targetId": "francis-ford-coppola",
   "role": "réalisateur"
@@ -6392,7 +6368,7 @@
  {
   "subjectId": "corleone",
   "predicate": "appears_in",
-  "targetId": "le-parrain"
+  "targetId": "the-godfather"
  },
  {
   "subjectId": "bruce-wayne",
@@ -6427,7 +6403,7 @@
  {
   "subjectId": "black-panther",
   "predicate": "set_in",
-  "targetId": "le-wakanda"
+  "targetId": "wakanda"
  },
  {
   "subjectId": "mjolnir",
@@ -6435,7 +6411,7 @@
   "targetId": "thor"
  },
  {
-  "subjectId": "le-death-note",
+  "subjectId": "death-note",
   "predicate": "belongs_to",
   "targetId": "light-yagami"
  },
@@ -6446,19 +6422,19 @@
   "role": "réalisateur"
  },
  {
-  "subjectId": "le-chateau-ambulant",
+  "subjectId": "howls-moving-castle",
   "predicate": "created_by",
   "targetId": "hayao-miyazaki",
   "role": "réalisateur"
  },
  {
-  "subjectId": "kiki-la-petite-sorciere",
+  "subjectId": "kikis-delivery-service",
   "predicate": "created_by",
   "targetId": "hayao-miyazaki",
   "role": "réalisateur"
  },
  {
-  "subjectId": "le-voyage-de-chihiro",
+  "subjectId": "spirited-away",
   "predicate": "created_by",
   "targetId": "hayao-miyazaki",
   "role": "réalisateur"
@@ -6466,27 +6442,27 @@
  {
   "subjectId": "chihiro",
   "predicate": "appears_in",
-  "targetId": "le-voyage-de-chihiro"
+  "targetId": "spirited-away"
  },
  {
   "subjectId": "haku",
   "predicate": "appears_in",
-  "targetId": "le-voyage-de-chihiro"
+  "targetId": "spirited-away"
  },
  {
   "subjectId": "simba",
   "predicate": "appears_in",
-  "targetId": "le-roi-lion"
+  "targetId": "the-lion-king"
  },
  {
   "subjectId": "pumbaa",
   "predicate": "appears_in",
-  "targetId": "le-roi-lion"
+  "targetId": "the-lion-king"
  },
  {
   "subjectId": "timon",
   "predicate": "appears_in",
-  "targetId": "le-roi-lion"
+  "targetId": "the-lion-king"
  },
  {
   "subjectId": "pumbaa",
@@ -6517,32 +6493,32 @@
  {
   "subjectId": "avatar",
   "predicate": "set_in",
-  "targetId": "pandora"
+  "targetId": "pandora-fictional-place"
  },
  {
   "subjectId": "the-legend-of-zelda",
   "predicate": "genre",
-  "targetId": "genre-action-aventure"
+  "targetId": "action-adventure"
  },
  {
   "subjectId": "cyberpunk-2077",
   "predicate": "genre",
-  "targetId": "genre-jeu-de-role"
+  "targetId": "role-playing-game"
  },
  {
   "subjectId": "fortnite",
   "predicate": "genre",
-  "targetId": "genre-battle-royale"
+  "targetId": "battle-royale"
  },
  {
   "subjectId": "mario-kart",
   "predicate": "genre",
-  "targetId": "genre-course"
+  "targetId": "racing"
  },
  {
   "subjectId": "tetris",
   "predicate": "genre",
-  "targetId": "genre-puzzle"
+  "targetId": "puzzle"
  },
  {
   "subjectId": "the-legend-of-zelda",
@@ -6576,94 +6552,94 @@
   "targetId": "night-city"
  },
  {
-  "subjectId": "ode-a-la-joie",
+  "subjectId": "ode-to-joy",
   "predicate": "part_of",
-  "targetId": "symphonie-no-9-beethoven"
+  "targetId": "symphony-no-9"
  },
  {
-  "subjectId": "libere-delivre",
+  "subjectId": "let-it-go",
   "predicate": "part_of",
-  "targetId": "la-reine-des-neiges"
+  "targetId": "frozen"
  },
  {
   "subjectId": "gandalf",
   "predicate": "appears_in",
-  "targetId": "le-seigneur-des-anneaux"
+  "targetId": "the-lord-of-the-rings"
  },
  {
   "subjectId": "gandalf",
   "predicate": "created_by",
-  "targetId": "jrr-tolkien"
+  "targetId": "j-r-r-tolkien"
  },
  {
   "subjectId": "aragorn",
   "predicate": "appears_in",
-  "targetId": "le-seigneur-des-anneaux"
+  "targetId": "the-lord-of-the-rings"
  },
  {
   "subjectId": "aragorn",
   "predicate": "created_by",
-  "targetId": "jrr-tolkien"
+  "targetId": "j-r-r-tolkien"
  },
  {
   "subjectId": "legolas",
   "predicate": "appears_in",
-  "targetId": "le-seigneur-des-anneaux"
+  "targetId": "the-lord-of-the-rings"
  },
  {
   "subjectId": "legolas",
   "predicate": "created_by",
-  "targetId": "jrr-tolkien"
+  "targetId": "j-r-r-tolkien"
  },
  {
-  "subjectId": "sam-gamegie",
+  "subjectId": "samwise-gamgee",
   "predicate": "appears_in",
-  "targetId": "le-seigneur-des-anneaux"
+  "targetId": "the-lord-of-the-rings"
  },
  {
-  "subjectId": "sam-gamegie",
+  "subjectId": "samwise-gamgee",
   "predicate": "created_by",
-  "targetId": "jrr-tolkien"
+  "targetId": "j-r-r-tolkien"
  },
  {
   "subjectId": "gimli",
   "predicate": "appears_in",
-  "targetId": "le-seigneur-des-anneaux"
+  "targetId": "the-lord-of-the-rings"
  },
  {
   "subjectId": "gimli",
   "predicate": "created_by",
-  "targetId": "jrr-tolkien"
+  "targetId": "j-r-r-tolkien"
  },
  {
   "subjectId": "boromir",
   "predicate": "appears_in",
-  "targetId": "le-seigneur-des-anneaux"
+  "targetId": "the-lord-of-the-rings"
  },
  {
   "subjectId": "boromir",
   "predicate": "created_by",
-  "targetId": "jrr-tolkien"
+  "targetId": "j-r-r-tolkien"
  },
  {
-  "subjectId": "bilbo-sacquet",
+  "subjectId": "bilbo-baggins",
   "predicate": "appears_in",
-  "targetId": "le-seigneur-des-anneaux"
+  "targetId": "the-lord-of-the-rings"
  },
  {
-  "subjectId": "bilbo-sacquet",
+  "subjectId": "bilbo-baggins",
   "predicate": "created_by",
-  "targetId": "jrr-tolkien"
+  "targetId": "j-r-r-tolkien"
  },
  {
-  "subjectId": "frodon",
+  "subjectId": "frodo-baggins",
   "predicate": "created_by",
-  "targetId": "jrr-tolkien"
+  "targetId": "j-r-r-tolkien"
  },
  {
   "subjectId": "gollum",
   "predicate": "created_by",
-  "targetId": "jrr-tolkien"
+  "targetId": "j-r-r-tolkien"
  },
  {
   "subjectId": "dorian-gray",
@@ -6741,7 +6717,7 @@
   "targetId": "aphrodite"
  },
  {
-  "subjectId": "minerve",
+  "subjectId": "minerva",
   "predicate": "equivalent_of",
   "targetId": "athena"
  },
@@ -6751,7 +6727,7 @@
   "targetId": "hestia"
  },
  {
-  "subjectId": "mars",
+  "subjectId": "mars-deity",
   "predicate": "equivalent_of",
   "targetId": "ares"
  },
@@ -6761,111 +6737,111 @@
   "targetId": "poseidon"
  },
  {
-  "subjectId": "hercule",
+  "subjectId": "hercules",
   "predicate": "equivalent_of",
   "targetId": "heracles"
  },
  {
-  "subjectId": "thesee",
+  "subjectId": "theseus",
   "predicate": "killed",
-  "targetId": "minotaure"
+  "targetId": "minotaur"
  },
  {
-  "subjectId": "cerbere",
+  "subjectId": "cerberus",
   "predicate": "companion_of",
   "targetId": "hades",
   "role": "chien"
  },
  {
-  "subjectId": "pegase",
+  "subjectId": "pegasus",
   "predicate": "companion_of",
   "targetId": "bellerophon",
   "role": "cheval"
  },
  {
-  "subjectId": "ulysse",
+  "subjectId": "odysseus",
   "predicate": "parent_of",
-  "targetId": "telemaque"
+  "targetId": "telemachus"
  },
  {
   "subjectId": "jason",
   "predicate": "leader_of",
-  "targetId": "argonautes",
+  "targetId": "argonauts",
   "role": "chef"
  },
  {
-  "subjectId": "ulysse",
+  "subjectId": "odysseus",
   "predicate": "leader_of",
-  "targetId": "ithaque",
+  "targetId": "ithaca",
   "role": "roi"
  },
  {
-  "subjectId": "lodyssee",
+  "subjectId": "the-odyssey",
   "predicate": "created_by",
-  "targetId": "homere",
+  "targetId": "homer",
   "role": "poète"
  },
  {
-  "subjectId": "liliade",
+  "subjectId": "the-iliad",
   "predicate": "created_by",
-  "targetId": "homere",
+  "targetId": "homer",
   "role": "poète"
  },
  {
-  "subjectId": "le-petit-chaperon-rouge",
+  "subjectId": "little-red-riding-hood",
   "predicate": "created_by",
   "targetId": "charles-perrault",
   "role": "conteur"
  },
  {
-  "subjectId": "peau-dane",
+  "subjectId": "donkeyskin",
   "predicate": "created_by",
   "targetId": "charles-perrault",
   "role": "conteur"
  },
  {
-  "subjectId": "le-chat-botte",
+  "subjectId": "puss-in-boots",
   "predicate": "created_by",
   "targetId": "charles-perrault",
   "role": "conteur"
  },
  {
-  "subjectId": "barbe-bleue",
+  "subjectId": "bluebeard",
   "predicate": "created_by",
   "targetId": "charles-perrault",
   "role": "conteur"
  },
  {
-  "subjectId": "la-belle-au-bois-dormant",
+  "subjectId": "sleeping-beauty",
   "predicate": "created_by",
   "targetId": "charles-perrault",
   "role": "conteur"
  },
  {
-  "subjectId": "cendrillon",
+  "subjectId": "cinderella-book",
   "predicate": "created_by",
   "targetId": "charles-perrault",
   "role": "conteur"
  },
  {
-  "subjectId": "petit-jean",
+  "subjectId": "little-john",
   "predicate": "companion_of",
-  "targetId": "robin-des-bois"
+  "targetId": "robin-hood"
  },
  {
-  "subjectId": "frere-tuck",
+  "subjectId": "friar-tuck",
   "predicate": "companion_of",
-  "targetId": "robin-des-bois"
+  "targetId": "robin-hood"
  },
  {
   "subjectId": "will-scarlet",
   "predicate": "companion_of",
-  "targetId": "robin-des-bois"
+  "targetId": "robin-hood"
  },
  {
-  "subjectId": "guenievre",
+  "subjectId": "guinevere",
   "predicate": "spouse_of",
-  "targetId": "arthur"
+  "targetId": "king-arthur"
  },
  {
   "subjectId": "lancelot",
@@ -6875,73 +6851,73 @@
  {
   "subjectId": "camelot",
   "predicate": "seat_of",
-  "targetId": "arthur"
+  "targetId": "king-arthur"
  },
  {
-  "subjectId": "perceval-ou-le-conte-du-graal",
+  "subjectId": "perceval-the-story-of-the-grail",
   "predicate": "created_by",
   "targetId": "chretien-de-troyes",
   "role": "écrivain"
  },
  {
-  "subjectId": "perceval",
+  "subjectId": "percival",
   "predicate": "appears_in",
-  "targetId": "perceval-ou-le-conte-du-graal"
+  "targetId": "perceval-the-story-of-the-grail"
  },
  {
   "subjectId": "ys",
   "predicate": "located_in",
-  "targetId": "la-bretagne"
+  "targetId": "brittany"
  },
  {
   "subjectId": "broceliande",
   "predicate": "located_in",
-  "targetId": "la-bretagne"
+  "targetId": "brittany"
  },
  {
-  "subjectId": "rapport-durham",
+  "subjectId": "durham-report",
   "predicate": "created_by",
   "targetId": "lord-durham",
   "role": "auteur"
  },
  {
-  "subjectId": "ledit-de-nantes",
+  "subjectId": "edict-of-nantes",
   "predicate": "created_by",
-  "targetId": "henri-iv",
+  "targetId": "henry-iv-of-france",
   "role": "promulgué par"
  },
  {
-  "subjectId": "onu",
+  "subjectId": "united-nations",
   "predicate": "successor_of",
-  "targetId": "la-societe-des-nations"
+  "targetId": "league-of-nations"
  },
  {
-  "subjectId": "bataille-de-marignan",
+  "subjectId": "battle-of-marignano",
   "predicate": "won_by",
-  "targetId": "francois-ier"
+  "targetId": "francis-i-of-france"
  },
  {
   "subjectId": "chateau-de-chenonceau",
   "predicate": "on_river",
-  "targetId": "le-cher"
+  "targetId": "cher"
  },
  {
-  "subjectId": "gaule",
+  "subjectId": "gaul",
   "predicate": "equivalent_of",
-  "targetId": "la-france"
+  "targetId": "france"
  },
  {
-  "subjectId": "prise-de-la-bastille",
+  "subjectId": "storming-of-the-bastille",
   "predicate": "part_of",
-  "targetId": "la-revolution-francaise"
+  "targetId": "french-revolution"
  },
  {
-  "subjectId": "le-comite-de-salut-public",
+  "subjectId": "committee-of-public-safety",
   "predicate": "part_of",
-  "targetId": "la-revolution-francaise"
+  "targetId": "french-revolution"
  },
  {
-  "subjectId": "rapport-durham",
+  "subjectId": "durham-report",
   "predicate": "publication",
   "year": 1839
  },
@@ -7030,7 +7006,7 @@
   "role": "interprète"
  },
  {
-  "subjectId": "born-in-the-usa",
+  "subjectId": "born-in-the-u-s-a",
   "predicate": "created_by",
   "targetId": "bruce-springsteen",
   "role": "interprète"
@@ -7072,7 +7048,7 @@
   "role": "interprète"
  },
  {
-  "subjectId": "la-boheme-aznavour",
+  "subjectId": "la-boheme",
   "predicate": "created_by",
   "targetId": "charles-aznavour",
   "role": "interprète"
@@ -7084,7 +7060,7 @@
   "role": "interprète"
  },
  {
-  "subjectId": "dark-side-of-the-moon",
+  "subjectId": "the-dark-side-of-the-moon",
   "predicate": "created_by",
   "targetId": "pink-floyd",
   "role": "interprète"
@@ -7092,7 +7068,7 @@
  {
   "subjectId": "abbey-road",
   "predicate": "created_by",
-  "targetId": "les-beatles",
+  "targetId": "the-beatles",
   "role": "interprète"
  },
  {
@@ -7102,37 +7078,37 @@
   "role": "compositeur"
  },
  {
-  "subjectId": "les-dents-de-la-mer",
+  "subjectId": "jaws",
   "predicate": "created_by",
   "targetId": "john-williams",
   "role": "compositeur"
  },
  {
-  "subjectId": "le-bon-la-brute-et-le-truand",
+  "subjectId": "the-good-the-bad-and-the-ugly",
   "predicate": "created_by",
   "targetId": "ennio-morricone",
   "role": "compositeur"
  },
  {
-  "subjectId": "il-etait-une-fois-dans-louest",
+  "subjectId": "once-upon-a-time-in-the-west",
   "predicate": "created_by",
   "targetId": "ennio-morricone",
   "role": "compositeur"
  },
  {
-  "subjectId": "le-voyage-de-chihiro",
+  "subjectId": "spirited-away",
   "predicate": "created_by",
   "targetId": "joe-hisaishi",
   "role": "compositeur"
  },
  {
-  "subjectId": "le-chateau-ambulant",
+  "subjectId": "howls-moving-castle",
   "predicate": "created_by",
   "targetId": "joe-hisaishi",
   "role": "compositeur"
  },
  {
-  "subjectId": "kiki-la-petite-sorciere",
+  "subjectId": "kikis-delivery-service",
   "predicate": "created_by",
   "targetId": "joe-hisaishi",
   "role": "compositeur"
@@ -7140,77 +7116,77 @@
  {
   "subjectId": "edith-piaf",
   "predicate": "nicknamed",
-  "targetId": "surnom-la-mome"
+  "targetId": "the-kid"
  },
  {
   "subjectId": "elvis-presley",
   "predicate": "nicknamed",
-  "targetId": "surnom-le-king"
+  "targetId": "the-king"
  },
  {
   "subjectId": "louis-armstrong",
   "predicate": "nicknamed",
-  "targetId": "surnom-satchmo"
+  "targetId": "satchmo"
  },
  {
   "subjectId": "ella-fitzgerald",
   "predicate": "nicknamed",
-  "targetId": "surnom-lady-ella"
+  "targetId": "first-lady-of-song"
  },
  {
   "subjectId": "michael-jackson",
   "predicate": "nicknamed",
-  "targetId": "surnom-roi-de-la-pop"
+  "targetId": "king-of-pop"
  },
  {
   "subjectId": "madonna",
   "predicate": "nicknamed",
-  "targetId": "surnom-reine-de-la-pop"
+  "targetId": "queen-of-pop"
  },
  {
   "subjectId": "bruce-springsteen",
   "predicate": "nicknamed",
-  "targetId": "surnom-le-boss"
+  "targetId": "the-boss"
  },
  {
   "subjectId": "aretha-franklin",
   "predicate": "nicknamed",
-  "targetId": "surnom-reine-de-la-soul"
+  "targetId": "queen-of-soul"
  },
  {
   "subjectId": "johnny-hallyday",
   "predicate": "nicknamed",
-  "targetId": "surnom-idole-des-jeunes"
+  "targetId": "the-idol-of-the-young"
  },
  {
   "subjectId": "duke-ellington",
   "predicate": "nicknamed",
-  "targetId": "surnom-duke"
+  "targetId": "duke"
  },
  {
   "subjectId": "louis-xiv",
   "predicate": "nicknamed",
-  "targetId": "surnom-roi-soleil"
+  "targetId": "sun-king"
  },
  {
   "subjectId": "napoleon",
   "predicate": "nicknamed",
-  "targetId": "surnom-petit-caporal"
+  "targetId": "the-little-corporal"
  },
  {
-  "subjectId": "les-belles-soeurs",
+  "subjectId": "les-belles-s-urs",
   "predicate": "created_by",
   "targetId": "michel-tremblay",
   "role": "écrivain"
  },
  {
-  "subjectId": "le-vaisseau-dor",
+  "subjectId": "the-golden-ship",
   "predicate": "created_by",
   "targetId": "emile-nelligan",
   "role": "écrivain"
  },
  {
-  "subjectId": "pieds-nus-dans-laube",
+  "subjectId": "barefoot-in-the-dawn",
   "predicate": "created_by",
   "targetId": "felix-leclerc",
   "role": "écrivain"
@@ -7228,66 +7204,66 @@
   "role": "auteur"
  },
  {
-  "subjectId": "le-petit-poucet",
+  "subjectId": "hop-o-my-thumb",
   "predicate": "created_by",
   "targetId": "charles-perrault",
   "role": "conteur"
  },
  {
-  "subjectId": "boucle-dor",
+  "subjectId": "goldilocks",
   "predicate": "appears_in",
-  "targetId": "les-trois-ours"
+  "targetId": "the-three-bears"
  },
  {
   "subjectId": "jack",
   "predicate": "appears_in",
-  "targetId": "jack-et-le-haricot-magique"
+  "targetId": "jack-and-the-beanstalk"
  },
  {
   "subjectId": "excalibur",
   "predicate": "belongs_to",
-  "targetId": "arthur"
+  "targetId": "king-arthur"
  },
  {
   "subjectId": "merlin",
   "predicate": "companion_of",
-  "targetId": "arthur",
+  "targetId": "king-arthur",
   "role": "enchanteur"
  },
  {
   "subjectId": "penelope",
   "predicate": "appears_in",
-  "targetId": "lodyssee"
+  "targetId": "the-odyssey"
  },
  {
   "subjectId": "circe",
   "predicate": "appears_in",
-  "targetId": "lodyssee"
+  "targetId": "the-odyssey"
  },
  {
-  "subjectId": "cyclope",
+  "subjectId": "cyclops",
   "predicate": "appears_in",
-  "targetId": "lodyssee"
+  "targetId": "the-odyssey"
  },
  {
   "subjectId": "penelope",
   "predicate": "spouse_of",
-  "targetId": "ulysse"
+  "targetId": "odysseus"
  },
  {
-  "subjectId": "la-tarasque",
+  "subjectId": "tarasque",
   "predicate": "located_in",
   "targetId": "tarascon"
  },
  {
-  "subjectId": "la-bete-du-gevaudan",
+  "subjectId": "beast-of-gevaudan",
   "predicate": "located_in",
   "targetId": "gevaudan"
  },
  {
-  "subjectId": "les-korrigans",
+  "subjectId": "korrigans",
   "predicate": "located_in",
-  "targetId": "la-bretagne"
+  "targetId": "brittany"
  },
  {
   "subjectId": "nevermind",
@@ -7307,54 +7283,54 @@
   "targetId": "roland"
  },
  {
-  "subjectId": "egide",
+  "subjectId": "aegis",
   "predicate": "belongs_to",
   "targetId": "athena"
  },
  {
-  "subjectId": "trident-de-poseidon",
+  "subjectId": "poseidons-trident",
   "predicate": "belongs_to",
   "targetId": "poseidon"
  },
  {
-  "subjectId": "les-dents-de-la-mer",
+  "subjectId": "jaws",
   "predicate": "depicts",
-  "targetId": "le-requin"
+  "targetId": "shark"
  },
  {
   "subjectId": "maman",
   "predicate": "depicts",
-  "targetId": "laraignee"
+  "targetId": "spider"
  },
  {
   "subjectId": "puppy",
   "predicate": "depicts",
-  "targetId": "chien"
+  "targetId": "dog"
  },
  {
-  "subjectId": "le-petit-chaperon-rouge",
+  "subjectId": "little-red-riding-hood",
   "predicate": "depicts",
   "targetId": "wolf"
  },
  {
   "subjectId": "arnolfini-portrait",
   "predicate": "depicts",
-  "targetId": "chien"
+  "targetId": "dog"
  },
  {
   "subjectId": "guernica",
   "predicate": "depicts",
-  "targetId": "taureau"
+  "targetId": "bull"
  },
  {
   "subjectId": "guernica",
   "predicate": "depicts",
-  "targetId": "horse-in-tall-grass"
+  "targetId": "horse"
  },
  {
   "subjectId": "napoleon-crossing-the-alps",
   "predicate": "depicts",
-  "targetId": "horse-in-tall-grass"
+  "targetId": "horse"
  },
  {
   "subjectId": "napoleon-crossing-the-alps",
@@ -7364,7 +7340,7 @@
  {
   "subjectId": "the-nightmare",
   "predicate": "depicts",
-  "targetId": "horse-in-tall-grass"
+  "targetId": "horse"
  },
  {
   "subjectId": "american-gothic",
@@ -7389,10 +7365,10 @@
  {
   "subjectId": "the-hay-wain",
   "predicate": "depicts",
-  "targetId": "horse-in-tall-grass"
+  "targetId": "horse"
  },
  {
-  "subjectId": "madame-butterfly",
+  "subjectId": "madama-butterfly",
   "predicate": "set_in",
   "targetId": "nagasaki"
  },
@@ -7409,30 +7385,30 @@
  {
   "subjectId": "bacchus",
   "predicate": "equivalent_of",
-  "targetId": "dionysos"
+  "targetId": "dionysus"
  },
  {
-  "subjectId": "diane",
+  "subjectId": "diana",
   "predicate": "equivalent_of",
   "targetId": "artemis"
  },
  {
-  "subjectId": "junon",
+  "subjectId": "juno",
   "predicate": "equivalent_of",
   "targetId": "hera"
  },
  {
-  "subjectId": "vulcain",
+  "subjectId": "vulcan",
   "predicate": "equivalent_of",
-  "targetId": "hephaistos"
+  "targetId": "hephaestus"
  },
  {
-  "subjectId": "mercury",
+  "subjectId": "mercury-deity",
   "predicate": "equivalent_of",
   "targetId": "hermes"
  },
  {
-  "subjectId": "dark-vador",
+  "subjectId": "darth-vader",
   "predicate": "appears_in",
   "targetId": "star-wars-film"
  },
@@ -7449,12 +7425,12 @@
  {
   "subjectId": "jack-sparrow",
   "predicate": "appears_in",
-  "targetId": "pirates-des-caraibes-la-malediction-du-black-pearl"
+  "targetId": "pirates-of-the-caribbean-the-curse-of-the-black-pearl"
  },
  {
   "subjectId": "vito-corleone",
   "predicate": "appears_in",
-  "targetId": "le-parrain"
+  "targetId": "the-godfather"
  },
  {
   "subjectId": "jack-dawson",
@@ -7464,30 +7440,30 @@
  {
   "subjectId": "maximus",
   "predicate": "appears_in",
-  "targetId": "gladiator-film"
+  "targetId": "gladiator"
  },
  {
   "subjectId": "george-washington",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président"
  },
  {
   "subjectId": "abraham-lincoln",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président"
  },
  {
   "subjectId": "theodore-roosevelt",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président"
  },
  {
   "subjectId": "thomas-jefferson",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président"
  },
  {
@@ -7527,133 +7503,133 @@
   "role": "première ministre"
  },
  {
-  "subjectId": "francois-ier",
+  "subjectId": "francis-i-of-france",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "roi"
  },
  {
-  "subjectId": "henri-ii",
+  "subjectId": "henry-ii-of-france",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "roi"
  },
  {
-  "subjectId": "francois-ii",
+  "subjectId": "francis-ii-of-france",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "roi"
  },
  {
   "subjectId": "charles-ix",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "roi"
  },
  {
-  "subjectId": "henri-iii",
+  "subjectId": "henry-iii-of-france",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "roi"
  },
  {
-  "subjectId": "henri-iv",
+  "subjectId": "henry-iv-of-france",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "roi"
  },
  {
   "subjectId": "louis-xiii",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "roi"
  },
  {
   "subjectId": "charles-de-gaulle",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "président"
  },
  {
-  "subjectId": "la-reine-victoria",
+  "subjectId": "queen-victoria",
   "predicate": "leader_of",
-  "targetId": "royaume-uni",
+  "targetId": "united-kingdom",
   "role": "reine"
  },
  {
   "subjectId": "salvador-allende",
   "predicate": "leader_of",
-  "targetId": "chili",
+  "targetId": "chile",
   "role": "président"
  },
  {
   "subjectId": "georges-pompidou",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "président"
  },
  {
   "subjectId": "valery-giscard-destaing",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "président"
  },
  {
   "subjectId": "francois-mitterrand",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "président"
  },
  {
   "subjectId": "jacques-chirac",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "président"
  },
  {
   "subjectId": "nicolas-sarkozy",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "président"
  },
  {
   "subjectId": "francois-hollande",
   "predicate": "leader_of",
-  "targetId": "la-france",
+  "targetId": "france",
   "role": "président"
  },
  {
   "subjectId": "neville-chamberlain",
   "predicate": "leader_of",
-  "targetId": "royaume-uni",
+  "targetId": "united-kingdom",
   "role": "premier ministre"
  },
  {
   "subjectId": "tony-blair",
   "predicate": "leader_of",
-  "targetId": "royaume-uni",
+  "targetId": "united-kingdom",
   "role": "premier ministre"
  },
  {
   "subjectId": "boris-johnson",
   "predicate": "leader_of",
-  "targetId": "royaume-uni",
+  "targetId": "united-kingdom",
   "role": "premier ministre"
  },
  {
   "subjectId": "george-iii",
   "predicate": "leader_of",
-  "targetId": "royaume-uni",
+  "targetId": "united-kingdom",
   "role": "roi"
  },
  {
-  "subjectId": "edouard-vii",
+  "subjectId": "edward-vii",
   "predicate": "leader_of",
-  "targetId": "royaume-uni",
+  "targetId": "united-kingdom",
   "role": "roi"
  },
  {
-  "subjectId": "edouard-vii",
+  "subjectId": "edward-vii",
   "predicate": "leader_of",
   "targetId": "canada",
   "role": "roi"
@@ -7661,7 +7637,7 @@
  {
   "subjectId": "george-v",
   "predicate": "leader_of",
-  "targetId": "royaume-uni",
+  "targetId": "united-kingdom",
   "role": "roi"
  },
  {
@@ -7673,7 +7649,7 @@
  {
   "subjectId": "george-vi",
   "predicate": "leader_of",
-  "targetId": "royaume-uni",
+  "targetId": "united-kingdom",
   "role": "roi"
  },
  {
@@ -7685,7 +7661,7 @@
  {
   "subjectId": "charles-iii",
   "predicate": "leader_of",
-  "targetId": "royaume-uni",
+  "targetId": "united-kingdom",
   "role": "roi"
  },
  {
@@ -7697,84 +7673,84 @@
  {
   "subjectId": "william-howard-taft",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président",
   "basis": "knowledge"
  },
  {
   "subjectId": "woodrow-wilson",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président",
   "basis": "knowledge"
  },
  {
   "subjectId": "herbert-hoover",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président",
   "basis": "knowledge"
  },
  {
   "subjectId": "harry-s-truman",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président",
   "basis": "knowledge"
  },
  {
   "subjectId": "dwight-d-eisenhower",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président",
   "basis": "knowledge"
  },
  {
   "subjectId": "richard-nixon",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président",
   "basis": "knowledge"
  },
  {
   "subjectId": "jimmy-carter",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président",
   "basis": "knowledge"
  },
  {
   "subjectId": "ronald-reagan",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président",
   "basis": "knowledge"
  },
  {
   "subjectId": "bill-clinton",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président",
   "basis": "knowledge"
  },
  {
   "subjectId": "george-w-bush",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président",
   "basis": "knowledge"
  },
  {
   "subjectId": "donald-trump",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président",
   "basis": "knowledge"
  },
  {
   "subjectId": "joe-biden",
   "predicate": "leader_of",
-  "targetId": "etats-unis",
+  "targetId": "united-states",
   "role": "président",
   "basis": "knowledge"
  },
@@ -7786,35 +7762,35 @@
   "basis": "knowledge"
  },
  {
-  "subjectId": "arenes-de-nimes",
+  "subjectId": "arena-of-nimes",
   "predicate": "building.completed",
   "year": 100,
   "approximate": true,
   "basis": "knowledge"
  },
  {
-  "subjectId": "theatre-antique-d-orange",
+  "subjectId": "roman-theatre-of-orange",
   "predicate": "building.completed",
   "year": 25,
   "approximate": true,
   "basis": "knowledge"
  },
  {
-  "subjectId": "aqueduc-de-segovie",
+  "subjectId": "aqueduct-of-segovia",
   "predicate": "building.completed",
   "year": 100,
   "approximate": true,
   "basis": "knowledge"
  },
  {
-  "subjectId": "thermes-de-caracalla",
+  "subjectId": "baths-of-caracalla",
   "predicate": "building.completed",
   "year": 216,
   "approximate": true,
   "basis": "knowledge"
  },
  {
-  "subjectId": "colonne-trajane",
+  "subjectId": "trajans-column",
   "predicate": "building.completed",
   "year": 113,
   "approximate": true,

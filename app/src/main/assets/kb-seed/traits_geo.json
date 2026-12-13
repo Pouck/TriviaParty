@@ -1,89 +1,89 @@
 [
  {
   "id": "30-st-mary-axe",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "region": "europe"
  },
  {
-  "id": "abou-dabi",
-  "country": "emirats-arabes-unis",
-  "region": "asie"
+  "id": "abu-dhabi",
+  "country": "united-arab-emirates",
+  "region": "asia"
  },
  {
   "id": "abuja",
   "country": "nigeria",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "accra",
   "country": "ghana",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "achgabat",
   "country": "turkmenistan",
-  "region": "asie"
+  "region": "asia"
  },
  {
-  "id": "acropole",
-  "country": "grece",
+  "id": "acropolis-of-athens",
+  "country": "greece",
   "region": "europe"
  },
  {
-  "id": "addis-abeba",
-  "country": "ethiopie",
-  "region": "afrique"
+  "id": "addis-ababa",
+  "country": "ethiopia",
+  "region": "africa"
  },
  {
   "id": "afghanistan",
-  "region": "asie"
+  "region": "asia"
  },
  {
-  "id": "afrique-du-sud",
-  "region": "afrique"
+  "id": "south-africa",
+  "region": "africa"
  },
  {
   "id": "agra",
-  "country": "linde",
-  "region": "asie"
+  "country": "india",
+  "region": "asia"
  },
  {
   "id": "alabama",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "alaska",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "albanie",
+  "id": "albania",
   "region": "europe"
  },
  {
   "id": "albany",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "alberta",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "alger",
-  "country": "lalgerie",
-  "region": "afrique"
+  "id": "algiers",
+  "country": "algeria",
+  "region": "africa"
  },
  {
-  "id": "alhambra-building-or-site",
-  "country": "espagne",
+  "id": "alhambra",
+  "country": "spain",
   "region": "europe",
   "year": 1350
  },
  {
-  "id": "allemagne",
+  "id": "germany",
   "region": "europe"
  },
  {
@@ -92,237 +92,237 @@
  },
  {
   "id": "amman",
-  "country": "jordanie",
-  "region": "asie"
+  "country": "jordan",
+  "region": "asia"
  },
  {
   "id": "amsterdam",
-  "country": "pays-bas",
+  "country": "netherlands",
   "region": "europe"
  },
  {
   "id": "andes",
-  "region": "lamerique-du-sud"
+  "region": "south-america"
  },
  {
-  "id": "andorre",
+  "id": "andorra",
   "region": "europe"
  },
  {
-  "id": "andorre-la-vieille",
-  "country": "andorre",
+  "id": "andorra-la-vella",
+  "country": "andorra",
   "region": "europe"
  },
  {
   "id": "angkor-wat",
-  "country": "cambodge",
-  "region": "asie",
+  "country": "cambodia",
+  "region": "asia",
   "year": 1150
  },
  {
   "id": "angola",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "ankara",
-  "country": "turquie",
-  "region": "asie"
+  "country": "turkey",
+  "region": "asia"
  },
  {
   "id": "annapolis",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "antananarivo",
   "country": "madagascar",
-  "region": "afrique"
+  "region": "africa"
  },
  {
-  "id": "antigua-et-barbuda",
-  "region": "lamerique-du-nord"
+  "id": "antigua-and-barbuda",
+  "region": "north-america"
  },
  {
   "id": "antwerp-port-house",
-  "country": "belgique",
+  "country": "belgium",
   "region": "europe"
  },
  {
-  "id": "anvers",
-  "country": "belgique",
+  "id": "antwerp",
+  "country": "belgium",
   "region": "europe"
  },
  {
-  "id": "apennins",
-  "country": "italie",
+  "id": "apennine-mountains",
+  "country": "italy",
   "region": "europe"
  },
  {
   "id": "apia",
   "country": "samoa",
-  "region": "oceanie"
+  "region": "oceania"
  },
  {
-  "id": "arabie-saoudite",
-  "region": "asie"
+  "id": "saudi-arabia",
+  "region": "asia"
  },
  {
   "id": "arc-de-triomphe",
-  "country": "la-france",
+  "country": "france",
   "region": "europe",
   "year": 1836
  },
  {
-  "id": "argentine",
-  "region": "lamerique-du-sud"
+  "id": "argentina",
+  "region": "south-america"
  },
  {
   "id": "arizona",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "arkansas",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "arles",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "armenie",
-  "region": "asie"
+  "id": "armenia",
+  "region": "asia"
  },
  {
   "id": "art-institute-of-chicago",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "asmara",
-  "country": "erythree",
-  "region": "afrique"
+  "country": "eritrea",
+  "region": "africa"
  },
  {
   "id": "astana",
   "country": "kazakhstan",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "asuncion",
   "country": "paraguay",
-  "region": "lamerique-du-sud"
+  "region": "south-america"
  },
  {
-  "id": "athenes",
-  "country": "grece",
+  "id": "athens",
+  "country": "greece",
   "region": "europe"
  },
  {
   "id": "atlanta",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "augusta",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "austin",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "autriche",
+  "id": "austria",
   "region": "europe"
  },
  {
-  "id": "azerbaidjan",
-  "region": "asie"
+  "id": "azerbaijan",
+  "region": "asia"
  },
  {
-  "id": "bagdad",
-  "country": "irak",
-  "region": "asie"
+  "id": "baghdad",
+  "country": "iraq",
+  "region": "asia"
  },
  {
   "id": "bahamas",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "bahrein",
-  "region": "asie"
+  "id": "bahrain",
+  "region": "asia"
  },
  {
-  "id": "baie-de-fundy",
+  "id": "bay-of-fundy",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "bakou",
-  "country": "azerbaidjan",
-  "region": "asie"
+  "id": "baku",
+  "country": "azerbaijan",
+  "region": "asia"
  },
  {
   "id": "bamako",
   "country": "mali",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "bandar-seri-begawan",
   "country": "brunei",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "banff-national-park",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "bangkok",
-  "country": "thailande",
-  "region": "asie"
+  "country": "thailand",
+  "region": "asia"
  },
  {
   "id": "bangladesh",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "bangui",
-  "country": "republique-centrafricaine",
-  "region": "afrique"
+  "country": "central-african-republic",
+  "region": "africa"
  },
  {
   "id": "banjul",
-  "country": "gambie",
-  "region": "afrique"
+  "country": "the-gambia",
+  "region": "africa"
  },
  {
-  "id": "barbade",
-  "region": "lamerique-du-nord"
+  "id": "barbados",
+  "region": "north-america"
  },
  {
-  "id": "barcelone",
-  "country": "espagne",
+  "id": "barcelona",
+  "country": "spain",
   "region": "europe"
  },
  {
   "id": "basseterre",
-  "country": "saint-christophe-et-nieves",
-  "region": "lamerique-du-nord"
+  "country": "saint-kitts-and-nevis",
+  "region": "north-america"
  },
  {
   "id": "baton-rouge",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "beijing-national-stadium",
-  "country": "la-chine",
-  "region": "asie"
+  "country": "china",
+  "region": "asia"
  },
  {
   "id": "belem-tower",
@@ -330,534 +330,530 @@
   "region": "europe"
  },
  {
-  "id": "belgique",
+  "id": "belgium",
   "region": "europe"
  },
  {
   "id": "belgrade",
-  "country": "serbie",
+  "country": "serbia",
   "region": "europe"
  },
  {
   "id": "belize",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "belmopan",
   "country": "belize",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "belvedere",
-  "country": "autriche",
+  "country": "austria",
   "region": "europe"
  },
  {
   "id": "benin",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "berlin",
-  "country": "allemagne",
+  "country": "germany",
   "region": "europe"
  },
  {
   "id": "berlin-philharmonie",
-  "country": "allemagne",
+  "country": "germany",
   "region": "europe"
  },
  {
-  "id": "berne",
-  "country": "suisse",
+  "id": "bern",
+  "country": "switzerland",
   "region": "europe"
  },
  {
-  "id": "beyrouth",
-  "country": "liban",
-  "region": "asie"
+  "id": "beirut",
+  "country": "lebanon",
+  "region": "asia"
  },
  {
-  "id": "bhoutan",
-  "region": "asie"
+  "id": "bhutan",
+  "region": "asia"
  },
  {
-  "id": "bibliotheque-huntington",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord",
+  "id": "huntington-library",
+  "country": "united-states",
+  "region": "north-america",
   "year": 1920
  },
  {
-  "id": "bichkek",
-  "country": "kirghizistan",
-  "region": "asie"
+  "id": "bishkek",
+  "country": "kyrgyzstan",
+  "region": "asia"
  },
  {
-  "id": "bielorussie",
+  "id": "belarus",
   "region": "europe"
  },
  {
   "id": "big-ben",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "region": "europe",
   "year": 1859
  },
  {
   "id": "bilbao",
-  "country": "espagne",
+  "country": "spain",
   "region": "europe"
  },
  {
-  "id": "birmanie",
-  "region": "asie"
+  "id": "myanmar",
+  "region": "asia"
  },
  {
   "id": "bismarck",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "bissau",
-  "country": "guinee-bissau",
-  "region": "afrique"
+  "country": "guinea-bissau",
+  "region": "africa"
  },
  {
   "id": "bogota",
-  "country": "colombie",
-  "region": "lamerique-du-sud"
+  "country": "colombia",
+  "region": "south-america"
  },
  {
   "id": "boise",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "bolivie",
-  "region": "lamerique-du-sud"
+  "id": "bolivia",
+  "region": "south-america"
  },
  {
   "id": "borobudur",
-  "country": "indonesie",
-  "region": "asie",
+  "country": "indonesia",
+  "region": "asia",
   "year": 825
  },
  {
-  "id": "bosnie-herzegovine",
+  "id": "bosnia-and-herzegovina",
   "region": "europe"
  },
  {
   "id": "boston",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "botswana",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "brasilia",
-  "country": "bresil",
-  "region": "lamerique-du-sud"
+  "country": "brazil",
+  "region": "south-america"
  },
  {
   "id": "bratislava",
-  "country": "slovaquie",
+  "country": "slovakia",
   "region": "europe"
  },
  {
   "id": "brazzaville",
-  "country": "republique-du-congo",
-  "region": "afrique"
+  "country": "republic-of-the-congo",
+  "region": "africa"
  },
  {
-  "id": "bresil",
-  "region": "lamerique-du-sud"
+  "id": "brazil",
+  "region": "south-america"
  },
  {
   "id": "bridgetown",
-  "country": "barbade",
-  "region": "lamerique-du-nord"
+  "country": "barbados",
+  "region": "north-america"
  },
  {
   "id": "brooklyn-bridge",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "brouage",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
   "id": "brunei",
-  "region": "asie"
+  "region": "asia"
  },
  {
-  "id": "bruxelles",
-  "country": "belgique",
+  "id": "brussels",
+  "country": "belgium",
   "region": "europe"
  },
  {
-  "id": "bucarest",
-  "country": "roumanie",
+  "id": "bucharest",
+  "country": "romania",
   "region": "europe"
  },
  {
   "id": "budapest",
-  "country": "hongrie",
+  "country": "hungary",
   "region": "europe"
  },
  {
   "id": "buenos-aires",
-  "country": "argentine",
-  "region": "lamerique-du-sud"
+  "country": "argentina",
+  "region": "south-america"
  },
  {
-  "id": "bulgarie",
+  "id": "bulgaria",
   "region": "europe"
  },
  {
   "id": "burj-al-arab",
-  "country": "emirats-arabes-unis",
-  "region": "asie"
+  "country": "united-arab-emirates",
+  "region": "asia"
  },
  {
   "id": "burj-khalifa",
-  "country": "emirats-arabes-unis",
-  "region": "asie",
+  "country": "united-arab-emirates",
+  "region": "asia",
   "year": 2010
  },
  {
   "id": "burkina-faso",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "burundi",
-  "region": "afrique"
+  "region": "africa"
  },
  {
-  "id": "caire",
-  "country": "legypte",
-  "region": "afrique"
+  "id": "cairo",
+  "country": "egypt",
+  "region": "africa"
  },
  {
-  "id": "calicut",
-  "country": "linde",
-  "region": "asie"
+  "id": "kozhikode",
+  "country": "india",
+  "region": "asia"
  },
  {
-  "id": "californie",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "california",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "cambodge",
-  "region": "asie"
+  "id": "cambodia",
+  "region": "asia"
  },
  {
-  "id": "cameroun",
-  "region": "afrique"
+  "id": "cameroon",
+  "region": "africa"
  },
  {
   "id": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "canberra",
-  "country": "laustralie",
-  "region": "oceanie"
+  "country": "australia",
+  "region": "oceania"
  },
  {
-  "id": "cap-vert",
-  "region": "afrique"
+  "id": "cape-verde",
+  "region": "africa"
  },
  {
   "id": "caracas",
   "country": "venezuela",
-  "region": "lamerique-du-sud"
+  "region": "south-america"
  },
  {
   "id": "carcassonne",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "caroline-du-nord",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "north-carolina",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "caroline-du-sud",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "south-carolina",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "carson-city",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "casa-batllo",
-  "country": "espagne",
+  "country": "spain",
   "region": "europe"
  },
  {
   "id": "casa-mila",
-  "country": "espagne",
+  "country": "spain",
   "region": "europe"
  },
  {
   "id": "castries",
-  "country": "sainte-lucie",
-  "region": "lamerique-du-nord"
+  "country": "saint-lucia",
+  "region": "north-america"
  },
  {
-  "id": "cathedrale-de-chartres",
-  "country": "la-france",
+  "id": "chartres-cathedral",
+  "country": "france",
   "region": "europe",
   "year": 1220
  },
  {
-  "id": "cathedrale-saint-bavon",
-  "country": "belgique",
+  "id": "st-bavos-cathedral",
+  "country": "belgium",
   "region": "europe",
   "year": 1569
  },
  {
   "id": "centre-pompidou",
-  "country": "la-france",
+  "country": "france",
   "region": "europe",
   "year": 1977
  },
  {
   "id": "charleston",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "charlottesville",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "charlottetown",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "chartres",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
   "id": "chateau-de-chenonceau",
-  "country": "la-france",
+  "country": "france",
   "region": "europe",
   "year": 1521
  },
  {
   "id": "chenonceaux",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
   "id": "cheyenne",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "chicago",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "chili",
-  "region": "lamerique-du-sud"
+  "id": "chile",
+  "region": "south-america"
  },
  {
   "id": "chisinau",
-  "country": "moldavie",
+  "country": "moldova",
   "region": "europe"
  },
  {
   "id": "chrysler-building",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord",
+  "country": "united-states",
+  "region": "north-america",
   "year": 1930
  },
  {
   "id": "church-of-the-holy-sepulchre",
   "country": "israel",
-  "region": "asie",
+  "region": "asia",
   "year": 1149
  },
  {
-  "id": "chypre",
+  "id": "cyprus",
   "region": "europe"
  },
  {
-  "id": "cimetiere-de-rock-creek",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "rock-creek-cemetery",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "cite-du-vatican",
-  "country": "cite-du-vatican-country",
-  "region": "europe"
- },
- {
-  "id": "cite-du-vatican-country",
+  "id": "vatican-city",
+  "country": "vatican-city",
   "region": "europe"
  },
  {
   "id": "cn-tower",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "colombie",
-  "region": "lamerique-du-sud"
+  "id": "colombia",
+  "region": "south-america"
  },
  {
   "id": "colombo",
   "country": "sri-lanka",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "colorado",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "colosseum-building-or-site",
-  "country": "italie",
+  "id": "colosseum",
+  "country": "italy",
   "region": "europe"
  },
  {
   "id": "columbia",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "columbus",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "comores",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "conakry",
-  "country": "guinee",
-  "region": "afrique"
+  "country": "guinea",
+  "region": "africa"
  },
  {
   "id": "concord",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "congo",
-  "country": "republique-democratique-du-congo",
-  "region": "afrique"
+  "country": "democratic-republic-of-the-congo",
+  "region": "africa"
  },
  {
-  "id": "congres-national-du-bresil",
-  "country": "bresil",
-  "region": "lamerique-du-sud",
+  "id": "national-congress-of-brazil",
+  "country": "brazil",
+  "region": "south-america",
   "year": 1960
  },
  {
   "id": "connecticut",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "copenhague",
-  "country": "danemark",
+  "id": "copenhagen",
+  "country": "denmark",
   "region": "europe"
  },
  {
   "id": "corcovado",
-  "country": "bresil",
-  "region": "lamerique-du-sud"
+  "country": "brazil",
+  "region": "south-america"
  },
  {
-  "id": "coree-du-nord",
-  "region": "asie"
+  "id": "north-korea",
+  "region": "asia"
  },
  {
-  "id": "coree-du-sud",
-  "region": "asie"
+  "id": "south-korea",
+  "region": "asia"
  },
  {
-  "id": "corse",
-  "country": "la-france",
+  "id": "corsica",
+  "country": "france",
   "region": "europe"
  },
  {
   "id": "costa-rica",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "cote-d-ivoire",
-  "region": "afrique"
+  "id": "ivory-coast",
+  "region": "africa"
  },
  {
-  "id": "couvent-de-la-presentation",
-  "country": "la-france",
+  "id": "presentation-convent-st-johns",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "cracovie",
-  "country": "pologne",
+  "id": "krakow",
+  "country": "poland",
   "region": "europe"
  },
  {
-  "id": "croatie",
+  "id": "croatia",
   "region": "europe"
  },
  {
   "id": "cuba",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "dacca",
+  "id": "dhaka",
   "country": "bangladesh",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "dakar",
   "country": "senegal",
-  "region": "afrique"
+  "region": "africa"
  },
  {
-  "id": "dakota-du-nord",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "north-dakota",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "dakota-du-sud",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "south-dakota",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "dallas",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "damas",
-  "country": "syrie",
-  "region": "asie"
+  "id": "damascus",
+  "country": "syria",
+  "region": "asia"
  },
  {
   "id": "dancing-house",
-  "country": "tchequie",
+  "country": "czechia",
   "region": "europe"
  },
  {
-  "id": "danemark",
+  "id": "denmark",
   "region": "europe"
  },
  {
@@ -866,1049 +862,1049 @@
  },
  {
   "id": "delaware",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "delphes",
-  "country": "grece",
+  "id": "delphi",
+  "country": "greece",
   "region": "europe"
  },
  {
   "id": "denali",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "denver",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "des-moines",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "desert-darabie",
-  "region": "asie"
+  "id": "arabian-desert",
+  "region": "asia"
  },
  {
-  "id": "desert-datacama",
-  "region": "lamerique-du-sud"
+  "id": "atacama-desert",
+  "region": "south-america"
  },
  {
-  "id": "desert-de-gobi",
-  "region": "asie"
+  "id": "gobi-desert",
+  "region": "asia"
  },
  {
-  "id": "desert-des-mojaves",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "mojave-desert",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "detroit-institute-of-arts",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "dili",
-  "country": "timor-oriental",
-  "region": "asie"
+  "country": "east-timor",
+  "region": "asia"
  },
  {
   "id": "djenne",
   "country": "mali",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "djibouti",
-  "region": "afrique"
+  "region": "africa"
  },
  {
-  "id": "djouba",
-  "country": "soudan-du-sud",
-  "region": "afrique"
+  "id": "juba",
+  "country": "south-sudan",
+  "region": "africa"
  },
  {
   "id": "dodoma",
-  "country": "tanzanie",
-  "region": "afrique"
+  "country": "tanzania",
+  "region": "africa"
  },
  {
   "id": "doha",
   "country": "qatar",
-  "region": "asie"
+  "region": "asia"
  },
  {
-  "id": "dominique",
-  "region": "lamerique-du-nord"
+  "id": "dominica",
+  "region": "north-america"
  },
  {
   "id": "domremy",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "douchanbe",
-  "country": "tadjikistan",
-  "region": "asie"
+  "id": "dushanbe",
+  "country": "tajikistan",
+  "region": "asia"
  },
  {
   "id": "dover",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "dubai",
-  "country": "emirats-arabes-unis",
-  "region": "asie"
+  "country": "united-arab-emirates",
+  "region": "asia"
  },
  {
   "id": "dublin",
-  "country": "irlande",
+  "country": "ireland",
   "region": "europe"
  },
  {
   "id": "edmonton",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "eglise-notre-dame-de-bruges",
-  "country": "belgique",
+  "id": "church-of-our-lady-bruges",
+  "country": "belgium",
   "region": "europe",
   "year": 1300
  },
  {
   "id": "eiffel-tower",
-  "country": "la-france",
+  "country": "france",
   "region": "europe",
   "year": 1889
  },
  {
-  "id": "emirats-arabes-unis",
-  "region": "asie"
+  "id": "united-arab-emirates",
+  "region": "asia"
  },
  {
   "id": "empire-state-building",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "erevan",
-  "country": "armenie",
-  "region": "asie"
+  "id": "yerevan",
+  "country": "armenia",
+  "region": "asia"
  },
  {
-  "id": "erythree",
-  "region": "afrique"
+  "id": "eritrea",
+  "region": "africa"
  },
  {
-  "id": "espagne",
+  "id": "spain",
   "region": "europe"
  },
  {
-  "id": "estonie",
+  "id": "estonia",
   "region": "europe"
  },
  {
   "id": "eswatini",
-  "region": "afrique"
+  "region": "africa"
  },
  {
-  "id": "etat-de-georgie",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "georgia-us-state",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "etat-de-new-york",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "new-york",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "etat-de-washington",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "washington-region",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "ethiopie",
-  "region": "afrique"
+  "id": "ethiopia",
+  "region": "africa"
  },
  {
   "id": "fallingwater",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord",
+  "country": "united-states",
+  "region": "north-america",
   "year": 1937
  },
  {
-  "id": "fidji",
-  "region": "oceanie"
+  "id": "fiji",
+  "region": "oceania"
  },
  {
-  "id": "finlande",
+  "id": "finland",
   "region": "europe"
  },
  {
   "id": "flatiron-building",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "florence",
-  "country": "italie",
+  "country": "italy",
   "region": "europe"
  },
  {
-  "id": "floride",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "florida",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "forbidden-city-building-or-site",
-  "country": "la-chine",
-  "region": "asie",
+  "id": "forbidden-city",
+  "country": "china",
+  "region": "asia",
   "year": 1420
  },
  {
   "id": "frankfort",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "fredericton",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "freetown",
   "country": "sierra-leone",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "funafuti",
   "country": "tuvalu",
-  "region": "oceanie"
+  "region": "oceania"
  },
  {
   "id": "gabon",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "gaborone",
   "country": "botswana",
-  "region": "afrique"
+  "region": "africa"
  },
  {
-  "id": "galerie-borghese",
-  "country": "italie",
+  "id": "galleria-borghese",
+  "country": "italy",
   "region": "europe"
  },
  {
-  "id": "galerie-des-offices",
-  "country": "italie",
+  "id": "uffizi-gallery",
+  "country": "italy",
   "region": "europe"
  },
  {
-  "id": "galerie-tretiakov",
-  "country": "la-russie",
+  "id": "tretyakov-gallery",
+  "country": "russia",
   "region": "europe"
  },
  {
-  "id": "gambie",
-  "region": "afrique"
+  "id": "the-gambia",
+  "region": "africa"
  },
  {
   "id": "gateshead",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "region": "europe"
  },
  {
   "id": "gateway-arch",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "georgetown",
   "country": "guyana",
-  "region": "lamerique-du-sud"
+  "region": "south-america"
  },
  {
-  "id": "georgie",
-  "region": "asie"
+  "id": "georgia-country",
+  "region": "asia"
  },
  {
   "id": "gevaudan",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
   "id": "ghana",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "gitega",
   "country": "burundi",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "giverny",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
   "id": "giza-pyramid-complex",
-  "country": "legypte",
-  "region": "afrique"
+  "country": "egypt",
+  "region": "africa"
  },
  {
   "id": "glasgow",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "region": "europe"
  },
  {
-  "id": "glyptotheque-de-munich",
-  "country": "allemagne",
+  "id": "glyptothek",
+  "country": "germany",
   "region": "europe"
  },
  {
-  "id": "golden-gate-bridge-building-or-site",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord",
+  "id": "golden-gate-bridge",
+  "country": "united-states",
+  "region": "north-america",
   "year": 1937
  },
  {
   "id": "grand-canyon",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "graz",
-  "country": "autriche",
+  "country": "austria",
   "region": "europe"
  },
  {
   "id": "great-barrier-reef",
-  "country": "laustralie",
-  "region": "oceanie"
+  "country": "australia",
+  "region": "oceania"
  },
  {
   "id": "great-mosque-of-djenne",
   "country": "mali",
-  "region": "afrique",
+  "region": "africa",
   "year": 1907
  },
  {
   "id": "great-wall-of-china",
-  "country": "la-chine",
-  "region": "asie",
+  "country": "china",
+  "region": "asia",
   "year": 1600
  },
  {
-  "id": "grece",
+  "id": "greece",
   "region": "europe"
  },
  {
-  "id": "grenade",
-  "country": "espagne",
+  "id": "granada",
+  "country": "spain",
   "region": "europe"
  },
  {
-  "id": "grenade-country",
-  "region": "lamerique-du-nord"
+  "id": "grenada",
+  "region": "north-america"
  },
  {
   "id": "guatemala",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "guggenheim-museum-bilbao",
-  "country": "espagne",
+  "country": "spain",
   "region": "europe"
  },
  {
-  "id": "guinee",
-  "region": "afrique"
+  "id": "guinea",
+  "region": "africa"
  },
  {
-  "id": "guinee-bissau",
-  "region": "afrique"
+  "id": "guinea-bissau",
+  "region": "africa"
  },
  {
-  "id": "guinee-equatoriale",
-  "region": "afrique"
+  "id": "equatorial-guinea",
+  "region": "africa"
  },
  {
   "id": "gujarat",
-  "country": "linde",
-  "region": "asie"
+  "country": "india",
+  "region": "asia"
  },
  {
   "id": "guyana",
-  "region": "lamerique-du-sud"
+  "region": "south-america"
  },
  {
   "id": "habitat-67",
   "country": "canada",
-  "region": "lamerique-du-nord",
+  "region": "north-america",
   "year": 1967
  },
  {
   "id": "hagia-sophia",
-  "country": "turquie",
-  "region": "asie",
+  "country": "turkey",
+  "region": "asia",
   "year": 537
  },
  {
   "id": "haiti",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "halifax",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "hanoi",
-  "country": "viet-nam",
-  "region": "asie"
+  "country": "vietnam",
+  "region": "asia"
  },
  {
   "id": "harare",
   "country": "zimbabwe",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "harrisburg",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "hartford",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "havane",
+  "id": "havana",
   "country": "cuba",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "hawai",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "hawaii",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "hearst-castle",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord",
+  "country": "united-states",
+  "region": "north-america",
   "year": 1947
  },
  {
   "id": "helena",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "helsinki",
-  "country": "finlande",
+  "country": "finland",
   "region": "europe"
  },
  {
   "id": "honduras",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "hong-kong-skyline-jpg",
-  "country": "la-chine",
-  "region": "asie"
+  "id": "hong-kong",
+  "country": "china",
+  "region": "asia"
  },
  {
-  "id": "hongrie",
+  "id": "hungary",
   "region": "europe"
  },
  {
   "id": "honiara",
-  "country": "iles-salomon",
-  "region": "oceanie"
+  "country": "solomon-islands",
+  "region": "oceania"
  },
  {
   "id": "honolulu",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "honshu",
-  "country": "le-japon",
-  "region": "asie"
+  "country": "japan",
+  "region": "asia"
  },
  {
-  "id": "huangpu",
-  "country": "la-chine",
-  "region": "asie"
+  "id": "huangpu-river",
+  "country": "china",
+  "region": "asia"
  },
  {
   "id": "hungarian-parliament-building",
-  "country": "hongrie",
+  "country": "hungary",
   "region": "europe"
  },
  {
   "id": "idaho",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "iguazu-falls",
-  "country": "bresil",
-  "region": "lamerique-du-sud"
+  "country": "brazil",
+  "region": "south-america"
  },
  {
-  "id": "ile-de-vancouver",
+  "id": "vancouver-island",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "ile-manitoulin",
+  "id": "manitoulin-island",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "iles-marshall",
-  "region": "oceanie"
+  "id": "marshall-islands",
+  "region": "oceania"
  },
  {
-  "id": "iles-salomon",
-  "region": "oceanie"
+  "id": "solomon-islands",
+  "region": "oceania"
  },
  {
   "id": "illinois",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "indiana",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "indianapolis",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "indonesie",
-  "region": "asie"
+  "id": "indonesia",
+  "region": "asia"
  },
  {
   "id": "iowa",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "iqaluit",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "irak",
-  "region": "asie"
+  "id": "iraq",
+  "region": "asia"
  },
  {
   "id": "iran",
-  "region": "asie"
+  "region": "asia"
  },
  {
-  "id": "irlande",
+  "id": "ireland",
   "region": "europe"
  },
  {
   "id": "islamabad",
   "country": "pakistan",
-  "region": "asie"
+  "region": "asia"
  },
  {
-  "id": "islande",
+  "id": "iceland",
   "region": "europe"
  },
  {
   "id": "israel",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "istanbul",
-  "country": "turquie",
-  "region": "asie"
+  "country": "turkey",
+  "region": "asia"
  },
  {
-  "id": "italie",
+  "id": "italy",
   "region": "europe"
  },
  {
-  "id": "ithaque",
-  "country": "grece",
+  "id": "ithaca",
+  "country": "greece",
   "region": "europe"
  },
  {
   "id": "j-paul-getty-museum",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "jackson",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "jakarta",
-  "country": "indonesie",
-  "region": "asie"
+  "country": "indonesia",
+  "region": "asia"
  },
  {
-  "id": "jamaique",
-  "region": "lamerique-du-nord"
+  "id": "jamaica",
+  "region": "north-america"
  },
  {
   "id": "java",
-  "country": "indonesie",
-  "region": "asie"
+  "country": "indonesia",
+  "region": "asia"
  },
  {
   "id": "jefferson-city",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "jerusalem",
   "country": "israel",
-  "region": "asie"
+  "region": "asia"
  },
  {
-  "id": "jordanie",
-  "region": "asie"
+  "id": "jordan",
+  "region": "asia"
  },
  {
   "id": "juneau",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "kaboul",
+  "id": "kabul",
   "country": "afghanistan",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "kampala",
-  "country": "ouganda",
-  "region": "afrique"
+  "country": "uganda",
+  "region": "africa"
  },
  {
   "id": "kansas",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "katmandou",
+  "id": "kathmandu",
   "country": "nepal",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "kazakhstan",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "kentucky",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "kenya",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "khartoum",
-  "country": "soudan",
-  "region": "afrique"
+  "country": "sudan",
+  "region": "africa"
  },
  {
-  "id": "kiev",
+  "id": "kyiv",
   "country": "ukraine",
   "region": "europe"
  },
  {
   "id": "kigali",
   "country": "rwanda",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "kingston",
-  "country": "jamaique",
-  "region": "lamerique-du-nord"
+  "country": "jamaica",
+  "region": "north-america"
  },
  {
   "id": "kingstown",
-  "country": "saint-vincent-et-les-grenadines",
-  "region": "lamerique-du-nord"
+  "country": "saint-vincent-and-the-grenadines",
+  "region": "north-america"
  },
  {
   "id": "kinshasa",
-  "country": "republique-democratique-du-congo",
-  "region": "afrique"
+  "country": "democratic-republic-of-the-congo",
+  "region": "africa"
  },
  {
-  "id": "kirghizistan",
-  "region": "asie"
+  "id": "kyrgyzstan",
+  "region": "asia"
  },
  {
   "id": "kiribati",
-  "region": "oceanie"
+  "region": "oceania"
  },
  {
   "id": "kitchener",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "kosovo",
   "region": "europe"
  },
  {
-  "id": "koweit",
-  "region": "asie"
+  "id": "kuwait",
+  "region": "asia"
  },
  {
   "id": "kuala-lumpur",
-  "country": "malaisie",
-  "region": "asie"
+  "country": "malaysia",
+  "region": "asia"
  },
  {
   "id": "kunsthaus-graz",
-  "country": "autriche",
+  "country": "austria",
   "region": "europe"
  },
  {
   "id": "kunsthistorisches-museum",
-  "country": "autriche",
+  "country": "austria",
   "region": "europe"
  },
  {
-  "id": "la-baie-dhudson",
+  "id": "hudson-bay",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "la-bastille",
-  "country": "la-france",
+  "id": "bastille",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "la-bretagne",
-  "country": "la-france",
+  "id": "brittany",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "la-chine",
-  "region": "asie"
+  "id": "china",
+  "region": "asia"
  },
  {
-  "id": "la-colombie-britannique",
+  "id": "british-columbia",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "la-colonne-trajane",
-  "country": "italie",
+  "id": "trajans-column",
+  "country": "italy",
   "region": "europe"
  },
  {
-  "id": "la-crete",
-  "country": "grece",
+  "id": "crete",
+  "country": "greece",
   "region": "europe"
  },
  {
-  "id": "la-forteresse-de-louisbourg",
+  "id": "fortress-of-louisbourg",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "la-france",
+  "id": "france",
   "region": "europe"
  },
  {
-  "id": "la-grande-pyramide-de-kheops",
-  "country": "legypte",
-  "region": "afrique"
+  "id": "great-pyramid-of-giza",
+  "country": "egypt",
+  "region": "africa"
  },
  {
-  "id": "la-haye",
-  "country": "pays-bas",
+  "id": "the-hague",
+  "country": "netherlands",
   "region": "europe"
  },
  {
-  "id": "la-loire",
-  "country": "la-france",
+  "id": "loire",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "la-mediterranee",
+  "id": "mediterranean-sea",
   "region": "europe"
  },
  {
-  "id": "la-russie",
+  "id": "russia",
   "region": "europe"
  },
  {
-  "id": "la-sagrada-familia",
-  "country": "espagne",
+  "id": "sagrada-familia",
+  "country": "spain",
   "region": "europe"
  },
  {
-  "id": "la-sardaigne",
-  "country": "italie",
+  "id": "sardinia",
+  "country": "italy",
   "region": "europe"
  },
  {
-  "id": "la-vallee-de-lokanagan",
+  "id": "okanagan-valley",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "la-voie-maritime-du-saint-laurent",
+  "id": "saint-lawrence-seaway",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "lac-erie",
-  "region": "lamerique-du-nord"
+  "id": "lake-erie",
+  "region": "north-america"
  },
  {
-  "id": "lac-huron",
-  "region": "lamerique-du-nord"
+  "id": "lake-huron",
+  "region": "north-america"
  },
  {
-  "id": "lac-michigan",
-  "region": "lamerique-du-nord"
+  "id": "lake-michigan",
+  "region": "north-america"
  },
  {
-  "id": "lac-ontario",
-  "region": "lamerique-du-nord"
+  "id": "lake-ontario",
+  "region": "north-america"
  },
  {
   "id": "lac-saint-jean",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "lac-superieur",
-  "region": "lamerique-du-nord"
+  "id": "lake-superior",
+  "region": "north-america"
  },
  {
-  "id": "lac-victoria",
-  "region": "afrique"
+  "id": "lake-victoria",
+  "region": "africa"
  },
  {
   "id": "lake-louise",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "lalgerie",
-  "region": "afrique"
+  "id": "algeria",
+  "region": "africa"
  },
  {
   "id": "lansing",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "laos",
-  "region": "asie"
+  "region": "asia"
  },
  {
-  "id": "laustralie",
-  "region": "oceanie"
+  "id": "australia",
+  "region": "oceania"
  },
  {
-  "id": "le-bouclier-canadien",
+  "id": "canadian-shield",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "le-canal-de-suez",
-  "country": "legypte",
-  "region": "afrique"
+  "id": "suez-canal",
+  "country": "egypt",
+  "region": "africa"
  },
  {
-  "id": "le-cap",
-  "country": "afrique-du-sud",
-  "region": "afrique"
+  "id": "cape-town",
+  "country": "south-africa",
+  "region": "africa"
  },
  {
-  "id": "le-chateau-de-chambord",
-  "country": "la-france",
+  "id": "chateau-de-chambord",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "le-cher",
-  "country": "la-france",
+  "id": "cher",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "le-grand-lac-de-lours",
+  "id": "great-bear-lake",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "le-grand-sudbury",
+  "id": "greater-sudbury",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "le-havre",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "le-japon",
-  "region": "asie"
+  "id": "japan",
+  "region": "asia"
  },
  {
-  "id": "le-louvre",
-  "country": "la-france",
+  "id": "louvre",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "le-mackenzie",
+  "id": "mackenzie-river",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "le-mont-logan",
+  "id": "mount-logan",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "le-mont-rushmore",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "mount-rushmore",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "le-mont-saint-michel",
-  "country": "la-france",
+  "id": "mont-saint-michel",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "le-mur-de-berlin",
-  "country": "allemagne",
+  "id": "berlin-wall",
+  "country": "germany",
   "region": "europe"
  },
  {
-  "id": "le-musee-de-lorangerie",
-  "country": "la-france",
+  "id": "musee-de-lorangerie",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "le-nil",
-  "country": "legypte",
-  "region": "afrique"
+  "id": "nile",
+  "country": "egypt",
+  "region": "africa"
  },
  {
-  "id": "le-nouveau-brunswick",
+  "id": "new-brunswick",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "le-nunavut",
+  "id": "nunavut",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "le-palais-de-la-cite",
-  "country": "la-france",
+  "id": "palais-de-la-cite",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "le-palais-garnier",
-  "country": "la-france",
+  "id": "palais-garnier",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "le-perou",
-  "region": "lamerique-du-sud"
+  "id": "peru",
+  "region": "south-america"
  },
  {
-  "id": "le-quebec",
+  "id": "quebec",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "le-sahara",
-  "region": "afrique"
+  "id": "sahara",
+  "region": "africa"
  },
  {
-  "id": "le-yukon",
+  "id": "yukon",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "leaning-tower-of-pisa",
-  "country": "italie",
+  "country": "italy",
   "region": "europe",
   "year": 1372
  },
  {
-  "id": "legypte",
-  "region": "afrique"
+  "id": "egypt",
+  "region": "africa"
  },
  {
-  "id": "lequateur",
-  "region": "lamerique-du-sud"
+  "id": "ecuador",
+  "region": "south-america"
  },
  {
-  "id": "les-carpates",
+  "id": "carpathian-mountains",
   "region": "europe"
  },
  {
-  "id": "les-territoires-du-nord-ouest",
+  "id": "northwest-territories",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "lesotho",
-  "region": "afrique"
+  "region": "africa"
  },
  {
-  "id": "lettonie",
+  "id": "latvia",
   "region": "europe"
  },
  {
-  "id": "lhassa",
-  "country": "la-chine",
-  "region": "asie"
+  "id": "lhasa",
+  "country": "china",
+  "region": "asia"
  },
  {
-  "id": "lhimalaya",
-  "region": "asie"
+  "id": "himalayas",
+  "region": "asia"
  },
  {
-  "id": "liban",
-  "region": "asie"
+  "id": "lebanon",
+  "region": "asia"
  },
  {
   "id": "liberia",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "libreville",
   "country": "gabon",
-  "region": "afrique"
+  "region": "africa"
  },
  {
-  "id": "libye",
-  "region": "afrique"
+  "id": "libya",
+  "region": "africa"
  },
  {
   "id": "liechtenstein",
@@ -1916,397 +1912,397 @@
  },
  {
   "id": "liffey",
-  "country": "irlande",
+  "country": "ireland",
   "region": "europe"
  },
  {
-  "id": "lile-de-baffin",
+  "id": "baffin-island",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "lile-de-paques",
-  "country": "chili",
-  "region": "lamerique-du-sud"
+  "id": "easter-island",
+  "country": "chile",
+  "region": "south-america"
  },
  {
-  "id": "lile-du-cap-breton",
+  "id": "cape-breton-island",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "lile-du-prince-edouard",
+  "id": "prince-edward-island",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "lilongwe",
   "country": "malawi",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "lima",
-  "country": "le-perou",
-  "region": "lamerique-du-sud"
+  "country": "peru",
+  "region": "south-america"
  },
  {
   "id": "lincoln",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "lincoln-memorial",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "linde",
-  "region": "asie"
+  "id": "india",
+  "region": "asia"
  },
  {
-  "id": "lisbonne",
+  "id": "lisbon",
   "country": "portugal",
   "region": "europe"
  },
  {
   "id": "little-rock",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "lituanie",
+  "id": "lithuania",
   "region": "europe"
  },
  {
   "id": "ljubljana",
-  "country": "slovenie",
+  "country": "slovenia",
   "region": "europe"
  },
  {
   "id": "lloyds-building",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "region": "europe"
  },
  {
   "id": "loggia-dei-lanzi",
-  "country": "italie",
+  "country": "italy",
   "region": "europe",
   "year": 1382
  },
  {
   "id": "lome",
   "country": "togo",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "london",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "region": "europe"
  },
  {
   "id": "los-angeles",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "louisiane",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "louisiana",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "luanda",
   "country": "angola",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "lusaka",
-  "country": "zambie",
-  "region": "afrique"
+  "country": "zambia",
+  "region": "africa"
  },
  {
   "id": "luxembourg",
   "region": "europe"
  },
  {
-  "id": "macedoine-du-nord",
+  "id": "north-macedonia",
   "region": "europe"
  },
  {
   "id": "machu-picchu",
-  "country": "le-perou",
-  "region": "lamerique-du-sud"
+  "country": "peru",
+  "region": "south-america"
  },
  {
   "id": "madagascar",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "madison",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "madrid",
-  "country": "espagne",
+  "country": "spain",
   "region": "europe"
  },
  {
   "id": "maine",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "majorque",
-  "country": "espagne",
+  "id": "mallorca",
+  "country": "spain",
   "region": "europe"
  },
  {
   "id": "majuro",
-  "country": "iles-marshall",
-  "region": "oceanie"
+  "country": "marshall-islands",
+  "region": "oceania"
  },
  {
   "id": "malabo",
-  "country": "guinee-equatoriale",
-  "region": "afrique"
+  "country": "equatorial-guinea",
+  "region": "africa"
  },
  {
-  "id": "malaisie",
-  "region": "asie"
+  "id": "malaysia",
+  "region": "asia"
  },
  {
   "id": "malawi",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "maldives",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "male",
   "country": "maldives",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "mali",
-  "region": "afrique"
+  "region": "africa"
  },
  {
-  "id": "malte",
+  "id": "malta",
   "region": "europe"
  },
  {
   "id": "managua",
   "country": "nicaragua",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "manama",
-  "country": "bahrein",
-  "region": "asie"
+  "country": "bahrain",
+  "region": "asia"
  },
  {
-  "id": "manille",
+  "id": "manila",
   "country": "philippines",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "manitoba",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "maputo",
   "country": "mozambique",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "marina-bay-sands",
-  "country": "singapour",
-  "region": "asie",
+  "country": "singapore",
+  "region": "asia",
   "year": 2010
  },
  {
-  "id": "maroc",
-  "region": "afrique"
+  "id": "morocco",
+  "region": "africa"
  },
  {
   "id": "maryland",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "mascate",
+  "id": "muscat",
   "country": "oman",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "maseru",
   "country": "lesotho",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "massachusetts",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "maurice",
-  "region": "afrique"
+  "id": "mauritius",
+  "region": "africa"
  },
  {
-  "id": "mauritanie",
-  "region": "afrique"
+  "id": "mauritania",
+  "region": "africa"
  },
  {
   "id": "mauritshuis",
-  "country": "pays-bas",
+  "country": "netherlands",
   "region": "europe"
  },
  {
   "id": "mbabane",
   "country": "eswatini",
-  "region": "afrique"
+  "region": "africa"
  },
  {
-  "id": "mer-caspienne",
-  "region": "asie"
+  "id": "caspian-sea",
+  "region": "asia"
  },
  {
-  "id": "mer-du-nord",
+  "id": "north-sea",
   "region": "europe"
  },
  {
-  "id": "metropolis-building",
-  "country": "espagne",
+  "id": "edificio-metropolis",
+  "country": "spain",
   "region": "europe",
   "year": 1911
  },
  {
   "id": "metropolitan-museum-of-art",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "mexico-city",
-  "country": "mexique",
-  "region": "lamerique-du-nord"
+  "country": "mexico",
+  "region": "north-america"
  },
  {
-  "id": "mexique",
-  "region": "lamerique-du-nord"
+  "id": "mexico",
+  "region": "north-america"
  },
  {
   "id": "michigan",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "micronesie",
-  "region": "oceanie"
+  "id": "micronesia",
+  "region": "oceania"
  },
  {
   "id": "milan",
-  "country": "italie",
+  "country": "italy",
   "region": "europe"
  },
  {
   "id": "milan-cathedral",
-  "country": "italie",
+  "country": "italy",
   "region": "europe",
   "year": 1500
  },
  {
   "id": "milwaukee",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "milwaukee-art-museum",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "ming-et-qing",
-  "country": "la-chine",
-  "region": "asie"
+  "id": "ming-and-qing",
+  "country": "china",
+  "region": "asia"
  },
  {
   "id": "minnesota",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "minsk",
-  "country": "bielorussie",
+  "country": "belarus",
   "region": "europe"
  },
  {
   "id": "mississippi",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "missouri",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "mogadiscio",
-  "country": "somalie",
-  "region": "afrique"
+  "country": "somalia",
+  "region": "africa"
  },
  {
-  "id": "moldavie",
+  "id": "moldova",
   "region": "europe"
  },
  {
   "id": "moma",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "monaco",
   "region": "europe"
  },
  {
-  "id": "mongolie",
-  "region": "asie"
+  "id": "mongolia",
+  "region": "asia"
  },
  {
   "id": "monrovia",
   "country": "liberia",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "mont-blanc",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
   "id": "mont-rainier",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "mont-thor",
+  "id": "mount-thor",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "montagne-de-la-table",
-  "country": "afrique-du-sud",
-  "region": "afrique"
+  "id": "table-mountain",
+  "country": "south-africa",
+  "region": "africa"
  },
  {
-  "id": "montagnes-rocheuses",
+  "id": "rocky-mountains",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "montana",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "montenegro",
@@ -2315,534 +2311,529 @@
  {
   "id": "montevideo",
   "country": "uruguay",
-  "region": "lamerique-du-sud"
+  "region": "south-america"
  },
  {
   "id": "montgomery",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "monticello",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord",
+  "country": "united-states",
+  "region": "north-america",
   "year": 1809
  },
  {
   "id": "montpelier",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "montreal",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "moroni",
   "country": "comores",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "moscow",
-  "country": "la-russie",
+  "country": "russia",
   "region": "europe"
  },
  {
   "id": "mount-everest",
   "country": "nepal",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "mount-fuji",
-  "country": "le-japon",
-  "region": "asie"
+  "country": "japan",
+  "region": "asia"
  },
  {
   "id": "mount-kilimanjaro",
-  "country": "tanzanie",
-  "region": "afrique"
+  "country": "tanzania",
+  "region": "africa"
  },
  {
   "id": "mozambique",
-  "region": "afrique"
+  "region": "africa"
  },
  {
-  "id": "musee-czartoryski",
-  "country": "pologne",
+  "id": "czartoryski-museum",
+  "country": "poland",
   "region": "europe"
  },
  {
-  "id": "musee-de-lermitage",
-  "country": "la-russie",
+  "id": "hermitage-museum",
+  "country": "russia",
   "region": "europe"
  },
  {
-  "id": "musee-des-beaux-arts-de-boston",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "museum-of-fine-arts-boston",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "musee-dorsay",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "musee-du-bargello",
-  "country": "italie",
+  "id": "bargello",
+  "country": "italy",
   "region": "europe"
  },
  {
-  "id": "musee-du-prado",
-  "country": "espagne",
+  "id": "prado-museum",
+  "country": "spain",
   "region": "europe"
  },
  {
   "id": "musee-fabre",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "musee-kroller-muller",
-  "country": "pays-bas",
+  "id": "kroller-muller-museum",
+  "country": "netherlands",
   "region": "europe"
  },
  {
   "id": "musee-marmottan-monet",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "musee-national-de-norvege",
-  "country": "norvege",
+  "id": "national-museum-of-norway",
+  "country": "norway",
   "region": "europe"
  },
  {
-  "id": "musee-reina-sofia",
-  "country": "espagne",
+  "id": "museo-reina-sofia",
+  "country": "spain",
   "region": "europe"
  },
  {
   "id": "musee-rodin",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "musee-van-gogh",
-  "country": "pays-bas",
+  "id": "van-gogh-museum",
+  "country": "netherlands",
   "region": "europe"
  },
  {
-  "id": "musees-du-vatican",
-  "country": "cite-du-vatican-country",
+  "id": "vatican-museums",
+  "country": "vatican-city",
   "region": "europe"
  },
  {
-  "id": "musees-royaux-des-beaux-arts-de-belgique",
-  "country": "belgique",
+  "id": "royal-museums-of-fine-arts-of-belgium",
+  "country": "belgium",
   "region": "europe"
  },
  {
-  "id": "museum-histoire-naturelle-de-vienne",
-  "country": "autriche",
+  "id": "natural-history-museum-vienna",
+  "country": "austria",
   "region": "europe"
  },
  {
-  "id": "n-djamena",
-  "country": "tchad",
-  "region": "afrique"
+  "id": "ndjamena",
+  "country": "chad",
+  "region": "africa"
  },
  {
   "id": "nagasaki",
-  "country": "le-japon",
-  "region": "asie"
+  "country": "japan",
+  "region": "asia"
  },
  {
   "id": "nairobi",
   "country": "kenya",
-  "region": "afrique"
+  "region": "africa"
  },
  {
-  "id": "namibie",
-  "region": "afrique"
+  "id": "namibia",
+  "region": "africa"
  },
  {
   "id": "naples",
-  "country": "italie",
+  "country": "italy",
   "region": "europe"
  },
  {
   "id": "nashville",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "nassau",
   "country": "bahamas",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "national-gallery",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "region": "europe"
  },
  {
   "id": "nauru",
-  "region": "oceanie"
+  "region": "oceania"
  },
  {
   "id": "naypyidaw",
-  "country": "birmanie",
-  "region": "asie"
+  "country": "myanmar",
+  "region": "asia"
  },
  {
   "id": "nebraska",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "nepal",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "neue-galerie",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "neuschwanstein-castle",
-  "country": "allemagne",
+  "country": "germany",
   "region": "europe",
   "year": 1886
  },
  {
   "id": "neva",
-  "country": "la-russie",
+  "country": "russia",
   "region": "europe"
  },
  {
   "id": "nevada",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "new-delhi",
-  "country": "linde",
-  "region": "asie"
+  "country": "india",
+  "region": "asia"
  },
  {
   "id": "new-hampshire",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "new-jersey",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
- },
- {
-  "id": "new-york",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "new-york-city",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "ngerulmud",
-  "country": "palaos",
-  "region": "oceanie"
+  "country": "palau",
+  "region": "oceania"
  },
  {
   "id": "niagara-falls",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "niamey",
   "country": "niger",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "nicaragua",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "nicosie",
-  "country": "chypre",
+  "country": "cyprus",
   "region": "europe"
  },
  {
   "id": "niger",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "nigeria",
-  "region": "afrique"
+  "region": "africa"
  },
  {
-  "id": "norvege",
+  "id": "norway",
   "region": "europe"
  },
  {
-  "id": "notre-dame-de-paris-building-or-site",
-  "country": "la-france",
+  "id": "notre-dame-de-paris",
+  "country": "france",
   "region": "europe"
  },
  {
   "id": "nouakchott",
-  "country": "mauritanie",
-  "region": "afrique"
+  "country": "mauritania",
+  "region": "africa"
  },
  {
-  "id": "nouveau-mexique",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "new-mexico",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "nouvelle-ecosse",
+  "id": "nova-scotia",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "nouvelle-zelande",
-  "region": "oceanie"
+  "id": "new-zealand",
+  "region": "oceania"
  },
  {
-  "id": "nuku-alofa",
+  "id": "nukualofa",
   "country": "tonga",
-  "region": "oceanie"
+  "region": "oceania"
  },
  {
   "id": "oahu",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "ohio",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "oklahoma",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "oklahoma-city",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "olympia-city",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "oman",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "one-world-trade-center",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "ontario",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "oregon",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "oresund-bridge",
-  "country": "danemark",
+  "id": "resund-bridge",
+  "country": "denmark",
   "region": "europe",
   "year": 2000
  },
  {
   "id": "oriental-pearl-tower",
-  "country": "la-chine",
-  "region": "asie"
+  "country": "china",
+  "region": "asia"
  },
  {
   "id": "orleans",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
   "id": "oslo",
-  "country": "norvege",
+  "country": "norway",
   "region": "europe"
  },
  {
   "id": "oslo-opera-house",
-  "country": "norvege",
+  "country": "norway",
   "region": "europe"
  },
  {
   "id": "ottawa",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "ouagadougou",
   "country": "burkina-faso",
-  "region": "afrique"
+  "region": "africa"
  },
  {
-  "id": "ouganda",
-  "region": "afrique"
+  "id": "uganda",
+  "region": "africa"
  },
  {
-  "id": "oulan-bator",
-  "country": "mongolie",
-  "region": "asie"
+  "id": "ulaanbaatar",
+  "country": "mongolia",
+  "region": "asia"
  },
  {
-  "id": "oural",
-  "country": "la-russie",
+  "id": "ural-mountains",
+  "country": "russia",
   "region": "europe"
  },
  {
-  "id": "ouzbekistan",
-  "region": "asie"
+  "id": "uzbekistan",
+  "region": "asia"
  },
  {
   "id": "pakistan",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "palace-of-versailles",
-  "country": "la-france",
+  "country": "france",
   "region": "europe",
   "year": 1682
  },
  {
   "id": "palace-of-westminster",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "region": "europe",
   "year": 1870
  },
  {
-  "id": "palais-de-buckingham",
-  "country": "royaume-uni",
+  "id": "buckingham-palace",
+  "country": "united-kingdom",
   "region": "europe",
   "year": 1837
  },
  {
-  "id": "palaos",
-  "region": "oceanie"
+  "id": "palau",
+  "region": "oceania"
  },
  {
-  "id": "palerme",
-  "country": "italie",
+  "id": "palermo",
+  "country": "italy",
   "region": "europe"
  },
  {
   "id": "palestine",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "palikir",
-  "country": "micronesie",
-  "region": "oceanie"
+  "country": "micronesia",
+  "region": "oceania"
  },
  {
   "id": "panama",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "pantheon-rome",
-  "country": "italie",
+  "id": "pantheon",
+  "country": "italy",
   "region": "europe",
   "year": 126
  },
  {
-  "id": "papouasie-nouvelle-guinee",
-  "region": "oceanie"
+  "id": "papua-new-guinea",
+  "region": "oceania"
  },
  {
   "id": "paraguay",
-  "region": "lamerique-du-sud"
+  "region": "south-america"
  },
  {
   "id": "paramaribo",
   "country": "suriname",
-  "region": "lamerique-du-sud"
+  "region": "south-america"
  },
  {
   "id": "paris",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
   "id": "parthenon",
-  "country": "grece",
+  "country": "greece",
   "region": "europe",
   "year": -432
  },
  {
-  "id": "pays-bas",
+  "id": "netherlands",
   "region": "europe"
  },
  {
-  "id": "pekin",
-  "country": "la-chine",
-  "region": "asie"
+  "id": "beijing",
+  "country": "china",
+  "region": "asia"
  },
  {
-  "id": "pennsylvanie",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "pennsylvania",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "perth",
-  "country": "laustralie",
-  "region": "oceanie"
+  "country": "australia",
+  "region": "oceania"
  },
  {
   "id": "petra",
-  "country": "jordanie",
-  "region": "asie"
+  "country": "jordan",
+  "region": "asia"
  },
  {
   "id": "petronas-towers",
-  "country": "malaisie",
-  "region": "asie"
+  "country": "malaysia",
+  "region": "asia"
  },
  {
   "id": "philippines",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "phnom-penh",
-  "country": "cambodge",
-  "region": "asie"
+  "country": "cambodia",
+  "region": "asia"
  },
  {
-  "id": "phoenix",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "phoenix-city",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "pierre-city",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "pierre",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "pinacotheque-vaticane",
-  "country": "cite-du-vatican-country",
+  "id": "vatican-pinacoteca",
+  "country": "vatican-city",
   "region": "europe"
  },
  {
-  "id": "pise",
-  "country": "italie",
+  "id": "pisa",
+  "country": "italy",
   "region": "europe"
  },
  {
@@ -2851,38 +2842,38 @@
   "region": "europe"
  },
  {
-  "id": "pologne",
+  "id": "poland",
   "region": "europe"
  },
  {
   "id": "port-au-prince",
   "country": "haiti",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "port-d-espagne",
-  "country": "trinite-et-tobago",
-  "region": "lamerique-du-nord"
+  "id": "port-of-spain",
+  "country": "trinidad-and-tobago",
+  "region": "north-america"
  },
  {
   "id": "port-louis",
-  "country": "maurice",
-  "region": "afrique"
+  "country": "mauritius",
+  "region": "africa"
  },
  {
   "id": "port-moresby",
-  "country": "papouasie-nouvelle-guinee",
-  "region": "oceanie"
+  "country": "papua-new-guinea",
+  "region": "oceania"
  },
  {
   "id": "port-vila",
   "country": "vanuatu",
-  "region": "oceanie"
+  "region": "oceania"
  },
  {
   "id": "porto-novo",
   "country": "benin",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "portugal",
@@ -2890,45 +2881,40 @@
  },
  {
   "id": "potala-palace",
-  "country": "la-chine",
-  "region": "asie",
+  "country": "china",
+  "region": "asia",
   "year": 1694
  },
  {
   "id": "prague",
-  "country": "tchequie",
+  "country": "czechia",
   "region": "europe"
  },
  {
   "id": "praia",
-  "country": "cap-vert",
-  "region": "afrique"
+  "country": "cape-verde",
+  "region": "africa"
  },
  {
   "id": "pretoria",
-  "country": "afrique-du-sud",
-  "region": "afrique"
+  "country": "south-africa",
+  "region": "africa"
  },
  {
   "id": "providence",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "pyongyang",
-  "country": "coree-du-nord",
-  "region": "asie"
+  "country": "north-korea",
+  "region": "asia"
  },
  {
   "id": "pyramid-of-the-sun-teotihuacan",
-  "country": "mexique",
-  "region": "lamerique-du-nord",
+  "country": "mexico",
+  "region": "north-america",
   "year": 200
- },
- {
-  "id": "pyramides-de-gizeh",
-  "country": "legypte",
-  "region": "afrique"
  },
  {
   "id": "pyrenees",
@@ -2936,670 +2922,670 @@
  },
  {
   "id": "qatar",
-  "region": "asie"
+  "region": "asia"
  },
  {
-  "id": "quebec",
+  "id": "quebec-city",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "quito",
-  "country": "lequateur",
-  "region": "lamerique-du-sud"
+  "country": "ecuador",
+  "region": "south-america"
  },
  {
   "id": "rabat",
-  "country": "maroc",
-  "region": "afrique"
+  "country": "morocco",
+  "region": "africa"
  },
  {
   "id": "raleigh",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "regina",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "republique-centrafricaine",
-  "region": "afrique"
+  "id": "central-african-republic",
+  "region": "africa"
  },
  {
-  "id": "republique-democratique-du-congo",
-  "region": "afrique"
+  "id": "democratic-republic-of-the-congo",
+  "region": "africa"
  },
  {
-  "id": "republique-dominicaine",
-  "region": "lamerique-du-nord"
+  "id": "dominican-republic",
+  "region": "north-america"
  },
  {
-  "id": "republique-du-congo",
-  "region": "afrique"
+  "id": "republic-of-the-congo",
+  "region": "africa"
  },
  {
   "id": "reykjavik",
-  "country": "islande",
+  "country": "iceland",
   "region": "europe"
  },
  {
   "id": "rhode-island",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "rhodes",
-  "country": "grece",
+  "country": "greece",
   "region": "europe"
  },
  {
   "id": "richmond",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "rietveld-schroder-house",
-  "country": "pays-bas",
+  "country": "netherlands",
   "region": "europe"
  },
  {
   "id": "riga",
-  "country": "lettonie",
+  "country": "latvia",
   "region": "europe"
  },
  {
   "id": "rijksmuseum",
-  "country": "pays-bas",
+  "country": "netherlands",
   "region": "europe"
  },
  {
   "id": "rio-de-janeiro",
-  "country": "bresil",
-  "region": "lamerique-du-sud"
+  "country": "brazil",
+  "region": "south-america"
  },
  {
-  "id": "riyad",
-  "country": "arabie-saoudite",
-  "region": "asie"
+  "id": "riyadh",
+  "country": "saudi-arabia",
+  "region": "asia"
  },
  {
   "id": "rome",
-  "country": "italie",
+  "country": "italy",
   "region": "europe"
  },
  {
   "id": "roseau",
-  "country": "dominique",
-  "region": "lamerique-du-nord"
+  "country": "dominica",
+  "region": "north-america"
  },
  {
-  "id": "roumanie",
+  "id": "romania",
   "region": "europe"
  },
  {
-  "id": "royaume-uni",
+  "id": "united-kingdom",
   "region": "europe"
  },
  {
   "id": "rwanda",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "sacramento",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "sacre-coeur-basilica",
-  "country": "la-france",
+  "id": "basilica-of-the-sacre-c-ur",
+  "country": "france",
   "region": "europe",
   "year": 1914
  },
  {
   "id": "saint-basils-cathedral",
-  "country": "la-russie",
+  "country": "russia",
   "region": "europe"
  },
  {
   "id": "saint-boniface",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "saint-christophe-et-nieves",
-  "region": "lamerique-du-nord"
+  "id": "saint-kitts-and-nevis",
+  "region": "north-america"
  },
  {
-  "id": "saint-domingue",
-  "country": "republique-dominicaine",
-  "region": "lamerique-du-nord"
+  "id": "santo-domingo",
+  "country": "dominican-republic",
+  "region": "north-america"
  },
  {
-  "id": "saint-georges",
-  "country": "grenade-country",
-  "region": "lamerique-du-nord"
+  "id": "st-georges",
+  "country": "grenada",
+  "region": "north-america"
  },
  {
-  "id": "saint-john-s",
-  "country": "antigua-et-barbuda",
-  "region": "lamerique-du-nord"
+  "id": "st-johns-antigua",
+  "country": "antigua-and-barbuda",
+  "region": "north-america"
  },
  {
   "id": "saint-lawrence-river",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "saint-lin",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "saint-louis",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "saint-malo",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "saint-marin",
+  "id": "san-marino",
   "region": "europe"
  },
  {
   "id": "saint-paul",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "saint-petersbourg",
-  "country": "la-russie",
+  "id": "saint-petersburg",
+  "country": "russia",
   "region": "europe"
  },
  {
-  "id": "saint-vincent-et-les-grenadines",
-  "region": "lamerique-du-nord"
+  "id": "saint-vincent-and-the-grenadines",
+  "region": "north-america"
  },
  {
-  "id": "sainte-lucie",
-  "region": "lamerique-du-nord"
+  "id": "saint-lucia",
+  "region": "north-america"
  },
  {
   "id": "salem",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "salt-lake-city",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "salvador",
-  "region": "lamerique-du-nord"
+  "id": "el-salvador",
+  "region": "north-america"
  },
  {
   "id": "samoa",
-  "region": "oceanie"
+  "region": "oceania"
  },
  {
   "id": "san-francisco",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "san-jose",
   "country": "costa-rica",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "san-salvador",
-  "country": "salvador",
-  "region": "lamerique-du-nord"
+  "country": "el-salvador",
+  "region": "north-america"
  },
  {
   "id": "san-simeon",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "sanaa",
   "country": "yemen",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "santa-fe",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "santa-maria-della-vittoria",
-  "country": "italie",
+  "country": "italy",
   "region": "europe",
   "year": 1620
  },
  {
   "id": "santa-maria-delle-grazie",
-  "country": "italie",
+  "country": "italy",
   "region": "europe"
  },
  {
-  "id": "santiago-du-chili",
-  "country": "chili",
-  "region": "lamerique-du-sud"
+  "id": "santiago",
+  "country": "chile",
+  "region": "south-america"
  },
  {
   "id": "sao-tome",
-  "country": "sao-tome-et-principe",
-  "region": "afrique"
+  "country": "sao-tome-and-principe",
+  "region": "africa"
  },
  {
-  "id": "sao-tome-et-principe",
-  "region": "afrique"
+  "id": "sao-tome-and-principe",
+  "region": "africa"
  },
  {
   "id": "sarajevo",
-  "country": "bosnie-herzegovine",
+  "country": "bosnia-and-herzegovina",
   "region": "europe"
  },
  {
   "id": "saskatchewan",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "schwangau",
-  "country": "allemagne",
+  "country": "germany",
   "region": "europe"
  },
  {
   "id": "seattle",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "seine",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
   "id": "senegal",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "seoul",
-  "country": "coree-du-sud",
-  "region": "asie"
+  "country": "south-korea",
+  "region": "asia"
  },
  {
-  "id": "serbie",
+  "id": "serbia",
   "region": "europe"
  },
  {
   "id": "seville",
-  "country": "espagne",
+  "country": "spain",
   "region": "europe"
  },
  {
   "id": "seychelles",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "shanghai",
-  "country": "la-chine",
-  "region": "asie"
+  "country": "china",
+  "region": "asia"
  },
  {
-  "id": "sicile",
-  "country": "italie",
+  "id": "sicily",
+  "country": "italy",
   "region": "europe"
  },
  {
   "id": "sierra-leone",
-  "region": "afrique"
+  "region": "africa"
  },
  {
-  "id": "singapour",
-  "region": "asie"
+  "id": "singapore",
+  "region": "asia"
  },
  {
   "id": "sistine-chapel",
-  "country": "cite-du-vatican-country",
+  "country": "vatican-city",
   "region": "europe",
   "year": 1481
  },
  {
   "id": "skopje",
-  "country": "macedoine-du-nord",
+  "country": "north-macedonia",
   "region": "europe"
  },
  {
-  "id": "slovaquie",
+  "id": "slovakia",
   "region": "europe"
  },
  {
-  "id": "slovenie",
+  "id": "slovenia",
   "region": "europe"
  },
  {
   "id": "sofia",
-  "country": "bulgarie",
+  "country": "bulgaria",
   "region": "europe"
  },
  {
   "id": "solomon-r-guggenheim-museum",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord",
+  "country": "united-states",
+  "region": "north-america",
   "year": 1959
  },
  {
-  "id": "somalie",
-  "region": "afrique"
+  "id": "somalia",
+  "region": "africa"
  },
  {
-  "id": "soudan",
-  "region": "afrique"
+  "id": "sudan",
+  "region": "africa"
  },
  {
-  "id": "soudan-du-sud",
-  "region": "afrique"
+  "id": "south-sudan",
+  "region": "africa"
  },
  {
   "id": "springfield",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "sri-lanka",
-  "region": "asie"
+  "region": "asia"
  },
  {
-  "id": "st-john-s",
+  "id": "st-johns-newfoundland",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "st-pauls-cathedral",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "region": "europe"
  },
  {
   "id": "st-peters-basilica",
-  "country": "cite-du-vatican-country",
+  "country": "vatican-city",
   "region": "europe",
   "year": 1626
  },
  {
   "id": "stockholm",
-  "country": "suede",
+  "country": "sweden",
   "region": "europe"
  },
  {
-  "id": "suede",
+  "id": "sweden",
   "region": "europe"
  },
  {
   "id": "suffolk",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "region": "europe"
  },
  {
-  "id": "suisse",
+  "id": "switzerland",
   "region": "europe"
  },
  {
   "id": "sultan-ahmed-mosque",
-  "country": "turquie",
-  "region": "asie"
+  "country": "turkey",
+  "region": "asia"
  },
  {
   "id": "suriname",
-  "region": "lamerique-du-sud"
+  "region": "south-america"
  },
  {
   "id": "suva",
-  "country": "fidji",
-  "region": "oceanie"
+  "country": "fiji",
+  "region": "oceania"
  },
  {
   "id": "swan",
-  "country": "laustralie",
-  "region": "oceanie"
+  "country": "australia",
+  "region": "oceania"
  },
  {
   "id": "sydney",
-  "country": "laustralie",
-  "region": "oceanie"
+  "country": "australia",
+  "region": "oceania"
  },
  {
-  "id": "sydney-opera-house-building-or-site",
-  "country": "laustralie",
-  "region": "oceanie"
+  "id": "sydney-opera-house",
+  "country": "australia",
+  "region": "oceania"
  },
  {
-  "id": "syrie",
-  "region": "asie"
+  "id": "syria",
+  "region": "asia"
  },
  {
-  "id": "tachkent",
-  "country": "ouzbekistan",
-  "region": "asie"
+  "id": "tashkent",
+  "country": "uzbekistan",
+  "region": "asia"
  },
  {
-  "id": "tadjikistan",
-  "region": "asie"
+  "id": "tajikistan",
+  "region": "asia"
  },
  {
-  "id": "tage",
-  "country": "espagne",
+  "id": "tagus",
+  "country": "spain",
   "region": "europe"
  },
  {
   "id": "taipei",
   "country": "taiwan",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "taipei-101",
   "country": "taiwan",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "taiwan",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "taj-mahal",
-  "country": "linde",
-  "region": "asie",
+  "country": "india",
+  "region": "asia",
   "year": 1653
  },
  {
   "id": "tallahassee",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "tallinn",
-  "country": "estonie",
+  "country": "estonia",
   "region": "europe"
  },
  {
-  "id": "tamise",
-  "country": "royaume-uni",
+  "id": "thames",
+  "country": "united-kingdom",
   "region": "europe"
  },
  {
-  "id": "tanzanie",
-  "region": "afrique"
+  "id": "tanzania",
+  "region": "africa"
  },
  {
   "id": "tarascon",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "tarawa-sud",
+  "id": "south-tarawa",
   "country": "kiribati",
-  "region": "oceanie"
+  "region": "oceania"
  },
  {
   "id": "tate-britain",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "region": "europe"
  },
  {
-  "id": "tbilissi",
-  "country": "georgie",
-  "region": "asie"
+  "id": "tbilisi",
+  "country": "georgia-country",
+  "region": "asia"
  },
  {
-  "id": "tchad",
-  "region": "afrique"
+  "id": "chad",
+  "region": "africa"
  },
  {
-  "id": "tchequie",
+  "id": "czechia",
   "region": "europe"
  },
  {
   "id": "tegucigalpa",
   "country": "honduras",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "teheran",
+  "id": "tehran",
   "country": "iran",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "tennessee",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "teotihuacan",
-  "country": "mexique",
-  "region": "lamerique-du-nord"
+  "country": "mexico",
+  "region": "north-america"
  },
  {
-  "id": "terre-neuve",
+  "id": "newfoundland",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
-  "id": "terre-neuve-aujourdhui-terre-neuve-et-labrador",
+  "id": "newfoundland-and-labrador",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "texas",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "thailande",
-  "region": "asie"
+  "id": "thailand",
+  "region": "asia"
  },
  {
   "id": "the-shard",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "region": "europe"
  },
  {
-  "id": "thimphou",
-  "country": "bhoutan",
-  "region": "asie"
+  "id": "thimphu",
+  "country": "bhutan",
+  "region": "asia"
  },
  {
-  "id": "tibre",
-  "country": "italie",
+  "id": "tiber",
+  "country": "italy",
   "region": "europe"
  },
  {
-  "id": "tigre",
-  "country": "irak",
-  "region": "asie"
+  "id": "tigris",
+  "country": "iraq",
+  "region": "asia"
  },
  {
-  "id": "timor-oriental",
-  "region": "asie"
+  "id": "east-timor",
+  "region": "asia"
  },
  {
   "id": "tirana",
-  "country": "albanie",
+  "country": "albania",
   "region": "europe"
  },
  {
   "id": "togo",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "tokyo",
-  "country": "le-japon",
-  "region": "asie"
+  "country": "japan",
+  "region": "asia"
  },
  {
   "id": "tokyo-skytree",
-  "country": "le-japon",
-  "region": "asie"
+  "country": "japan",
+  "region": "asia"
  },
  {
   "id": "tonga",
-  "region": "oceanie"
+  "region": "oceania"
  },
  {
   "id": "topeka",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "toronto",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "trenton",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "trinite-et-tobago",
-  "region": "lamerique-du-nord"
+  "id": "trinidad-and-tobago",
+  "region": "north-america"
  },
  {
   "id": "tripoli",
-  "country": "libye",
-  "region": "afrique"
+  "country": "libya",
+  "region": "africa"
  },
  {
   "id": "tunis",
-  "country": "tunisie",
-  "region": "afrique"
+  "country": "tunisia",
+  "region": "africa"
  },
  {
-  "id": "tunisie",
-  "region": "afrique"
+  "id": "tunisia",
+  "region": "africa"
  },
  {
   "id": "tupungato",
-  "country": "argentine",
-  "region": "lamerique-du-sud"
+  "country": "argentina",
+  "region": "south-america"
  },
  {
   "id": "turkmenistan",
-  "region": "asie"
+  "region": "asia"
  },
  {
-  "id": "turquie",
-  "region": "asie"
+  "id": "turkey",
+  "region": "asia"
  },
  {
   "id": "tuvalu",
-  "region": "oceanie"
+  "region": "oceania"
  },
  {
   "id": "ukraine",
@@ -3607,21 +3593,21 @@
  },
  {
   "id": "uluru",
-  "country": "laustralie",
-  "region": "oceanie"
+  "country": "australia",
+  "region": "oceania"
  },
  {
   "id": "uruguay",
-  "region": "lamerique-du-sud"
+  "region": "south-america"
  },
  {
   "id": "utah",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "utrecht",
-  "country": "pays-bas",
+  "country": "netherlands",
   "region": "europe"
  },
  {
@@ -3630,238 +3616,228 @@
   "region": "europe"
  },
  {
-  "id": "valette",
-  "country": "malte",
+  "id": "valletta",
+  "country": "malta",
   "region": "europe"
  },
  {
-  "id": "vallee-de-la-loire",
-  "country": "la-france",
+  "id": "loire-valley",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "vallee-de-la-mort",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "death-valley",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "vallee-des-rois",
-  "country": "legypte",
-  "region": "afrique"
+  "id": "valley-of-the-kings",
+  "country": "egypt",
+  "region": "africa"
  },
  {
   "id": "vancouver",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "vanuatu",
-  "region": "oceanie"
+  "region": "oceania"
  },
  {
-  "id": "varsovie",
-  "country": "pologne",
+  "id": "warsaw",
+  "country": "poland",
   "region": "europe"
  },
  {
   "id": "venezuela",
-  "region": "lamerique-du-sud"
+  "region": "south-america"
  },
  {
   "id": "venice",
-  "country": "italie",
+  "country": "italy",
   "region": "europe"
  },
  {
   "id": "vermont",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "versailles",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "vesuve",
-  "country": "italie",
+  "id": "mount-vesuvius",
+  "country": "italy",
   "region": "europe"
  },
  {
   "id": "victoria",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "victoria-falls",
-  "country": "zambie",
-  "region": "afrique"
+  "country": "zambia",
+  "region": "africa"
  },
  {
-  "id": "vienne",
-  "country": "autriche",
+  "id": "vienna",
+  "country": "austria",
   "region": "europe"
  },
  {
   "id": "vientiane",
   "country": "laos",
-  "region": "asie"
+  "region": "asia"
  },
  {
-  "id": "viet-nam",
-  "region": "asie"
+  "id": "vietnam",
+  "region": "asia"
  },
  {
   "id": "vilnius",
-  "country": "lituanie",
+  "country": "lithuania",
   "region": "europe"
  },
  {
-  "id": "virginie",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "virginia",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
-  "id": "virginie-occidentale",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "west-virginia",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "volgograd",
-  "country": "la-russie",
+  "country": "russia",
   "region": "europe"
  },
  {
   "id": "wallace-collection",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "region": "europe"
  },
  {
-  "id": "washington",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
- },
- {
-  "id": "washington-region",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "id": "washington-city",
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "wat-muang",
-  "country": "thailande",
-  "region": "asie",
+  "country": "thailand",
+  "region": "asia",
   "year": 2008
  },
  {
   "id": "wellington",
-  "country": "nouvelle-zelande",
-  "region": "oceanie"
+  "country": "new-zealand",
+  "region": "oceania"
  },
  {
   "id": "whitehorse",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "windhoek",
-  "country": "namibie",
-  "region": "afrique"
+  "country": "namibia",
+  "region": "africa"
  },
  {
   "id": "winnipeg",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "wisconsin",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "wyoming",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "xian",
-  "country": "la-chine",
-  "region": "asie"
+  "country": "china",
+  "region": "asia"
  },
  {
   "id": "yamoussoukro",
-  "country": "cote-d-ivoire",
-  "region": "afrique"
+  "country": "ivory-coast",
+  "region": "africa"
  },
  {
   "id": "yaounde",
-  "country": "cameroun",
-  "region": "afrique"
+  "country": "cameroon",
+  "region": "africa"
  },
  {
   "id": "yaren",
   "country": "nauru",
-  "region": "oceanie"
+  "region": "oceania"
  },
  {
   "id": "yellowknife",
   "country": "canada",
-  "region": "lamerique-du-nord"
+  "region": "north-america"
  },
  {
   "id": "yellowstone-national-park",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "yemen",
-  "region": "asie"
+  "region": "asia"
  },
  {
   "id": "yosemite-valley",
-  "country": "etats-unis",
-  "region": "lamerique-du-nord"
+  "country": "united-states",
+  "region": "north-america"
  },
  {
   "id": "zagreb",
-  "country": "croatie",
+  "country": "croatia",
   "region": "europe"
  },
  {
-  "id": "zambie",
-  "region": "afrique"
+  "id": "zambia",
+  "region": "africa"
  },
  {
   "id": "zimbabwe",
-  "region": "afrique"
+  "region": "africa"
  },
  {
   "id": "pont-du-gard",
-  "country": "la-france",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "arenes-de-nimes",
-  "country": "la-france",
+  "id": "arena-of-nimes",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "theatre-antique-d-orange",
-  "country": "la-france",
+  "id": "roman-theatre-of-orange",
+  "country": "france",
   "region": "europe"
  },
  {
-  "id": "aqueduc-de-segovie",
-  "country": "espagne",
+  "id": "aqueduct-of-segovia",
+  "country": "spain",
   "region": "europe"
  },
  {
-  "id": "thermes-de-caracalla",
-  "country": "italie",
-  "region": "europe"
- },
- {
-  "id": "colonne-trajane",
-  "country": "italie",
+  "id": "baths-of-caracalla",
+  "country": "italy",
   "region": "europe"
  }
 ]

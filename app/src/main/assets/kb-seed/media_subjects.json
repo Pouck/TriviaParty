@@ -21,11 +21,11 @@
  },
  {
   "path": "media/4a4187890b0580c8b2ea862b.jpg",
-  "subjectId": "forbidden-city-building-or-site"
+  "subjectId": "forbidden-city"
  },
  {
   "path": "media/b51df54e43c39c0aec749c66.jpg",
-  "subjectId": "colosseum-building-or-site"
+  "subjectId": "colosseum"
  },
  {
   "path": "media/4f3f030b75015f4921a02505.jpg",
@@ -33,11 +33,11 @@
  },
  {
   "path": "media/08580910839f9dfced02bcdf.jpg",
-  "subjectId": "alhambra-building-or-site"
+  "subjectId": "alhambra"
  },
  {
   "path": "media/f692bbd28f3d0ef99dce4064.jpg",
-  "subjectId": "sydney-opera-house-building-or-site"
+  "subjectId": "sydney-opera-house"
  },
  {
   "path": "media/cfd214f98eb1a86e1d01e439.jpg",
@@ -49,11 +49,11 @@
  },
  {
   "path": "media/19170a76808466244878e757.jpg",
-  "subjectId": "the-kiss"
+  "subjectId": "the-kiss-klimt"
  },
  {
   "path": "media/79c369d759ba02dfd2e4a06d.jpg",
-  "subjectId": "olympia"
+  "subjectId": "olympia-painting"
  },
  {
   "path": "media/41affcacb483273ff48d5ead.jpg",
@@ -125,19 +125,19 @@
  },
  {
   "path": "media/08580910839f9dfced02bcdf.jpg",
-  "subjectId": "alhambra-building-or-site"
+  "subjectId": "alhambra"
  },
  {
   "path": "media/4a4187890b0580c8b2ea862b.jpg",
-  "subjectId": "forbidden-city-building-or-site"
+  "subjectId": "forbidden-city"
  },
  {
   "path": "media/30509d5e975f19a09a5c2b87.webp",
-  "subjectId": "captain-marvel-carol-danvers"
+  "subjectId": "captain-marvel"
  },
  {
   "path": "media/24aed2d248d8df83941ef7da.jpg",
-  "subjectId": "pyramides-de-gizeh"
+  "subjectId": "giza-pyramid-complex"
  },
  {
   "path": "media/e3df25c2d318d12876e16fe2.jpg",
@@ -145,22 +145,22 @@
  },
  {
   "path": "media/kilauea.jpg",
-  "subjectId": "eruption-du-kilauea",
+  "subjectId": "eruption-of-kilauea",
   "excluded": "peu représentative d’une éruption"
  },
  {
   "path": "media/glacier-calving.jpg",
-  "subjectId": "velage-du-glacier-columbia",
+  "subjectId": "calving-of-the-columbia-glacier",
   "excluded": "peu représentative"
  },
  {
   "path": "media/wildfire.jpg",
-  "subjectId": "feu-de-foret-dans-le-parc-national-olympic",
+  "subjectId": "wildfire-in-olympic-national-park",
   "excluded": "peu représentative"
  },
  {
   "path": "media/hurricane-beryl.jpg",
-  "subjectId": "louragan-beryl-vu-depuis-la-station-spatiale-internationale",
+  "subjectId": "hurricane-beryl",
   "excluded": "pas la meilleure image"
  },
  {
@@ -170,7 +170,7 @@
  },
  {
   "path": "media/johan-pirlouit.jpg",
-  "subjectId": "johan-et-pirlouit-fictional-character-pair",
+  "subjectId": "johan-and-peewit-fictional-character-pair",
   "excluded": "partie gauche distrayante : à recadrer ou remplacer"
  },
  {

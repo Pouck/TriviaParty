@@ -1,0 +1,406 @@
+[
+ {
+  "id": "armstrong",
+  "pattern": "namesake",
+  "prompt": "Quel Armstrong a chanté « What a Wonderful World » ?",
+  "answer": "Louis Armstrong",
+  "wrong": [
+   "Neil Armstrong",
+   "Lance Armstrong",
+   "Billie Joe Armstrong"
+  ],
+  "about": [
+   "louis-armstrong",
+   "neil-armstrong"
+  ],
+  "categories": [
+   "music",
+   "people"
+  ],
+  "note": "Un trompettiste, un astronaute, un cycliste et un chanteur de Green Day portent tous le nom Armstrong.",
+  "difficulty": 1
+ },
+ {
+  "id": "strauss",
+  "pattern": "namesake",
+  "prompt": "Quel Strauss a composé « Le Beau Danube bleu » ?",
+  "answer": "Johann Strauss fils",
+  "wrong": [
+   "Richard Strauss",
+   "Levi Strauss",
+   "Johann Strauss père"
+  ],
+  "about": [
+   "johann-strauss-ii"
+  ],
+  "categories": [
+   "music",
+   "people"
+  ],
+  "note": "Levi Strauss a inventé les jeans, Richard Strauss a écrit des poèmes symphoniques, et Johann Strauss père a lancé la valse viennoise.",
+  "difficulty": 2
+ },
+ {
+  "id": "fitzgerald",
+  "pattern": "namesake",
+  "prompt": "Quel Fitzgerald a écrit « Gatsby le Magnifique » ?",
+  "answer": "F. Scott Fitzgerald",
+  "wrong": [
+   "Ella Fitzgerald",
+   "Barry Fitzgerald",
+   "Garret FitzGerald"
+  ],
+  "about": [
+   "f-scott-fitzgerald"
+  ],
+  "categories": [
+   "literature",
+   "people"
+  ],
+  "note": "Ella Fitzgerald était chanteuse de jazz, Barry Fitzgerald acteur irlandais, Garret FitzGerald premier ministre d’Irlande.",
+  "difficulty": 2
+ },
+ {
+  "id": "wilde",
+  "pattern": "namesake",
+  "prompt": "Quel Wilde est un renard dans « Zootopie » ?",
+  "answer": "Nick Wilde",
+  "wrong": [
+   "Oscar Wilde",
+   "Olivia Wilde",
+   "Kim Wilde"
+  ],
+  "about": [
+   "nick-wilde"
+  ],
+  "categories": [
+   "cinema",
+   "people"
+  ],
+  "note": "Oscar Wilde était un écrivain, Olivia Wilde est actrice, Kim Wilde chanteuse.",
+  "difficulty": 1
+ },
+ {
+  "id": "scott",
+  "pattern": "namesake",
+  "prompt": "Quel Scott a réalisé « Alien, le huitième passager » ?",
+  "answer": "Ridley Scott",
+  "wrong": [
+   "Walter Scott",
+   "Robert Falcon Scott",
+   "George C. Scott"
+  ],
+  "about": [
+   "ridley-scott"
+  ],
+  "categories": [
+   "cinema",
+   "people"
+  ],
+  "note": "Walter Scott a écrit « Ivanhoé », Robert Falcon Scott a exploré l’Antarctique, George C. Scott a joué Patton.",
+  "difficulty": 2
+ },
+ {
+  "id": "laurier",
+  "pattern": "namesake",
+  "prompt": "Quel premier ministre du Canada porte le nom d’un arbre ?",
+  "answer": "Wilfrid Laurier",
+  "wrong": [
+   "John A. Macdonald",
+   "Robert Borden",
+   "Louis St-Laurent"
+  ],
+  "about": [
+   "wilfrid-laurier"
+  ],
+  "categories": [
+   "history",
+   "people"
+  ],
+  "note": "Les feuilles du laurier couronnaient les vainqueurs de l’Antiquité.",
+  "difficulty": 2
+ },
+ {
+  "id": "piano",
+  "pattern": "namesake",
+  "prompt": "Quel architecte italien du Centre Pompidou porte le nom d’un instrument de musique ?",
+  "answer": "Renzo Piano",
+  "wrong": [
+   "Frank Gehry",
+   "Santiago Calatrava",
+   "Jean Nouvel"
+  ],
+  "about": [
+   "renzo-piano"
+  ],
+  "categories": [
+   "arts",
+   "people"
+  ],
+  "note": "Il a conçu le Centre Pompidou avec Richard Rogers.",
+  "difficulty": 2
+ },
+ {
+  "id": "tournesol",
+  "pattern": "namesake",
+  "prompt": "Quel personnage des aventures de Tintin porte le nom d’une plante qui suit le soleil ?",
+  "answer": "Professeur Tournesol",
+  "wrong": [
+   "Capitaine Haddock",
+   "Bianca Castafiore",
+   "Séraphin Lampion"
+  ],
+  "about": [
+   "professor-calculus"
+  ],
+  "categories": [
+   "literature",
+   "culture"
+  ],
+  "note": "Le tournesol tourne sa fleur vers le soleil ; le professeur, lui, est un peu dur d’oreille.",
+  "difficulty": 1
+ },
+ {
+  "id": "lincoln-capital",
+  "pattern": "capital-namesake",
+  "prompt": "Quelle capitale d’État américain porte le nom du président assassiné au théâtre Ford ?",
+  "answer": "Lincoln",
+  "wrong": [
+   "Jefferson City",
+   "Madison",
+   "Jackson"
+  ],
+  "about": [
+   "lincoln"
+  ],
+  "categories": [
+   "geography",
+   "history"
+  ],
+  "note": "Jefferson City, Madison et Jackson portent aussi le nom d’un président.",
+  "difficulty": 2
+ },
+ {
+  "id": "jackson-capital",
+  "pattern": "capital-namesake",
+  "prompt": "Quelle capitale d’État américain porte le même nom de famille que le « Roi de la pop » ?",
+  "answer": "Jackson",
+  "wrong": [
+   "Albany",
+   "Sacramento",
+   "Salem"
+  ],
+  "about": [
+   "jackson"
+  ],
+  "categories": [
+   "geography",
+   "people"
+  ],
+  "note": "La ville du Mississippi doit son nom au président Andrew Jackson, pas à Michael.",
+  "difficulty": 2
+ },
+ {
+  "id": "olympia-manet",
+  "pattern": "capital-namesake",
+  "prompt": "« Olympia » est un célèbre nu de Manet. Quel État américain a pour capitale une ville du même nom ?",
+  "answer": "Washington",
+  "wrong": [
+   "Oregon",
+   "Idaho",
+   "Montana"
+  ],
+  "about": [
+   "olympia-city",
+   "washington-region",
+   "edouard-manet"
+  ],
+  "categories": [
+   "geography",
+   "arts"
+  ],
+  "note": "Olympia est la capitale de l’État de Washington.",
+  "difficulty": 2
+ },
+ {
+  "id": "washington-paradox",
+  "pattern": "paradox",
+  "prompt": "La capitale de l’État de Washington n’est pas Washington. Quelle est-elle ?",
+  "answer": "Olympia",
+  "wrong": [
+   "Seattle",
+   "Tacoma",
+   "Spokane"
+  ],
+  "about": [
+   "washington-region",
+   "olympia-city"
+  ],
+  "categories": [
+   "geography"
+  ],
+  "note": "Washington, D.C. est la capitale du pays, sur la côte opposée.",
+  "difficulty": 2
+ },
+ {
+  "id": "regina",
+  "pattern": "capital-namesake",
+  "prompt": "Quelle capitale de province canadienne a un nom qui veut dire « reine » en latin ?",
+  "answer": "Regina",
+  "wrong": [
+   "Victoria",
+   "Edmonton",
+   "Winnipeg"
+  ],
+  "about": [
+   "regina"
+  ],
+  "categories": [
+   "geography",
+   "history"
+  ],
+  "note": "Regina a été nommée en l’honneur de la reine Victoria ; Victoria porte son nom propre.",
+  "difficulty": 1
+ },
+ {
+  "id": "fahrenheit",
+  "pattern": "count",
+  "prompt": "Dans « Fahrenheit 451 », que représente le nombre 451 ?",
+  "answer": "La température à laquelle le papier s’enflamme, en degrés Fahrenheit",
+  "wrong": [
+   "Le nombre de livres que Montag a brûlés",
+   "Le numéro de la caserne de pompiers de Montag",
+   "L’année où se passe l’histoire"
+  ],
+  "about": [
+   "fahrenheit-451"
+  ],
+  "categories": [
+   "literature"
+  ],
+  "note": "Le titre est la température d’inflammation du papier, en degrés Fahrenheit.",
+  "difficulty": 2
+ },
+ {
+  "id": "habitat-67",
+  "pattern": "count",
+  "prompt": "Que représente le nombre 67 dans le nom d’Habitat 67, à Montréal ?",
+  "answer": "L’année de l’Exposition universelle",
+  "wrong": [
+   "Le nombre de logements",
+   "Le nombre de modules",
+   "Le nombre d’étages"
+  ],
+  "about": [
+   "habitat-67"
+  ],
+  "categories": [
+   "arts",
+   "geography"
+  ],
+  "note": "Habitat 67 a été construit pour l’Expo 67.",
+  "difficulty": 2
+ },
+ {
+  "id": "taipei-101",
+  "pattern": "count",
+  "prompt": "Que représente le nombre de « Taipei 101 » ?",
+  "answer": "Le nombre d’étages",
+  "wrong": [
+   "Sa hauteur en mètres",
+   "Son année d’inauguration",
+   "Le nombre d’ascenseurs"
+  ],
+  "about": [
+   "taipei-101"
+  ],
+  "categories": [
+   "arts",
+   "geography"
+  ],
+  "note": "La tour compte 101 étages et mesure 508 mètres.",
+  "difficulty": 2
+ },
+ {
+  "id": "mousquetaires",
+  "pattern": "count",
+  "prompt": "Combien de héros principaux compte « Les Trois Mousquetaires », en comptant d’Artagnan ?",
+  "answer": "Quatre",
+  "wrong": [
+   "Trois",
+   "Cinq",
+   "Deux"
+  ],
+  "about": [
+   "the-three-musketeers"
+  ],
+  "categories": [
+   "literature",
+   "history"
+  ],
+  "note": "Athos, Porthos, Aramis… et d’Artagnan, qui n’est pas mousquetaire au début.",
+  "difficulty": 2
+ },
+ {
+  "id": "cent-ans",
+  "pattern": "count",
+  "prompt": "Combien d’années a duré la guerre de Cent Ans ?",
+  "answer": "116 ans",
+  "wrong": [
+   "100 ans",
+   "99 ans",
+   "126 ans"
+  ],
+  "about": [
+   "hundred-years-war"
+  ],
+  "categories": [
+   "history"
+  ],
+  "note": "De 1337 à 1453.",
+  "difficulty": 2
+ },
+ {
+  "id": "mars-ares",
+  "pattern": "deity-link",
+  "prompt": "Le dieu romain Mars a donné son nom à la planète rouge. Comment les Grecs l’appelaient-ils ?",
+  "answer": "Arès",
+  "wrong": [
+   "Zeus",
+   "Hermès",
+   "Apollon"
+  ],
+  "about": [
+   "mars-deity",
+   "ares",
+   "mars-planet"
+  ],
+  "categories": [
+   "mythology",
+   "science"
+  ],
+  "note": "Mars et Arès sont tous deux dieux de la guerre.",
+  "difficulty": 2
+ },
+ {
+  "id": "venus-aphrodite",
+  "pattern": "deity-link",
+  "prompt": "Quelle déesse grecque de l’amour correspond à Vénus, qui a donné son nom à la planète la plus chaude du système solaire ?",
+  "answer": "Aphrodite",
+  "wrong": [
+   "Athéna",
+   "Héra",
+   "Artémis"
+  ],
+  "about": [
+   "venus",
+   "aphrodite"
+  ],
+  "categories": [
+   "mythology",
+   "science"
+  ],
+  "note": "Vénus est l’équivalent romain d’Aphrodite.",
+  "difficulty": 2
+ }
+]

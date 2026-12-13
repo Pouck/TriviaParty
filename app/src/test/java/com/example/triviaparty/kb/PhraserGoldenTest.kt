@@ -48,7 +48,7 @@ class PhraserGoldenTest {
 
     @Test
     fun spotChecksOfFrenchWording() {
-        val fact = KbFact(subjectId = "le-cri", predicate = "created_by", targetId = "edvard-munch", role = "painter")
+        val fact = KbFact(subjectId = "the-scream", predicate = "created_by", targetId = "edvard-munch", role = "painter")
         val asked = phraser.questions(fact)
         // "Le Cri" is flagged ambiguousTitle, so only the subject-asking direction is produced.
         assertEquals(listOf(PhrasedQuestion.DIRECTION_SUBJECT), asked.map { it.direction })

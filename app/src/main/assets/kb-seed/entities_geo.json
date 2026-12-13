@@ -1,6 +1,6 @@
 [
  {
-  "id": "libye",
+  "id": "libya",
   "type": "country",
   "label": "Libye",
   "aliases": [],
@@ -8,10 +8,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Libya"
  },
  {
-  "id": "tunisie",
+  "id": "tunisia",
   "type": "country",
   "label": "Tunisie",
   "aliases": [],
@@ -19,7 +20,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Tunisia"
  },
  {
   "id": "benin",
@@ -30,7 +32,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Benin"
  },
  {
   "id": "burkina-faso",
@@ -43,10 +46,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Burkina Faso"
  },
  {
-  "id": "cap-vert",
+  "id": "cape-verde",
   "type": "country",
   "label": "Cap-Vert",
   "aliases": [
@@ -56,10 +60,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Cape Verde"
  },
  {
-  "id": "cote-d-ivoire",
+  "id": "ivory-coast",
   "type": "country",
   "label": "Côte d’Ivoire",
   "aliases": [
@@ -69,10 +74,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Ivory Coast"
  },
  {
-  "id": "gambie",
+  "id": "the-gambia",
   "type": "country",
   "label": "Gambie",
   "aliases": [
@@ -82,7 +88,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "The Gambia"
  },
  {
   "id": "ghana",
@@ -93,10 +100,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Ghana"
  },
  {
-  "id": "guinee",
+  "id": "guinea",
   "type": "country",
   "label": "Guinée",
   "aliases": [
@@ -106,10 +114,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Guinea"
  },
  {
-  "id": "guinee-bissau",
+  "id": "guinea-bissau",
   "type": "country",
   "label": "Guinée-Bissau",
   "aliases": [],
@@ -117,7 +126,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Guinea-Bissau"
  },
  {
   "id": "liberia",
@@ -128,10 +138,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Liberia"
  },
  {
-  "id": "mauritanie",
+  "id": "mauritania",
   "type": "country",
   "label": "Mauritanie",
   "aliases": [],
@@ -139,7 +150,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Mauritania"
  },
  {
   "id": "niger",
@@ -150,7 +162,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Niger"
  },
  {
   "id": "nigeria",
@@ -161,7 +174,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Nigeria"
  },
  {
   "id": "senegal",
@@ -172,7 +186,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Senegal"
  },
  {
   "id": "sierra-leone",
@@ -183,7 +198,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Sierra Leone"
  },
  {
   "id": "togo",
@@ -196,10 +212,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Togo"
  },
  {
-  "id": "cameroun",
+  "id": "cameroon",
   "type": "country",
   "label": "Cameroun",
   "aliases": [
@@ -209,10 +226,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Cameroon"
  },
  {
-  "id": "republique-centrafricaine",
+  "id": "central-african-republic",
   "type": "country",
   "label": "République centrafricaine",
   "aliases": [
@@ -223,10 +241,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Central African Republic"
  },
  {
-  "id": "tchad",
+  "id": "chad",
   "type": "country",
   "label": "Tchad",
   "aliases": [
@@ -237,10 +256,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Chad"
  },
  {
-  "id": "republique-du-congo",
+  "id": "republic-of-the-congo",
   "type": "country",
   "label": "République du Congo",
   "aliases": [
@@ -251,10 +271,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Republic of the Congo"
  },
  {
-  "id": "guinee-equatoriale",
+  "id": "equatorial-guinea",
   "type": "country",
   "label": "Guinée équatoriale",
   "aliases": [],
@@ -262,7 +283,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Equatorial Guinea"
  },
  {
   "id": "gabon",
@@ -273,10 +295,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Gabon"
  },
  {
-  "id": "sao-tome-et-principe",
+  "id": "sao-tome-and-principe",
   "type": "country",
   "label": "Sao Tomé-et-Principe",
   "aliases": [],
@@ -284,7 +307,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "São Tomé and Príncipe"
  },
  {
   "id": "burundi",
@@ -295,7 +319,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Burundi"
  },
  {
   "id": "djibouti",
@@ -306,10 +331,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Djibouti"
  },
  {
-  "id": "erythree",
+  "id": "eritrea",
   "type": "country",
   "label": "Érythrée",
   "aliases": [],
@@ -317,10 +343,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Eritrea"
  },
  {
-  "id": "ethiopie",
+  "id": "ethiopia",
   "type": "country",
   "label": "Éthiopie",
   "aliases": [],
@@ -328,7 +355,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Ethiopia"
  },
  {
   "id": "rwanda",
@@ -339,10 +367,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Rwanda"
  },
  {
-  "id": "soudan-du-sud",
+  "id": "south-sudan",
   "type": "country",
   "label": "Soudan du Sud",
   "aliases": [
@@ -352,10 +381,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "South Sudan"
  },
  {
-  "id": "somalie",
+  "id": "somalia",
   "type": "country",
   "label": "Somalie",
   "aliases": [],
@@ -363,10 +393,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Somalia"
  },
  {
-  "id": "soudan",
+  "id": "sudan",
   "type": "country",
   "label": "Soudan",
   "aliases": [],
@@ -374,7 +405,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Sudan"
  },
  {
   "id": "angola",
@@ -385,7 +417,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Angola"
  },
  {
   "id": "botswana",
@@ -396,7 +429,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Botswana"
  },
  {
   "id": "comores",
@@ -409,7 +443,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Comores"
  },
  {
   "id": "eswatini",
@@ -422,7 +457,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Eswatini"
  },
  {
   "id": "lesotho",
@@ -433,7 +469,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Lesotho"
  },
  {
   "id": "madagascar",
@@ -444,7 +481,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Madagascar"
  },
  {
   "id": "malawi",
@@ -455,10 +493,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Malawi"
  },
  {
-  "id": "maurice",
+  "id": "mauritius",
   "type": "country",
   "label": "Maurice",
   "aliases": [
@@ -470,7 +509,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Mauritius"
  },
  {
   "id": "mozambique",
@@ -481,10 +521,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Mozambique"
  },
  {
-  "id": "namibie",
+  "id": "namibia",
   "type": "country",
   "label": "Namibie",
   "aliases": [],
@@ -492,7 +533,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Namibia"
  },
  {
   "id": "seychelles",
@@ -503,10 +545,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Seychelles"
  },
  {
-  "id": "zambie",
+  "id": "zambia",
   "type": "country",
   "label": "Zambie",
   "aliases": [],
@@ -514,7 +557,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Zambia"
  },
  {
   "id": "zimbabwe",
@@ -525,10 +569,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Zimbabwe"
  },
  {
-  "id": "albanie",
+  "id": "albania",
   "type": "country",
   "label": "Albanie",
   "aliases": [],
@@ -536,10 +581,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Albania"
  },
  {
-  "id": "bielorussie",
+  "id": "belarus",
   "type": "country",
   "label": "Biélorussie",
   "aliases": [
@@ -550,10 +596,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Belarus"
  },
  {
-  "id": "bosnie-herzegovine",
+  "id": "bosnia-and-herzegovina",
   "type": "country",
   "label": "Bosnie-Herzégovine",
   "aliases": [
@@ -563,10 +610,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Bosnia and Herzegovina"
  },
  {
-  "id": "bulgarie",
+  "id": "bulgaria",
   "type": "country",
   "label": "Bulgarie",
   "aliases": [],
@@ -574,10 +622,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Bulgaria"
  },
  {
-  "id": "croatie",
+  "id": "croatia",
   "type": "country",
   "label": "Croatie",
   "aliases": [],
@@ -585,10 +634,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Croatia"
  },
  {
-  "id": "estonie",
+  "id": "estonia",
   "type": "country",
   "label": "Estonie",
   "aliases": [],
@@ -596,10 +646,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Estonia"
  },
  {
-  "id": "finlande",
+  "id": "finland",
   "type": "country",
   "label": "Finlande",
   "aliases": [],
@@ -607,10 +658,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Finland"
  },
  {
-  "id": "islande",
+  "id": "iceland",
   "type": "country",
   "label": "Islande",
   "aliases": [],
@@ -618,10 +670,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Iceland"
  },
  {
-  "id": "lettonie",
+  "id": "latvia",
   "type": "country",
   "label": "Lettonie",
   "aliases": [],
@@ -629,7 +682,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Latvia"
  },
  {
   "id": "liechtenstein",
@@ -640,10 +694,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Liechtenstein"
  },
  {
-  "id": "lituanie",
+  "id": "lithuania",
   "type": "country",
   "label": "Lituanie",
   "aliases": [],
@@ -651,10 +706,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Lithuania"
  },
  {
-  "id": "macedoine-du-nord",
+  "id": "north-macedonia",
   "type": "country",
   "label": "Macédoine du Nord",
   "aliases": [
@@ -665,10 +721,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "North Macedonia"
  },
  {
-  "id": "malte",
+  "id": "malta",
   "type": "country",
   "label": "Malte",
   "aliases": [],
@@ -676,10 +733,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Malta"
  },
  {
-  "id": "moldavie",
+  "id": "moldova",
   "type": "country",
   "label": "Moldavie",
   "aliases": [
@@ -689,7 +747,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Moldova"
  },
  {
   "id": "monaco",
@@ -700,7 +759,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Monaco"
  },
  {
   "id": "montenegro",
@@ -711,10 +771,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Montenegro"
  },
  {
-  "id": "roumanie",
+  "id": "romania",
   "type": "country",
   "label": "Roumanie",
   "aliases": [],
@@ -722,10 +783,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Romania"
  },
  {
-  "id": "serbie",
+  "id": "serbia",
   "type": "country",
   "label": "Serbie",
   "aliases": [],
@@ -733,10 +795,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Serbia"
  },
  {
-  "id": "slovaquie",
+  "id": "slovakia",
   "type": "country",
   "label": "Slovaquie",
   "aliases": [],
@@ -744,10 +807,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Slovakia"
  },
  {
-  "id": "slovenie",
+  "id": "slovenia",
   "type": "country",
   "label": "Slovénie",
   "aliases": [],
@@ -755,10 +819,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Slovenia"
  },
  {
-  "id": "suisse",
+  "id": "switzerland",
   "type": "country",
   "label": "Suisse",
   "aliases": [],
@@ -766,24 +831,27 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Switzerland"
  },
  {
-  "id": "cite-du-vatican-country",
+  "id": "vatican-city",
   "type": "country",
   "label": "Cité du Vatican",
   "aliases": [
    "Saint-Siège",
-   "Vatican"
+   "Vatican",
+   "Cité du Vatican"
   ],
   "categoryIds": [
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Vatican City"
  },
  {
-  "id": "chypre",
+  "id": "cyprus",
   "type": "country",
   "label": "Chypre",
   "aliases": [],
@@ -791,7 +859,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Cyprus"
  },
  {
   "id": "afghanistan",
@@ -802,10 +871,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Afghanistan"
  },
  {
-  "id": "armenie",
+  "id": "armenia",
   "type": "country",
   "label": "Arménie",
   "aliases": [],
@@ -813,10 +883,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Armenia"
  },
  {
-  "id": "azerbaidjan",
+  "id": "azerbaijan",
   "type": "country",
   "label": "Azerbaïdjan",
   "aliases": [],
@@ -824,10 +895,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Azerbaijan"
  },
  {
-  "id": "bahrein",
+  "id": "bahrain",
   "type": "country",
   "label": "Bahreïn",
   "aliases": [],
@@ -835,7 +907,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Bahrain"
  },
  {
   "id": "bangladesh",
@@ -846,10 +919,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Bangladesh"
  },
  {
-  "id": "bhoutan",
+  "id": "bhutan",
   "type": "country",
   "label": "Bhoutan",
   "aliases": [
@@ -859,7 +933,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Bhutan"
  },
  {
   "id": "brunei",
@@ -870,10 +945,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Brunei"
  },
  {
-  "id": "georgie",
+  "id": "georgia-country",
   "type": "country",
   "label": "Géorgie",
   "aliases": [],
@@ -881,10 +957,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Georgia (country)"
  },
  {
-  "id": "indonesie",
+  "id": "indonesia",
   "type": "country",
   "label": "Indonésie",
   "aliases": [],
@@ -892,7 +969,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Indonesia"
  },
  {
   "id": "iran",
@@ -903,10 +981,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Iran"
  },
  {
-  "id": "jordanie",
+  "id": "jordan",
   "type": "country",
   "label": "Jordanie",
   "aliases": [],
@@ -914,10 +993,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Jordan"
  },
  {
-  "id": "koweit",
+  "id": "kuwait",
   "type": "country",
   "label": "Koweït",
   "aliases": [
@@ -927,10 +1007,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Kuwait"
  },
  {
-  "id": "kirghizistan",
+  "id": "kyrgyzstan",
   "type": "country",
   "label": "Kirghizistan",
   "aliases": [
@@ -941,7 +1022,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Kyrgyzstan"
  },
  {
   "id": "laos",
@@ -952,10 +1034,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Laos"
  },
  {
-  "id": "liban",
+  "id": "lebanon",
   "type": "country",
   "label": "Liban",
   "aliases": [],
@@ -963,7 +1046,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Lebanon"
  },
  {
   "id": "maldives",
@@ -974,10 +1058,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Maldives"
  },
  {
-  "id": "mongolie",
+  "id": "mongolia",
   "type": "country",
   "label": "Mongolie",
   "aliases": [],
@@ -985,10 +1070,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Mongolia"
  },
  {
-  "id": "birmanie",
+  "id": "myanmar",
   "type": "country",
   "label": "Birmanie",
   "aliases": [
@@ -998,7 +1084,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Myanmar"
  },
  {
   "id": "nepal",
@@ -1009,10 +1096,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Nepal"
  },
  {
-  "id": "coree-du-nord",
+  "id": "north-korea",
   "type": "country",
   "label": "Corée du Nord",
   "aliases": [],
@@ -1020,7 +1108,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "North Korea"
  },
  {
   "id": "oman",
@@ -1031,7 +1120,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Oman"
  },
  {
   "id": "palestine",
@@ -1042,7 +1132,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Palestine"
  },
  {
   "id": "philippines",
@@ -1053,7 +1144,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Philippines"
  },
  {
   "id": "qatar",
@@ -1064,10 +1156,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Qatar"
  },
  {
-  "id": "arabie-saoudite",
+  "id": "saudi-arabia",
   "type": "country",
   "label": "Arabie saoudite",
   "aliases": [],
@@ -1075,10 +1168,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Saudi Arabia"
  },
  {
-  "id": "coree-du-sud",
+  "id": "south-korea",
   "type": "country",
   "label": "Corée du Sud",
   "aliases": [],
@@ -1086,10 +1180,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "South Korea"
  },
  {
-  "id": "syrie",
+  "id": "syria",
   "type": "country",
   "label": "Syrie",
   "aliases": [],
@@ -1097,10 +1192,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Syria"
  },
  {
-  "id": "tadjikistan",
+  "id": "tajikistan",
   "type": "country",
   "label": "Tadjikistan",
   "aliases": [],
@@ -1108,10 +1204,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Tajikistan"
  },
  {
-  "id": "thailande",
+  "id": "thailand",
   "type": "country",
   "label": "Thaïlande",
   "aliases": [],
@@ -1119,10 +1216,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Thailand"
  },
  {
-  "id": "timor-oriental",
+  "id": "east-timor",
   "type": "country",
   "label": "Timor oriental",
   "aliases": [
@@ -1133,7 +1231,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "East Timor"
  },
  {
   "id": "turkmenistan",
@@ -1144,10 +1243,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Turkmenistan"
  },
  {
-  "id": "ouzbekistan",
+  "id": "uzbekistan",
   "type": "country",
   "label": "Ouzbékistan",
   "aliases": [],
@@ -1155,7 +1255,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Uzbekistan"
  },
  {
   "id": "yemen",
@@ -1166,7 +1267,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Yemen"
  },
  {
   "id": "belize",
@@ -1177,7 +1279,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Belize"
  },
  {
   "id": "costa-rica",
@@ -1188,10 +1291,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Costa Rica"
  },
  {
-  "id": "salvador",
+  "id": "el-salvador",
   "type": "country",
   "label": "Salvador",
   "aliases": [
@@ -1201,7 +1305,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "El Salvador"
  },
  {
   "id": "guatemala",
@@ -1212,7 +1317,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Guatemala"
  },
  {
   "id": "honduras",
@@ -1223,7 +1329,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Honduras"
  },
  {
   "id": "nicaragua",
@@ -1234,7 +1341,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Nicaragua"
  },
  {
   "id": "panama",
@@ -1245,10 +1353,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Panama"
  },
  {
-  "id": "antigua-et-barbuda",
+  "id": "antigua-and-barbuda",
   "type": "country",
   "label": "Antigua-et-Barbuda",
   "aliases": [],
@@ -1256,7 +1365,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Antigua and Barbuda"
  },
  {
   "id": "bahamas",
@@ -1267,10 +1377,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Bahamas"
  },
  {
-  "id": "barbade",
+  "id": "barbados",
   "type": "country",
   "label": "Barbade",
   "aliases": [
@@ -1280,10 +1391,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Barbados"
  },
  {
-  "id": "dominique",
+  "id": "dominica",
   "type": "country",
   "label": "Dominique",
   "aliases": [
@@ -1293,10 +1405,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Dominica"
  },
  {
-  "id": "republique-dominicaine",
+  "id": "dominican-republic",
   "type": "country",
   "label": "République dominicaine",
   "aliases": [
@@ -1306,10 +1419,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Dominican Republic"
  },
  {
-  "id": "grenade-country",
+  "id": "grenada",
   "type": "country",
   "label": "Grenade",
   "aliases": [
@@ -1319,7 +1433,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Grenada"
  },
  {
   "id": "haiti",
@@ -1330,10 +1445,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Haiti"
  },
  {
-  "id": "jamaique",
+  "id": "jamaica",
   "type": "country",
   "label": "Jamaïque",
   "aliases": [],
@@ -1341,10 +1457,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Jamaica"
  },
  {
-  "id": "saint-christophe-et-nieves",
+  "id": "saint-kitts-and-nevis",
   "type": "country",
   "label": "Saint-Christophe-et-Niévès",
   "aliases": [
@@ -1355,10 +1472,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Saint Kitts and Nevis"
  },
  {
-  "id": "sainte-lucie",
+  "id": "saint-lucia",
   "type": "country",
   "label": "Sainte-Lucie",
   "aliases": [],
@@ -1366,10 +1484,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Saint Lucia"
  },
  {
-  "id": "saint-vincent-et-les-grenadines",
+  "id": "saint-vincent-and-the-grenadines",
   "type": "country",
   "label": "Saint-Vincent-et-les-Grenadines",
   "aliases": [],
@@ -1377,10 +1496,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Saint Vincent and the Grenadines"
  },
  {
-  "id": "trinite-et-tobago",
+  "id": "trinidad-and-tobago",
   "type": "country",
   "label": "Trinité-et-Tobago",
   "aliases": [
@@ -1390,10 +1510,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Trinidad and Tobago"
  },
  {
-  "id": "bolivie",
+  "id": "bolivia",
   "type": "country",
   "label": "Bolivie",
   "aliases": [],
@@ -1401,10 +1522,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Bolivia"
  },
  {
-  "id": "colombie",
+  "id": "colombia",
   "type": "country",
   "label": "Colombie",
   "aliases": [],
@@ -1412,7 +1534,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Colombia"
  },
  {
   "id": "guyana",
@@ -1423,7 +1546,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Guyana"
  },
  {
   "id": "paraguay",
@@ -1436,7 +1560,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Paraguay"
  },
  {
   "id": "suriname",
@@ -1449,7 +1574,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Suriname"
  },
  {
   "id": "uruguay",
@@ -1460,7 +1586,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Uruguay"
  },
  {
   "id": "venezuela",
@@ -1471,10 +1598,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Venezuela"
  },
  {
-  "id": "nouvelle-zelande",
+  "id": "new-zealand",
   "type": "country",
   "label": "Nouvelle-Zélande",
   "aliases": [],
@@ -1482,10 +1610,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "New Zealand"
  },
  {
-  "id": "papouasie-nouvelle-guinee",
+  "id": "papua-new-guinea",
   "type": "country",
   "label": "Papouasie-Nouvelle-Guinée",
   "aliases": [
@@ -1495,10 +1624,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Papua New Guinea"
  },
  {
-  "id": "fidji",
+  "id": "fiji",
   "type": "country",
   "label": "Fidji",
   "aliases": [
@@ -1508,10 +1638,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Fiji"
  },
  {
-  "id": "iles-salomon",
+  "id": "solomon-islands",
   "type": "country",
   "label": "Îles Salomon",
   "aliases": [
@@ -1521,7 +1652,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Solomon Islands"
  },
  {
   "id": "vanuatu",
@@ -1532,7 +1664,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Vanuatu"
  },
  {
   "id": "samoa",
@@ -1543,7 +1676,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Samoa"
  },
  {
   "id": "tonga",
@@ -1554,7 +1688,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Tonga"
  },
  {
   "id": "tuvalu",
@@ -1565,7 +1700,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Tuvalu"
  },
  {
   "id": "kiribati",
@@ -1576,7 +1712,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Kiribati"
  },
  {
   "id": "nauru",
@@ -1587,10 +1724,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Nauru"
  },
  {
-  "id": "palaos",
+  "id": "palau",
   "type": "country",
   "label": "Palaos",
   "aliases": [
@@ -1600,10 +1738,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Palau"
  },
  {
-  "id": "iles-marshall",
+  "id": "marshall-islands",
   "type": "country",
   "label": "Îles Marshall",
   "aliases": [
@@ -1613,10 +1752,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Marshall Islands"
  },
  {
-  "id": "micronesie",
+  "id": "micronesia",
   "type": "country",
   "label": "Micronésie",
   "aliases": [
@@ -1626,7 +1766,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Micronesia"
  },
  {
   "id": "kosovo",
@@ -1637,10 +1778,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Kosovo"
  },
  {
-  "id": "alger",
+  "id": "algiers",
   "type": "city",
   "label": "Alger",
   "aliases": [],
@@ -1648,10 +1790,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Algiers"
  },
  {
-  "id": "caire",
+  "id": "cairo",
   "type": "city",
   "label": "Le Caire",
   "aliases": [],
@@ -1659,7 +1802,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Cairo"
  },
  {
   "id": "tripoli",
@@ -1670,7 +1814,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Tripoli"
  },
  {
   "id": "tunis",
@@ -1681,7 +1826,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Tunis"
  },
  {
   "id": "porto-novo",
@@ -1692,7 +1838,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Porto-Novo"
  },
  {
   "id": "ouagadougou",
@@ -1703,7 +1850,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Ouagadougou"
  },
  {
   "id": "praia",
@@ -1714,7 +1862,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Praia"
  },
  {
   "id": "yamoussoukro",
@@ -1725,7 +1874,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Yamoussoukro"
  },
  {
   "id": "banjul",
@@ -1736,7 +1886,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Banjul"
  },
  {
   "id": "accra",
@@ -1747,7 +1898,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Accra"
  },
  {
   "id": "conakry",
@@ -1758,7 +1910,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Conakry"
  },
  {
   "id": "monrovia",
@@ -1769,7 +1922,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Monrovia"
  },
  {
   "id": "bamako",
@@ -1780,7 +1934,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Bamako"
  },
  {
   "id": "nouakchott",
@@ -1791,7 +1946,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Nouakchott"
  },
  {
   "id": "niamey",
@@ -1802,7 +1958,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Niamey"
  },
  {
   "id": "abuja",
@@ -1813,7 +1970,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Abuja"
  },
  {
   "id": "dakar",
@@ -1824,7 +1982,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Dakar"
  },
  {
   "id": "freetown",
@@ -1835,7 +1994,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Freetown"
  },
  {
   "id": "lome",
@@ -1846,7 +2006,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Lomé"
  },
  {
   "id": "yaounde",
@@ -1857,7 +2018,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Yaoundé"
  },
  {
   "id": "bangui",
@@ -1868,10 +2030,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Bangui"
  },
  {
-  "id": "n-djamena",
+  "id": "ndjamena",
   "type": "city",
   "label": "N’Djaména",
   "aliases": [],
@@ -1879,7 +2042,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "N'Djamena"
  },
  {
   "id": "brazzaville",
@@ -1890,7 +2054,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Brazzaville"
  },
  {
   "id": "malabo",
@@ -1901,7 +2066,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Malabo"
  },
  {
   "id": "libreville",
@@ -1912,7 +2078,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Libreville"
  },
  {
   "id": "sao-tome",
@@ -1923,7 +2090,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "São Tomé"
  },
  {
   "id": "gitega",
@@ -1934,7 +2102,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Gitega"
  },
  {
   "id": "asmara",
@@ -1945,7 +2114,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Asmara"
  },
  {
   "id": "nairobi",
@@ -1956,7 +2126,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Nairobi"
  },
  {
   "id": "kigali",
@@ -1967,10 +2138,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Kigali"
  },
  {
-  "id": "djouba",
+  "id": "juba",
   "type": "city",
   "label": "Djouba",
   "aliases": [],
@@ -1978,7 +2150,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Juba"
  },
  {
   "id": "mogadiscio",
@@ -1989,7 +2162,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Mogadiscio"
  },
  {
   "id": "khartoum",
@@ -2000,7 +2174,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Khartoum"
  },
  {
   "id": "dodoma",
@@ -2011,7 +2186,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Dodoma"
  },
  {
   "id": "kampala",
@@ -2022,7 +2198,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Kampala"
  },
  {
   "id": "luanda",
@@ -2033,7 +2210,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Luanda"
  },
  {
   "id": "gaborone",
@@ -2044,7 +2222,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Gaborone"
  },
  {
   "id": "moroni",
@@ -2055,7 +2234,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Moroni"
  },
  {
   "id": "mbabane",
@@ -2066,7 +2246,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Mbabane"
  },
  {
   "id": "maseru",
@@ -2077,7 +2258,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Maseru"
  },
  {
   "id": "antananarivo",
@@ -2088,7 +2270,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Antananarivo"
  },
  {
   "id": "lilongwe",
@@ -2099,7 +2282,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Lilongwe"
  },
  {
   "id": "port-louis",
@@ -2110,7 +2294,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Port Louis"
  },
  {
   "id": "maputo",
@@ -2121,7 +2306,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Maputo"
  },
  {
   "id": "windhoek",
@@ -2132,7 +2318,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Windhoek"
  },
  {
   "id": "pretoria",
@@ -2143,7 +2330,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Pretoria"
  },
  {
   "id": "lusaka",
@@ -2154,7 +2342,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Lusaka"
  },
  {
   "id": "harare",
@@ -2165,7 +2354,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Harare"
  },
  {
   "id": "tirana",
@@ -2176,7 +2366,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Tirana"
  },
  {
   "id": "minsk",
@@ -2187,7 +2378,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Minsk"
  },
  {
   "id": "sarajevo",
@@ -2198,7 +2390,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Sarajevo"
  },
  {
   "id": "sofia",
@@ -2209,7 +2402,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Sofia"
  },
  {
   "id": "zagreb",
@@ -2220,7 +2414,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Zagreb"
  },
  {
   "id": "tallinn",
@@ -2231,7 +2426,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Tallinn"
  },
  {
   "id": "helsinki",
@@ -2242,7 +2438,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Helsinki"
  },
  {
   "id": "reykjavik",
@@ -2253,7 +2450,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Reykjavik"
  },
  {
   "id": "vaduz",
@@ -2264,7 +2462,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Vaduz"
  },
  {
   "id": "vilnius",
@@ -2275,7 +2474,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Vilnius"
  },
  {
   "id": "skopje",
@@ -2286,10 +2486,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Skopje"
  },
  {
-  "id": "valette",
+  "id": "valletta",
   "type": "city",
   "label": "La Valette",
   "aliases": [],
@@ -2297,7 +2498,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Valletta"
  },
  {
   "id": "chisinau",
@@ -2308,7 +2510,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Chișinău"
  },
  {
   "id": "podgorica",
@@ -2319,7 +2522,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Podgorica"
  },
  {
   "id": "belgrade",
@@ -2330,7 +2534,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Belgrade"
  },
  {
   "id": "bratislava",
@@ -2341,7 +2546,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Bratislava"
  },
  {
   "id": "ljubljana",
@@ -2352,7 +2558,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Ljubljana"
  },
  {
   "id": "stockholm",
@@ -2363,10 +2570,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Stockholm"
  },
  {
-  "id": "berne",
+  "id": "bern",
   "type": "city",
   "label": "Berne",
   "aliases": [],
@@ -2374,10 +2582,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Bern"
  },
  {
-  "id": "kiev",
+  "id": "kyiv",
   "type": "city",
   "label": "Kiev",
   "aliases": [],
@@ -2385,7 +2594,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Kyiv"
  },
  {
   "id": "nicosie",
@@ -2396,10 +2606,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Nicosie"
  },
  {
-  "id": "erevan",
+  "id": "yerevan",
   "type": "city",
   "label": "Erevan",
   "aliases": [],
@@ -2407,10 +2618,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Yerevan"
  },
  {
-  "id": "bakou",
+  "id": "baku",
   "type": "city",
   "label": "Bakou",
   "aliases": [],
@@ -2418,7 +2630,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Baku"
  },
  {
   "id": "manama",
@@ -2429,10 +2642,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Manama"
  },
  {
-  "id": "dacca",
+  "id": "dhaka",
   "type": "city",
   "label": "Dacca",
   "aliases": [],
@@ -2440,10 +2654,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Dhaka"
  },
  {
-  "id": "thimphou",
+  "id": "thimphu",
   "type": "city",
   "label": "Thimphou",
   "aliases": [],
@@ -2451,7 +2666,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Thimphu"
  },
  {
   "id": "bandar-seri-begawan",
@@ -2462,7 +2678,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Bandar Seri Begawan"
  },
  {
   "id": "phnom-penh",
@@ -2473,10 +2690,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Phnom Penh"
  },
  {
-  "id": "tbilissi",
+  "id": "tbilisi",
   "type": "city",
   "label": "Tbilissi",
   "aliases": [],
@@ -2484,7 +2702,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Tbilisi"
  },
  {
   "id": "new-delhi",
@@ -2495,7 +2714,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "New Delhi"
  },
  {
   "id": "jakarta",
@@ -2506,10 +2726,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Jakarta"
  },
  {
-  "id": "teheran",
+  "id": "tehran",
   "type": "city",
   "label": "Téhéran",
   "aliases": [],
@@ -2517,7 +2738,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Tehran"
  },
  {
   "id": "amman",
@@ -2528,7 +2750,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Amman"
  },
  {
   "id": "astana",
@@ -2539,10 +2762,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Astana"
  },
  {
-  "id": "bichkek",
+  "id": "bishkek",
   "type": "city",
   "label": "Bichkek",
   "aliases": [],
@@ -2550,7 +2774,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Bishkek"
  },
  {
   "id": "vientiane",
@@ -2561,7 +2786,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Vientiane"
  },
  {
   "id": "male",
@@ -2572,10 +2798,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Malé"
  },
  {
-  "id": "oulan-bator",
+  "id": "ulaanbaatar",
   "type": "city",
   "label": "Oulan-Bator",
   "aliases": [],
@@ -2583,7 +2810,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Ulaanbaatar"
  },
  {
   "id": "naypyidaw",
@@ -2594,10 +2822,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Naypyidaw"
  },
  {
-  "id": "katmandou",
+  "id": "kathmandu",
   "type": "city",
   "label": "Katmandou",
   "aliases": [],
@@ -2605,7 +2834,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Kathmandu"
  },
  {
   "id": "pyongyang",
@@ -2616,10 +2846,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Pyongyang"
  },
  {
-  "id": "mascate",
+  "id": "muscat",
   "type": "city",
   "label": "Mascate",
   "aliases": [],
@@ -2627,7 +2858,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Muscat"
  },
  {
   "id": "islamabad",
@@ -2638,10 +2870,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Islamabad"
  },
  {
-  "id": "manille",
+  "id": "manila",
   "type": "city",
   "label": "Manille",
   "aliases": [],
@@ -2649,7 +2882,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Manila"
  },
  {
   "id": "doha",
@@ -2660,10 +2894,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Doha"
  },
  {
-  "id": "riyad",
+  "id": "riyadh",
   "type": "city",
   "label": "Riyad",
   "aliases": [],
@@ -2671,7 +2906,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Riyadh"
  },
  {
   "id": "seoul",
@@ -2682,7 +2918,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Seoul"
  },
  {
   "id": "colombo",
@@ -2693,10 +2930,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Colombo"
  },
  {
-  "id": "damas",
+  "id": "damascus",
   "type": "city",
   "label": "Damas",
   "aliases": [],
@@ -2704,10 +2942,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Damascus"
  },
  {
-  "id": "douchanbe",
+  "id": "dushanbe",
   "type": "city",
   "label": "Douchanbé",
   "aliases": [],
@@ -2715,7 +2954,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Dushanbe"
  },
  {
   "id": "dili",
@@ -2726,7 +2966,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Dili"
  },
  {
   "id": "ankara",
@@ -2737,7 +2978,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Ankara"
  },
  {
   "id": "achgabat",
@@ -2748,10 +2990,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Achgabat"
  },
  {
-  "id": "abou-dabi",
+  "id": "abu-dhabi",
   "type": "city",
   "label": "Abou Dabi",
   "aliases": [],
@@ -2759,10 +3002,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Abu Dhabi"
  },
  {
-  "id": "tachkent",
+  "id": "tashkent",
   "type": "city",
   "label": "Tachkent",
   "aliases": [],
@@ -2770,7 +3014,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Tashkent"
  },
  {
   "id": "hanoi",
@@ -2781,7 +3026,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Hanoi"
  },
  {
   "id": "sanaa",
@@ -2792,7 +3038,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Sanaa"
  },
  {
   "id": "belmopan",
@@ -2803,7 +3050,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Belmopan"
  },
  {
   "id": "san-salvador",
@@ -2814,7 +3062,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "San Salvador"
  },
  {
   "id": "tegucigalpa",
@@ -2825,7 +3074,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Tegucigalpa"
  },
  {
   "id": "managua",
@@ -2836,10 +3086,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Managua"
  },
  {
-  "id": "saint-john-s",
+  "id": "st-johns-antigua",
   "type": "city",
   "label": "Saint John’s",
   "aliases": [],
@@ -2847,7 +3098,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "St. John's (Antigua)"
  },
  {
   "id": "nassau",
@@ -2858,7 +3110,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Nassau"
  },
  {
   "id": "bridgetown",
@@ -2869,10 +3122,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Bridgetown"
  },
  {
-  "id": "havane",
+  "id": "havana",
   "type": "city",
   "label": "La Havane",
   "aliases": [],
@@ -2880,7 +3134,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Havana"
  },
  {
   "id": "roseau",
@@ -2891,10 +3146,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Roseau"
  },
  {
-  "id": "saint-domingue",
+  "id": "santo-domingo",
   "type": "city",
   "label": "Saint-Domingue",
   "aliases": [],
@@ -2902,10 +3158,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Santo Domingo"
  },
  {
-  "id": "saint-georges",
+  "id": "st-georges",
   "type": "city",
   "label": "Saint-Georges",
   "aliases": [],
@@ -2913,7 +3170,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "St. George's"
  },
  {
   "id": "kingston",
@@ -2924,7 +3182,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Kingston"
  },
  {
   "id": "basseterre",
@@ -2935,7 +3194,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Basseterre"
  },
  {
   "id": "castries",
@@ -2946,7 +3206,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Castries"
  },
  {
   "id": "kingstown",
@@ -2957,10 +3218,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Kingstown"
  },
  {
-  "id": "port-d-espagne",
+  "id": "port-of-spain",
   "type": "city",
   "label": "Port-d’Espagne",
   "aliases": [],
@@ -2968,7 +3230,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Port of Spain"
  },
  {
   "id": "buenos-aires",
@@ -2979,7 +3242,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Buenos Aires"
  },
  {
   "id": "bogota",
@@ -2990,7 +3254,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Bogotá"
  },
  {
   "id": "quito",
@@ -3001,7 +3266,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Quito"
  },
  {
   "id": "georgetown",
@@ -3012,7 +3278,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Georgetown"
  },
  {
   "id": "asuncion",
@@ -3023,7 +3290,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Asunción"
  },
  {
   "id": "paramaribo",
@@ -3034,7 +3302,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Paramaribo"
  },
  {
   "id": "montevideo",
@@ -3045,7 +3314,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Montevideo"
  },
  {
   "id": "wellington",
@@ -3056,7 +3326,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Wellington"
  },
  {
   "id": "port-moresby",
@@ -3067,7 +3338,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Port Moresby"
  },
  {
   "id": "suva",
@@ -3078,7 +3350,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Suva"
  },
  {
   "id": "honiara",
@@ -3089,7 +3362,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Honiara"
  },
  {
   "id": "port-vila",
@@ -3100,7 +3374,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Port Vila"
  },
  {
   "id": "apia",
@@ -3111,10 +3386,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Apia"
  },
  {
-  "id": "nuku-alofa",
+  "id": "nukualofa",
   "type": "city",
   "label": "Nuku’alofa",
   "aliases": [],
@@ -3122,7 +3398,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Nuku'alofa"
  },
  {
   "id": "funafuti",
@@ -3133,10 +3410,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Funafuti"
  },
  {
-  "id": "tarawa-sud",
+  "id": "south-tarawa",
   "type": "city",
   "label": "Tarawa-Sud",
   "aliases": [],
@@ -3144,7 +3422,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "South Tarawa"
  },
  {
   "id": "yaren",
@@ -3155,7 +3434,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Yaren"
  },
  {
   "id": "ngerulmud",
@@ -3166,7 +3446,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Ngerulmud"
  },
  {
   "id": "majuro",
@@ -3177,7 +3458,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Majuro"
  },
  {
   "id": "palikir",
@@ -3188,7 +3470,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Palikir"
  },
  {
   "id": "alabama",
@@ -3199,7 +3482,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Alabama"
  },
  {
   "id": "alaska",
@@ -3210,7 +3494,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Alaska"
  },
  {
   "id": "arizona",
@@ -3221,7 +3506,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Arizona"
  },
  {
   "id": "arkansas",
@@ -3232,10 +3518,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Arkansas"
  },
  {
-  "id": "californie",
+  "id": "california",
   "type": "region",
   "label": "Californie",
   "aliases": [],
@@ -3243,7 +3530,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "California"
  },
  {
   "id": "colorado",
@@ -3254,7 +3542,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Colorado"
  },
  {
   "id": "connecticut",
@@ -3265,7 +3554,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Connecticut"
  },
  {
   "id": "delaware",
@@ -3276,10 +3566,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Delaware"
  },
  {
-  "id": "floride",
+  "id": "florida",
   "type": "region",
   "label": "Floride",
   "aliases": [],
@@ -3287,10 +3578,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Florida"
  },
  {
-  "id": "etat-de-georgie",
+  "id": "georgia-us-state",
   "type": "region",
   "label": "État de Géorgie",
   "aliases": [],
@@ -3298,10 +3590,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Georgia (US state)"
  },
  {
-  "id": "hawai",
+  "id": "hawaii",
   "type": "region",
   "label": "Hawaï",
   "aliases": [],
@@ -3309,7 +3602,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Hawaii"
  },
  {
   "id": "idaho",
@@ -3320,7 +3614,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Idaho"
  },
  {
   "id": "illinois",
@@ -3331,7 +3626,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Illinois"
  },
  {
   "id": "indiana",
@@ -3342,7 +3638,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Indiana"
  },
  {
   "id": "kansas",
@@ -3353,7 +3650,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Kansas"
  },
  {
   "id": "kentucky",
@@ -3364,10 +3662,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Kentucky"
  },
  {
-  "id": "louisiane",
+  "id": "louisiana",
   "type": "region",
   "label": "Louisiane",
   "aliases": [],
@@ -3375,7 +3674,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Louisiana"
  },
  {
   "id": "maine",
@@ -3386,7 +3686,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Maine"
  },
  {
   "id": "maryland",
@@ -3397,7 +3698,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Maryland"
  },
  {
   "id": "massachusetts",
@@ -3408,7 +3710,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Massachusetts"
  },
  {
   "id": "michigan",
@@ -3419,7 +3722,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Michigan"
  },
  {
   "id": "minnesota",
@@ -3430,7 +3734,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Minnesota"
  },
  {
   "id": "missouri",
@@ -3441,7 +3746,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Missouri"
  },
  {
   "id": "montana",
@@ -3452,7 +3758,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Montana"
  },
  {
   "id": "nebraska",
@@ -3463,7 +3770,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Nebraska"
  },
  {
   "id": "nevada",
@@ -3474,7 +3782,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Nevada"
  },
  {
   "id": "new-hampshire",
@@ -3485,7 +3794,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "New Hampshire"
  },
  {
   "id": "new-jersey",
@@ -3496,10 +3806,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "New Jersey"
  },
  {
-  "id": "nouveau-mexique",
+  "id": "new-mexico",
   "type": "region",
   "label": "Nouveau-Mexique",
   "aliases": [],
@@ -3507,21 +3818,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "New Mexico"
  },
  {
-  "id": "new-york",
-  "type": "region",
-  "label": "New York",
-  "aliases": [],
-  "categoryIds": [
-   "geography"
-  ],
-  "verified": false,
-  "article": ""
- },
- {
-  "id": "caroline-du-nord",
+  "id": "north-carolina",
   "type": "region",
   "label": "Caroline du Nord",
   "aliases": [],
@@ -3529,10 +3830,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "North Carolina"
  },
  {
-  "id": "dakota-du-nord",
+  "id": "north-dakota",
   "type": "region",
   "label": "Dakota du Nord",
   "aliases": [],
@@ -3540,7 +3842,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "North Dakota"
  },
  {
   "id": "ohio",
@@ -3551,7 +3854,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Ohio"
  },
  {
   "id": "oklahoma",
@@ -3562,7 +3866,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Oklahoma"
  },
  {
   "id": "oregon",
@@ -3573,7 +3878,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Oregon"
  },
  {
   "id": "rhode-island",
@@ -3584,10 +3890,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Rhode Island"
  },
  {
-  "id": "caroline-du-sud",
+  "id": "south-carolina",
   "type": "region",
   "label": "Caroline du Sud",
   "aliases": [],
@@ -3595,10 +3902,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "South Carolina"
  },
  {
-  "id": "dakota-du-sud",
+  "id": "south-dakota",
   "type": "region",
   "label": "Dakota du Sud",
   "aliases": [],
@@ -3606,7 +3914,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "South Dakota"
  },
  {
   "id": "tennessee",
@@ -3617,7 +3926,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Tennessee"
  },
  {
   "id": "texas",
@@ -3628,7 +3938,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Texas"
  },
  {
   "id": "utah",
@@ -3639,7 +3950,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Utah"
  },
  {
   "id": "vermont",
@@ -3650,10 +3962,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Vermont"
  },
  {
-  "id": "virginie",
+  "id": "virginia",
   "type": "region",
   "label": "Virginie",
   "aliases": [],
@@ -3661,21 +3974,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Virginia"
  },
  {
-  "id": "washington-region",
-  "type": "region",
-  "label": "Washington",
-  "aliases": [],
-  "categoryIds": [
-   "geography"
-  ],
-  "verified": false,
-  "article": ""
- },
- {
-  "id": "virginie-occidentale",
+  "id": "west-virginia",
   "type": "region",
   "label": "Virginie-Occidentale",
   "aliases": [],
@@ -3683,7 +3986,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "West Virginia"
  },
  {
   "id": "wisconsin",
@@ -3694,7 +3998,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Wisconsin"
  },
  {
   "id": "wyoming",
@@ -3705,7 +4010,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Wyoming"
  },
  {
   "id": "alberta",
@@ -3716,7 +4022,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Alberta"
  },
  {
   "id": "manitoba",
@@ -3727,10 +4034,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Manitoba"
  },
  {
-  "id": "nouvelle-ecosse",
+  "id": "nova-scotia",
   "type": "province",
   "label": "Nouvelle-Écosse",
   "aliases": [],
@@ -3738,7 +4046,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Nova Scotia"
  },
  {
   "id": "juneau",
@@ -3749,10 +4058,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Juneau"
  },
  {
-  "id": "phoenix",
+  "id": "phoenix-city",
   "type": "city",
   "label": "Phoenix",
   "aliases": [],
@@ -3760,7 +4070,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Phoenix"
  },
  {
   "id": "little-rock",
@@ -3771,7 +4082,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Little Rock"
  },
  {
   "id": "sacramento",
@@ -3782,7 +4094,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Sacramento"
  },
  {
   "id": "denver",
@@ -3793,7 +4106,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Denver"
  },
  {
   "id": "hartford",
@@ -3804,7 +4118,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Hartford"
  },
  {
   "id": "dover",
@@ -3815,7 +4130,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Dover"
  },
  {
   "id": "tallahassee",
@@ -3826,7 +4142,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Tallahassee"
  },
  {
   "id": "atlanta",
@@ -3837,7 +4154,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Atlanta"
  },
  {
   "id": "boise",
@@ -3848,7 +4166,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Boise"
  },
  {
   "id": "springfield",
@@ -3859,7 +4178,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Springfield"
  },
  {
   "id": "indianapolis",
@@ -3870,7 +4190,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Indianapolis"
  },
  {
   "id": "des-moines",
@@ -3881,7 +4202,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Des Moines"
  },
  {
   "id": "topeka",
@@ -3892,7 +4214,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Topeka"
  },
  {
   "id": "frankfort",
@@ -3903,7 +4226,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Frankfort"
  },
  {
   "id": "baton-rouge",
@@ -3914,7 +4238,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Baton Rouge"
  },
  {
   "id": "augusta",
@@ -3925,7 +4250,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Augusta"
  },
  {
   "id": "annapolis",
@@ -3936,7 +4262,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Annapolis"
  },
  {
   "id": "boston",
@@ -3947,7 +4274,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Boston"
  },
  {
   "id": "lansing",
@@ -3958,7 +4286,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Lansing"
  },
  {
   "id": "saint-paul",
@@ -3969,7 +4298,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Saint Paul"
  },
  {
   "id": "jackson",
@@ -3980,7 +4310,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Jackson"
  },
  {
   "id": "jefferson-city",
@@ -3991,7 +4322,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Jefferson City"
  },
  {
   "id": "helena",
@@ -4002,7 +4334,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Helena"
  },
  {
   "id": "lincoln",
@@ -4013,7 +4346,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Lincoln"
  },
  {
   "id": "carson-city",
@@ -4024,7 +4358,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Carson City"
  },
  {
   "id": "concord",
@@ -4035,7 +4370,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Concord"
  },
  {
   "id": "trenton",
@@ -4046,7 +4382,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Trenton"
  },
  {
   "id": "santa-fe",
@@ -4057,7 +4394,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Santa Fe"
  },
  {
   "id": "albany",
@@ -4068,7 +4406,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Albany"
  },
  {
   "id": "raleigh",
@@ -4079,7 +4418,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Raleigh"
  },
  {
   "id": "bismarck",
@@ -4090,7 +4430,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Bismarck"
  },
  {
   "id": "columbus",
@@ -4101,7 +4442,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Columbus"
  },
  {
   "id": "oklahoma-city",
@@ -4112,7 +4454,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Oklahoma City"
  },
  {
   "id": "salem",
@@ -4123,7 +4466,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Salem"
  },
  {
   "id": "harrisburg",
@@ -4134,7 +4478,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Harrisburg"
  },
  {
   "id": "providence",
@@ -4145,7 +4490,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Providence"
  },
  {
   "id": "columbia",
@@ -4156,10 +4502,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Columbia"
  },
  {
-  "id": "pierre-city",
+  "id": "pierre",
   "type": "city",
   "label": "Pierre",
   "aliases": [],
@@ -4167,7 +4514,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Pierre"
  },
  {
   "id": "nashville",
@@ -4178,7 +4526,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Nashville"
  },
  {
   "id": "austin",
@@ -4189,7 +4538,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Austin"
  },
  {
   "id": "salt-lake-city",
@@ -4200,7 +4550,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Salt Lake City"
  },
  {
   "id": "montpelier",
@@ -4211,7 +4562,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Montpelier"
  },
  {
   "id": "richmond",
@@ -4222,7 +4574,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Richmond"
  },
  {
   "id": "olympia-city",
@@ -4233,7 +4586,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Olympia"
  },
  {
   "id": "charleston",
@@ -4244,7 +4598,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Charleston"
  },
  {
   "id": "madison",
@@ -4255,7 +4610,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Madison"
  },
  {
   "id": "cheyenne",
@@ -4266,7 +4622,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Cheyenne"
  },
  {
   "id": "edmonton",
@@ -4277,7 +4634,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Edmonton"
  },
  {
   "id": "fredericton",
@@ -4288,10 +4646,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Fredericton"
  },
  {
-  "id": "st-john-s",
+  "id": "st-johns-newfoundland",
   "type": "city",
   "label": "St. John’s",
   "aliases": [],
@@ -4299,7 +4658,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "St. John's (Newfoundland)"
  },
  {
   "id": "halifax",
@@ -4310,7 +4670,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Halifax"
  },
  {
   "id": "yellowknife",
@@ -4321,7 +4682,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Yellowknife"
  },
  {
   "id": "charlottetown",
@@ -4332,10 +4694,11 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Charlottetown"
  },
  {
-  "id": "quebec",
+  "id": "quebec-city",
   "type": "city",
   "label": "Québec",
   "aliases": [],
@@ -4343,7 +4706,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Quebec City"
  },
  {
   "id": "regina",
@@ -4354,7 +4718,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Regina"
  },
  {
   "id": "whitehorse",
@@ -4365,6 +4730,7 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Whitehorse"
  }
 ]

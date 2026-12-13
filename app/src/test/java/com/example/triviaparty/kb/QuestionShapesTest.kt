@@ -68,4 +68,18 @@ class QuestionShapesTest {
         assertTrue(all.filter { it.id.endsWith(":century") && it.id !in kb.difficulties }.all { it.difficulty == 1 })
         assertTrue(all.filter { it.revealOnly && it.id !in kb.difficulties }.all { it.difficulty == 1 })
     }
+
+    @Test
+    fun hooksBecomeFourOptionQuestionsWithTheTwistInTheReveal() {
+        assertTrue(kb.hooks.size >= 20)
+        val qs = all.filter { it.id.startsWith("gen:hook:") }
+        assertEquals(kb.hooks.size, qs.size)
+        qs.forEach { q ->
+            assertEquals(4, q.options.size)
+            assertEquals(q.answer, q.options[q.correctIndex!!])
+            assertEquals(4, q.options.distinct().size)
+            assertTrue(q.reveal!!.startsWith(q.answer))
+            assertEquals(kb.hooks.first { "gen:hook:${it.id}" == q.id }.difficulty, q.difficulty)
+        }
+    }
 }

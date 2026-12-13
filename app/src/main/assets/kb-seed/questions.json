@@ -53,7 +53,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "le-mont-saint-michel"
+   "mont-saint-michel"
   ],
   "categoryIds": [
    "arts",
@@ -210,7 +210,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "barcelone"
+   "barcelona"
   ],
   "categoryIds": [
    "arts",
@@ -311,7 +311,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "golden-gate-bridge-building-or-site"
+   "golden-gate-bridge"
   ],
   "categoryIds": [
    "arts",
@@ -347,7 +347,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "singapour"
+   "singapore"
   ],
   "categoryIds": [
    "arts",
@@ -412,7 +412,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "lart-deco"
+   "art-deco"
   ],
   "categoryIds": [
    "arts",
@@ -439,7 +439,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "le-perou"
+   "peru"
   ],
   "categoryIds": [
    "arts",
@@ -466,7 +466,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "legypte"
+   "egypt"
   ],
   "categoryIds": [
    "arts",
@@ -494,7 +494,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-chine"
+   "china"
   ],
   "categoryIds": [
    "arts",
@@ -535,7 +535,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "la-france"
+   "france"
   ],
   "categoryIds": [
    "arts",
@@ -562,7 +562,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "lile-de-paques"
+   "easter-island"
   ],
   "categoryIds": [
    "arts",
@@ -590,7 +590,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "athenes"
+   "athens"
   ],
   "categoryIds": [
    "arts",
@@ -648,7 +648,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "les-nabateens"
+   "nabataeans"
   ],
   "categoryIds": [
    "arts",
@@ -679,7 +679,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "cambodge"
+   "cambodia"
   ],
   "categoryIds": [
    "arts",
@@ -711,7 +711,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "le-bouddhisme"
+   "buddhism"
   ],
   "categoryIds": [
    "arts",
@@ -742,7 +742,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "ming-et-qing"
+   "ming-and-qing"
   ],
   "categoryIds": [
    "arts",
@@ -773,9 +773,7 @@
   "topics": [
    "Architecture"
   ],
-  "subjectIds": [
-   "pour-les-proteger-de-la-montee-des-eaux-liee-au-barrage"
-  ],
+  "subjectIds": [],
   "categoryIds": [
    "arts",
    "arts.architecture"
@@ -804,9 +802,7 @@
   "topics": [
    "Architecture"
   ],
-  "subjectIds": [
-   "spectacles-et-combats"
-  ],
+  "subjectIds": [],
   "categoryIds": [
    "arts",
    "arts.architecture"
@@ -836,9 +832,7 @@
   "topics": [
    "Architecture"
   ],
-  "subjectIds": [
-   "un-oculus-circulaire"
-  ],
+  "subjectIds": [],
   "categoryIds": [
    "arts",
    "arts.architecture"
@@ -867,9 +861,7 @@
   "topics": [
    "Architecture"
   ],
-  "subjectIds": [
-   "un-clocher"
-  ],
+  "subjectIds": [],
   "categoryIds": [
    "arts",
    "arts.architecture"
@@ -900,7 +892,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "le-cher"
+   "cher"
   ],
   "categoryIds": [
    "arts",
@@ -931,7 +923,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "grenade"
+   "granada"
   ],
   "categoryIds": [
    "arts",
@@ -963,7 +955,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "gothique"
+   "gothic-architecture"
   ],
   "categoryIds": [
    "arts",
@@ -995,7 +987,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "jorn-utzon"
+   "j-rn-utzon"
   ],
   "categoryIds": [
    "arts",
@@ -1107,9 +1099,7 @@
   "topics": [
    "Architecture"
   ],
-  "subjectIds": [
-   "ses-reseaux-techniques-et-circulations-visibles-a-lexterieur"
-  ],
+  "subjectIds": [],
   "categoryIds": [
    "arts",
    "arts.architecture"
@@ -1171,7 +1161,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "colosseum-building-or-site"
+   "colosseum"
   ],
   "categoryIds": [
    "arts",
@@ -1269,7 +1259,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "la-grande-pyramide-de-kheops"
+   "great-pyramid-of-giza"
   ],
   "categoryIds": [
    "arts",
@@ -1380,7 +1370,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "sydney-opera-house-building-or-site"
+   "sydney-opera-house"
   ],
   "categoryIds": [
    "arts",
@@ -1475,7 +1465,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "notre-dame-de-paris-building-or-site"
+   "notre-dame-de-paris"
   ],
   "categoryIds": [
    "arts",
@@ -1520,7 +1510,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "la-sagrada-familia"
+   "sagrada-familia"
   ],
   "categoryIds": [
    "arts",
@@ -1609,7 +1599,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "le-chateau-de-chambord"
+   "chateau-de-chambord"
   ],
   "categoryIds": [
    "arts",
@@ -1640,7 +1630,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "alhambra-building-or-site"
+   "alhambra"
   ],
   "categoryIds": [
    "arts",
@@ -1917,7 +1907,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "lile-de-paques"
+   "easter-island"
   ],
   "categoryIds": [
    "arts"
@@ -2178,7 +2168,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "auguste-renoir"
+   "pierre-auguste-renoir"
   ],
   "categoryIds": [
    "arts"
@@ -2514,7 +2504,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "le-musee-de-lorangerie"
+   "musee-de-lorangerie"
   ],
   "categoryIds": [
    "arts"
@@ -2544,7 +2534,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "limpressionnisme"
+   "impressionism"
   ],
   "categoryIds": [
    "arts"
@@ -2575,7 +2565,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "noir-blanc-et-gris"
+   "black-white-and-gray"
   ],
   "categoryIds": [
    "arts"
@@ -2605,7 +2595,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "le-moma-a-new-york"
+   "the-moma-in-new-york"
   ],
   "categoryIds": [
    "arts"
@@ -2636,7 +2626,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "des-montres"
+   "watches"
   ],
   "categoryIds": [
    "arts"
@@ -2666,7 +2656,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "leonard-de-vinci"
+   "leonardo-da-vinci"
   ],
   "categoryIds": [
    "arts",
@@ -2811,7 +2801,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "marguerite-therese"
+   "margarita-teresa-of-spain"
   ],
   "categoryIds": [
    "arts"
@@ -2905,7 +2895,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "une-araignee"
+   "spider"
   ],
   "categoryIds": [
    "arts"
@@ -2935,7 +2925,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "le-louvre"
+   "louvre"
   ],
   "categoryIds": [
    "arts",
@@ -2967,7 +2957,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "le-cuivre"
+   "copper"
   ],
   "categoryIds": [
    "arts"
@@ -3028,7 +3018,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "un-laurier"
+   "a-laurel"
   ],
   "categoryIds": [
    "arts"
@@ -3058,7 +3048,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "hokusai"
+   "katsushika-hokusai"
   ],
   "categoryIds": [
    "arts"
@@ -3170,7 +3160,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "une-coquille"
+   "a-shell"
   ],
   "categoryIds": [
    "arts"
@@ -3262,7 +3252,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "la-persistance-de-la-memoire"
+   "the-persistence-of-memory"
   ],
   "categoryIds": [
    "arts",
@@ -3293,7 +3283,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "les-nympheas-de-monet"
+   "water-lilies"
   ],
   "categoryIds": [
    "arts"
@@ -3388,7 +3378,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-statue-de-la-liberte"
+   "statue-of-liberty"
   ],
   "categoryIds": [
    "arts",
@@ -3541,7 +3531,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "le-david-en-bronze-de-donatello"
+   "david-donatello"
   ],
   "categoryIds": [
    "arts"
@@ -3572,7 +3562,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-canadien-pacifique"
+   "canadian-pacific"
   ],
   "categoryIds": [
    "history"
@@ -3595,7 +3585,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-quebec"
+   "quebec"
   ],
   "categoryIds": [
    "history"
@@ -3641,7 +3631,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-bluenose"
+   "bluenose"
   ],
   "categoryIds": [
    "history"
@@ -3664,7 +3654,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "les-loyalistes"
+   "loyalists"
   ],
   "categoryIds": [
    "history"
@@ -3687,7 +3677,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-guerre-de-1812"
+   "war-of-1812"
   ],
   "categoryIds": [
    "history"
@@ -3710,7 +3700,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-forteresse-de-louisbourg"
+   "fortress-of-louisbourg"
   ],
   "categoryIds": [
    "history"
@@ -3733,7 +3723,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "premier-ministre-ou-premiere-ministre"
+   "prime-minister-male-or-female"
   ],
   "categoryIds": [
    "history"
@@ -3756,7 +3746,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-senat-du-canada"
+   "senate-of-canada"
   ],
   "categoryIds": [
    "history"
@@ -3781,7 +3771,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-tour-cn"
+   "cn-tower"
   ],
   "categoryIds": [
    "history"
@@ -3804,7 +3794,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-reine-victoria"
+   "queen-victoria"
   ],
   "categoryIds": [
    "history"
@@ -3827,7 +3817,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-yukon"
+   "yukon"
   ],
   "categoryIds": [
    "history"
@@ -3873,7 +3863,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "jean-cabot"
+   "john-cabot"
   ],
   "categoryIds": [
    "history"
@@ -3896,7 +3886,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-gendarmerie-royale-du-canada"
+   "royal-canadian-mounted-police"
   ],
   "categoryIds": [
    "history"
@@ -3919,7 +3909,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "terre-neuve-aujourdhui-terre-neuve-et-labrador"
+   "newfoundland-and-labrador"
   ],
   "categoryIds": [
    "history"
@@ -3966,7 +3956,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "linsuline"
+   "insulin"
   ],
   "categoryIds": [
    "history",
@@ -4029,7 +4019,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "terre-neuve"
+   "newfoundland"
   ],
   "categoryIds": [
    "history"
@@ -4052,7 +4042,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "gouverneur-general-ou-gouverneure-generale"
+   "governor-general"
   ],
   "categoryIds": [
    "history"
@@ -4122,7 +4112,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "dix"
+   "ten"
   ],
   "categoryIds": [
    "geography"
@@ -4145,7 +4135,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "la-feuille-derable"
+   "maple-leaf"
   ],
   "categoryIds": [
    "geography"
@@ -4200,7 +4190,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-hockey-sur-glace"
+   "ice-hockey"
   ],
   "categoryIds": [
    "geography"
@@ -4223,7 +4213,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-francais-et-langlais"
+   "french-and-english"
   ],
   "categoryIds": [
    "geography"
@@ -4246,7 +4236,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-plongeon-huard"
+   "common-loon"
   ],
   "categoryIds": [
    "geography"
@@ -4351,7 +4341,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "locean-arctique"
+   "arctic-ocean"
   ],
   "categoryIds": [
    "geography"
@@ -4401,7 +4391,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-nouveau-brunswick"
+   "new-brunswick"
   ],
   "categoryIds": [
    "geography"
@@ -4426,7 +4416,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "les-rocheuses"
+   "rocky-mountains"
   ],
   "categoryIds": [
    "geography"
@@ -4502,7 +4492,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "locean-pacifique"
+   "pacific-ocean"
   ],
   "categoryIds": [
    "geography"
@@ -4577,7 +4567,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-mackenzie"
+   "mackenzie-river"
   ],
   "categoryIds": [
    "geography"
@@ -4607,7 +4597,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "cest-la-plus-grande-ile-situee-dans-un-lac-deau-douce-au"
+   "it-is-the-largest-island-in-a-freshwater-lake-in-the-world"
   ],
   "categoryIds": [
    "geography"
@@ -4637,7 +4627,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "lile-du-cap-breton"
+   "cape-breton-island"
   ],
   "categoryIds": [
    "geography"
@@ -4667,7 +4657,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "la-vallee-de-lokanagan"
+   "okanagan-valley"
   ],
   "categoryIds": [
    "geography"
@@ -4697,7 +4687,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "la-baie-dhudson"
+   "hudson-bay"
   ],
   "categoryIds": [
    "geography"
@@ -4727,7 +4717,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "sur-la-cote-ouest-de-lile-de-vancouver"
+   "on-the-west-coast-of-vancouver-island"
   ],
   "categoryIds": [
    "geography"
@@ -4757,7 +4747,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-110e-meridien-ouest"
+   "the-110th-meridian-west"
   ],
   "categoryIds": [
    "geography"
@@ -4787,7 +4777,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "lile-du-prince-edouard"
+   "prince-edward-island"
   ],
   "categoryIds": [
    "geography",
@@ -4818,7 +4808,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-grand-sudbury"
+   "greater-sudbury"
   ],
   "categoryIds": [
    "geography"
@@ -4848,7 +4838,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "elle-est-le-point-le-plus-au-sud-du-canada-continental"
+   "it-is-the-southernmost-point-of-mainland-canada"
   ],
   "categoryIds": [
    "geography"
@@ -4878,7 +4868,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "aucune-de-ces-capitales"
+   "none-of-these-capitals"
   ],
   "categoryIds": [
    "geography"
@@ -4908,7 +4898,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-corridor-quebecwindsor"
+   "quebec-city-windsor-corridor"
   ],
   "categoryIds": [
    "geography"
@@ -4938,7 +4928,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-bouclier-canadien"
+   "canadian-shield"
   ],
   "categoryIds": [
    "geography"
@@ -4968,7 +4958,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-mont-logan"
+   "mount-logan"
   ],
   "categoryIds": [
    "geography"
@@ -4998,7 +4988,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "la-plus-grande-amplitude-de-maree-au-monde"
+   "the-greatest-tidal-range-in-the-world"
   ],
   "categoryIds": [
    "geography"
@@ -5028,7 +5018,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-grand-lac-de-lours"
+   "great-bear-lake"
   ],
   "categoryIds": [
    "geography"
@@ -5058,7 +5048,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "des-cheminees-de-fee"
+   "fairy-chimneys"
   ],
   "categoryIds": [
    "geography"
@@ -5088,7 +5078,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "lile-de-baffin"
+   "baffin-island"
   ],
   "categoryIds": [
    "geography"
@@ -5118,7 +5108,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "le-stimulateur-cardiaque"
+   "pacemaker"
   ],
   "categoryIds": [
    "science"
@@ -5148,7 +5138,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "le-sac-a-ordures-en-plastique"
+   "the-plastic-garbage-bag"
   ],
   "categoryIds": [
    "science"
@@ -5178,7 +5168,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "le-vaccin-bcg"
+   "bcg-vaccine"
   ],
   "categoryIds": [
    "science"
@@ -5208,7 +5198,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "les-cellules-souches-sanguines"
+   "blood-stem-cells"
   ],
   "categoryIds": [
    "science"
@@ -5238,7 +5228,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "la-relaxation-musculaire-pendant-lanesthesie-generale"
+   "muscle-relaxation-during-general-anesthesia"
   ],
   "categoryIds": [
    "science"
@@ -5268,7 +5258,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "le-basketball"
+   "basketball"
   ],
   "categoryIds": [
    "science"
@@ -5371,7 +5361,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "les-quilles-a-cinq"
+   "five-pin-bowling"
   ],
   "categoryIds": [
    "science"
@@ -5437,7 +5427,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "la-souffleuse-a-neige"
+   "snowblower"
   ],
   "categoryIds": [
    "science"
@@ -5474,7 +5464,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "la-puree-de-pommes-de-terre-en-flocons"
+   "mashed-potato-flakes"
   ],
   "categoryIds": [
    "science"
@@ -5504,7 +5494,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "lautoneige-b7"
+   "b7-snowmobile"
   ],
   "categoryIds": [
    "science"
@@ -5534,7 +5524,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "une-lampe-a-incandescence"
+   "an-incandescent-lamp"
   ],
   "categoryIds": [
    "science"
@@ -5564,7 +5554,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "le-programme-de-la-navette-spatiale"
+   "the-space-shuttle-program"
   ],
   "categoryIds": [
    "science"
@@ -5594,7 +5584,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "le-blackberry"
+   "blackberry"
   ],
   "categoryIds": [
    "science"
@@ -5631,7 +5621,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "le-fauteuil-roulant-electrique"
+   "electric-wheelchair"
   ],
   "categoryIds": [
    "science"
@@ -5661,7 +5651,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "le-chasse-neige-rotatif"
+   "rotary-snowplow"
   ],
   "categoryIds": [
    "science"
@@ -5721,7 +5711,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "elle-reconnait-des-droits-territoriaux-autochtones-et"
+   "it-recognizes-indigenous-territorial-rights-and-regulates-land-cessions"
   ],
   "categoryIds": [
    "history"
@@ -5751,7 +5741,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "lacte-de-quebec"
+   "quebec-act"
   ],
   "categoryIds": [
    "history"
@@ -5781,7 +5771,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-division-de-la-province-de-quebec-en-haut-canada-et-bas"
+   "the-division-of-the-province-of-quebec-into-upper-canada-and-lower-canada"
   ],
   "categoryIds": [
    "history"
@@ -5871,7 +5861,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-compagnie-de-la-baie-dhudson"
+   "hudsons-bay-company"
   ],
   "categoryIds": [
    "history"
@@ -5901,7 +5891,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "lile-du-prince-edouard"
+   "prince-edward-island"
   ],
   "categoryIds": [
    "geography",
@@ -5932,7 +5922,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-politique-nationale"
+   "national-policy"
   ],
   "categoryIds": [
    "history"
@@ -5962,7 +5952,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "laffaire-personne"
+   "persons-case"
   ],
   "categoryIds": [
    "history"
@@ -5992,7 +5982,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-crete-de-vimy"
+   "battle-of-vimy-ridge"
   ],
   "categoryIds": [
    "history"
@@ -6022,7 +6012,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-loi-du-service-militaire"
+   "military-service-act"
   ],
   "categoryIds": [
    "history"
@@ -6052,7 +6042,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-seconde-guerre-mondiale"
+   "world-war-ii"
   ],
   "categoryIds": [
    "history"
@@ -6082,7 +6072,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-statut-de-westminster"
+   "statute-of-westminster-1931"
   ],
   "categoryIds": [
    "history"
@@ -6112,7 +6102,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-voie-maritime-du-saint-laurent"
+   "saint-lawrence-seaway"
   ],
   "categoryIds": [
    "history"
@@ -6172,7 +6162,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "laffaire-king-byng"
+   "king-byng-affair"
   ],
   "categoryIds": [
    "history"
@@ -6202,7 +6192,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "laccord-de-libre-echange-canadaetats-unis"
+   "canada-united-states-free-trade-agreement"
   ],
   "categoryIds": [
    "history"
@@ -6232,7 +6222,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-nunavut"
+   "nunavut"
   ],
   "categoryIds": [
    "history"
@@ -6292,7 +6282,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-commission-laurendeau-dunton"
+   "laurendeau-dunton-commission"
   ],
   "categoryIds": [
    "history"
@@ -6399,7 +6389,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-charte-canadienne-des-droits-et-libertes"
+   "canadian-charter-of-rights-and-freedoms"
   ],
   "categoryIds": [
    "history"
@@ -6429,7 +6419,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "laccord-du-lac-meech"
+   "meech-lake-accord"
   ],
   "categoryIds": [
    "history"
@@ -6459,7 +6449,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "premiere-ministre"
+   "prime-minister-female"
   ],
   "categoryIds": [
    "history"
@@ -6939,7 +6929,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "chapeau"
+   "hat"
   ],
   "categoryIds": [
    "puzzles"
@@ -6963,7 +6953,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "radeau"
+   "raft"
   ],
   "categoryIds": [
    "puzzles"
@@ -6987,7 +6977,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "pinceau"
+   "paintbrush"
   ],
   "categoryIds": [
    "puzzles"
@@ -7011,7 +7001,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "cartable"
+   "schoolbag"
   ],
   "categoryIds": [
    "puzzles"
@@ -7035,7 +7025,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "assoupi"
+   "dozing"
   ],
   "categoryIds": [
    "language",
@@ -7061,7 +7051,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "assurer"
+   "to-ensure"
   ],
   "categoryIds": [
    "language",
@@ -7087,7 +7077,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "demonter"
+   "to-dismantle"
   ],
   "categoryIds": [
    "language",
@@ -7113,7 +7103,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "derouter"
+   "to-divert"
   ],
   "categoryIds": [
    "language",
@@ -7139,7 +7129,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "entrecouper"
+   "to-interrupt"
   ],
   "categoryIds": [
    "language",
@@ -7165,7 +7155,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "gambader"
+   "to-frolic"
   ],
   "categoryIds": [
    "language",
@@ -7191,7 +7181,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "grommeler"
+   "to-grumble"
   ],
   "categoryIds": [
    "language",
@@ -7217,7 +7207,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "raccourcir"
+   "to-shorten"
   ],
   "categoryIds": [
    "language",
@@ -7243,7 +7233,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "souhaiter"
+   "to-wish"
   ],
   "categoryIds": [
    "language",
@@ -7269,7 +7259,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "epancher"
+   "to-pour-out"
   ],
   "categoryIds": [
    "language",
@@ -7320,7 +7310,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "andorre-la-vieille"
+   "andorra-la-vella"
   ],
   "categoryIds": [
    "geography"
@@ -7345,7 +7335,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "beyrouth"
+   "beirut"
   ],
   "categoryIds": [
    "geography"
@@ -7395,7 +7385,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "bucarest"
+   "bucharest"
   ],
   "categoryIds": [
    "geography"
@@ -7445,7 +7435,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "lisbonne"
+   "lisbon"
   ],
   "categoryIds": [
    "geography"
@@ -7545,7 +7535,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "singapour"
+   "singapore"
   ],
   "categoryIds": [
    "arts",
@@ -7572,7 +7562,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "sucre"
+   "sugar"
   ],
   "categoryIds": [
    "geography"
@@ -7597,7 +7587,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "varsovie"
+   "warsaw"
   ],
   "categoryIds": [
    "geography"
@@ -7622,7 +7612,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "arrete-ton-char"
+   "stop-your-chariot"
   ],
   "categoryIds": [
    "language",
@@ -7648,7 +7638,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "avoir-du-coeur-au-ventre"
+   "to-have-heart-in-the-belly"
   ],
   "categoryIds": [
    "language",
@@ -7674,7 +7664,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "avoir-un-chat-dans-la-gorge"
+   "to-have-a-cat-in-the-throat"
   ],
   "categoryIds": [
    "language",
@@ -7700,7 +7690,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "bete-comme-ses-pieds"
+   "dumb-as-his-feet"
   ],
   "categoryIds": [
    "language",
@@ -7726,7 +7716,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "cest-pas-la-mer-a-boire"
+   "its-not-the-sea-to-drink"
   ],
   "categoryIds": [
    "language",
@@ -7752,7 +7742,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "couter-les-yeux-de-la-tete"
+   "to-cost-the-eyes-out-of-ones-head"
   ],
   "categoryIds": [
    "language",
@@ -7778,7 +7768,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "devorer-des-yeux"
+   "to-devour-with-ones-eyes"
   ],
   "categoryIds": [
    "language",
@@ -7804,7 +7794,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "filer-a-langlaise"
+   "to-slip-away-english-style"
   ],
   "categoryIds": [
    "language",
@@ -7830,7 +7820,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "jeter-un-oeil"
+   "to-have-a-look"
   ],
   "categoryIds": [
    "language",
@@ -7856,7 +7846,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "lhabit-ne-fait-pas-le-moine"
+   "the-habit-does-not-make-the-monk"
   ],
   "categoryIds": [
    "language",
@@ -7882,7 +7872,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "la-goutte-qui-fait-deborder-le-vase"
+   "the-drop-that-makes-the-vase-overflow"
   ],
   "categoryIds": [
    "language",
@@ -7908,7 +7898,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "laver-son-linge-sale-en-famille"
+   "to-wash-ones-dirty-laundry-among-the-family"
   ],
   "categoryIds": [
    "language",
@@ -7934,7 +7924,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "le-jeu-en-vaut-la-chandelle"
+   "the-game-is-worth-the-candle"
   ],
   "categoryIds": [
    "language",
@@ -7960,7 +7950,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "le-silence-est-dor"
+   "silence-is-golden"
   ],
   "categoryIds": [
    "language",
@@ -7986,7 +7976,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "mettre-les-bouchees-doubles"
+   "to-double-down"
   ],
   "categoryIds": [
    "language",
@@ -8012,7 +8002,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "mieux-vaut-rire-que-pleurer"
+   "better-to-laugh-than-to-cry"
   ],
   "categoryIds": [
    "language",
@@ -8038,7 +8028,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "ne-pas-y-aller-par-quatre-chemins"
+   "not-to-beat-around-the-bush"
   ],
   "categoryIds": [
    "language",
@@ -8064,7 +8054,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "pas-de-quoi-fouetter-un-chat"
+   "nothing-to-make-a-fuss-about"
   ],
   "categoryIds": [
    "language",
@@ -8090,7 +8080,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "avoir-les-yeux-plus-gros-que-le-ventre"
+   "to-have-eyes-bigger-than-the-stomach"
   ],
   "categoryIds": [
    "language",
@@ -8118,7 +8108,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "poser-un-lapin"
+   "to-stand-someone-up"
   ],
   "categoryIds": [
    "language",
@@ -8144,7 +8134,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "quand-les-poules-auront-des-dents"
+   "when-hens-have-teeth"
   ],
   "categoryIds": [
    "language",
@@ -8170,7 +8160,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "qui-dort-dine"
+   "he-who-sleeps-dines"
   ],
   "categoryIds": [
    "language",
@@ -8196,7 +8186,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "qui-va-piano-va-sano"
+   "he-who-goes-slowly-goes-safely"
   ],
   "categoryIds": [
    "language",
@@ -8222,7 +8212,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "raconter-des-salades"
+   "to-tell-tall-tales"
   ],
   "categoryIds": [
    "language",
@@ -8248,7 +8238,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "sans-queue-ni-tete"
+   "without-rhyme-or-reason"
   ],
   "categoryIds": [
    "language",
@@ -8274,7 +8264,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "sauter-du-coq-a-lane"
+   "to-jump-from-one-subject-to-another"
   ],
   "categoryIds": [
    "language",
@@ -8300,7 +8290,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "se-faire-rouler-dans-la-farine"
+   "to-be-duped"
   ],
   "categoryIds": [
    "language",
@@ -8326,7 +8316,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "se-meler-de-ses-oignons"
+   "to-mind-your-own-business"
   ],
   "categoryIds": [
    "language",
@@ -8353,7 +8343,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "tire-a-quatre-epingles"
+   "pinned-up-with-four-pins"
   ],
   "categoryIds": [
    "language",
@@ -8379,7 +8369,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "tomber-dans-les-pommes"
+   "to-fall-in-the-apples"
   ],
   "categoryIds": [
    "language",
@@ -8405,7 +8395,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "tourner-autour-du-pot"
+   "to-go-around-the-pot"
   ],
   "categoryIds": [
    "language",
@@ -8431,7 +8421,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "une-faim-de-loup"
+   "a-wolfs-hunger"
   ],
   "categoryIds": [
    "language",
@@ -8457,7 +8447,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "etre-haut-comme-trois-pommes"
+   "to-be-three-apples-high"
   ],
   "categoryIds": [
    "language",
@@ -8508,7 +8498,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "lappel-de-la-foret"
+   "the-call-of-the-wild"
   ],
   "categoryIds": [
    "literature"
@@ -8533,7 +8523,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "lodyssee"
+   "the-odyssey"
   ],
   "categoryIds": [
    "literature"
@@ -8558,7 +8548,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "le-decameron"
+   "the-decameron"
   ],
   "categoryIds": [
    "literature"
@@ -8583,7 +8573,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "le-meilleur-des-mondes"
+   "brave-new-world"
   ],
   "categoryIds": [
    "literature"
@@ -8608,7 +8598,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "les-mille-et-une-nuits"
+   "one-thousand-and-one-nights"
   ],
   "categoryIds": [
    "literature"
@@ -8681,7 +8671,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "les-quatre-filles-du-docteur-march"
+   "little-women"
   ],
   "categoryIds": [
    "literature"
@@ -8707,7 +8697,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "orgueil-et-prejuges"
+   "pride-and-prejudice"
   ],
   "categoryIds": [
    "literature"
@@ -8751,7 +8741,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "pour-qui-sonne-le-glas"
+   "for-whom-the-bell-tolls"
   ],
   "categoryIds": [
    "literature"
@@ -8776,7 +8766,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "a-la-recherche-du-temps-perdu"
+   "in-search-of-lost-time"
   ],
   "categoryIds": [
    "literature"
@@ -8801,7 +8791,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "cyclope"
+   "cyclops"
   ],
   "categoryIds": [
    "puzzles"
@@ -8826,7 +8816,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "grand-prix-de-formule-1"
+   "formula-one-grand-prix"
   ],
   "categoryIds": [
    "puzzles"
@@ -8878,7 +8868,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "moufette"
+   "skunk"
   ],
   "categoryIds": [
    "puzzles"
@@ -8903,7 +8893,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "panthere"
+   "panther"
   ],
   "categoryIds": [
    "puzzles"
@@ -8928,7 +8918,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "pharaon"
+   "pharaoh"
   ],
   "categoryIds": [
    "puzzles"
@@ -8953,7 +8943,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "ordinateur"
+   "computer"
   ],
   "categoryIds": [
    "puzzles"
@@ -8978,7 +8968,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "shampoing"
+   "shampoo"
   ],
   "categoryIds": [
    "puzzles"
@@ -9004,7 +8994,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "arc-en-ciel-fictional-character"
+   "rainbow"
   ],
   "categoryIds": [
    "puzzles"
@@ -9029,7 +9019,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "ascenseur"
+   "elevator"
   ],
   "categoryIds": [
    "puzzles"
@@ -9054,7 +9044,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "cafe-au-lait"
+   "coffee-with-milk"
   ],
   "categoryIds": [
    "puzzles"
@@ -9079,7 +9069,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "caravane"
+   "caravan"
   ],
   "categoryIds": [
    "puzzles"
@@ -9104,7 +9094,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "carnaval"
+   "carnival"
   ],
   "categoryIds": [
    "puzzles"
@@ -9129,7 +9119,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "champignon"
+   "mushroom"
   ],
   "categoryIds": [
    "puzzles"
@@ -9154,7 +9144,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "gribouillis"
+   "scribble"
   ],
   "categoryIds": [
    "puzzles"
@@ -9179,7 +9169,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "immeuble"
+   "building"
   ],
   "categoryIds": [
    "puzzles"
@@ -9229,7 +9219,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "pierre"
+   "stone"
   ],
   "categoryIds": [
    "puzzles"
@@ -9254,7 +9244,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "avoir-les-deux-pieds-dans-la-meme-bottine"
+   "to-have-both-feet-in-the-same-boot"
   ],
   "categoryIds": [
    "language",
@@ -9280,7 +9270,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "capote"
+   "capsized"
   ],
   "categoryIds": [
    "language",
@@ -9306,7 +9296,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "dispendieux"
+   "expensive"
   ],
   "categoryIds": [
    "language",
@@ -9332,7 +9322,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "lache-pas-la-patate"
+   "dont-let-go-of-the-potato"
   ],
   "categoryIds": [
    "language",
@@ -9412,7 +9402,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "pas-de-chicanes-dans-la-cabane"
+   "no-quarrels-in-the-cabin"
   ],
   "categoryIds": [
    "language",
@@ -9438,7 +9428,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "sacrer-son-camp"
+   "to-clear-off"
   ],
   "categoryIds": [
    "language",
@@ -9464,7 +9454,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "se-dorer-la-couenne-au-soleil"
+   "to-bask-in-the-sun"
   ],
   "categoryIds": [
    "language",
@@ -9491,7 +9481,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "se-faire-passer-un-sapin"
+   "to-get-a-telling-off"
   ],
   "categoryIds": [
    "language",
@@ -9517,7 +9507,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "tire-toi-une-buche"
+   "pull-up-a-log"
   ],
   "categoryIds": [
    "language",
@@ -9544,7 +9534,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "tomber-des-clous"
+   "to-fall-from-the-nails"
   ],
   "categoryIds": [
    "language",
@@ -9570,7 +9560,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "etre-dans-les-patates"
+   "to-be-in-the-potatoes"
   ],
   "categoryIds": [
    "language",
@@ -9596,7 +9586,7 @@
    "Langue française"
   ],
   "subjectIds": [
-   "etre-vite-sur-ses-patins"
+   "to-be-quick-on-ones-skates"
   ],
   "categoryIds": [
    "language",
@@ -9647,7 +9637,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "ho-chi-minh-ville"
+   "ho-chi-minh-city"
   ],
   "categoryIds": [
    "geography"
@@ -9797,7 +9787,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "le-chant-choral"
+   "choral-singing"
   ],
   "categoryIds": [
    "cinema"
@@ -9946,9 +9936,7 @@
   "topics": [
    "Cinéma"
   ],
-  "subjectIds": [
-   "le-quebec-et-lontario"
-  ],
+  "subjectIds": [],
   "categoryIds": [
    "cinema"
   ],
@@ -9973,7 +9961,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "lalgerie"
+   "algeria"
   ],
   "categoryIds": [
    "cinema"
@@ -10093,7 +10081,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "un-poisson-clown"
+   "a-clownfish"
   ],
   "categoryIds": [
    "cinema",
@@ -10203,7 +10191,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "poudlard"
+   "hogwarts"
   ],
   "categoryIds": [
    "cinema"
@@ -10266,7 +10254,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "frodon"
+   "frodo-baggins"
   ],
   "categoryIds": [
    "cinema"
@@ -10429,7 +10417,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "un-sabre-laser"
+   "a-lightsaber"
   ],
   "categoryIds": [
    "cinema"
@@ -10456,7 +10444,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "pandora"
+   "pandora-fictional-place"
   ],
   "categoryIds": [
    "cinema"
@@ -10825,7 +10813,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "une-toupie"
+   "a-spinning-top"
   ],
   "categoryIds": [
    "cinema"
@@ -10885,7 +10873,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "lempire-romain"
+   "roman-empire"
   ],
   "categoryIds": [
    "cinema"
@@ -11095,7 +11083,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "wallace-et-gromit-le-mystere-du-lapin-garou"
+   "wallace-and-gromit-the-curse-of-the-were-rabbit"
   ],
   "categoryIds": [
    "cinema"
@@ -11215,7 +11203,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "les-invasions-barbares"
+   "the-barbarian-invasions"
   ],
   "categoryIds": [
    "cinema"
@@ -11491,7 +11479,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "le-fabuleux-destin-damelie-poulain"
+   "amelie"
   ],
   "categoryIds": [
    "cinema"
@@ -11523,7 +11511,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "pirates-des-caraibes-la-malediction-du-black-pearl"
+   "pirates-of-the-caribbean-the-curse-of-the-black-pearl"
   ],
   "categoryIds": [
    "cinema"
@@ -11556,7 +11544,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "les-puritains-du-massachusetts-au-xviie-siecle"
+   "the-puritans-of-massachusetts-in-the-17th-century"
   ],
   "categoryIds": [
    "literature"
@@ -11616,7 +11604,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "bruler-les-livres-interdits-et-les-maisons-qui-en-abritent"
+   "burning-forbidden-books-and-the-houses-that-shelter-them"
   ],
   "categoryIds": [
    "literature"
@@ -11789,7 +11777,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "un-grand-marlin"
+   "a-large-marlin"
   ],
   "categoryIds": [
    "literature"
@@ -11849,7 +11837,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "le-maccarthysme-et-la-chasse-aux-communistes"
+   "mccarthyism-and-the-hunt-for-communists"
   ],
   "categoryIds": [
    "literature"
@@ -11878,9 +11866,7 @@
   "topics": [
    "Littérature"
   ],
-  "subjectIds": [
-   "londres-et-paris"
-  ],
+  "subjectIds": [],
   "categoryIds": [
    "literature"
   ],
@@ -11939,7 +11925,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "les-carpates"
+   "carpathian-mountains"
   ],
   "categoryIds": [
    "literature"
@@ -12029,7 +12015,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "le-pole-nord"
+   "the-north-pole"
   ],
   "categoryIds": [
    "literature"
@@ -12329,7 +12315,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "la-creature"
+   "the-creature"
   ],
   "categoryIds": [
    "literature"
@@ -12359,7 +12345,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "frodon-sacquet"
+   "frodo-baggins"
   ],
   "categoryIds": [
    "literature"
@@ -12485,7 +12471,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "notre-dame-de-paris-building-or-site"
+   "notre-dame-de-paris"
   ],
   "categoryIds": [
    "literature"
@@ -12515,7 +12501,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "la-mort-de-sa-mere"
+   "the-death-of-his-mother"
   ],
   "categoryIds": [
    "literature"
@@ -12545,7 +12531,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "a-la-recherche-du-temps-perdu"
+   "in-search-of-lost-time"
   ],
   "categoryIds": [
    "literature"
@@ -12605,7 +12591,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "le-palais-garnier"
+   "palais-garnier"
   ],
   "categoryIds": [
    "literature"
@@ -12635,7 +12621,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "le-rouge-et-le-noir"
+   "the-red-and-the-black"
   ],
   "categoryIds": [
    "literature"
@@ -12665,7 +12651,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "les-mines-de-charbon"
+   "coal-mines"
   ],
   "categoryIds": [
    "literature"
@@ -12736,7 +12722,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "la-comedie-humaine"
+   "the-human-comedy"
   ],
   "categoryIds": [
    "literature"
@@ -12766,7 +12752,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "la-philosophie-feministe"
+   "feminist-philosophy"
   ],
   "categoryIds": [
    "literature"
@@ -12866,7 +12852,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "le-vol-dun-pain-pour-nourrir-la-famille-de-sa-soeur"
+   "stealing-a-loaf-of-bread-to-feed-his-sisters-family"
   ],
   "categoryIds": [
    "literature"
@@ -12956,7 +12942,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "le-renard"
+   "fox"
   ],
   "categoryIds": [
    "literature"
@@ -13106,7 +13092,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "platon"
+   "plato"
   ],
   "categoryIds": [
    "history"
@@ -13135,7 +13121,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "delphes"
+   "delphi"
   ],
   "categoryIds": [
    "history"
@@ -13164,7 +13150,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "alexandre-le-grand"
+   "alexander-the-great"
   ],
   "categoryIds": [
    "history"
@@ -13205,7 +13191,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "lacropole-dathenes"
+   "acropolis-of-athens"
   ],
   "categoryIds": [
    "history"
@@ -13234,7 +13220,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "socrate"
+   "socrates"
   ],
   "categoryIds": [
    "history"
@@ -13263,7 +13249,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "thucydide"
+   "thucydides"
   ],
   "categoryIds": [
    "history"
@@ -13292,7 +13278,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "hippocrate"
+   "hippocrates"
   ],
   "categoryIds": [
    "history"
@@ -13321,7 +13307,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "diogene-de-sinope"
+   "diogenes"
   ],
   "categoryIds": [
    "history"
@@ -13379,7 +13365,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "aristote"
+   "aristotle"
   ],
   "categoryIds": [
    "history"
@@ -13619,7 +13605,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "le-vieil-homme-et-la-mer"
+   "the-old-man-and-the-sea"
   ],
   "categoryIds": [
    "literature"
@@ -13855,7 +13841,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "alice-au-pays-des-merveilles"
+   "alices-adventures-in-wonderland"
   ],
   "categoryIds": [
    "literature"
@@ -13886,7 +13872,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "le-petit-prince"
+   "the-little-prince"
   ],
   "categoryIds": [
    "literature"
@@ -14018,7 +14004,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "le-comte-de-monte-cristo"
+   "the-count-of-monte-cristo"
   ],
   "categoryIds": [
    "literature"
@@ -14098,7 +14084,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "dionysos"
+   "dionysus"
   ],
   "categoryIds": [
    "mythology"
@@ -14137,7 +14123,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "dedale"
+   "daedalus"
   ],
   "categoryIds": [
    "mythology"
@@ -14278,7 +14264,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "meduse"
+   "medusa-fictional-character"
   ],
   "categoryIds": [
    "mythology"
@@ -14313,7 +14299,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "le-bouclier-dachille"
+   "shield-of-achilles"
   ],
   "categoryIds": [
    "mythology"
@@ -14342,7 +14328,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "persee"
+   "perseus"
   ],
   "categoryIds": [
    "mythology"
@@ -14371,7 +14357,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "achille"
+   "achilles"
   ],
   "categoryIds": [
    "mythology"
@@ -14441,7 +14427,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "mars"
+   "mars-deity"
   ],
   "categoryIds": [
    "mythology"
@@ -14482,7 +14468,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "junon"
+   "juno"
   ],
   "categoryIds": [
    "mythology"
@@ -14511,7 +14497,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "vulcain"
+   "vulcan"
   ],
   "categoryIds": [
    "mythology"
@@ -14569,7 +14555,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "enee"
+   "aeneas"
   ],
   "categoryIds": [
    "mythology"
@@ -14604,7 +14590,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "romulus-et-remus"
+   "romulus-and-remus"
   ],
   "categoryIds": [
    "mythology"
@@ -14633,7 +14619,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "diane"
+   "diana"
   ],
   "categoryIds": [
    "mythology"
@@ -14726,7 +14712,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-colonne-trajane"
+   "trajans-column"
   ],
   "categoryIds": [
    "history"
@@ -14755,7 +14741,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "pantheon-rome"
+   "pantheon"
   ],
   "categoryIds": [
    "arts",
@@ -14786,7 +14772,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "auguste"
+   "augustus"
   ],
   "categoryIds": [
    "history"
@@ -14873,7 +14859,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "caton-le-jeune"
+   "cato-the-younger"
   ],
   "categoryIds": [
    "history"
@@ -14902,7 +14888,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "antonin-le-pieux"
+   "antoninus-pius"
   ],
   "categoryIds": [
    "history"
@@ -14931,7 +14917,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "buste-darles-presume-representer-jules-cesar"
+   "julius-caesar"
   ],
   "categoryIds": [
    "history"
@@ -15784,7 +15770,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "addis-abeba"
+   "addis-ababa"
   ],
   "categoryIds": [
    "geography"
@@ -15835,7 +15821,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "kaboul"
+   "kabul"
   ],
   "categoryIds": [
    "geography"
@@ -15961,7 +15947,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "apennins"
+   "apennine-mountains"
   ],
   "categoryIds": [
    "geography"
@@ -16021,7 +16007,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "oural"
+   "ural-mountains"
   ],
   "categoryIds": [
    "geography"
@@ -16051,7 +16037,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "montagnes-rocheuses"
+   "rocky-mountains"
   ],
   "categoryIds": [
    "geography"
@@ -16172,7 +16158,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "desert-des-mojaves"
+   "mojave-desert"
   ],
   "categoryIds": [
    "nature"
@@ -16202,7 +16188,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "desert-datacama"
+   "atacama-desert"
   ],
   "categoryIds": [
    "nature"
@@ -16232,7 +16218,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "desert-de-gobi"
+   "gobi-desert"
   ],
   "categoryIds": [
    "nature"
@@ -16262,7 +16248,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "desert-darabie"
+   "arabian-desert"
   ],
   "categoryIds": [
    "nature"
@@ -16292,7 +16278,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "mer-caspienne"
+   "caspian-sea"
   ],
   "categoryIds": [
    "nature"
@@ -16322,7 +16308,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "lac-michigan"
+   "lake-michigan"
   ],
   "categoryIds": [
    "nature"
@@ -16352,7 +16338,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "tigre"
+   "tigris"
   ],
   "categoryIds": [
    "geography"
@@ -16382,7 +16368,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-nil"
+   "nile"
   ],
   "categoryIds": [
    "geography"
@@ -16455,7 +16441,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "tibre"
+   "tiber"
   ],
   "categoryIds": [
    "geography"
@@ -16485,7 +16471,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "tamise"
+   "thames"
   ],
   "categoryIds": [
    "geography"
@@ -16635,7 +16621,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "huangpu"
+   "huangpu-river"
   ],
   "categoryIds": [
    "geography"
@@ -16665,7 +16651,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "tage"
+   "tagus"
   ],
   "categoryIds": [
    "geography"
@@ -16815,7 +16801,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "sicile"
+   "sicily"
   ],
   "categoryIds": [
    "geography"
@@ -16845,7 +16831,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "mer-du-nord"
+   "north-sea"
   ],
   "categoryIds": [
    "geography"
@@ -16875,7 +16861,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "lac-victoria"
+   "lake-victoria"
   ],
   "categoryIds": [
    "geography"
@@ -16936,7 +16922,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "vesuve"
+   "mount-vesuvius"
   ],
   "categoryIds": [
    "geography"
@@ -16966,7 +16952,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "montagne-de-la-table"
+   "table-mountain"
   ],
   "categoryIds": [
    "geography"
@@ -17146,7 +17132,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "antietam"
+   "battle-of-antietam"
   ],
   "categoryIds": [
    "history"
@@ -17226,7 +17212,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-chemin-de-fer-clandestin"
+   "underground-railroad"
   ],
   "categoryIds": [
    "history"
@@ -17256,7 +17242,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-fabrication-et-la-vente-de-boissons-alcoolisees"
+   "the-manufacture-and-sale-of-alcoholic-beverages-for-consumption"
   ],
   "categoryIds": [
    "history"
@@ -17286,7 +17272,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-convention-de-seneca-falls"
+   "seneca-falls-convention"
   ],
   "categoryIds": [
    "history"
@@ -17316,7 +17302,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-grande-depression"
+   "great-depression"
   ],
   "categoryIds": [
    "history"
@@ -17464,7 +17450,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "gaule"
+   "gaul"
   ],
   "categoryIds": [
    "history"
@@ -17524,7 +17510,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "gothique"
+   "gothic-architecture"
   ],
   "categoryIds": [
    "arts",
@@ -17556,7 +17542,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-sorbonne"
+   "sorbonne"
   ],
   "categoryIds": [
    "history"
@@ -17586,7 +17572,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "une-epee-pouvant-etre-maniee-a-une-ou-deux-mains"
+   "a-sword-that-can-be-wielded-with-one-or-two-hands"
   ],
   "categoryIds": [
    "history"
@@ -17616,7 +17602,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-loire"
+   "loire"
   ],
   "categoryIds": [
    "history"
@@ -17646,7 +17632,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "des-animaux"
+   "animals"
   ],
   "categoryIds": [
    "history"
@@ -17676,7 +17662,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-peste-noire"
+   "black-death"
   ],
   "categoryIds": [
    "history"
@@ -17706,7 +17692,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "les-lois-somptuaires"
+   "sumptuary-laws"
   ],
   "categoryIds": [
    "history"
@@ -17736,7 +17722,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-palais-de-la-cite"
+   "palais-de-la-cite"
   ],
   "categoryIds": [
    "history"
@@ -17766,7 +17752,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "les-communautes-de-metiers"
+   "trade-guilds"
   ],
   "categoryIds": [
    "history"
@@ -17796,7 +17782,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-dime"
+   "tithe"
   ],
   "categoryIds": [
    "history"
@@ -17886,7 +17872,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-venalite-des-offices"
+   "venality-of-offices"
   ],
   "categoryIds": [
    "history"
@@ -17946,7 +17932,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "leonard-de-vinci"
+   "leonardo-da-vinci"
   ],
   "categoryIds": [
    "arts",
@@ -17977,7 +17963,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "catherine-de-medicis"
+   "catherine-de-medici"
   ],
   "categoryIds": [
    "history"
@@ -18007,7 +17993,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "chenonceau"
+   "chateau-de-chenonceau"
   ],
   "categoryIds": [
    "history"
@@ -18037,7 +18023,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-louvre"
+   "louvre"
   ],
   "categoryIds": [
    "arts",
@@ -18068,7 +18054,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "marignan"
+   "battle-of-marignano"
   ],
   "categoryIds": [
    "history"
@@ -18098,7 +18084,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-congres-de-vienne"
+   "congress-of-vienna"
   ],
   "categoryIds": [
    "history"
@@ -18128,7 +18114,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "linde"
+   "india"
   ],
   "categoryIds": [
    "history"
@@ -18158,7 +18144,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-canal-de-suez"
+   "suez-canal"
   ],
   "categoryIds": [
    "history"
@@ -18188,7 +18174,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "occuper-effectivement-le-territoire"
+   "effectively-occupying-the-territory"
   ],
   "categoryIds": [
    "history"
@@ -18218,7 +18204,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "les-guerres-de-lopium"
+   "opium-wars"
   ],
   "categoryIds": [
    "history"
@@ -18278,7 +18264,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-revolte-des-taiping"
+   "taiping-rebellion"
   ],
   "categoryIds": [
    "history"
@@ -18338,7 +18324,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-societe-des-nations"
+   "league-of-nations"
   ],
   "categoryIds": [
    "history"
@@ -18368,7 +18354,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-projet-manhattan"
+   "manhattan-project"
   ],
   "categoryIds": [
    "history"
@@ -18398,7 +18384,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-partition-de-linde"
+   "the-partition-of-india"
   ],
   "categoryIds": [
    "history"
@@ -18428,7 +18414,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "lech-walesa"
+   "lech-wa-esa"
   ],
   "categoryIds": [
    "history"
@@ -18458,7 +18444,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-bataille-de-verdun"
+   "battle-of-verdun"
   ],
   "categoryIds": [
    "history"
@@ -18488,7 +18474,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-plan-marshall"
+   "marshall-plan"
   ],
   "categoryIds": [
    "history"
@@ -18518,7 +18504,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "iouri-gagarine"
+   "yuri-gagarin"
   ],
   "categoryIds": [
    "history"
@@ -18548,7 +18534,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-glasnost"
+   "glasnost"
   ],
   "categoryIds": [
    "history"
@@ -18578,7 +18564,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "legypte-antique"
+   "ancient-egypt"
   ],
   "categoryIds": [
    "history"
@@ -18609,7 +18595,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "gutenberg"
+   "johannes-gutenberg"
   ],
   "categoryIds": [
    "history"
@@ -18639,7 +18625,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-revolution-francaise"
+   "french-revolution"
   ],
   "categoryIds": [
    "history"
@@ -18757,7 +18743,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "le-corail"
+   "coral"
   ],
   "categoryIds": [
    "nature"
@@ -18782,7 +18768,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "lorque"
+   "orca"
   ],
   "categoryIds": [
    "nature"
@@ -18808,7 +18794,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "le-requin"
+   "shark"
   ],
   "categoryIds": [
    "nature"
@@ -18916,7 +18902,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "une"
+   "one"
   ],
   "categoryIds": [
    "nature"
@@ -18941,7 +18927,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "lelephant"
+   "elephant"
   ],
   "categoryIds": [
    "nature"
@@ -18977,7 +18963,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "lours-polaire"
+   "polar-bear"
   ],
   "categoryIds": [
    "nature"
@@ -19002,7 +18988,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "milou"
+   "snowy"
   ],
   "categoryIds": [
    "literature",
@@ -19145,7 +19131,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "capitaine-haddock"
+   "captain-haddock"
   ],
   "categoryIds": [
    "literature",
@@ -19206,7 +19192,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "la-guitare"
+   "guitar"
   ],
   "categoryIds": [
    "music"
@@ -19328,7 +19314,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "tchaikovski"
+   "tchaikovsky"
   ],
   "categoryIds": [
    "music"
@@ -19434,7 +19420,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "les-cordes"
+   "strings"
   ],
   "categoryIds": [
    "music"
@@ -19460,7 +19446,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "jean-sebastien-bach"
+   "johann-sebastian-bach"
   ],
   "categoryIds": [
    "music"
@@ -19511,7 +19497,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "boucle-dor"
+   "goldilocks"
   ],
   "categoryIds": [
    "folklore"
@@ -19585,7 +19571,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "petit-jean"
+   "little-john"
   ],
   "categoryIds": [
    "folklore"
@@ -19610,7 +19596,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "tom-pouce"
+   "tom-thumb"
   ],
   "categoryIds": [
    "folklore"
@@ -19635,7 +19621,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "le-petit-chaperon-rouge"
+   "little-red-riding-hood"
   ],
   "categoryIds": [
    "folklore"
@@ -19695,7 +19681,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "la-fee-marraine"
+   "fairy-godmother"
   ],
   "categoryIds": [
    "folklore"
@@ -19721,7 +19707,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "le-petit-poucet"
+   "hop-o-my-thumb"
   ],
   "categoryIds": [
    "folklore"
@@ -19756,7 +19742,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "peau-dane"
+   "donkeyskin"
   ],
   "categoryIds": [
    "folklore"
@@ -19806,7 +19792,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "une-baguette"
+   "a-baguette"
   ],
   "categoryIds": [
    "food"
@@ -19832,7 +19818,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "le-tiramisu"
+   "tiramisu"
   ],
   "categoryIds": [
    "food"
@@ -19875,7 +19861,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "le-sirop-derable"
+   "maple-syrup"
   ],
   "categoryIds": [
    "food"
@@ -19900,7 +19886,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "le-couscous"
+   "couscous"
   ],
   "categoryIds": [
    "food"
@@ -19936,7 +19922,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "la-feve-de-cacao"
+   "cocoa-bean"
   ],
   "categoryIds": [
    "food"
@@ -19962,7 +19948,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "une-crepe"
+   "a-crepe"
   ],
   "categoryIds": [
    "food"
@@ -19987,7 +19973,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "le-macaron"
+   "macaron"
   ],
   "categoryIds": [
    "food"
@@ -20023,7 +20009,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "le-mochi"
+   "mochi"
   ],
   "categoryIds": [
    "food"
@@ -20228,7 +20214,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "deuxieme"
+   "second"
   ],
   "categoryIds": [
    "puzzles"
@@ -20274,7 +20260,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "goat-portrait"
+   "goat"
   ],
   "categoryIds": [
    "nature",
@@ -20300,7 +20286,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "son-fils"
+   "his-son"
   ],
   "categoryIds": [
    "puzzles"
@@ -20350,7 +20336,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "8-jours"
+   "8-days"
   ],
   "categoryIds": [
    "puzzles"
@@ -20378,7 +20364,7 @@
    "Personnages Disney"
   ],
   "subjectIds": [
-   "cinderella"
+   "cinderella-fictional-character"
   ],
   "categoryIds": [
    "cinema",
@@ -20575,7 +20561,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "christophe-colomb"
+   "christopher-columbus"
   ],
   "categoryIds": [
    "history"
@@ -20600,7 +20586,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "vasco-de-gama"
+   "vasco-da-gama"
   ],
   "categoryIds": [
    "history"
@@ -20751,7 +20737,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "lantarctique"
+   "antarctica"
   ],
   "categoryIds": [
    "geography"
@@ -20788,7 +20774,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "la-mediterranee"
+   "mediterranean-sea"
   ],
   "categoryIds": [
    "geography"
@@ -20814,7 +20800,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-nil"
+   "nile"
   ],
   "categoryIds": [
    "geography"
@@ -20839,7 +20825,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "lequateur"
+   "ecuador"
   ],
   "categoryIds": [
    "geography"
@@ -20864,7 +20850,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "sydney-opera-house-building-or-site"
+   "sydney-opera-house"
   ],
   "categoryIds": [
    "geography"
@@ -20900,7 +20886,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "colosseum-building-or-site"
+   "colosseum"
   ],
   "categoryIds": [
    "geography"
@@ -20945,7 +20931,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "lisbonne"
+   "lisbon"
   ],
   "categoryIds": [
    "geography"
@@ -21056,7 +21042,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "saint-marin"
+   "san-marino"
   ],
   "categoryIds": [
    "geography"
@@ -21203,7 +21189,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "le-chateau-ambulant"
+   "howls-moving-castle"
   ],
   "categoryIds": [
    "cinema"
@@ -21256,7 +21242,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-mont-rushmore"
+   "mount-rushmore"
   ],
   "categoryIds": [
    "history"
@@ -21454,7 +21440,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "ledit-de-nantes"
+   "edict-of-nantes"
   ],
   "categoryIds": [
    "history"
@@ -21527,7 +21513,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-mur-de-berlin"
+   "berlin-wall"
   ],
   "categoryIds": [
    "history"
@@ -21553,7 +21539,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "lonu"
+   "the-un"
   ],
   "categoryIds": [
    "history"
@@ -21663,7 +21649,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "un-papillon"
+   "a-butterfly"
   ],
   "categoryIds": [
    "nature"
@@ -21689,7 +21675,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "la-cigale"
+   "cicada"
   ],
   "categoryIds": [
    "nature"
@@ -21714,7 +21700,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "le-phasme"
+   "stick-insect"
   ],
   "categoryIds": [
    "nature"
@@ -21750,7 +21736,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "la-luciole"
+   "firefly"
   ],
   "categoryIds": [
    "nature"
@@ -21775,7 +21761,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "un-accordeon"
+   "an-accordion"
   ],
   "categoryIds": [
    "music"
@@ -21833,7 +21819,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "la-guitare"
+   "guitar"
   ],
   "categoryIds": [
    "music"
@@ -21879,7 +21865,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "un-archet"
+   "a-bow"
   ],
   "categoryIds": [
    "music"
@@ -21904,7 +21890,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "une-batterie"
+   "a-drum-kit"
   ],
   "categoryIds": [
    "music"
@@ -21929,7 +21915,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "un-harmonica"
+   "a-harmonica"
   ],
   "categoryIds": [
    "music"
@@ -21954,7 +21940,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "le-canadarm"
+   "canadarm"
   ],
   "categoryIds": [
    "science"
@@ -22133,7 +22119,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "le-scat"
+   "scat-singing"
   ],
   "categoryIds": [
    "music"
@@ -22307,7 +22293,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "la-tarasque"
+   "tarasque"
   ],
   "categoryIds": [
    "folklore"
@@ -22449,7 +22435,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "la-bete-du-gevaudan"
+   "beast-of-gevaudan"
   ],
   "categoryIds": [
    "folklore"
@@ -22485,7 +22471,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "les-korrigans"
+   "korrigans"
   ],
   "categoryIds": [
    "folklore"
@@ -22891,7 +22877,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "quatre"
+   "four"
   ],
   "categoryIds": [
    "puzzles"
@@ -22917,7 +22903,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "deux"
+   "two"
   ],
   "categoryIds": [
    "puzzles"
@@ -23282,7 +23268,7 @@
    "Super-héros"
   ],
   "subjectIds": [
-   "les-gardiens-de-la-galaxie"
+   "guardians-of-the-galaxy"
   ],
   "categoryIds": [
    "culture",
@@ -23308,7 +23294,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "le-roi-lion"
+   "the-lion-king"
   ],
   "categoryIds": [
    "music"
@@ -23372,7 +23358,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "la-reine-des-neiges"
+   "frozen"
   ],
   "categoryIds": [
    "music"
@@ -23493,7 +23479,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "les-felix"
+   "felix-awards"
   ],
   "categoryIds": [
    "music"
@@ -23613,7 +23599,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "thesee"
+   "theseus"
   ],
   "categoryIds": [
    "mythology"
@@ -23637,7 +23623,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "cerbere"
+   "cerberus"
   ],
   "categoryIds": [
    "mythology"
@@ -23661,7 +23647,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "le-phenix"
+   "phoenix-mythological-figure"
   ],
   "categoryIds": [
    "mythology"
@@ -23710,7 +23696,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "mercury"
+   "mercury-deity"
   ],
   "categoryIds": [
    "mythology"
@@ -23758,7 +23744,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "minerve"
+   "minerva"
   ],
   "categoryIds": [
    "mythology"
@@ -23817,7 +23803,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "cyclope"
+   "cyclops"
   ],
   "categoryIds": [
    "mythology"
@@ -23857,7 +23843,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "telemaque"
+   "telemachus"
   ],
   "categoryIds": [
    "mythology"
@@ -23916,7 +23902,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "homere"
+   "homer"
   ],
   "categoryIds": [
    "mythology"
@@ -23940,7 +23926,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "ostrich-close-up"
+   "ostrich"
   ],
   "categoryIds": [
    "nature"
@@ -24022,7 +24008,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "le-bec"
+   "beak"
   ],
   "categoryIds": [
    "nature"
@@ -24047,7 +24033,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "la-poule"
+   "hen"
   ],
   "categoryIds": [
    "nature"
@@ -24072,7 +24058,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "la-migration"
+   "migration"
   ],
   "categoryIds": [
    "nature"
@@ -24097,7 +24083,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "les-beatles"
+   "the-beatles"
   ],
   "categoryIds": [
    "music"
@@ -24277,7 +24263,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "du-ciel"
+   "of-the-sky"
   ],
   "categoryIds": [
    "folklore"
@@ -24410,7 +24396,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "le-rat-musque"
+   "muskrat"
   ],
   "categoryIds": [
    "folklore"
@@ -24435,7 +24421,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "lamerique-du-nord"
+   "north-america"
   ],
   "categoryIds": [
    "folklore"
@@ -24460,7 +24446,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "la-lune"
+   "moon"
   ],
   "categoryIds": [
    "science"
@@ -24496,7 +24482,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "le-fer"
+   "iron"
   ],
   "categoryIds": [
    "science"
@@ -24521,7 +24507,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "loxygene"
+   "oxygen"
   ],
   "categoryIds": [
    "science"
@@ -24546,7 +24532,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "levaporation"
+   "evaporation"
   ],
   "categoryIds": [
    "science"
@@ -24642,7 +24628,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "guenievre"
+   "guinevere"
   ],
   "categoryIds": [
    "folklore"
@@ -24716,7 +24702,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "perceval"
+   "percival"
   ],
   "categoryIds": [
    "folklore"
@@ -24793,7 +24779,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "la-baleine-bleue"
+   "blue-whale"
   ],
   "categoryIds": [
    "nature"
@@ -24835,7 +24821,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "aux-mammiferes"
+   "mammals"
   ],
   "categoryIds": [
    "nature"
@@ -24922,7 +24908,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "les-branchies"
+   "gills"
   ],
   "categoryIds": [
    "nature"
@@ -24998,7 +24984,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "le-kangourou"
+   "kangaroo"
   ],
   "categoryIds": [
    "nature"
@@ -25139,7 +25125,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "le-bambou"
+   "bamboo"
   ],
   "categoryIds": [
    "nature"
@@ -25217,7 +25203,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "panoramix"
+   "getafix"
   ],
   "categoryIds": [
    "literature",
@@ -25312,7 +25298,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "les-schtroumpfs-question-anchor"
+   "the-smurfs"
   ],
   "categoryIds": [
    "literature",
@@ -25343,7 +25329,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "gaston-lagaffe"
+   "gaston-lagaffe-fictional-character"
   ],
   "categoryIds": [
    "literature",
@@ -25601,7 +25587,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "le-piano"
+   "piano"
   ],
   "categoryIds": [
    "music"
@@ -25661,7 +25647,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "la-neuvieme"
+   "symphony-no-9"
   ],
   "categoryIds": [
    "music"
@@ -25739,7 +25725,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "la-maison-de-briques"
+   "the-brick-house"
   ],
   "categoryIds": [
    "folklore"
@@ -25769,7 +25755,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "robin-des-bois"
+   "robin-hood"
   ],
   "categoryIds": [
    "folklore"
@@ -25810,7 +25796,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "un-des-lits"
+   "one-of-the-beds"
   ],
   "categoryIds": [
    "folklore"
@@ -25881,7 +25867,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "les-bottes-de-sept-lieues"
+   "seven-league-boots"
   ],
   "categoryIds": [
    "folklore"
@@ -25911,7 +25897,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "barbe-bleue"
+   "bluebeard"
   ],
   "categoryIds": [
    "folklore"
@@ -25952,7 +25938,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "une-souris"
+   "a-mouse"
   ],
   "categoryIds": [
    "folklore"
@@ -26012,7 +25998,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "une-pizza"
+   "a-pizza"
   ],
   "categoryIds": [
    "food"
@@ -26060,7 +26046,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "lavocat"
+   "avocado"
   ],
   "categoryIds": [
    "food"
@@ -26090,7 +26076,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "la-poutine"
+   "poutine"
   ],
   "categoryIds": [
    "food"
@@ -26132,7 +26118,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "le-sushi"
+   "sushi"
   ],
   "categoryIds": [
    "food"
@@ -26175,7 +26161,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "le-pois-chiche"
+   "chickpea"
   ],
   "categoryIds": [
    "food"
@@ -26205,7 +26191,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "lamande"
+   "almond"
   ],
   "categoryIds": [
    "food"
@@ -26235,7 +26221,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "les-gousses-dune-orchidee"
+   "the-pods-of-an-orchid"
   ],
   "categoryIds": [
    "food"
@@ -26271,7 +26257,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "un-croissant"
+   "a-croissant"
   ],
   "categoryIds": [
    "food"
@@ -26318,7 +26304,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "un-taco"
+   "a-taco"
   ],
   "categoryIds": [
    "food"
@@ -26365,7 +26351,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "le-safran"
+   "saffron"
   ],
   "categoryIds": [
    "food"
@@ -26395,7 +26381,7 @@
    "Super-héros"
   ],
   "subjectIds": [
-   "la-chauve-souris"
+   "bat"
   ],
   "categoryIds": [
    "culture",
@@ -26488,7 +26474,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "celle-etiquetee-melange"
+   "the-one-labelled-mix"
   ],
   "categoryIds": [
    "puzzles"
@@ -26674,7 +26660,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "une-rose"
+   "a-rose"
   ],
   "categoryIds": [
    "cinema"
@@ -26704,7 +26690,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "un-tapis"
+   "a-rug"
   ],
   "categoryIds": [
    "cinema"
@@ -26734,7 +26720,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "un-elephant"
+   "elephant"
   ],
   "categoryIds": [
    "cinema"
@@ -26847,7 +26833,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "fernand-de-magellan"
+   "ferdinand-magellan"
   ],
   "categoryIds": [
    "history"
@@ -26877,7 +26863,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-pacifique"
+   "pacific-ocean"
   ],
   "categoryIds": [
    "geography"
@@ -26907,7 +26893,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-sahara"
+   "sahara"
   ],
   "categoryIds": [
    "geography"
@@ -26949,7 +26935,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "lamerique-du-sud"
+   "south-america"
   ],
   "categoryIds": [
    "geography"
@@ -26979,7 +26965,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "le-japon"
+   "japan"
   ],
   "categoryIds": [
    "geography"
@@ -27225,7 +27211,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "un-chat-bus"
+   "catbus"
   ],
   "categoryIds": [
    "cinema"
@@ -27255,7 +27241,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "un-poisson"
+   "a-fish"
   ],
   "categoryIds": [
    "cinema"
@@ -27285,7 +27271,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "kiki-la-petite-sorciere"
+   "kikis-delivery-service"
   ],
   "categoryIds": [
    "cinema"
@@ -27315,7 +27301,7 @@
    "Cinéma"
   ],
   "subjectIds": [
-   "des-cochons"
+   "pigs"
   ],
   "categoryIds": [
    "cinema"
@@ -27345,7 +27331,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "jeanne-darc"
+   "joan-of-arc"
   ],
   "categoryIds": [
    "history"
@@ -27397,7 +27383,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "francois-ier"
+   "francis-i-of-france"
   ],
   "categoryIds": [
    "history"
@@ -27438,7 +27424,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-bastille"
+   "bastille"
   ],
   "categoryIds": [
    "history"
@@ -27498,7 +27484,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "coccinella-septempunctata"
+   "seven-spot-ladybird"
   ],
   "categoryIds": [
    "nature"
@@ -27555,7 +27541,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "la-chenille"
+   "caterpillar"
   ],
   "categoryIds": [
    "nature"
@@ -27637,7 +27623,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "laraignee"
+   "spider"
   ],
   "categoryIds": [
    "nature"
@@ -27667,7 +27653,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "un-violon"
+   "a-violin"
   ],
   "categoryIds": [
    "music"
@@ -27715,7 +27701,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "le-piano"
+   "piano"
   ],
   "categoryIds": [
    "music"
@@ -27757,7 +27743,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "une-harpe"
+   "a-harp"
   ],
   "categoryIds": [
    "music"
@@ -27805,7 +27791,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "le-trombone"
+   "trombone"
   ],
   "categoryIds": [
    "music"
@@ -27835,7 +27821,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "la-flute-traversiere"
+   "transverse-flute"
   ],
   "categoryIds": [
    "music"
@@ -27908,7 +27894,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "la-trompette"
+   "trumpet"
   ],
   "categoryIds": [
    "music"
@@ -28009,7 +27995,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "un-saxophone"
+   "a-saxophone"
   ],
   "categoryIds": [
    "music"
@@ -28080,7 +28066,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "la-bretagne"
+   "brittany"
   ],
   "categoryIds": [
    "folklore"
@@ -28110,7 +28096,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "un-petit-etre-feerique"
+   "a-little-fairy-being"
   ],
   "categoryIds": [
    "folklore"
@@ -28200,7 +28186,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "une-baleine"
+   "a-whale"
   ],
   "categoryIds": [
    "literature"
@@ -28260,7 +28246,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "des-livres"
+   "books"
   ],
   "categoryIds": [
    "literature"
@@ -28490,7 +28476,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "vingt-mille-lieues-sous-les-mers"
+   "twenty-thousand-leagues-under-the-seas"
   ],
   "categoryIds": [
    "literature"
@@ -28611,7 +28597,7 @@
    "Littérature"
   ],
   "subjectIds": [
-   "bonheur-doccasion"
+   "the-tin-flute"
   ],
   "categoryIds": [
    "literature"
@@ -28744,7 +28730,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "bleue"
+   "blue"
   ],
   "categoryIds": [
    "puzzles"
@@ -28952,7 +28938,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "sept"
+   "seven"
   ],
   "categoryIds": [
    "literature",
@@ -28983,7 +28969,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "le-death-note"
+   "death-note"
   ],
   "categoryIds": [
    "literature",
@@ -29179,7 +29165,7 @@
    "Super-héros"
   ],
   "subjectIds": [
-   "le-wakanda"
+   "wakanda"
   ],
   "categoryIds": [
    "culture",
@@ -29251,7 +29237,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "the-phantom-of-the-opera"
+   "the-phantom-of-the-opera-musical"
   ],
   "categoryIds": [
    "music"
@@ -29311,7 +29297,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "la-guitare"
+   "guitar"
   ],
   "categoryIds": [
    "music"
@@ -29513,7 +29499,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "pegase"
+   "pegasus"
   ],
   "categoryIds": [
    "mythology"
@@ -29633,7 +29619,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "une-louve"
+   "a-she-wolf"
   ],
   "categoryIds": [
    "mythology"
@@ -29663,7 +29649,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "ithaque"
+   "ithaca"
   ],
   "categoryIds": [
    "mythology"
@@ -29723,7 +29709,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "personne"
+   "nobody"
   ],
   "categoryIds": [
    "mythology"
@@ -29753,7 +29739,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "attache-au-mat"
+   "tied-to-the-mast"
   ],
   "categoryIds": [
    "mythology"
@@ -29830,7 +29816,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "le-colibri"
+   "hummingbird"
   ],
   "categoryIds": [
    "nature"
@@ -29924,7 +29910,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "le-manchot"
+   "penguin"
   ],
   "categoryIds": [
    "nature"
@@ -29966,7 +29952,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "le-pic"
+   "woodpecker"
   ],
   "categoryIds": [
    "nature"
@@ -30050,7 +30036,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "le-reggae"
+   "reggae"
   ],
   "categoryIds": [
    "music"
@@ -30122,7 +30108,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "la-tortue"
+   "the-turtle"
   ],
   "categoryIds": [
    "folklore"
@@ -30171,7 +30157,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "la-mer"
+   "the-sea"
   ],
   "categoryIds": [
    "folklore"
@@ -30201,7 +30187,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "des-oiseaux"
+   "birds"
   ],
   "categoryIds": [
    "folklore"
@@ -30230,9 +30216,7 @@
   "topics": [
    "Contes et légendes"
   ],
-  "subjectIds": [
-   "glooscap"
-  ],
+  "subjectIds": [],
   "categoryIds": [
    "folklore"
   ],
@@ -30316,7 +30300,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "la-gravite"
+   "gravity"
   ],
   "categoryIds": [
    "science"
@@ -30346,7 +30330,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "le-soleil"
+   "sun"
   ],
   "categoryIds": [
    "science"
@@ -30376,7 +30360,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "le-degre-celsius"
+   "degree-celsius"
   ],
   "categoryIds": [
    "science"
@@ -30406,7 +30390,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "le-microscope"
+   "microscope"
   ],
   "categoryIds": [
    "science"
@@ -30453,7 +30437,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "arthur"
+   "king-arthur"
   ],
   "categoryIds": [
    "folklore"
@@ -30494,7 +30478,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "ronde"
+   "round"
   ],
   "categoryIds": [
    "folklore"
@@ -30565,7 +30549,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "le-graal"
+   "holy-grail"
   ],
   "categoryIds": [
    "folklore"
@@ -30647,7 +30631,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "le-panda-geant"
+   "the-giant-panda"
   ],
   "categoryIds": [
    "nature"
@@ -30723,7 +30707,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "professeur-tournesol"
+   "professor-calculus"
   ],
   "categoryIds": [
    "literature",
@@ -30828,7 +30812,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "les-dalton"
+   "the-daltons"
   ],
   "categoryIds": [
    "literature",
@@ -30887,7 +30871,7 @@
    "Musique"
   ],
   "subjectIds": [
-   "chopin"
+   "frederic-chopin"
   ],
   "categoryIds": [
    "music"
@@ -30917,7 +30901,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "les-trois-petits-cochons"
+   "the-three-little-pigs"
   ],
   "categoryIds": [
    "folklore"
@@ -30946,7 +30930,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "le-chat-botte"
+   "puss-in-boots"
   ],
   "categoryIds": [
    "folklore"
@@ -30975,7 +30959,7 @@
    "Contes et légendes"
   ],
   "subjectIds": [
-   "la-belle-au-bois-dormant"
+   "sleeping-beauty"
   ],
   "categoryIds": [
    "folklore"
@@ -31004,7 +30988,7 @@
    "Cuisine"
   ],
   "subjectIds": [
-   "le-chocolat"
+   "chocolate"
   ],
   "categoryIds": [
    "food"
@@ -31159,7 +31143,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "une-bougie"
+   "a-candle"
   ],
   "categoryIds": [
    "puzzles"
@@ -31189,7 +31173,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "un-miroir"
+   "a-mirror"
   ],
   "categoryIds": [
    "puzzles"
@@ -31219,7 +31203,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "un-parapluie"
+   "an-umbrella"
   ],
   "categoryIds": [
    "puzzles"
@@ -31249,7 +31233,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "un-livre"
+   "a-book"
   ],
   "categoryIds": [
    "puzzles"
@@ -31279,7 +31263,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "un-peigne"
+   "a-comb"
   ],
   "categoryIds": [
    "puzzles"
@@ -31497,7 +31481,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "laustralie"
+   "australia"
   ],
   "categoryIds": [
    "geography"
@@ -31761,7 +31745,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "la-mante-religieuse"
+   "praying-mantis"
   ],
   "categoryIds": [
    "nature"
@@ -31791,7 +31775,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "la-libellule"
+   "dragonfly"
   ],
   "categoryIds": [
    "nature"
@@ -31990,7 +31974,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "le-zero"
+   "zero"
   ],
   "categoryIds": [
    "puzzles"
@@ -32021,7 +32005,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "un-triangle"
+   "a-triangle"
   ],
   "categoryIds": [
    "puzzles"
@@ -32051,7 +32035,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "un-nombre-pair"
+   "an-even-number"
   ],
   "categoryIds": [
    "puzzles"
@@ -32082,7 +32066,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "un-carre"
+   "a-square"
   ],
   "categoryIds": [
    "puzzles"
@@ -32112,7 +32096,7 @@
    "Logique et énigmes"
   ],
   "subjectIds": [
-   "la-moitie"
+   "half"
   ],
   "categoryIds": [
    "puzzles"
@@ -32374,7 +32358,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "ulysse"
+   "odysseus"
   ],
   "categoryIds": [
    "mythology"
@@ -32404,7 +32388,7 @@
    "Mythologie"
   ],
   "subjectIds": [
-   "les-sirenes"
+   "sirens"
   ],
   "categoryIds": [
    "mythology"
@@ -32436,9 +32420,7 @@
   "topics": [
    "Contes et légendes"
   ],
-  "subjectIds": [
-   "la-femme-du-ciel"
-  ],
+  "subjectIds": [],
   "categoryIds": [
    "folklore"
   ],
@@ -32497,7 +32479,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "un-aimant"
+   "a-magnet"
   ],
   "categoryIds": [
    "science"
@@ -32809,7 +32791,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "au"
+   "gold"
   ],
   "categoryIds": [
    "science"
@@ -32869,7 +32851,7 @@
    "Sciences"
   ],
   "subjectIds": [
-   "la-solidification"
+   "solidification"
   ],
   "categoryIds": [
    "science"
@@ -33049,7 +33031,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "la-france"
+   "france"
   ],
   "categoryIds": [
    "arts",
@@ -33112,7 +33094,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "la-russie"
+   "russia"
   ],
   "categoryIds": [
    "geography"
@@ -33142,7 +33124,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "lhimalaya"
+   "himalayas"
   ],
   "categoryIds": [
    "geography"
@@ -33173,7 +33155,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "des-pantalons-courts-sarretant-au-genou"
+   "short-trousers-stopping-at-the-knee"
   ],
   "categoryIds": [
    "history"
@@ -33203,7 +33185,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "10-jours"
+   "10-days"
   ],
   "categoryIds": [
    "history"
@@ -33263,7 +33245,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-mobilisation-de-la-population-pour-soutenir-leffort-de"
+   "the-mobilization-of-the-population-to-support-the-war-effort"
   ],
   "categoryIds": [
    "history"
@@ -33293,7 +33275,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "la-guillotine"
+   "guillotine"
   ],
   "categoryIds": [
    "history"
@@ -33323,7 +33305,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "les-paysans-les-artisans-et-les-bourgeois-non-nobles"
+   "peasants-artisans-and-non-noble-bourgeois"
   ],
   "categoryIds": [
    "history"
@@ -33353,7 +33335,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-club-des-jacobins"
+   "jacobin-club"
   ],
   "categoryIds": [
    "history"
@@ -33413,7 +33395,7 @@
    "Histoire"
   ],
   "subjectIds": [
-   "le-comite-de-salut-public"
+   "committee-of-public-safety"
   ],
   "categoryIds": [
    "history"
@@ -33473,7 +33455,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "the-kiss"
+   "the-kiss-klimt"
   ],
   "categoryIds": [
    "arts",
@@ -33689,7 +33671,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "olympia"
+   "olympia-painting"
   ],
   "categoryIds": [
    "arts",
@@ -33997,7 +33979,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "forbidden-city-building-or-site"
+   "forbidden-city"
   ],
   "categoryIds": [
    "arts",
@@ -34027,7 +34009,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "golden-gate-bridge-building-or-site"
+   "golden-gate-bridge"
   ],
   "categoryIds": [
    "arts",
@@ -34247,7 +34229,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "horse-in-tall-grass"
+   "horse"
   ],
   "categoryIds": [
    "nature"
@@ -34336,7 +34318,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "cachalot"
+   "sperm-whale"
   ],
   "categoryIds": [
    "nature"
@@ -34365,7 +34347,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "forest"
+   "amazon-rainforest"
   ],
   "categoryIds": [
    "geography"
@@ -34425,7 +34407,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "alhambra-building-or-site"
+   "alhambra"
   ],
   "categoryIds": [
    "geography"
@@ -34455,7 +34437,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "forbidden-city-building-or-site"
+   "forbidden-city"
   ],
   "categoryIds": [
    "geography"
@@ -35405,7 +35387,7 @@
    "Géographie"
   ],
   "subjectIds": [
-   "hong-kong-skyline-jpg"
+   "hong-kong"
   ],
   "categoryIds": [
    "geography"
@@ -35547,7 +35529,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "becassine"
+   "becassine-fictional-character"
   ],
   "categoryIds": [
    "literature",
@@ -35639,7 +35621,7 @@
    "Personnages Disney"
   ],
   "subjectIds": [
-   "dingo"
+   "goofy"
   ],
   "categoryIds": [
    "culture",
@@ -36012,7 +35994,7 @@
    "Personnages Pixar"
   ],
   "subjectIds": [
-   "joie"
+   "joy"
   ],
   "categoryIds": [
    "culture",
@@ -37045,7 +37027,7 @@
    "Personnages Pixar"
   ],
   "subjectIds": [
-   "m-indestructible"
+   "mr-incredible"
   ],
   "categoryIds": [
    "culture",
@@ -39467,7 +39449,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "metropolis-building"
+   "edificio-metropolis"
   ],
   "categoryIds": [
    "arts",
@@ -39743,7 +39725,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "sacre-coeur-basilica"
+   "basilica-of-the-sacre-c-ur"
   ],
   "categoryIds": [
    "arts",
@@ -39774,7 +39756,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "oresund-bridge"
+   "resund-bridge"
   ],
   "categoryIds": [
    "arts",
@@ -40856,7 +40838,7 @@
    "Architecture"
   ],
   "subjectIds": [
-   "pantheon-rome"
+   "pantheon"
   ],
   "categoryIds": [
    "arts",
@@ -40981,7 +40963,7 @@
    "Arts"
   ],
   "subjectIds": [
-   "medusa"
+   "medusa-painting"
   ],
   "categoryIds": [
    "arts",
@@ -41076,7 +41058,7 @@
    "Bande dessinée"
   ],
   "subjectIds": [
-   "professeur-tournesol"
+   "professor-calculus"
   ],
   "categoryIds": [
    "literature",
@@ -41207,7 +41189,7 @@
    "Bande dessinée"
   ],
   "subjectIds": [
-   "tchang"
+   "chang"
   ],
   "categoryIds": [
    "literature",
@@ -41536,7 +41518,7 @@
    "Bande dessinée"
   ],
   "subjectIds": [
-   "idefix"
+   "dogmatix"
   ],
   "categoryIds": [
    "literature",
@@ -41569,7 +41551,7 @@
    "Bande dessinée"
   ],
   "subjectIds": [
-   "falbala"
+   "panacea"
   ],
   "categoryIds": [
    "literature",
@@ -41730,7 +41712,7 @@
    "Manga"
   ],
   "subjectIds": [
-   "krilin"
+   "krillin"
   ],
   "categoryIds": [
    "literature",
@@ -41965,7 +41947,7 @@
    "Manga"
   ],
   "subjectIds": [
-   "tortue-geniale"
+   "master-roshi"
   ],
   "categoryIds": [
    "literature",
@@ -43926,7 +43908,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "goat-portrait"
+   "goat"
   ],
   "categoryIds": [
    "nature",
@@ -43959,7 +43941,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "domestic-cat-portrait"
+   "domestic-cat"
   ],
   "categoryIds": [
    "nature"
@@ -43991,7 +43973,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "mallard-drake"
+   "mallard"
   ],
   "categoryIds": [
    "nature"
@@ -44125,7 +44107,7 @@
    "Personnalités politiques"
   ],
   "subjectIds": [
-   "mikhail-gorbatchev"
+   "mikhail-gorbachev"
   ],
   "categoryIds": [
    "history",
@@ -44193,7 +44175,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "eclipse-solaire-totale-du-8-avril-2024"
+   "solar-eclipse-of-april-8-2024"
   ],
   "categoryIds": [
    "nature"
@@ -44225,7 +44207,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "eruption-du-kilauea"
+   "eruption-of-kilauea"
   ],
   "categoryIds": [
    "nature"
@@ -44257,7 +44239,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "eruption-du-geyser-old-faithful"
+   "eruption-of-old-faithful-geyser"
   ],
   "categoryIds": [
    "nature"
@@ -44288,7 +44270,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "la-schtroumpfette"
+   "smurfette"
   ],
   "categoryIds": [
    "literature",
@@ -44319,7 +44301,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "le-grand-schtroumpf"
+   "papa-smurf"
   ],
   "categoryIds": [
    "literature",
@@ -44351,7 +44333,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "tornade-pres-de-cheyenne-wyoming"
+   "tornado-near-cheyenne-wyoming"
   ],
   "categoryIds": [
    "nature"
@@ -44382,7 +44364,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "velage-du-glacier-columbia"
+   "calving-of-the-columbia-glacier"
   ],
   "categoryIds": [
    "nature"
@@ -44413,7 +44395,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "eclipse-lunaire-totale-a-san-jose"
+   "total-lunar-eclipse-in-san-jose"
   ],
   "categoryIds": [
    "nature"
@@ -44444,7 +44426,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "feu-de-foret-dans-le-parc-national-olympic"
+   "wildfire-in-olympic-national-park"
   ],
   "categoryIds": [
    "nature"
@@ -44506,7 +44488,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "petit-tonnerre"
+   "little-thunder"
   ],
   "categoryIds": [
    "literature",
@@ -44537,7 +44519,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "arc-en-ciel-fictional-character"
+   "rainbow"
   ],
   "categoryIds": [
    "literature",
@@ -44661,7 +44643,7 @@
    "Nature"
   ],
   "subjectIds": [
-   "louragan-beryl-vu-depuis-la-station-spatiale-internationale"
+   "hurricane-beryl"
   ],
   "categoryIds": [
    "nature"
@@ -44723,7 +44705,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "basile"
+   "basil"
   ],
   "categoryIds": [
    "literature",
@@ -44785,7 +44767,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "boule-et-bill-fictional-character-pair"
+   "billy-and-buddy-fictional-character-pair"
   ],
   "categoryIds": [
    "culture",
@@ -44817,7 +44799,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "valerian-et-laureline-fictional-character-pair"
+   "valerian-and-laureline-fictional-character-pair"
   ],
   "categoryIds": [
    "literature",
@@ -44910,7 +44892,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "calvin-et-hobbes-fictional-character-pair"
+   "calvin-and-hobbes-fictional-character-pair"
   ],
   "categoryIds": [
    "literature",
@@ -44942,7 +44924,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "spirou-et-fantasio-fictional-character-pair"
+   "spirou-and-fantasio-fictional-character-pair"
   ],
   "categoryIds": [
    "literature",
@@ -44973,7 +44955,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "johan-et-pirlouit-fictional-character-pair"
+   "johan-and-peewit-fictional-character-pair"
   ],
   "categoryIds": [
    "literature",
@@ -45036,7 +45018,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "benoit-brisefer-fictional-character"
+   "benny-breakiron-fictional-character"
   ],
   "categoryIds": [
    "literature",
@@ -45253,7 +45235,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "pirlouit"
+   "peewit"
   ],
   "categoryIds": [
    "literature",
@@ -45439,7 +45421,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "le-scorpion-fictional-character"
+   "the-scorpion-fictional-character"
   ],
   "categoryIds": [
    "literature",
@@ -45470,7 +45452,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "conan-le-barbare"
+   "conan-the-barbarian-fictional-character"
   ],
   "categoryIds": [
    "literature",
@@ -45533,7 +45515,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "bill"
+   "buddy"
   ],
   "categoryIds": [
    "literature",
@@ -45565,7 +45547,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "boule"
+   "billy"
   ],
   "categoryIds": [
    "literature",
@@ -45658,7 +45640,7 @@
    "BD et manga"
   ],
   "subjectIds": [
-   "achille-talon-fictional-character"
+   "achilles-talon-fictional-character"
   ],
   "categoryIds": [
    "literature",

@@ -10,10 +10,11 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Jeff Koons"
  },
  {
-  "id": "captain-marvel-carol-danvers",
+  "id": "captain-marvel",
   "type": "fictional-character",
   "label": "Captain Marvel",
   "aliases": [
@@ -25,7 +26,8 @@
    "culture.superheroes",
    "culture.superheroes.marvel"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Captain Marvel"
  },
  {
   "id": "jean-doisy",
@@ -39,7 +41,8 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Jean Doisy"
  },
  {
   "id": "rob-vel",
@@ -53,7 +56,8 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Rob-Vel"
  },
  {
   "id": "rome",
@@ -65,7 +69,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Rome"
  },
  {
   "id": "sydney",
@@ -75,7 +80,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Sydney"
  },
  {
   "id": "san-francisco",
@@ -85,10 +91,11 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "San Francisco"
  },
  {
-  "id": "pekin",
+  "id": "beijing",
   "type": "city",
   "label": "Pékin",
   "aliases": [
@@ -98,10 +105,11 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Beijing"
  },
  {
-  "id": "le-lotus-bleu",
+  "id": "the-blue-lotus",
   "type": "comic-album",
   "label": "Le Lotus bleu",
   "aliases": [],
@@ -109,10 +117,11 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Blue Lotus"
  },
  {
-  "id": "les-sept-boules-de-cristal",
+  "id": "the-seven-crystal-balls",
   "type": "comic-album",
   "label": "Les Sept Boules de cristal",
   "aliases": [],
@@ -121,7 +130,8 @@
    "literature.comics"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "The Seven Crystal Balls"
  },
  {
   "id": "rene-goscinny",
@@ -132,7 +142,8 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "René Goscinny"
  },
  {
   "id": "albert-uderzo",
@@ -143,7 +154,8 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Albert Uderzo"
  },
  {
   "id": "joe-dalton",
@@ -154,7 +166,8 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Joe Dalton"
  },
  {
   "id": "averell-dalton",
@@ -165,7 +178,8 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Averell Dalton"
  },
  {
   "id": "azrael",
@@ -176,18 +190,8 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
- },
- {
-  "id": "franquin",
-  "type": "person",
-  "label": "Franquin",
-  "aliases": [],
-  "categoryIds": [
-   "literature",
-   "literature.comics"
-  ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Azrael"
  },
  {
   "id": "spip",
@@ -198,10 +202,11 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Spip"
  },
  {
-  "id": "equipage-au-chapeau-de-paille",
+  "id": "straw-hat-pirates",
   "type": "fictional-group",
   "label": "Équipage au chapeau de paille",
   "aliases": [],
@@ -211,7 +216,8 @@
    "literature.manga"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Straw Hat Pirates"
  },
  {
   "id": "goten",
@@ -223,7 +229,8 @@
    "literature.comics",
    "literature.manga"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Goten"
  },
  {
   "id": "mr-satan",
@@ -235,10 +242,11 @@
    "literature.comics",
    "literature.manga"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Mr. Satan"
  },
  {
-  "id": "organisation-des-hommes-en-noir",
+  "id": "black-organization",
   "type": "fictional-group",
   "label": "Organisation des hommes en noir",
   "aliases": [],
@@ -249,7 +257,8 @@
    "literature.manga.detective-conan"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Black Organization"
  },
  {
   "id": "fbi",
@@ -263,7 +272,8 @@
    "literature.manga.detective-conan"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "FBI"
  },
  {
   "id": "tokyo-jujutsu-high",
@@ -276,7 +286,8 @@
    "literature.manga",
    "literature.manga.jujutsu-kaisen"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Tokyo Jujutsu High"
  },
  {
   "id": "kyoto-jujutsu-high",
@@ -289,7 +300,8 @@
    "literature.manga",
    "literature.manga.jujutsu-kaisen"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Kyoto Jujutsu High"
  },
  {
   "id": "osamu-tezuka",
@@ -301,7 +313,8 @@
    "literature.comics",
    "literature.manga"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Osamu Tezuka"
  },
  {
   "id": "job",
@@ -312,7 +325,8 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Job"
  },
  {
   "id": "derib",
@@ -323,7 +337,8 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Derib"
  },
  {
   "id": "jean-van-hamme",
@@ -334,7 +349,8 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Jean Van Hamme"
  },
  {
   "id": "grzegorz-rosinski",
@@ -345,7 +361,8 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Grzegorz Rosiński"
  },
  {
   "id": "turk",
@@ -356,7 +373,8 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Turk"
  },
  {
   "id": "bob-de-groot",
@@ -367,7 +385,8 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Bob de Groot"
  },
  {
   "id": "luna",
@@ -379,7 +398,8 @@
    "literature.comics",
    "literature.manga"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Luna"
  },
  {
   "id": "ryuk",
@@ -391,10 +411,11 @@
    "literature.comics",
    "literature.manga"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Ryuk"
  },
  {
-  "id": "sacha",
+  "id": "ash-ketchum",
   "type": "fictional-character",
   "label": "Sacha",
   "aliases": [],
@@ -403,7 +424,8 @@
    "literature",
    "literature.manga"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Ash Ketchum"
  },
  {
   "id": "mei",
@@ -415,7 +437,8 @@
    "literature",
    "literature.manga"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Mei"
  },
  {
   "id": "satsuki",
@@ -427,7 +450,8 @@
    "literature",
    "literature.manga"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Satsuki"
  },
  {
   "id": "maison-de-lusignan",
@@ -440,19 +464,21 @@
    "literature.comics"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Maison de Lusignan"
  },
  {
-  "id": "exposition-universelle-de-1889",
+  "id": "1889-exposition-universelle",
   "type": "event",
   "label": "Exposition universelle de 1889",
   "aliases": [],
   "categoryIds": [],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "1889 Exposition Universelle"
  },
  {
-  "id": "espagne",
+  "id": "spain",
   "type": "country",
   "label": "Espagne",
   "aliases": [],
@@ -461,10 +487,11 @@
    "arts.architecture"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Spain"
  },
  {
-  "id": "palais-de-buckingham",
+  "id": "buckingham-palace",
   "type": "building-or-site",
   "label": "Palais de Buckingham",
   "aliases": [],
@@ -473,7 +500,8 @@
    "arts.architecture",
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Buckingham Palace"
  },
  {
   "id": "marina-bay-sands",
@@ -486,7 +514,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Marina Bay Sands"
  },
  {
   "id": "chrysler-building",
@@ -498,19 +527,24 @@
    "arts.architecture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Chrysler Building"
  },
  {
-  "id": "acropole",
+  "id": "acropolis-of-athens",
   "type": "building-or-site",
   "label": "Acropole",
-  "aliases": [],
+  "aliases": [
+   "L’Acropole d’Athènes"
+  ],
   "categoryIds": [
    "arts",
-   "arts.architecture"
+   "arts.architecture",
+   "history"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Acropolis of Athens"
  },
  {
   "id": "borobudur",
@@ -521,21 +555,26 @@
    "arts",
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Borobudur"
  },
  {
   "id": "chateau-de-chenonceau",
   "type": "building-or-site",
   "label": "Château de Chenonceau",
-  "aliases": [],
+  "aliases": [
+   "Chenonceau"
+  ],
   "categoryIds": [
    "arts",
-   "arts.architecture"
+   "arts.architecture",
+   "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Château de Chenonceau"
  },
  {
-  "id": "cathedrale-de-chartres",
+  "id": "chartres-cathedral",
   "type": "building-or-site",
   "label": "Cathédrale de Chartres",
   "aliases": [],
@@ -544,7 +583,8 @@
    "arts.architecture",
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Chartres Cathedral"
  },
  {
   "id": "canada",
@@ -556,7 +596,8 @@
    "arts.architecture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Canada"
  },
  {
   "id": "centre-pompidou",
@@ -568,10 +609,11 @@
    "arts.architecture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Centre Pompidou"
  },
  {
-  "id": "congres-national-du-bresil",
+  "id": "national-congress-of-brazil",
   "type": "building-or-site",
   "label": "Congrès national du Brésil",
   "aliases": [],
@@ -579,10 +621,11 @@
    "arts",
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "National Congress of Brazil"
  },
  {
-  "id": "vespasien",
+  "id": "vespasian",
   "type": "person",
   "label": "Vespasien",
   "aliases": [],
@@ -591,7 +634,8 @@
    "arts.architecture",
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Vespasian"
  },
  {
   "id": "titus",
@@ -603,7 +647,8 @@
    "arts.architecture",
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Titus"
  },
  {
   "id": "pericles",
@@ -614,7 +659,8 @@
    "arts",
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Pericles"
  },
  {
   "id": "suryavarman-ii",
@@ -625,10 +671,11 @@
    "arts",
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Suryavarman II"
  },
  {
-  "id": "vishnou",
+  "id": "vishnu",
   "type": "deity",
   "label": "Vishnou",
   "aliases": [],
@@ -636,10 +683,11 @@
    "arts",
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Vishnu"
  },
  {
-  "id": "famille-kaufmann",
+  "id": "kaufmann-family",
   "type": "family",
   "label": "Famille Kaufmann",
   "aliases": [],
@@ -647,10 +695,11 @@
    "arts",
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Kaufmann family"
  },
  {
-  "id": "pennsylvanie",
+  "id": "pennsylvania",
   "type": "region",
   "label": "Pennsylvanie",
   "aliases": [],
@@ -659,7 +708,8 @@
    "arts.architecture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Pennsylvania"
  },
  {
   "id": "antoni-gaudi",
@@ -670,7 +720,8 @@
    "arts",
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Antoni Gaudí"
  },
  {
   "id": "louis-xiii",
@@ -682,7 +733,8 @@
    "arts.architecture",
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Louis XIII"
  },
  {
   "id": "andre-le-notre",
@@ -694,7 +746,8 @@
    "arts.architecture",
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "André Le Nôtre"
  },
  {
   "id": "renaissance",
@@ -706,10 +759,11 @@
    "arts.architecture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Renaissance"
  },
  {
-  "id": "dynastie-nasride",
+  "id": "nasrid-dynasty",
   "type": "dynasty",
   "label": "Dynastie nasride",
   "aliases": [],
@@ -717,10 +771,11 @@
    "arts",
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Nasrid dynasty"
  },
  {
-  "id": "justinien",
+  "id": "justinian-i",
   "type": "person",
   "label": "Justinien",
   "aliases": [],
@@ -728,10 +783,11 @@
    "arts",
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Justinian I"
  },
  {
-  "id": "architecture-byzantine",
+  "id": "byzantine-architecture",
   "type": "style",
   "label": "Architecture byzantine",
   "aliases": [],
@@ -740,7 +796,8 @@
    "arts.architecture"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Byzantine architecture"
  },
  {
   "id": "taipei",
@@ -750,7 +807,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Taipei"
  },
  {
   "id": "taiwan",
@@ -761,7 +819,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Taiwan"
  },
  {
   "id": "c-y-lee",
@@ -771,7 +830,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "C.Y. Lee"
  },
  {
   "id": "shanghai",
@@ -781,7 +841,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Shanghai"
  },
  {
   "id": "renzo-piano",
@@ -791,7 +852,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Renzo Piano"
  },
  {
   "id": "david-childs",
@@ -801,7 +863,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "David Childs"
  },
  {
   "id": "san-simeon",
@@ -811,10 +874,11 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "San Simeon"
  },
  {
-  "id": "etats-unis",
+  "id": "united-states",
   "type": "country",
   "label": "États-Unis",
   "aliases": [],
@@ -822,7 +886,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "United States"
  },
  {
   "id": "julia-morgan",
@@ -832,7 +897,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Julia Morgan"
  },
  {
   "id": "graz",
@@ -842,10 +908,11 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Graz"
  },
  {
-  "id": "autriche",
+  "id": "austria",
   "type": "country",
   "label": "Autriche",
   "aliases": [],
@@ -853,7 +920,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Austria"
  },
  {
   "id": "peter-cook",
@@ -863,7 +931,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Peter Cook"
  },
  {
   "id": "john-a-roebling",
@@ -873,7 +942,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "John A. Roebling"
  },
  {
   "id": "norman-foster",
@@ -883,7 +953,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Norman Foster"
  },
  {
   "id": "kuala-lumpur",
@@ -893,10 +964,11 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Kuala Lumpur"
  },
  {
-  "id": "malaisie",
+  "id": "malaysia",
   "type": "country",
   "label": "Malaisie",
   "aliases": [],
@@ -904,7 +976,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Malaysia"
  },
  {
   "id": "cesar-pelli",
@@ -914,7 +987,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "César Pelli"
  },
  {
   "id": "daniel-burnham",
@@ -924,20 +998,22 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Daniel Burnham"
  },
  {
-  "id": "anvers",
+  "id": "antwerp",
   "type": "city",
   "label": "Anvers",
   "aliases": [],
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Antwerp"
  },
  {
-  "id": "belgique",
+  "id": "belgium",
   "type": "country",
   "label": "Belgique",
   "aliases": [],
@@ -945,7 +1021,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Belgium"
  },
  {
   "id": "zaha-hadid",
@@ -955,7 +1032,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Zaha Hadid"
  },
  {
   "id": "paul-abadie",
@@ -965,7 +1043,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Paul Abadie"
  },
  {
   "id": "milwaukee",
@@ -975,7 +1054,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Milwaukee"
  },
  {
   "id": "santiago-calatrava",
@@ -985,10 +1065,11 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Santiago Calatrava"
  },
  {
-  "id": "tchequie",
+  "id": "czechia",
   "type": "country",
   "label": "Tchéquie",
   "aliases": [],
@@ -996,7 +1077,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Czechia"
  },
  {
   "id": "frank-gehry",
@@ -1006,7 +1088,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Frank Gehry"
  },
  {
   "id": "christopher-wren",
@@ -1016,7 +1099,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Christopher Wren"
  },
  {
   "id": "milan",
@@ -1026,10 +1110,11 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Milan"
  },
  {
-  "id": "italie",
+  "id": "italy",
   "type": "country",
   "label": "Italie",
   "aliases": [],
@@ -1037,7 +1122,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Italy"
  },
  {
   "id": "utrecht",
@@ -1047,10 +1133,11 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Utrecht"
  },
  {
-  "id": "pays-bas",
+  "id": "netherlands",
   "type": "country",
   "label": "Pays-Bas",
   "aliases": [],
@@ -1058,7 +1145,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Netherlands"
  },
  {
   "id": "gerrit-rietveld",
@@ -1068,7 +1156,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Gerrit Rietveld"
  },
  {
   "id": "bilbao",
@@ -1078,7 +1167,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Bilbao"
  },
  {
   "id": "berlin",
@@ -1088,10 +1178,11 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Berlin"
  },
  {
-  "id": "allemagne",
+  "id": "germany",
   "type": "country",
   "label": "Allemagne",
   "aliases": [],
@@ -1099,7 +1190,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Germany"
  },
  {
   "id": "hans-scharoun",
@@ -1109,17 +1201,19 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Hans Scharoun"
  },
  {
-  "id": "washington",
+  "id": "washington-city",
   "type": "city",
   "label": "Washington",
   "aliases": [],
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Washington"
  },
  {
   "id": "henry-bacon",
@@ -1129,7 +1223,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Henry Bacon"
  },
  {
   "id": "saint-louis",
@@ -1139,7 +1234,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Saint-Louis"
  },
  {
   "id": "eero-saarinen",
@@ -1149,7 +1245,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Eero Saarinen"
  },
  {
   "id": "djenne",
@@ -1159,7 +1256,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Djenné"
  },
  {
   "id": "mali",
@@ -1170,17 +1268,19 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Mali"
  },
  {
-  "id": "lhassa",
+  "id": "lhasa",
   "type": "city",
   "label": "Lhassa",
   "aliases": [],
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Lhasa"
  },
  {
   "id": "teotihuacan",
@@ -1190,10 +1290,11 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Teotihuacan"
  },
  {
-  "id": "mexique",
+  "id": "mexico",
   "type": "country",
   "label": "Mexique",
   "aliases": [],
@@ -1201,10 +1302,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Mexico"
  },
  {
-  "id": "turquie",
+  "id": "turkey",
   "type": "country",
   "label": "Turquie",
   "aliases": [],
@@ -1212,7 +1314,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Turkey"
  },
  {
   "id": "sedefkar-mehmed-aga",
@@ -1222,7 +1325,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Sedefkâr Mehmed Ağa"
  },
  {
   "id": "budapest",
@@ -1232,10 +1336,11 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Budapest"
  },
  {
-  "id": "hongrie",
+  "id": "hungary",
   "type": "country",
   "label": "Hongrie",
   "aliases": [],
@@ -1243,7 +1348,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Hungary"
  },
  {
   "id": "imre-steindl",
@@ -1253,10 +1359,11 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Imre Steindl"
  },
  {
-  "id": "norvege",
+  "id": "norway",
   "type": "country",
   "label": "Norvège",
   "aliases": [],
@@ -1264,17 +1371,19 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Norway"
  },
  {
-  "id": "snohetta",
+  "id": "sn-hetta",
   "type": "person",
   "label": "Snøhetta",
   "aliases": [],
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Snøhetta"
  },
  {
   "id": "portugal",
@@ -1285,7 +1394,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Portugal"
  },
  {
   "id": "francisco-de-arruda",
@@ -1295,17 +1405,19 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Francisco de Arruda"
  },
  {
-  "id": "shreve-lamb-harmon",
+  "id": "shreve-lamb-and-harmon",
   "type": "person",
   "label": "Shreve, Lamb & Harmon",
   "aliases": [],
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Shreve, Lamb & Harmon"
  },
  {
   "id": "tom-wright",
@@ -1315,7 +1427,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Tom Wright"
  },
  {
   "id": "jerusalem",
@@ -1325,7 +1438,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Jerusalem"
  },
  {
   "id": "richard-rogers",
@@ -1335,7 +1449,8 @@
   "categoryIds": [
    "arts.architecture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Richard Rogers"
  },
  {
   "id": "schwangau",
@@ -1345,7 +1460,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Schwangau"
  },
  {
   "id": "charlottesville",
@@ -1355,10 +1471,11 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Charlottesville"
  },
  {
-  "id": "royaume-uni",
+  "id": "united-kingdom",
   "type": "country",
   "label": "Royaume-Uni",
   "aliases": [],
@@ -1366,10 +1483,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "United Kingdom"
  },
  {
-  "id": "emirats-arabes-unis",
+  "id": "united-arab-emirates",
   "type": "country",
   "label": "Émirats arabes unis",
   "aliases": [],
@@ -1377,10 +1495,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "United Arab Emirates"
  },
  {
-  "id": "grece",
+  "id": "greece",
   "type": "country",
   "label": "Grèce",
   "aliases": [],
@@ -1388,10 +1507,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Greece"
  },
  {
-  "id": "le-baiser",
+  "id": "the-kiss-rodin",
   "type": "sculpture",
   "label": "Le Baiser (Rodin)",
   "aliases": [],
@@ -1399,10 +1519,11 @@
    "arts",
    "people"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Kiss (Rodin)"
  },
  {
-  "id": "exposition-internationale-de-paris-1937",
+  "id": "1937-international-exposition",
   "type": "event",
   "label": "Exposition internationale de Paris 1937",
   "aliases": [],
@@ -1411,7 +1532,8 @@
    "arts.painting"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "1937 International Exposition"
  },
  {
   "id": "moma",
@@ -1422,10 +1544,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "MoMA"
  },
  {
-  "id": "surrealisme",
+  "id": "surrealism",
   "type": "style",
   "label": "Surréalisme",
   "aliases": [],
@@ -1434,20 +1557,22 @@
    "arts.painting"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Surrealism"
  },
  {
-  "id": "le-bernin",
+  "id": "bernini",
   "type": "person",
   "label": "Le Bernin",
   "aliases": [],
   "categoryIds": [
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Bernini"
  },
  {
-  "id": "guerre-de-cent-ans",
+  "id": "hundred-years-war",
   "type": "event",
   "label": "Guerre de Cent Ans",
   "aliases": [],
@@ -1456,7 +1581,8 @@
    "arts.sculpture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Hundred Years' War"
  },
  {
   "id": "constantin-brancusi",
@@ -1467,10 +1593,11 @@
    "arts",
    "arts.sculpture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Constantin Brancusi"
  },
  {
-  "id": "musee-du-bargello",
+  "id": "bargello",
   "type": "museum",
   "label": "Musée du Bargello",
   "aliases": [],
@@ -1478,10 +1605,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Bargello"
  },
  {
-  "id": "expressionnisme",
+  "id": "expressionism",
   "type": "style",
   "label": "Expressionnisme",
   "aliases": [],
@@ -1489,10 +1617,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Expressionism"
  },
  {
-  "id": "musee-reina-sofia",
+  "id": "museo-reina-sofia",
   "type": "museum",
   "label": "Musée Reina Sofía",
   "aliases": [],
@@ -1500,10 +1629,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Museo Reina Sofía"
  },
  {
-  "id": "cubisme",
+  "id": "cubism",
   "type": "style",
   "label": "Cubisme",
   "aliases": [],
@@ -1511,7 +1641,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Cubism"
  },
  {
   "id": "santa-maria-delle-grazie",
@@ -1523,10 +1654,11 @@
   ],
   "verified": false,
   "labelFr": "Église Santa Maria delle Grazie",
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Santa Maria delle Grazie"
  },
  {
-  "id": "post-impressionnisme",
+  "id": "post-impressionism",
   "type": "style",
   "label": "Post-impressionnisme",
   "aliases": [],
@@ -1534,10 +1666,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Post-Impressionism"
  },
  {
-  "id": "romantisme",
+  "id": "romanticism",
   "type": "style",
   "label": "Romantisme",
   "aliases": [],
@@ -1545,10 +1678,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Romanticism"
  },
  {
-  "id": "galerie-des-offices",
+  "id": "uffizi-gallery",
   "type": "museum",
   "label": "Galerie des Offices",
   "aliases": [],
@@ -1556,7 +1690,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Uffizi Gallery"
  },
  {
   "id": "musee-dorsay",
@@ -1567,10 +1702,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Musée d'Orsay"
  },
  {
-  "id": "academisme",
+  "id": "academic-art",
   "type": "style",
   "label": "Académisme",
   "aliases": [],
@@ -1578,7 +1714,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Academic art"
  },
  {
   "id": "mauritshuis",
@@ -1589,20 +1726,22 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Mauritshuis"
  },
  {
-  "id": "la-haye",
+  "id": "the-hague",
   "type": "city",
   "label": "La Haye",
   "aliases": [],
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Hague"
  },
  {
-  "id": "age-dor-neerlandais",
+  "id": "dutch-golden-age",
   "type": "style",
   "label": "Âge d’or néerlandais",
   "aliases": [],
@@ -1610,7 +1749,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Dutch Golden Age"
  },
  {
   "id": "national-gallery",
@@ -1621,7 +1761,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "National Gallery"
  },
  {
   "id": "art-institute-of-chicago",
@@ -1632,7 +1773,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Art Institute of Chicago"
  },
  {
   "id": "chicago",
@@ -1642,10 +1784,11 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Chicago"
  },
  {
-  "id": "realisme-americain",
+  "id": "american-realism",
   "type": "style",
   "label": "Réalisme américain",
   "aliases": [],
@@ -1653,7 +1796,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "American Realism"
  },
  {
   "id": "belvedere",
@@ -1664,17 +1808,19 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Belvédère"
  },
  {
-  "id": "vienne",
+  "id": "vienna",
   "type": "city",
   "label": "Vienne",
   "aliases": [],
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Vienna"
  },
  {
   "id": "art-nouveau",
@@ -1685,10 +1831,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Art nouveau"
  },
  {
-  "id": "regionalisme-americain",
+  "id": "regionalism",
   "type": "style",
   "label": "Régionalisme américain",
   "aliases": [],
@@ -1696,7 +1843,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Regionalism"
  },
  {
   "id": "musee-marmottan-monet",
@@ -1707,10 +1855,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Musée Marmottan Monet"
  },
  {
-  "id": "musee-du-prado",
+  "id": "prado-museum",
   "type": "museum",
   "label": "Musée du Prado",
   "aliases": [],
@@ -1718,7 +1867,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Prado Museum"
  },
  {
   "id": "baroque",
@@ -1729,10 +1879,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Baroque"
  },
  {
-  "id": "realisme",
+  "id": "realism",
   "type": "style",
   "label": "Réalisme",
   "aliases": [],
@@ -1740,7 +1891,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Realism"
  },
  {
   "id": "rijksmuseum",
@@ -1751,7 +1903,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Rijksmuseum"
  },
  {
   "id": "ukiyo-e",
@@ -1762,10 +1915,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Ukiyo-e"
  },
  {
-  "id": "musees-du-vatican",
+  "id": "vatican-museums",
   "type": "museum",
   "label": "Musées du Vatican",
   "aliases": [],
@@ -1773,17 +1927,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "les"
- },
- {
-  "id": "cite-du-vatican",
-  "type": "city",
-  "label": "Cité du Vatican",
-  "aliases": [],
-  "categoryIds": [
-   "geography"
-  ],
-  "verified": false
+  "article": "les",
+  "labelEn": "Vatican Museums"
  },
  {
   "id": "metropolitan-museum-of-art",
@@ -1794,10 +1939,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Metropolitan Museum of Art"
  },
  {
-  "id": "pointillisme",
+  "id": "pointillism",
   "type": "style",
   "label": "Pointillisme",
   "aliases": [],
@@ -1805,7 +1951,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Pointillism"
  },
  {
   "id": "j-paul-getty-museum",
@@ -1817,10 +1964,11 @@
   ],
   "verified": false,
   "labelFr": "Musée J. Paul Getty",
-  "article": "le"
+  "article": "le",
+  "labelEn": "J. Paul Getty Museum"
  },
  {
-  "id": "neoclassicisme",
+  "id": "neoclassicism",
   "type": "style",
   "label": "Néoclassicisme",
   "aliases": [],
@@ -1828,10 +1976,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Neoclassicism"
  },
  {
-  "id": "musee-czartoryski",
+  "id": "czartoryski-museum",
   "type": "museum",
   "label": "Musée Czartoryski",
   "aliases": [],
@@ -1839,17 +1988,19 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Czartoryski Museum"
  },
  {
-  "id": "cracovie",
+  "id": "krakow",
   "type": "city",
   "label": "Cracovie",
   "aliases": [],
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Kraków"
  },
  {
   "id": "wallace-collection",
@@ -1860,7 +2011,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Wallace Collection"
  },
  {
   "id": "rococo",
@@ -1871,7 +2023,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Rococo"
  },
  {
   "id": "kunsthistorisches-museum",
@@ -1882,10 +2035,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Kunsthistorisches Museum"
  },
  {
-  "id": "musees-royaux-des-beaux-arts-de-belgique",
+  "id": "royal-museums-of-fine-arts-of-belgium",
   "type": "museum",
   "label": "Musées royaux des Beaux-Arts de Belgique",
   "aliases": [],
@@ -1893,17 +2047,19 @@
    "arts"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Royal Museums of Fine Arts of Belgium"
  },
  {
-  "id": "bruxelles",
+  "id": "brussels",
   "type": "city",
   "label": "Bruxelles",
   "aliases": [],
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Brussels"
  },
  {
   "id": "musee-rodin",
@@ -1914,7 +2070,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Musée Rodin"
  },
  {
   "id": "xian",
@@ -1924,17 +2081,19 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Xi’an"
  },
  {
-  "id": "copenhague",
+  "id": "copenhagen",
   "type": "city",
   "label": "Copenhague",
   "aliases": [],
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Copenhagen"
  },
  {
   "id": "gateshead",
@@ -1944,7 +2103,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Gateshead"
  },
  {
   "id": "volgograd",
@@ -1954,7 +2114,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Volgograd"
  },
  {
   "id": "gujarat",
@@ -1964,7 +2125,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Gujarat"
  },
  {
   "id": "the-maple-leaf-forever",
@@ -1974,10 +2136,11 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Maple Leaf Forever"
  },
  {
-  "id": "parlement-du-canada",
+  "id": "parliament-of-canada",
   "type": "organization",
   "label": "Parlement du Canada",
   "aliases": [],
@@ -1985,19 +2148,21 @@
    "history"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Parliament of Canada"
  },
  {
-  "id": "confederation-canadienne",
+  "id": "canadian-confederation",
   "type": "event",
   "label": "Confédération canadienne",
   "aliases": [],
   "categoryIds": [],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Canadian Confederation"
  },
  {
-  "id": "ruee-vers-lor-du-klondike",
+  "id": "klondike-gold-rush",
   "type": "event",
   "label": "Ruée vers l’or du Klondike",
   "aliases": [],
@@ -2005,17 +2170,19 @@
    "history"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Klondike Gold Rush"
  },
  {
-  "id": "pierre-dugua-de-mons",
+  "id": "pierre-dugua-sieur-de-mons",
   "type": "person",
   "label": "Pierre Dugua de Mons",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Pierre Dugua, Sieur de Mons"
  },
  {
   "id": "robert-baldwin",
@@ -2025,18 +2192,20 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Robert Baldwin"
  },
  {
-  "id": "drapeau-du-canada",
+  "id": "flag-of-canada",
   "type": "symbol",
   "label": "Drapeau du Canada",
   "aliases": [],
   "categoryIds": [],
-  "verified": false
+  "verified": false,
+  "labelEn": "Flag of Canada"
  },
  {
-  "id": "referendum-de-1980-sur-la-souverainete-association",
+  "id": "1980-quebec-referendum",
   "type": "event",
   "label": "Référendum de 1980 sur la souveraineté-association",
   "aliases": [],
@@ -2044,10 +2213,11 @@
    "history"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "1980 Quebec referendum"
  },
  {
-  "id": "loi-constitutionnelle-de-1982",
+  "id": "constitution-act-1982",
   "type": "law",
   "label": "Loi constitutionnelle de 1982",
   "aliases": [],
@@ -2055,7 +2225,8 @@
    "history"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Constitution Act, 1982"
  },
  {
   "id": "kim-campbell",
@@ -2063,7 +2234,8 @@
   "label": "Kim Campbell",
   "aliases": [],
   "categoryIds": [],
-  "verified": false
+  "verified": false,
+  "labelEn": "Kim Campbell"
  },
  {
   "id": "saint-boniface",
@@ -2073,7 +2245,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Saint Boniface"
  },
  {
   "id": "glasgow",
@@ -2083,7 +2256,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Glasgow"
  },
  {
   "id": "brouage",
@@ -2093,7 +2267,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Brouage"
  },
  {
   "id": "saint-lin",
@@ -2103,7 +2278,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Saint-Lin"
  },
  {
   "id": "kitchener",
@@ -2113,27 +2289,19 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Kitchener"
  },
  {
-  "id": "assemblee-generale-des-nations-unies",
+  "id": "united-nations-general-assembly",
   "type": "organization",
   "label": "Assemblée générale des Nations unies",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
- },
- {
-  "id": "cite-libre",
-  "type": "publication",
-  "label": "Cité libre",
-  "aliases": [],
-  "categoryIds": [
-   "history"
-  ],
-  "verified": false
+  "verified": false,
+  "labelEn": "United Nations General Assembly"
  },
  {
   "id": "winnipeg",
@@ -2143,7 +2311,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Winnipeg"
  },
  {
   "id": "vancouver",
@@ -2153,7 +2322,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Vancouver"
  },
  {
   "id": "frederick-banting",
@@ -2164,7 +2334,8 @@
    "history",
    "science"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Frederick Banting"
  },
  {
   "id": "charles-best",
@@ -2175,7 +2346,8 @@
    "history",
    "science"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Charles Best"
  },
  {
   "id": "john-macleod",
@@ -2186,7 +2358,8 @@
    "history",
    "science"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "John Macleod"
  },
  {
   "id": "james-collip",
@@ -2197,10 +2370,11 @@
    "history",
    "science"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "James Collip"
  },
  {
-  "id": "academie",
+  "id": "platonic-academy",
   "type": "school",
   "label": "Académie",
   "aliases": [],
@@ -2208,10 +2382,11 @@
    "history"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Platonic Academy"
  },
  {
-  "id": "lycee",
+  "id": "lyceum",
   "type": "school",
   "label": "Lycée",
   "aliases": [],
@@ -2219,10 +2394,11 @@
    "history"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Lyceum"
  },
  {
-  "id": "mont-parnasse",
+  "id": "mount-parnassus",
   "type": "place",
   "label": "Mont Parnasse",
   "aliases": [],
@@ -2230,50 +2406,55 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Mount Parnassus"
  },
  {
-  "id": "philippe-ii",
+  "id": "philip-ii-of-macedon",
   "type": "person",
   "label": "Philippe II",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Philip II of Macedon"
  },
  {
-  "id": "daces",
+  "id": "dacians",
   "type": "people-group",
   "label": "Daces",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Dacians"
  },
  {
-  "id": "pompee",
+  "id": "pompey",
   "type": "person",
   "label": "Pompée",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Pompey"
  },
  {
-  "id": "hadrien",
+  "id": "hadrian",
   "type": "person",
   "label": "Hadrien",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Hadrian"
  },
  {
-  "id": "marc-antoine",
+  "id": "mark-antony",
   "type": "person",
   "label": "Marc Antoine",
   "aliases": [],
@@ -2281,20 +2462,22 @@
    "cinema",
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Mark Antony"
  },
  {
-  "id": "declaration-dindependance-des-etats-unis",
+  "id": "united-states-declaration-of-independence",
   "type": "document",
   "label": "Déclaration d’indépendance des États-Unis",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "United States Declaration of Independence"
  },
  {
-  "id": "expedition-de-lewis-et-clark",
+  "id": "lewis-and-clark-expedition",
   "type": "event",
   "label": "Expédition de Lewis et Clark",
   "aliases": [],
@@ -2302,31 +2485,36 @@
    "history"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Lewis and Clark Expedition"
  },
  {
-  "id": "proclamation-demancipation",
+  "id": "emancipation-proclamation",
   "type": "document",
   "label": "Proclamation d’émancipation",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Emancipation Proclamation"
  },
  {
-  "id": "bataille-dantietam",
+  "id": "battle-of-antietam",
   "type": "event",
   "label": "Bataille d’Antietam",
-  "aliases": [],
+  "aliases": [
+   "Antietam"
+  ],
   "categoryIds": [
    "history"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Battle of Antietam"
  },
  {
-  "id": "discours-de-gettysburg",
+  "id": "gettysburg-address",
   "type": "speech",
   "label": "Discours de Gettysburg",
   "aliases": [],
@@ -2335,27 +2523,33 @@
   ],
   "verified": false,
   "labelFr": "Le discours de Gettysburg",
-  "article": ""
+  "article": "",
+  "labelEn": "Gettysburg Address"
  },
  {
-  "id": "18e-amendement",
+  "id": "eighteenth-amendment-to-the-united-states-constitution",
   "type": "law",
   "label": "18e amendement",
   "aliases": [],
   "categoryIds": [],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Eighteenth Amendment to the United States Constitution"
  },
  {
-  "id": "etat-de-new-york",
+  "id": "new-york",
   "type": "region",
   "label": "État de New York",
-  "aliases": [],
+  "aliases": [
+   "New York"
+  ],
   "categoryIds": [
-   "history"
+   "history",
+   "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "New York"
  },
  {
   "id": "buzz-aldrin",
@@ -2365,7 +2559,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Buzz Aldrin"
  },
  {
   "id": "michael-collins",
@@ -2375,7 +2570,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Michael Collins"
  },
  {
   "id": "dallas",
@@ -2387,7 +2583,8 @@
    "people",
    "people.politics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Dallas"
  },
  {
   "id": "montgomery",
@@ -2397,10 +2594,11 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Montgomery"
  },
  {
-  "id": "croisade-des-albigeois",
+  "id": "albigensian-crusade",
   "type": "event",
   "label": "Croisade des Albigeois",
   "aliases": [],
@@ -2408,7 +2606,8 @@
    "history"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Albigensian Crusade"
  },
  {
   "id": "robert-de-sorbon",
@@ -2418,7 +2617,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Robert de Sorbon"
  },
  {
   "id": "orleans",
@@ -2428,7 +2628,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Orléans"
  },
  {
   "id": "domremy",
@@ -2438,15 +2639,17 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Domrémy"
  },
  {
-  "id": "essais",
+  "id": "essays",
   "type": "book",
   "label": "Essais",
   "aliases": [],
   "categoryIds": [],
-  "verified": false
+  "verified": false,
+  "labelEn": "Essays"
  },
  {
   "id": "pierre-de-ronsard",
@@ -2456,7 +2659,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Pierre de Ronsard"
  },
  {
   "id": "joachim-du-bellay",
@@ -2466,27 +2670,30 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Joachim du Bellay"
  },
  {
-  "id": "henri-ii",
+  "id": "henry-ii-of-france",
   "type": "person",
   "label": "Henri II",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Henry II of France"
  },
  {
-  "id": "francois-ii",
+  "id": "francis-ii-of-france",
   "type": "person",
   "label": "François II",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Francis II of France"
  },
  {
   "id": "charles-ix",
@@ -2496,37 +2703,43 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Charles IX"
  },
  {
-  "id": "henri-iii",
+  "id": "henry-iii-of-france",
   "type": "person",
   "label": "Henri III",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Henry III of France"
  },
  {
-  "id": "bataille-de-marignan",
+  "id": "battle-of-marignano",
   "type": "event",
   "label": "Bataille de Marignan",
-  "aliases": [],
+  "aliases": [
+   "Marignan"
+  ],
   "categoryIds": [
    "history"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Battle of Marignano"
  },
  {
-  "id": "conference-de-berlin",
+  "id": "berlin-conference",
   "type": "event",
   "label": "Conférence de Berlin",
   "aliases": [],
   "categoryIds": [],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Berlin Conference"
  },
  {
   "id": "hong-xiuquan",
@@ -2536,10 +2749,11 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Hong Xiuquan"
  },
  {
-  "id": "expedition-des-mille",
+  "id": "expedition-of-the-thousand",
   "type": "event",
   "label": "Expédition des Mille",
   "aliases": [],
@@ -2547,20 +2761,22 @@
    "history"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Expedition of the Thousand"
  },
  {
-  "id": "solidarnosc",
+  "id": "solidarity",
   "type": "organization",
   "label": "Solidarność",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Solidarity"
  },
  {
-  "id": "pologne",
+  "id": "poland",
   "type": "country",
   "label": "Pologne",
   "aliases": [],
@@ -2568,21 +2784,11 @@
    "history"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Poland"
  },
  {
-  "id": "pyramides-de-gizeh",
-  "type": "place",
-  "label": "Pyramides de Gizeh",
-  "aliases": [],
-  "categoryIds": [
-   "history"
-  ],
-  "verified": false,
-  "article": "les"
- },
- {
-  "id": "imprimerie-a-caracteres-mobiles",
+  "id": "movable-type-printing",
   "type": "invention",
   "label": "Imprimerie à caractères mobiles",
   "aliases": [],
@@ -2590,17 +2796,19 @@
    "history"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Movable-type printing"
  },
  {
-  "id": "calicut",
+  "id": "kozhikode",
   "type": "city",
   "label": "Calicut",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Kozhikode"
  },
  {
   "id": "saint-malo",
@@ -2610,17 +2818,19 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Saint-Malo"
  },
  {
-  "id": "kubilai-khan",
+  "id": "kublai-khan",
   "type": "person",
   "label": "Kubilai Khan",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Kublai Khan"
  },
  {
   "id": "robert-falcon-scott",
@@ -2630,7 +2840,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Robert Falcon Scott"
  },
  {
   "id": "juan-sebastian-elcano",
@@ -2640,10 +2851,11 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Juan Sebastián Elcano"
  },
  {
-  "id": "corse",
+  "id": "corsica",
   "type": "region",
   "label": "Corse",
   "aliases": [],
@@ -2651,10 +2863,11 @@
    "history"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Corsica"
  },
  {
-  "id": "waterloo",
+  "id": "battle-of-waterloo",
   "type": "event",
   "label": "Waterloo",
   "aliases": [],
@@ -2662,10 +2875,11 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Battle of Waterloo"
  },
  {
-  "id": "france-libre",
+  "id": "free-france",
   "type": "organization",
   "label": "France libre",
   "aliases": [],
@@ -2673,10 +2887,11 @@
    "history"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Free France"
  },
  {
-  "id": "afrique-du-sud",
+  "id": "south-africa",
   "type": "country",
   "label": "Afrique du Sud",
   "aliases": [],
@@ -2684,27 +2899,30 @@
    "history"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "South Africa"
  },
  {
-  "id": "rouget-de-lisle",
+  "id": "claude-joseph-rouget-de-lisle",
   "type": "person",
   "label": "Rouget de Lisle",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Claude Joseph Rouget de Lisle"
  },
  {
-  "id": "maximilien-de-robespierre",
+  "id": "maximilien-robespierre",
   "type": "person",
   "label": "Maximilien de Robespierre",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Maximilien Robespierre"
  },
  {
   "id": "jean-paul-marat",
@@ -2714,7 +2932,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Jean-Paul Marat"
  },
  {
   "id": "israel",
@@ -2725,10 +2944,11 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Israel"
  },
  {
-  "id": "viet-nam",
+  "id": "vietnam",
   "type": "country",
   "label": "Viêt Nam",
   "aliases": [],
@@ -2736,10 +2956,11 @@
    "history"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Vietnam"
  },
  {
-  "id": "argentine",
+  "id": "argentina",
   "type": "country",
   "label": "Argentine",
   "aliases": [],
@@ -2747,7 +2968,8 @@
    "history"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Argentina"
  },
  {
   "id": "cuba",
@@ -2758,7 +2980,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Cuba"
  },
  {
   "id": "ukraine",
@@ -2769,7 +2992,8 @@
    "history"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Ukraine"
  },
  {
   "id": "pakistan",
@@ -2780,10 +3004,11 @@
    "history"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Pakistan"
  },
  {
-  "id": "union-sovietique",
+  "id": "soviet-union",
   "type": "country",
   "label": "Union soviétique",
   "aliases": [],
@@ -2793,10 +3018,11 @@
    "people.politics"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Soviet Union"
  },
  {
-  "id": "parti-communiste-chinois",
+  "id": "chinese-communist-party",
   "type": "organization",
   "label": "Parti communiste chinois",
   "aliases": [],
@@ -2804,7 +3030,8 @@
    "history"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Chinese Communist Party"
  },
  {
   "id": "theodore-roosevelt",
@@ -2814,7 +3041,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Theodore Roosevelt"
  },
  {
   "id": "gege-akutami",
@@ -2828,10 +3056,11 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Gege Akutami"
  },
  {
-  "id": "gouvernement-provisoire-riviere-rouge",
+  "id": "provisional-government-of-the-red-river",
   "type": "organization",
   "label": "Gouvernement provisoire de la rivière Rouge",
   "aliases": [
@@ -2841,10 +3070,11 @@
    "history"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Provisional Government of the Red River"
  },
  {
-  "id": "agasias-ephese",
+  "id": "agasias-of-ephesus",
   "type": "person",
   "label": "Agasias d’Éphèse",
   "aliases": [
@@ -2854,7 +3084,8 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Agasias of Ephesus"
  },
  {
   "id": "augustus-saint-gaudens",
@@ -2867,7 +3098,8 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Augustus Saint-Gaudens"
  },
  {
   "id": "jean-chalgrin",
@@ -2882,7 +3114,8 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Jean Chalgrin"
  },
  {
   "id": "postnik-yakovlev",
@@ -2896,7 +3129,8 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Postnik Yakovlev"
  },
  {
   "id": "giovanni-strazza",
@@ -2909,7 +3143,8 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Giovanni Strazza"
  },
  {
   "id": "raffaelle-monti",
@@ -2923,7 +3158,8 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Raffaelle Monti"
  },
  {
   "id": "myron",
@@ -2934,7 +3170,8 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Myron"
  },
  {
   "id": "benvenuto-cellini",
@@ -2947,7 +3184,8 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Benvenuto Cellini"
  },
  {
   "id": "antonio-canova",
@@ -2960,10 +3198,11 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Antonio Canova"
  },
  {
-  "id": "vera-moukhina",
+  "id": "vera-mukhina",
   "type": "person",
   "label": "Vera Moukhina",
   "aliases": [
@@ -2975,10 +3214,11 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Vera Mukhina"
  },
  {
-  "id": "jerome-duquesnoy",
+  "id": "jerome-duquesnoy-the-elder",
   "type": "person",
   "label": "Jérôme Duquesnoy l’Ancien",
   "aliases": [
@@ -2989,7 +3229,8 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Jérôme Duquesnoy the Elder"
  },
  {
   "id": "william-van-alen",
@@ -3002,7 +3243,8 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "William Van Alen"
  },
  {
   "id": "joseph-strauss",
@@ -3015,10 +3257,11 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Joseph Strauss"
  },
  {
-  "id": "ictinos",
+  "id": "ictinus",
   "type": "person",
   "label": "Ictinos",
   "aliases": [
@@ -3028,7 +3271,8 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Ictinus"
  },
  {
   "id": "callicrates",
@@ -3041,10 +3285,11 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Callicrates"
  },
  {
-  "id": "anthemius-de-tralles",
+  "id": "anthemius-of-tralles",
   "type": "person",
   "label": "Anthémius de Tralles",
   "aliases": [
@@ -3054,10 +3299,11 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Anthemius of Tralles"
  },
  {
-  "id": "isidore-de-milet",
+  "id": "isidore-of-miletus",
   "type": "person",
   "label": "Isidore de Milet",
   "aliases": [
@@ -3067,10 +3313,11 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Isidore of Miletus"
  },
  {
-  "id": "ahmad-lahauri",
+  "id": "ustad-ahmad-lahauri",
   "type": "person",
   "label": "Ustad Ahmad Lahauri",
   "aliases": [
@@ -3082,10 +3329,11 @@
    "people",
    "arts"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Ustad Ahmad Lahauri"
  },
  {
-  "id": "bibliotheque-huntington",
+  "id": "huntington-library",
   "type": "building-or-site",
   "label": "Bibliothèque Huntington",
   "aliases": [
@@ -3096,7 +3344,8 @@
    "arts.architecture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Huntington Library"
  },
  {
   "id": "tate-britain",
@@ -3109,10 +3358,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Tate Britain"
  },
  {
-  "id": "eglise-notre-dame-de-bruges",
+  "id": "church-of-our-lady-bruges",
   "type": "building-or-site",
   "label": "Église Notre-Dame de Bruges",
   "aliases": [
@@ -3123,7 +3373,8 @@
    "arts.architecture"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Church of Our Lady, Bruges"
  },
  {
   "id": "musee-fabre",
@@ -3134,10 +3385,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Musée Fabre"
  },
  {
-  "id": "musee-van-gogh",
+  "id": "van-gogh-museum",
   "type": "museum",
   "label": "Musée Van-Gogh",
   "aliases": [
@@ -3147,7 +3399,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Van Gogh Museum"
  },
  {
   "id": "neue-galerie",
@@ -3158,10 +3411,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Neue Galerie"
  },
  {
-  "id": "musee-de-lermitage",
+  "id": "hermitage-museum",
   "type": "museum",
   "label": "Musée de l’Ermitage",
   "aliases": [
@@ -3171,7 +3425,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Hermitage Museum"
  },
  {
   "id": "santa-maria-della-vittoria",
@@ -3185,10 +3440,11 @@
    "arts.architecture"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Santa Maria della Vittoria"
  },
  {
-  "id": "musee-national-de-norvege",
+  "id": "national-museum-of-norway",
   "type": "museum",
   "label": "Musée national de Norvège",
   "aliases": [],
@@ -3196,10 +3452,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "National Museum of Norway"
  },
  {
-  "id": "cathedrale-saint-bavon",
+  "id": "st-bavos-cathedral",
   "type": "building-or-site",
   "label": "Cathédrale Saint-Bavon de Gand",
   "aliases": [
@@ -3210,10 +3467,11 @@
    "arts.architecture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "St Bavo's Cathedral"
  },
  {
-  "id": "galerie-borghese",
+  "id": "galleria-borghese",
   "type": "museum",
   "label": "Galerie Borghèse",
   "aliases": [
@@ -3223,10 +3481,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Galleria Borghese"
  },
  {
-  "id": "glyptotheque-de-munich",
+  "id": "glyptothek",
   "type": "museum",
   "label": "Glyptothèque de Munich",
   "aliases": [
@@ -3236,10 +3495,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Glyptothek"
  },
  {
-  "id": "pinacotheque-vaticane",
+  "id": "vatican-pinacoteca",
   "type": "museum",
   "label": "Pinacothèque vaticane",
   "aliases": [],
@@ -3247,10 +3507,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Vatican Pinacoteca"
  },
  {
-  "id": "museum-histoire-naturelle-de-vienne",
+  "id": "natural-history-museum-vienna",
   "type": "museum",
   "label": "Muséum d’histoire naturelle de Vienne",
   "aliases": [],
@@ -3258,7 +3519,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Natural History Museum, Vienna"
  },
  {
   "id": "detroit-institute-of-arts",
@@ -3269,10 +3531,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Detroit Institute of Arts"
  },
  {
-  "id": "musee-kroller-muller",
+  "id": "kroller-muller-museum",
   "type": "museum",
   "label": "Musée Kröller-Müller",
   "aliases": [
@@ -3282,10 +3545,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Kröller-Müller Museum"
  },
  {
-  "id": "musee-des-beaux-arts-de-boston",
+  "id": "museum-of-fine-arts-boston",
   "type": "museum",
   "label": "Musée des Beaux-Arts de Boston",
   "aliases": [],
@@ -3293,10 +3557,11 @@
    "arts"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Museum of Fine Arts, Boston"
  },
  {
-  "id": "galerie-tretiakov",
+  "id": "tretyakov-gallery",
   "type": "museum",
   "label": "Galerie Tretiakov",
   "aliases": [
@@ -3306,7 +3571,8 @@
    "arts"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Tretyakov Gallery"
  },
  {
   "id": "loggia-dei-lanzi",
@@ -3318,10 +3584,11 @@
    "arts.architecture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Loggia dei Lanzi"
  },
  {
-  "id": "cimetiere-de-rock-creek",
+  "id": "rock-creek-cemetery",
   "type": "building-or-site",
   "label": "Cimetière de Rock Creek",
   "aliases": [
@@ -3332,7 +3599,8 @@
    "arts.architecture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Rock Creek Cemetery"
  },
  {
   "id": "wat-muang",
@@ -3344,10 +3612,11 @@
    "arts.architecture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Wat Muang"
  },
  {
-  "id": "couvent-de-la-presentation",
+  "id": "presentation-convent-st-johns",
   "type": "building-or-site",
   "label": "Couvent de la Présentation, Saint-Jean de Terre-Neuve",
   "aliases": [
@@ -3358,10 +3627,11 @@
    "arts.architecture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Presentation Convent, St. John's"
  },
  {
-  "id": "pise",
+  "id": "pisa",
   "type": "city",
   "label": "Pise",
   "aliases": [
@@ -3370,7 +3640,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Pisa"
  },
  {
   "id": "versailles",
@@ -3380,7 +3651,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Versailles"
  },
  {
   "id": "chartres",
@@ -3390,7 +3662,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Chartres"
  },
  {
   "id": "chenonceaux",
@@ -3400,10 +3673,11 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Chenonceaux"
  },
  {
-  "id": "danemark",
+  "id": "denmark",
   "type": "country",
   "label": "Danemark",
   "aliases": [],
@@ -3411,10 +3685,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Denmark"
  },
  {
-  "id": "suede",
+  "id": "sweden",
   "type": "country",
   "label": "Suède",
   "aliases": [],
@@ -3422,7 +3697,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Sweden"
  },
  {
   "id": "europe",
@@ -3433,10 +3709,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Europe"
  },
  {
-  "id": "asie",
+  "id": "asia",
   "type": "continent",
   "label": "Asie",
   "aliases": [],
@@ -3444,10 +3721,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Asia"
  },
  {
-  "id": "afrique",
+  "id": "africa",
   "type": "continent",
   "label": "Afrique",
   "aliases": [],
@@ -3455,10 +3733,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Africa"
  },
  {
-  "id": "oceanie",
+  "id": "oceania",
   "type": "continent",
   "label": "Océanie",
   "aliases": [],
@@ -3466,10 +3745,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Oceania"
  },
  {
-  "id": "irlande",
+  "id": "ireland",
   "type": "country",
   "label": "Irlande",
   "aliases": [],
@@ -3477,10 +3757,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Ireland"
  },
  {
-  "id": "irak",
+  "id": "iraq",
   "type": "country",
   "label": "Irak",
   "aliases": [],
@@ -3488,10 +3769,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Iraq"
  },
  {
-  "id": "maroc",
+  "id": "morocco",
   "type": "country",
   "label": "Maroc",
   "aliases": [],
@@ -3499,10 +3781,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Morocco"
  },
  {
-  "id": "chili",
+  "id": "chile",
   "type": "country",
   "label": "Chili",
   "aliases": [],
@@ -3510,10 +3793,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Chile"
  },
  {
-  "id": "bresil",
+  "id": "brazil",
   "type": "country",
   "label": "Brésil",
   "aliases": [],
@@ -3521,10 +3805,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Brazil"
  },
  {
-  "id": "tanzanie",
+  "id": "tanzania",
   "type": "country",
   "label": "Tanzanie",
   "aliases": [],
@@ -3532,10 +3817,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Tanzania"
  },
  {
-  "id": "ouganda",
+  "id": "uganda",
   "type": "country",
   "label": "Ouganda",
   "aliases": [],
@@ -3543,7 +3829,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Uganda"
  },
  {
   "id": "kenya",
@@ -3554,10 +3841,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Kenya"
  },
  {
-  "id": "andorre",
+  "id": "andorra",
   "type": "country",
   "label": "Andorre",
   "aliases": [],
@@ -3565,7 +3853,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Andorra"
  },
  {
   "id": "kazakhstan",
@@ -3576,10 +3865,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Kazakhstan"
  },
  {
-  "id": "republique-democratique-du-congo",
+  "id": "democratic-republic-of-the-congo",
   "type": "country",
   "label": "République démocratique du Congo",
   "aliases": [],
@@ -3587,10 +3877,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Democratic Republic of the Congo"
  },
  {
-  "id": "la-colombie-britannique",
+  "id": "british-columbia",
   "type": "region",
   "label": "Colombie-Britannique",
   "aliases": [],
@@ -3598,10 +3889,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "British Columbia"
  },
  {
-  "id": "les-territoires-du-nord-ouest",
+  "id": "northwest-territories",
   "type": "region",
   "label": "Territoires du Nord-Ouest",
   "aliases": [],
@@ -3609,28 +3901,33 @@
    "geography"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Northwest Territories"
  },
  {
-  "id": "etat-de-washington",
+  "id": "washington-region",
   "type": "region",
   "label": "État de Washington",
-  "aliases": [],
+  "aliases": [
+   "Washington"
+  ],
   "categoryIds": [
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Washington"
  },
  {
-  "id": "saint-petersbourg",
+  "id": "saint-petersburg",
   "type": "city",
   "label": "Saint-Pétersbourg",
   "aliases": [],
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Saint Petersburg"
  },
  {
   "id": "dublin",
@@ -3640,7 +3937,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Dublin"
  },
  {
   "id": "perth",
@@ -3650,7 +3948,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Perth"
  },
  {
   "id": "kinshasa",
@@ -3660,27 +3959,30 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Kinshasa"
  },
  {
-  "id": "bagdad",
+  "id": "baghdad",
   "type": "city",
   "label": "Bagdad",
   "aliases": [],
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Baghdad"
  },
  {
-  "id": "palerme",
+  "id": "palermo",
   "type": "city",
   "label": "Palerme",
   "aliases": [],
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Palermo"
  },
  {
   "id": "honolulu",
@@ -3690,7 +3992,8 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Honolulu"
  },
  {
   "id": "naples",
@@ -3700,17 +4003,19 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Naples"
  },
  {
-  "id": "le-cap",
+  "id": "cape-town",
   "type": "city",
   "label": "Le Cap",
   "aliases": [],
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Cape Town"
  },
  {
   "id": "seattle",
@@ -3720,20 +4025,22 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Seattle"
  },
  {
-  "id": "santiago-du-chili",
+  "id": "santiago",
   "type": "city",
   "label": "Santiago",
   "aliases": [],
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Santiago"
  },
  {
-  "id": "mont-thor",
+  "id": "mount-thor",
   "type": "landscape",
   "label": "mont Thor",
   "aliases": [],
@@ -3741,7 +4048,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Mount Thor"
  },
  {
   "id": "cabot-trail",
@@ -3752,10 +4060,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Cabot Trail"
  },
  {
-  "id": "locean-atlantique",
+  "id": "atlantic-ocean",
   "type": "sea",
   "label": "océan Atlantique",
   "aliases": [
@@ -3765,7 +4074,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Atlantic Ocean"
  },
  {
   "id": "jean-tabary",
@@ -3776,10 +4086,11 @@
    "literature",
    "literature.comics"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Jean Tabary"
  },
  {
-  "id": "rolling-stones",
+  "id": "the-rolling-stones",
   "type": "band",
   "label": "Les Rolling Stones",
   "aliases": [],
@@ -3787,7 +4098,8 @@
    "music"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "The Rolling Stones"
  },
  {
   "id": "germinal",
@@ -3797,7 +4109,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Germinal"
  },
  {
   "id": "lhomme-rapaille",
@@ -3807,20 +4120,22 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "L'Homme rapaillé"
  },
  {
-  "id": "dune-roman",
+  "id": "dune",
   "type": "book",
   "label": "Dune",
   "aliases": [],
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Dune"
  },
  {
-  "id": "les-aventures-de-tom-sawyer",
+  "id": "the-adventures-of-tom-sawyer",
   "type": "book",
   "label": "Les Aventures de Tom Sawyer",
   "aliases": [],
@@ -3829,7 +4144,8 @@
   ],
   "verified": false,
   "originalTitle": "The Adventures of Tom Sawyer",
-  "originalLanguage": "en"
+  "originalLanguage": "en",
+  "labelEn": "The Adventures of Tom Sawyer"
  },
  {
   "id": "tom-sawyer",
@@ -3839,17 +4155,19 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Tom Sawyer"
  },
  {
-  "id": "capitaine-nemo",
+  "id": "captain-nemo",
   "type": "fictional-character",
   "label": "Capitaine Nemo",
   "aliases": [],
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Captain Nemo"
  },
  {
   "id": "clair-de-lune",
@@ -3859,17 +4177,19 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Clair de Lune"
  },
  {
-  "id": "concertos-brandebourgeois",
+  "id": "brandenburg-concertos",
   "type": "musical-work",
   "label": "Concertos brandebourgeois",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Brandenburg Concertos"
  },
  {
   "id": "bolero",
@@ -3879,7 +4199,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Bolero"
  },
  {
   "id": "bohemian-rhapsody",
@@ -3889,7 +4210,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Bohemian Rhapsody"
  },
  {
   "id": "blinding-lights",
@@ -3899,7 +4221,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Blinding Lights"
  },
  {
   "id": "la-manifestation",
@@ -3909,7 +4232,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "La Manifestation"
  },
  {
   "id": "pour-un-instant",
@@ -3919,7 +4243,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Pour un instant"
  },
  {
   "id": "rocket-man",
@@ -3929,7 +4254,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Rocket Man"
  },
  {
   "id": "gamora",
@@ -3941,7 +4267,8 @@
    "culture.superheroes",
    "culture.superheroes.marvel"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Gamora"
  },
  {
   "id": "rocket-raccoon",
@@ -3955,10 +4282,11 @@
    "culture.superheroes",
    "culture.superheroes.marvel"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Rocket Raccoon"
  },
  {
-  "id": "le-bon-la-brute-et-le-truand",
+  "id": "the-good-the-bad-and-the-ugly",
   "type": "film",
   "label": "Le Bon, la Brute et le Truand",
   "aliases": [],
@@ -3967,10 +4295,11 @@
   ],
   "verified": false,
   "originalTitle": "Il buono, il brutto, il cattivo",
-  "originalLanguage": "it"
+  "originalLanguage": "it",
+  "labelEn": "The Good, the Bad and the Ugly"
  },
  {
-  "id": "2001-lodyssee-de-lespace",
+  "id": "2001-a-space-odyssey",
   "type": "film",
   "label": "2001, l’Odyssée de l’espace",
   "aliases": [],
@@ -3979,50 +4308,55 @@
   ],
   "verified": false,
   "originalTitle": "2001: A Space Odyssey",
-  "originalLanguage": "en"
+  "originalLanguage": "en",
+  "labelEn": "2001: A Space Odyssey"
  },
  {
-  "id": "la-grande-vadrouille",
+  "id": "dont-look-now-were-being-shot-at",
   "type": "film",
   "label": "La Grande Vadrouille",
   "aliases": [],
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Don't Look Now... We're Being Shot At"
  },
  {
-  "id": "role-lefort-grande-vadrouille",
+  "id": "stanislas-lefort-in-la-grande-vadrouille",
   "type": "film-role",
   "label": "Stanislas Lefort dans La Grande Vadrouille",
   "aliases": [],
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Stanislas Lefort in La Grande Vadrouille"
  },
  {
-  "id": "role-philippe-intouchables",
+  "id": "philippe-in-the-intouchables",
   "type": "film-role",
   "label": "Philippe dans Intouchables",
   "aliases": [],
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Philippe in The Intouchables"
  },
  {
-  "id": "role-godefroy-visiteurs",
+  "id": "godfrey-de-montmirail-in-the-visitors",
   "type": "film-role",
   "label": "Godefroy de Montmirail dans Les Visiteurs",
   "aliases": [],
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Godfrey de Montmirail in The Visitors"
  },
  {
-  "id": "role-gandalf-seigneur-des-anneaux",
+  "id": "gandalf-in-the-lord-of-the-rings",
   "type": "film-role",
   "label": "Gandalf dans Le Seigneur des anneaux",
   "aliases": [],
@@ -4030,10 +4364,11 @@
    "cinema"
   ],
   "verified": false,
-  "originalLanguage": "en"
+  "originalLanguage": "en",
+  "labelEn": "Gandalf in The Lord of the Rings"
  },
  {
-  "id": "role-furiosa-mad-max",
+  "id": "furiosa-in-mad-max-fury-road",
   "type": "film-role",
   "label": "Furiosa dans Mad Max: Fury Road",
   "aliases": [],
@@ -4041,37 +4376,41 @@
    "cinema"
   ],
   "verified": false,
-  "originalLanguage": "en"
+  "originalLanguage": "en",
+  "labelEn": "Furiosa in Mad Max: Fury Road"
  },
  {
-  "id": "les-quatre-saisons",
+  "id": "the-four-seasons",
   "type": "musical-work",
   "label": "Les Quatre Saisons",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Four Seasons"
  },
  {
-  "id": "le-lac-des-cygnes",
+  "id": "swan-lake",
   "type": "musical-work",
   "label": "Le Lac des cygnes",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Swan Lake"
  },
  {
-  "id": "requiem-de-mozart",
+  "id": "requiem",
   "type": "musical-work",
   "label": "Requiem",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Requiem"
  },
  {
   "id": "georges-bizet",
@@ -4081,7 +4420,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Georges Bizet"
  },
  {
   "id": "giuseppe-verdi",
@@ -4091,7 +4431,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Giuseppe Verdi"
  },
  {
   "id": "giacomo-puccini",
@@ -4101,7 +4442,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Giacomo Puccini"
  },
  {
   "id": "gioachino-rossini",
@@ -4111,7 +4453,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Gioachino Rossini"
  },
  {
   "id": "camille-saint-saens",
@@ -4121,7 +4464,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Camille Saint-Saëns"
  },
  {
   "id": "modeste-moussorgski",
@@ -4131,7 +4475,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Modeste Moussorgski"
  },
  {
   "id": "antonin-dvorak",
@@ -4141,7 +4486,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Antonín Dvořák"
  },
  {
   "id": "bedrich-smetana",
@@ -4151,7 +4497,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Bedřich Smetana"
  },
  {
   "id": "edvard-grieg",
@@ -4161,7 +4508,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Edvard Grieg"
  },
  {
   "id": "igor-stravinsky",
@@ -4171,7 +4519,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Igor Stravinsky"
  },
  {
   "id": "erik-satie",
@@ -4181,7 +4530,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Erik Satie"
  },
  {
   "id": "jacques-offenbach",
@@ -4191,17 +4541,19 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Jacques Offenbach"
  },
  {
-  "id": "johann-strauss-fils",
+  "id": "johann-strauss-ii",
   "type": "person",
   "label": "Johann Strauss fils",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Johann Strauss II"
  },
  {
   "id": "johann-pachelbel",
@@ -4211,57 +4563,63 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Johann Pachelbel"
  },
  {
-  "id": "georg-friedrich-haendel",
+  "id": "george-frideric-handel",
   "type": "person",
   "label": "Georg Friedrich Haendel",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "George Frideric Handel"
  },
  {
-  "id": "ode-a-la-joie",
+  "id": "ode-to-joy",
   "type": "musical-work",
   "label": "Ode à la joie",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Ode to Joy"
  },
  {
-  "id": "lettre-a-elise",
+  "id": "fur-elise",
   "type": "musical-work",
   "label": "Lettre à Élise",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Für Elise"
  },
  {
-  "id": "la-flute-enchantee",
+  "id": "the-magic-flute",
   "type": "musical-work",
   "label": "La Flûte enchantée",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Magic Flute"
  },
  {
-  "id": "une-petite-musique-de-nuit",
+  "id": "eine-kleine-nachtmusik",
   "type": "musical-work",
   "label": "Une petite musique de nuit",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Eine kleine Nachtmusik"
  },
  {
   "id": "don-giovanni",
@@ -4271,17 +4629,19 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Don Giovanni"
  },
  {
-  "id": "casse-noisette",
+  "id": "the-nutcracker",
   "type": "musical-work",
   "label": "Casse-Noisette",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Nutcracker"
  },
  {
   "id": "carmen",
@@ -4291,7 +4651,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Carmen"
  },
  {
   "id": "la-traviata",
@@ -4301,7 +4662,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "La Traviata"
  },
  {
   "id": "nabucco",
@@ -4311,7 +4673,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Nabucco"
  },
  {
   "id": "tosca",
@@ -4321,67 +4684,74 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Tosca"
  },
  {
-  "id": "madame-butterfly",
+  "id": "madama-butterfly",
   "type": "musical-work",
   "label": "Madame Butterfly",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Madama Butterfly"
  },
  {
-  "id": "le-barbier-de-seville",
+  "id": "the-barber-of-seville",
   "type": "musical-work",
   "label": "Le Barbier de Séville",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Barber of Seville"
  },
  {
-  "id": "le-carnaval-des-animaux",
+  "id": "the-carnival-of-the-animals",
   "type": "musical-work",
   "label": "Le Carnaval des animaux",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Carnival of the Animals"
  },
  {
-  "id": "tableaux-dune-exposition",
+  "id": "pictures-at-an-exhibition",
   "type": "musical-work",
   "label": "Tableaux d’une exposition",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Pictures at an Exhibition"
  },
  {
-  "id": "symphonie-du-nouveau-monde",
+  "id": "new-world-symphony",
   "type": "musical-work",
   "label": "Symphonie du Nouveau Monde",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "New World Symphony"
  },
  {
-  "id": "la-moldau",
+  "id": "the-moldau",
   "type": "musical-work",
   "label": "La Moldau",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Moldau"
  },
  {
   "id": "peer-gynt",
@@ -4391,17 +4761,19 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Peer Gynt"
  },
  {
-  "id": "le-sacre-du-printemps",
+  "id": "the-rite-of-spring",
   "type": "musical-work",
   "label": "Le Sacre du printemps",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Rite of Spring"
  },
  {
   "id": "gymnopedies",
@@ -4411,57 +4783,63 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Gymnopédies"
  },
  {
-  "id": "toccata-et-fugue-en-re-mineur",
+  "id": "toccata-and-fugue-in-d-minor",
   "type": "musical-work",
   "label": "Toccata et fugue en ré mineur",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Toccata and Fugue in D minor"
  },
  {
-  "id": "orphee-aux-enfers",
+  "id": "orpheus-in-the-underworld",
   "type": "musical-work",
   "label": "Orphée aux Enfers",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Orpheus in the Underworld"
  },
  {
-  "id": "le-beau-danube-bleu",
+  "id": "the-blue-danube",
   "type": "musical-work",
   "label": "Le Beau Danube bleu",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Blue Danube"
  },
  {
-  "id": "canon-en-re",
+  "id": "pachelbels-canon",
   "type": "musical-work",
   "label": "Canon en ré",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Pachelbel's Canon"
  },
  {
-  "id": "le-messie",
+  "id": "messiah",
   "type": "musical-work",
   "label": "Le Messie",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Messiah"
  },
  {
   "id": "joseph-heller",
@@ -4471,7 +4849,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Joseph Heller"
  },
  {
   "id": "henry-david-thoreau",
@@ -4481,7 +4860,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Henry David Thoreau"
  },
  {
   "id": "william-faulkner",
@@ -4491,7 +4871,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "William Faulkner"
  },
  {
   "id": "charles-dickens",
@@ -4501,7 +4882,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Charles Dickens"
  },
  {
   "id": "emily-bronte",
@@ -4511,7 +4893,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Emily Brontë"
  },
  {
   "id": "bram-stoker",
@@ -4521,7 +4904,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Bram Stoker"
  },
  {
   "id": "william-golding",
@@ -4531,7 +4915,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "William Golding"
  },
  {
   "id": "john-milton",
@@ -4541,7 +4926,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "John Milton"
  },
  {
   "id": "aldous-huxley",
@@ -4551,7 +4937,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Aldous Huxley"
  },
  {
   "id": "geoffrey-chaucer",
@@ -4561,7 +4948,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Geoffrey Chaucer"
  },
  {
   "id": "oscar-wilde",
@@ -4571,7 +4959,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Oscar Wilde"
  },
  {
   "id": "lewis-carroll",
@@ -4581,7 +4970,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Lewis Carroll"
  },
  {
   "id": "alexandre-dumas",
@@ -4591,7 +4981,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Alexandre Dumas"
  },
  {
   "id": "stendhal",
@@ -4601,7 +4992,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Stendhal"
  },
  {
   "id": "honore-de-balzac",
@@ -4611,7 +5003,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Honoré de Balzac"
  },
  {
   "id": "moliere",
@@ -4621,7 +5014,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Molière"
  },
  {
   "id": "gustave-flaubert",
@@ -4631,7 +5025,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Gustave Flaubert"
  },
  {
   "id": "albert-camus",
@@ -4641,7 +5036,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Albert Camus"
  },
  {
   "id": "louis-hemon",
@@ -4651,7 +5047,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Louis Hémon"
  },
  {
   "id": "gaston-leroux",
@@ -4661,7 +5058,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Gaston Leroux"
  },
  {
   "id": "carlo-collodi",
@@ -4671,27 +5069,30 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Carlo Collodi"
  },
  {
-  "id": "jrr-tolkien",
+  "id": "j-r-r-tolkien",
   "type": "person",
   "label": "J. R. R. Tolkien",
   "aliases": [],
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "J. R. R. Tolkien"
  },
  {
-  "id": "jk-rowling",
+  "id": "j-k-rowling",
   "type": "person",
   "label": "J. K. Rowling",
   "aliases": [],
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "J. K. Rowling"
  },
  {
   "id": "francis-ford-coppola",
@@ -4701,7 +5102,8 @@
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Francis Ford Coppola"
  },
  {
   "id": "ridley-scott",
@@ -4711,7 +5113,8 @@
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Ridley Scott"
  },
  {
   "id": "a-tale-of-two-cities",
@@ -4723,7 +5126,8 @@
   ],
   "verified": false,
   "originalTitle": "A Tale of Two Cities",
-  "originalLanguage": "en"
+  "originalLanguage": "en",
+  "labelEn": "A Tale of Two Cities"
  },
  {
   "id": "a-christmas-carol",
@@ -4735,20 +5139,22 @@
   ],
   "verified": false,
   "originalTitle": "A Christmas Carol",
-  "originalLanguage": "en"
+  "originalLanguage": "en",
+  "labelEn": "A Christmas Carol"
  },
  {
-  "id": "emma-roman",
+  "id": "emma",
   "type": "book",
   "label": "Emma",
   "aliases": [],
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Emma"
  },
  {
-  "id": "le-portrait-de-dorian-gray",
+  "id": "the-picture-of-dorian-gray",
   "type": "book",
   "label": "Le Portrait de Dorian Gray",
   "aliases": [],
@@ -4757,50 +5163,55 @@
   ],
   "verified": false,
   "originalTitle": "The Picture of Dorian Gray",
-  "originalLanguage": "en"
+  "originalLanguage": "en",
+  "labelEn": "The Picture of Dorian Gray"
  },
  {
-  "id": "1984-roman",
+  "id": "1984",
   "type": "book",
   "label": "1984",
   "aliases": [],
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "1984"
  },
  {
-  "id": "les-trois-mousquetaires",
+  "id": "the-three-musketeers",
   "type": "book",
   "label": "Les Trois Mousquetaires",
   "aliases": [],
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Three Musketeers"
  },
  {
-  "id": "le-pere-goriot",
+  "id": "pere-goriot",
   "type": "book",
   "label": "Le Père Goriot",
   "aliases": [],
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Père Goriot"
  },
  {
-  "id": "la-peste-camus",
+  "id": "the-plague",
   "type": "book",
   "label": "La Peste",
   "aliases": [],
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Plague"
  },
  {
-  "id": "notre-dame-de-paris-roman",
+  "id": "the-hunchback-of-notre-dame",
   "type": "book",
   "label": "Notre-Dame de Paris",
   "aliases": [],
@@ -4808,20 +5219,22 @@
    "literature"
   ],
   "verified": false,
-  "kind": "un roman"
+  "kind": "un roman",
+  "labelEn": "The Hunchback of Notre-Dame"
  },
  {
-  "id": "le-fantome-de-lopera",
+  "id": "the-phantom-of-the-opera-book",
   "type": "book",
   "label": "Le Fantôme de l’Opéra",
   "aliases": [],
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Phantom of the Opera"
  },
  {
-  "id": "le-seigneur-des-anneaux",
+  "id": "the-lord-of-the-rings",
   "type": "book",
   "label": "Le Seigneur des anneaux",
   "aliases": [],
@@ -4830,10 +5243,11 @@
   ],
   "verified": false,
   "originalTitle": "The Lord of the Rings",
-  "originalLanguage": "en"
+  "originalLanguage": "en",
+  "labelEn": "The Lord of the Rings"
  },
  {
-  "id": "la-chanson-de-roland",
+  "id": "the-song-of-roland",
   "type": "book",
   "label": "La Chanson de Roland",
   "aliases": [],
@@ -4841,7 +5255,8 @@
    "literature"
   ],
   "verified": false,
-  "kind": "une chanson de geste"
+  "kind": "une chanson de geste",
+  "labelEn": "The Song of Roland"
  },
  {
   "id": "harry-potter",
@@ -4852,7 +5267,8 @@
    "literature"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Harry Potter"
  },
  {
   "id": "mordor",
@@ -4862,7 +5278,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Mordor"
  },
  {
   "id": "bon-cop-bad-cop",
@@ -4872,7 +5289,8 @@
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Bon Cop, Bad Cop"
  },
  {
   "id": "monsieur-lazhar",
@@ -4882,7 +5300,8 @@
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Monsieur Lazhar"
  },
  {
   "id": "bachir-lazhar",
@@ -4892,10 +5311,11 @@
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Bachir Lazhar"
  },
  {
-  "id": "gladiator-film",
+  "id": "gladiator",
   "type": "film",
   "label": "Gladiator",
   "aliases": [
@@ -4904,10 +5324,11 @@
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Gladiator"
  },
  {
-  "id": "le-parrain",
+  "id": "the-godfather",
   "type": "film",
   "label": "Le Parrain",
   "aliases": [],
@@ -4916,10 +5337,11 @@
   ],
   "verified": false,
   "originalTitle": "The Godfather",
-  "originalLanguage": "en"
+  "originalLanguage": "en",
+  "labelEn": "The Godfather"
  },
  {
-  "id": "le-voyage-de-chihiro",
+  "id": "spirited-away",
   "type": "film",
   "label": "Le Voyage de Chihiro",
   "aliases": [],
@@ -4927,7 +5349,8 @@
    "culture",
    "culture.animation"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Spirited Away"
  },
  {
   "id": "timon",
@@ -4938,7 +5361,8 @@
    "culture",
    "culture.animation"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Timon"
  },
  {
   "id": "judy-hopps",
@@ -4949,7 +5373,8 @@
    "culture",
    "culture.animation"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Judy Hopps"
  },
  {
   "id": "nick-wilde",
@@ -4960,7 +5385,8 @@
    "culture",
    "culture.animation"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Nick Wilde"
  },
  {
   "id": "elliott",
@@ -4970,7 +5396,8 @@
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Elliott"
  },
  {
   "id": "the-legend-of-zelda",
@@ -4981,7 +5408,8 @@
    "gaming",
    "culture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Legend of Zelda"
  },
  {
   "id": "cyberpunk-2077",
@@ -4992,10 +5420,11 @@
    "gaming",
    "culture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Cyberpunk 2077"
  },
  {
-  "id": "genre-action-aventure",
+  "id": "action-adventure",
   "type": "genre",
   "label": "Action-aventure",
   "aliases": [],
@@ -5003,10 +5432,11 @@
    "gaming",
    "culture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Action-adventure"
  },
  {
-  "id": "genre-jeu-de-role",
+  "id": "role-playing-game",
   "type": "genre",
   "label": "Jeu de rôle",
   "aliases": [],
@@ -5014,10 +5444,11 @@
    "gaming",
    "culture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Role-playing game"
  },
  {
-  "id": "genre-battle-royale",
+  "id": "battle-royale",
   "type": "genre",
   "label": "Battle royale",
   "aliases": [],
@@ -5025,10 +5456,11 @@
    "gaming",
    "culture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Battle royale"
  },
  {
-  "id": "genre-course",
+  "id": "racing",
   "type": "genre",
   "label": "Course",
   "aliases": [],
@@ -5036,10 +5468,11 @@
    "gaming",
    "culture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Racing"
  },
  {
-  "id": "genre-puzzle",
+  "id": "puzzle",
   "type": "genre",
   "label": "Puzzle",
   "aliases": [],
@@ -5047,10 +5480,11 @@
    "gaming",
    "culture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Puzzle"
  },
  {
-  "id": "symphonie-no-9-beethoven",
+  "id": "symphony-no-9",
   "type": "musical-work",
   "label": "Neuvième symphonie de Beethoven",
   "aliases": [
@@ -5061,10 +5495,11 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Symphony No. 9"
  },
  {
-  "id": "libere-delivre",
+  "id": "let-it-go",
   "type": "song",
   "label": "Libérée, délivrée",
   "aliases": [
@@ -5073,7 +5508,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Let It Go"
  },
  {
   "id": "gandalf",
@@ -5083,7 +5519,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Gandalf"
  },
  {
   "id": "aragorn",
@@ -5093,7 +5530,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Aragorn"
  },
  {
   "id": "legolas",
@@ -5103,10 +5541,11 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Legolas"
  },
  {
-  "id": "sam-gamegie",
+  "id": "samwise-gamgee",
   "type": "fictional-character",
   "label": "Sam Gamegie",
   "aliases": [
@@ -5116,7 +5555,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Samwise Gamgee"
  },
  {
   "id": "gimli",
@@ -5126,7 +5566,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Gimli"
  },
  {
   "id": "boromir",
@@ -5136,10 +5577,11 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Boromir"
  },
  {
-  "id": "bilbo-sacquet",
+  "id": "bilbo-baggins",
   "type": "fictional-character",
   "label": "Bilbon Sacquet",
   "aliases": [
@@ -5150,7 +5592,8 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Bilbo Baggins"
  },
  {
   "id": "aphrodite",
@@ -5160,7 +5603,8 @@
   "categoryIds": [
    "mythology"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Aphrodite"
  },
  {
   "id": "hestia",
@@ -5170,7 +5614,8 @@
   "categoryIds": [
    "mythology"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Hestia"
  },
  {
   "id": "ares",
@@ -5180,10 +5625,11 @@
   "categoryIds": [
    "mythology"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Ares"
  },
  {
-  "id": "minotaure",
+  "id": "minotaur",
   "type": "mythological-figure",
   "label": "Minotaure",
   "aliases": [],
@@ -5191,7 +5637,8 @@
    "mythology"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Minotaur"
  },
  {
   "id": "hades",
@@ -5201,7 +5648,8 @@
   "categoryIds": [
    "mythology"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Hades"
  },
  {
   "id": "bellerophon",
@@ -5211,20 +5659,22 @@
   "categoryIds": [
    "mythology"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Bellerophon"
  },
  {
-  "id": "hercule",
+  "id": "hercules",
   "type": "mythological-figure",
   "label": "Hercule",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Hercules"
  },
  {
-  "id": "argonautes",
+  "id": "argonauts",
   "type": "fictional-group",
   "label": "Argonautes",
   "aliases": [],
@@ -5232,10 +5682,11 @@
    "mythology"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Argonauts"
  },
  {
-  "id": "liliade",
+  "id": "the-iliad",
   "type": "book",
   "label": "L’Iliade",
   "aliases": [],
@@ -5245,10 +5696,11 @@
   ],
   "verified": false,
   "article": "l’",
-  "kind": "un poème épique"
+  "kind": "un poème épique",
+  "labelEn": "The Iliad"
  },
  {
-  "id": "cendrillon",
+  "id": "cinderella-book",
   "type": "book",
   "label": "Cendrillon",
   "aliases": [],
@@ -5256,17 +5708,19 @@
    "folklore"
   ],
   "verified": false,
-  "kind": "un conte"
+  "kind": "un conte",
+  "labelEn": "Cinderella"
  },
  {
-  "id": "frere-tuck",
+  "id": "friar-tuck",
   "type": "fictional-character",
   "label": "Frère Tuck",
   "aliases": [],
   "categoryIds": [
    "folklore"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Friar Tuck"
  },
  {
   "id": "will-scarlet",
@@ -5276,7 +5730,8 @@
   "categoryIds": [
    "folklore"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Will Scarlet"
  },
  {
   "id": "chretien-de-troyes",
@@ -5287,10 +5742,11 @@
    "literature",
    "folklore"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Chrétien de Troyes"
  },
  {
-  "id": "perceval-ou-le-conte-du-graal",
+  "id": "perceval-the-story-of-the-grail",
   "type": "book",
   "label": "Perceval ou le Conte du Graal",
   "aliases": [
@@ -5300,10 +5756,11 @@
    "literature",
    "folklore"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Perceval, the Story of the Grail"
  },
  {
-  "id": "rapport-durham",
+  "id": "durham-report",
   "type": "document",
   "label": "Rapport Durham",
   "aliases": [
@@ -5312,20 +5769,22 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Durham Report"
  },
  {
-  "id": "henri-iv",
+  "id": "henry-iv-of-france",
   "type": "person",
   "label": "Henri IV",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Henry IV of France"
  },
  {
-  "id": "onu",
+  "id": "united-nations",
   "type": "organization",
   "label": "Organisation des Nations unies",
   "aliases": [
@@ -5337,10 +5796,11 @@
    "history"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "United Nations"
  },
  {
-  "id": "prise-de-la-bastille",
+  "id": "storming-of-the-bastille",
   "type": "event",
   "label": "Prise de la Bastille",
   "aliases": [],
@@ -5348,10 +5808,11 @@
    "history"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Storming of the Bastille"
  },
  {
-  "id": "naufrage-du-titanic",
+  "id": "sinking-of-the-titanic",
   "type": "event",
   "label": "Naufrage du Titanic",
   "aliases": [
@@ -5362,7 +5823,8 @@
    "history"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Sinking of the Titanic"
  },
  {
   "id": "louise-forestier",
@@ -5372,7 +5834,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Louise Forestier"
  },
  {
   "id": "madonna",
@@ -5382,7 +5845,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Madonna"
  },
  {
   "id": "bruce-springsteen",
@@ -5392,7 +5856,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Bruce Springsteen"
  },
  {
   "id": "pink-floyd",
@@ -5402,7 +5867,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Pink Floyd"
  },
  {
   "id": "what-a-wonderful-world",
@@ -5412,7 +5878,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "What a Wonderful World"
  },
  {
   "id": "my-heart-will-go-on",
@@ -5422,7 +5889,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "My Heart Will Go On"
  },
  {
   "id": "mon-pays",
@@ -5432,7 +5900,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Mon pays"
  },
  {
   "id": "billie-jean",
@@ -5442,7 +5911,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Billie Jean"
  },
  {
   "id": "no-woman-no-cry",
@@ -5452,7 +5922,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "No Woman, No Cry"
  },
  {
   "id": "ne-me-quitte-pas",
@@ -5462,7 +5933,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Ne me quitte pas"
  },
  {
   "id": "les-copains-dabord",
@@ -5472,7 +5944,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Les Copains d'abord"
  },
  {
   "id": "hallelujah",
@@ -5482,7 +5955,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Hallelujah"
  },
  {
   "id": "lindberg",
@@ -5492,7 +5966,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Lindberg"
  },
  {
   "id": "heartbreak-hotel",
@@ -5502,7 +5977,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Heartbreak Hotel"
  },
  {
   "id": "la-vie-en-rose",
@@ -5512,7 +5988,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "La Vie en rose"
  },
  {
   "id": "non-je-ne-regrette-rien",
@@ -5522,7 +5999,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Non, je ne regrette rien"
  },
  {
   "id": "like-a-prayer",
@@ -5532,17 +6010,19 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Like a Prayer"
  },
  {
-  "id": "born-in-the-usa",
+  "id": "born-in-the-u-s-a",
   "type": "song",
   "label": "Born in the U.S.A.",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Born in the U.S.A."
  },
  {
   "id": "respect",
@@ -5552,7 +6032,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Respect"
  },
  {
   "id": "redemption-song",
@@ -5562,7 +6043,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Redemption Song"
  },
  {
   "id": "suzanne",
@@ -5572,7 +6054,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Suzanne"
  },
  {
   "id": "hound-dog",
@@ -5582,7 +6065,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Hound Dog"
  },
  {
   "id": "summertime",
@@ -5592,17 +6076,19 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Summertime"
  },
  {
-  "id": "la-boheme-aznavour",
+  "id": "la-boheme",
   "type": "song",
   "label": "La Bohème",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "La Bohème"
  },
  {
   "id": "kind-of-blue",
@@ -5612,17 +6098,19 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Kind of Blue"
  },
  {
-  "id": "dark-side-of-the-moon",
+  "id": "the-dark-side-of-the-moon",
   "type": "album",
   "label": "The Dark Side of the Moon",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Dark Side of the Moon"
  },
  {
   "id": "abbey-road",
@@ -5632,7 +6120,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Abbey Road"
  },
  {
   "id": "star-wars-film",
@@ -5645,62 +6134,70 @@
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Star Wars"
  },
  {
-  "id": "les-dents-de-la-mer",
+  "id": "jaws",
   "type": "film",
   "label": "Les Dents de la mer",
   "aliases": [
-   "Jaws"
+   "Jaws",
+   "Les Dents de la mer",
+   "Les Dents de mer"
   ],
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Jaws"
  },
  {
-  "id": "il-etait-une-fois-dans-louest",
+  "id": "once-upon-a-time-in-the-west",
   "type": "film",
   "label": "Il était une fois dans l’Ouest",
   "aliases": [],
   "categoryIds": [
    "cinema"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Once Upon a Time in the West"
  },
  {
-  "id": "surnom-la-mome",
+  "id": "the-kid",
   "type": "nickname",
   "label": "La Môme",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Kid"
  },
  {
-  "id": "surnom-le-king",
+  "id": "the-king",
   "type": "nickname",
   "label": "Le King",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The King"
  },
  {
-  "id": "surnom-satchmo",
+  "id": "satchmo",
   "type": "nickname",
   "label": "Satchmo",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Satchmo"
  },
  {
-  "id": "surnom-lady-ella",
+  "id": "first-lady-of-song",
   "type": "nickname",
   "label": "First Lady of Song",
   "aliases": [],
@@ -5708,90 +6205,99 @@
    "music"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "First Lady of Song"
  },
  {
-  "id": "surnom-roi-de-la-pop",
+  "id": "king-of-pop",
   "type": "nickname",
   "label": "Le Roi de la pop",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "King of Pop"
  },
  {
-  "id": "surnom-reine-de-la-pop",
+  "id": "queen-of-pop",
   "type": "nickname",
   "label": "La Reine de la pop",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Queen of Pop"
  },
  {
-  "id": "surnom-le-boss",
+  "id": "the-boss",
   "type": "nickname",
   "label": "Le Boss",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Boss"
  },
  {
-  "id": "surnom-reine-de-la-soul",
+  "id": "queen-of-soul",
   "type": "nickname",
   "label": "La Reine de la soul",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Queen of Soul"
  },
  {
-  "id": "surnom-idole-des-jeunes",
+  "id": "the-idol-of-the-young",
   "type": "nickname",
   "label": "L’idole des jeunes",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Idol of the Young"
  },
  {
-  "id": "surnom-duke",
+  "id": "duke",
   "type": "nickname",
   "label": "Duke",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Duke"
  },
  {
-  "id": "surnom-roi-soleil",
+  "id": "sun-king",
   "type": "nickname",
   "label": "Le Roi-Soleil",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Sun King"
  },
  {
-  "id": "surnom-petit-caporal",
+  "id": "the-little-corporal",
   "type": "nickname",
   "label": "Le Petit Caporal",
   "aliases": [],
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "The Little Corporal"
  },
  {
-  "id": "les-belles-soeurs",
+  "id": "les-belles-s-urs",
   "type": "book",
   "label": "Les Belles-Sœurs",
   "aliases": [],
@@ -5799,10 +6305,11 @@
    "literature"
   ],
   "verified": false,
-  "kind": "une pièce de théâtre"
+  "kind": "une pièce de théâtre",
+  "labelEn": "Les Belles-Sœurs"
  },
  {
-  "id": "le-vaisseau-dor",
+  "id": "the-golden-ship",
   "type": "book",
   "label": "Le Vaisseau d’or",
   "aliases": [],
@@ -5810,10 +6317,11 @@
    "literature"
   ],
   "verified": false,
-  "kind": "un poème"
+  "kind": "un poème",
+  "labelEn": "The Golden Ship"
  },
  {
-  "id": "pieds-nus-dans-laube",
+  "id": "barefoot-in-the-dawn",
   "type": "book",
   "label": "Pieds nus dans l’aube",
   "aliases": [],
@@ -5821,7 +6329,8 @@
    "literature"
   ],
   "verified": false,
-  "kind": "un roman"
+  "kind": "un roman",
+  "labelEn": "Barefoot in the Dawn"
  },
  {
   "id": "kamouraska",
@@ -5832,7 +6341,8 @@
    "literature"
   ],
   "verified": false,
-  "kind": "un roman"
+  "kind": "un roman",
+  "labelEn": "Kamouraska"
  },
  {
   "id": "william-shakespeare",
@@ -5844,10 +6354,11 @@
   "categoryIds": [
    "literature"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "William Shakespeare"
  },
  {
-  "id": "les-trois-ours",
+  "id": "the-three-bears",
   "type": "book",
   "label": "Les Trois Ours",
   "aliases": [],
@@ -5855,10 +6366,11 @@
    "folklore"
   ],
   "verified": false,
-  "kind": "un conte"
+  "kind": "un conte",
+  "labelEn": "The Three Bears"
  },
  {
-  "id": "jack-et-le-haricot-magique",
+  "id": "jack-and-the-beanstalk",
   "type": "book",
   "label": "Jack et le Haricot magique",
   "aliases": [],
@@ -5866,7 +6378,8 @@
    "folklore"
   ],
   "verified": false,
-  "kind": "un conte"
+  "kind": "un conte",
+  "labelEn": "Jack and the Beanstalk"
  },
  {
   "id": "tarascon",
@@ -5878,7 +6391,8 @@
    "folklore"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Tarascon"
  },
  {
   "id": "gevaudan",
@@ -5890,7 +6404,8 @@
    "folklore"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Gévaudan"
  },
  {
   "id": "nirvana",
@@ -5900,7 +6415,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Nirvana"
  },
  {
   "id": "fleetwood-mac",
@@ -5910,7 +6426,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Fleetwood Mac"
  },
  {
   "id": "nevermind",
@@ -5920,7 +6437,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Nevermind"
  },
  {
   "id": "rumours",
@@ -5930,7 +6448,8 @@
   "categoryIds": [
    "music"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Rumours"
  },
  {
   "id": "durandal",
@@ -5940,10 +6459,11 @@
   "categoryIds": [
    "folklore"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Durandal"
  },
  {
-  "id": "egide",
+  "id": "aegis",
   "type": "object",
   "label": "Égide",
   "aliases": [],
@@ -5951,10 +6471,11 @@
    "mythology"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Aegis"
  },
  {
-  "id": "trident-de-poseidon",
+  "id": "poseidons-trident",
   "type": "object",
   "label": "Trident de Poséidon",
   "aliases": [],
@@ -5962,10 +6483,11 @@
    "mythology"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Poseidon's Trident"
  },
  {
-  "id": "le-risotto",
+  "id": "risotto",
   "type": "dish",
   "label": "Risotto",
   "aliases": [],
@@ -5973,10 +6495,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Risotto"
  },
  {
-  "id": "la-choucroute",
+  "id": "choucroute",
   "type": "dish",
   "label": "Choucroute",
   "aliases": [],
@@ -5984,10 +6507,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Choucroute"
  },
  {
-  "id": "le-baklava",
+  "id": "baklava",
   "type": "dish",
   "label": "Baklava",
   "aliases": [],
@@ -5995,10 +6519,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Baklava"
  },
  {
-  "id": "la-creme-brulee",
+  "id": "creme-brulee",
   "type": "dish",
   "label": "Crème brûlée",
   "aliases": [],
@@ -6006,10 +6531,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Crème brûlée"
  },
  {
-  "id": "le-bretzel",
+  "id": "pretzel",
   "type": "dish",
   "label": "Bretzel",
   "aliases": [],
@@ -6017,10 +6543,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Pretzel"
  },
  {
-  "id": "le-naan",
+  "id": "naan",
   "type": "dish",
   "label": "Naan",
   "aliases": [],
@@ -6028,10 +6555,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Naan"
  },
  {
-  "id": "le-miel",
+  "id": "honey",
   "type": "ingredient",
   "label": "Miel",
   "aliases": [],
@@ -6039,10 +6567,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Honey"
  },
  {
-  "id": "la-cannelle",
+  "id": "cinnamon",
   "type": "ingredient",
   "label": "Cannelle",
   "aliases": [],
@@ -6050,10 +6579,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Cinnamon"
  },
  {
-  "id": "la-vanille",
+  "id": "vanilla",
   "type": "ingredient",
   "label": "Vanille",
   "aliases": [],
@@ -6061,10 +6591,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Vanilla"
  },
  {
-  "id": "le-grillon",
+  "id": "cricket",
   "type": "animal",
   "label": "Grillon",
   "aliases": [],
@@ -6072,10 +6603,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Cricket"
  },
  {
-  "id": "la-sauterelle",
+  "id": "grasshopper",
   "type": "animal",
   "label": "Sauterelle",
   "aliases": [],
@@ -6083,10 +6615,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Grasshopper"
  },
  {
-  "id": "le-koala",
+  "id": "koala",
   "type": "animal",
   "label": "Koala",
   "aliases": [],
@@ -6094,10 +6627,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Koala"
  },
  {
-  "id": "le-chene",
+  "id": "oak",
   "type": "plant",
   "label": "Chêne",
   "aliases": [],
@@ -6105,10 +6639,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Oak"
  },
  {
-  "id": "le-tournesol",
+  "id": "sunflower",
   "type": "plant",
   "label": "Tournesol",
   "aliases": [],
@@ -6116,10 +6651,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Sunflower"
  },
  {
-  "id": "le-blues",
+  "id": "blues",
   "type": "music-genre",
   "label": "Blues",
   "aliases": [],
@@ -6127,10 +6663,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Blues"
  },
  {
-  "id": "le-flamenco",
+  "id": "flamenco",
   "type": "music-genre",
   "label": "Flamenco",
   "aliases": [],
@@ -6138,10 +6675,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Flamenco"
  },
  {
-  "id": "le-tango",
+  "id": "tango",
   "type": "music-genre",
   "label": "Tango",
   "aliases": [],
@@ -6149,10 +6687,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Tango"
  },
  {
-  "id": "la-crosse",
+  "id": "lacrosse",
   "type": "sport",
   "label": "Crosse",
   "aliases": [
@@ -6162,10 +6701,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Lacrosse"
  },
  {
-  "id": "le-curling",
+  "id": "curling",
   "type": "sport",
   "label": "Curling",
   "aliases": [],
@@ -6173,10 +6713,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Curling"
  },
  {
-  "id": "la-ringuette",
+  "id": "ringette",
   "type": "sport",
   "label": "Ringuette",
   "aliases": [],
@@ -6184,10 +6725,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Ringette"
  },
  {
-  "id": "le-monopoly",
+  "id": "monopoly",
   "type": "board-game",
   "label": "Monopoly",
   "aliases": [],
@@ -6195,10 +6737,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Monopoly"
  },
  {
-  "id": "le-scrabble",
+  "id": "scrabble",
   "type": "board-game",
   "label": "Scrabble",
   "aliases": [],
@@ -6206,10 +6749,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Scrabble"
  },
  {
-  "id": "le-pictionary",
+  "id": "pictionary",
   "type": "board-game",
   "label": "Pictionary",
   "aliases": [],
@@ -6217,10 +6761,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Pictionary"
  },
  {
-  "id": "le-jeu-dechecs",
+  "id": "chess",
   "type": "board-game",
   "label": "Jeu d’échecs",
   "aliases": [],
@@ -6228,10 +6773,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Chess"
  },
  {
-  "id": "le-telescope",
+  "id": "telescope",
   "type": "invention",
   "label": "Télescope",
   "aliases": [],
@@ -6239,10 +6785,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Telescope"
  },
  {
-  "id": "le-stethoscope",
+  "id": "stethoscope",
   "type": "invention",
   "label": "Stéthoscope",
   "aliases": [],
@@ -6250,10 +6797,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Stethoscope"
  },
  {
-  "id": "la-condensation",
+  "id": "condensation",
   "type": "science-concept",
   "label": "Condensation",
   "aliases": [],
@@ -6261,10 +6809,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Condensation"
  },
  {
-  "id": "la-fusion",
+  "id": "fusion",
   "type": "science-concept",
   "label": "Fusion",
   "aliases": [],
@@ -6272,10 +6821,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Fusion"
  },
  {
-  "id": "le-magnetisme",
+  "id": "magnetism",
   "type": "science-concept",
   "label": "Magnétisme",
   "aliases": [],
@@ -6283,10 +6833,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Magnetism"
  },
  {
-  "id": "lhibernation",
+  "id": "hibernation",
   "type": "science-concept",
   "label": "Hibernation",
   "aliases": [],
@@ -6294,10 +6845,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Hibernation"
  },
  {
-  "id": "la-photosynthese",
+  "id": "photosynthesis",
   "type": "science-concept",
   "label": "Photosynthèse",
   "aliases": [],
@@ -6305,10 +6857,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Photosynthesis"
  },
  {
-  "id": "la-metamorphose",
+  "id": "metamorphosis",
   "type": "science-concept",
   "label": "Métamorphose",
   "aliases": [],
@@ -6316,10 +6869,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Metamorphosis"
  },
  {
-  "id": "le-kelvin",
+  "id": "kelvin",
   "type": "unit",
   "label": "Kelvin",
   "aliases": [],
@@ -6327,10 +6881,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Kelvin"
  },
  {
-  "id": "le-metre",
+  "id": "metre",
   "type": "unit",
   "label": "Mètre",
   "aliases": [],
@@ -6338,10 +6893,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Metre"
  },
  {
-  "id": "le-kilogramme",
+  "id": "kilogram",
   "type": "unit",
   "label": "Kilogramme",
   "aliases": [],
@@ -6349,10 +6905,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Kilogram"
  },
  {
-  "id": "lhelium",
+  "id": "helium",
   "type": "chemical-element",
   "label": "Hélium",
   "aliases": [],
@@ -6360,10 +6917,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Helium"
  },
  {
-  "id": "le-carbone",
+  "id": "carbon",
   "type": "chemical-element",
   "label": "Carbone",
   "aliases": [],
@@ -6371,10 +6929,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Carbon"
  },
  {
-  "id": "symbole-ag",
+  "id": "ag",
   "type": "chemical-symbol",
   "label": "Ag",
   "aliases": [],
@@ -6382,10 +6941,11 @@
    "culture"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Ag"
  },
  {
-  "id": "symbole-fe",
+  "id": "fe",
   "type": "chemical-symbol",
   "label": "Fe",
   "aliases": [],
@@ -6393,10 +6953,11 @@
    "culture"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Fe"
  },
  {
-  "id": "symbole-cu",
+  "id": "cu",
   "type": "chemical-symbol",
   "label": "Cu",
   "aliases": [],
@@ -6404,10 +6965,11 @@
    "culture"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Cu"
  },
  {
-  "id": "symbole-pb",
+  "id": "pb",
   "type": "chemical-symbol",
   "label": "Pb",
   "aliases": [],
@@ -6415,10 +6977,11 @@
    "culture"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Pb"
  },
  {
-  "id": "les-poumons",
+  "id": "lungs",
   "type": "body-part",
   "label": "Poumons",
   "aliases": [],
@@ -6426,10 +6989,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Lungs"
  },
  {
-  "id": "les-nageoires",
+  "id": "fins",
   "type": "body-part",
   "label": "Nageoires",
   "aliases": [],
@@ -6437,10 +7001,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Fins"
  },
  {
-  "id": "les-antennes",
+  "id": "antennae",
   "type": "body-part",
   "label": "Antennes",
   "aliases": [],
@@ -6448,10 +7013,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Antennae"
  },
  {
-  "id": "classe-poissons",
+  "id": "fish",
   "type": "animal-class",
   "label": "Poissons",
   "aliases": [],
@@ -6459,10 +7025,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Fish"
  },
  {
-  "id": "classe-reptiles",
+  "id": "reptiles",
   "type": "animal-class",
   "label": "Reptiles",
   "aliases": [],
@@ -6470,10 +7037,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Reptiles"
  },
  {
-  "id": "classe-amphibiens",
+  "id": "amphibians",
   "type": "animal-class",
   "label": "Amphibiens",
   "aliases": [],
@@ -6481,21 +7049,26 @@
    "culture"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Amphibians"
  },
  {
-  "id": "classe-oiseaux",
+  "id": "birds",
   "type": "animal-class",
   "label": "Oiseaux",
-  "aliases": [],
+  "aliases": [
+   "Des oiseaux"
+  ],
   "categoryIds": [
-   "culture"
+   "culture",
+   "folklore"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Birds"
  },
  {
-  "id": "letoile-polaire",
+  "id": "polaris",
   "type": "celestial-body",
   "label": "Étoile polaire",
   "aliases": [],
@@ -6503,10 +7076,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Polaris"
  },
  {
-  "id": "la-comete-de-halley",
+  "id": "halleys-comet",
   "type": "celestial-body",
   "label": "Comète de Halley",
   "aliases": [],
@@ -6514,7 +7088,8 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Halley's Comet"
  },
  {
   "id": "microsoft",
@@ -6525,10 +7100,11 @@
    "culture"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Microsoft"
  },
  {
-  "id": "nintendo-entreprise",
+  "id": "nintendo",
   "type": "company",
   "label": "Nintendo",
   "aliases": [],
@@ -6536,7 +7112,8 @@
    "culture"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Nintendo"
  },
  {
   "id": "samsung",
@@ -6547,7 +7124,8 @@
    "culture"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Samsung"
  },
  {
   "id": "sony",
@@ -6558,10 +7136,11 @@
    "culture"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Sony"
  },
  {
-  "id": "lac-superieur",
+  "id": "lake-superior",
   "type": "lake",
   "label": "Lac Supérieur",
   "aliases": [],
@@ -6569,10 +7148,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Lake Superior"
  },
  {
-  "id": "lac-ontario",
+  "id": "lake-ontario",
   "type": "lake",
   "label": "Lac Ontario",
   "aliases": [],
@@ -6580,10 +7160,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Lake Ontario"
  },
  {
-  "id": "lac-erie",
+  "id": "lake-erie",
   "type": "lake",
   "label": "Lac Érié",
   "aliases": [],
@@ -6591,10 +7172,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Lake Erie"
  },
  {
-  "id": "lac-huron",
+  "id": "lake-huron",
   "type": "lake",
   "label": "Lac Huron",
   "aliases": [],
@@ -6602,7 +7184,8 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Lake Huron"
  },
  {
   "id": "mont-blanc",
@@ -6613,7 +7196,8 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Mont Blanc"
  },
  {
   "id": "denali",
@@ -6624,10 +7208,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Denali"
  },
  {
-  "id": "vallee-de-la-mort",
+  "id": "death-valley",
   "type": "valley",
   "label": "Vallée de la Mort",
   "aliases": [],
@@ -6635,10 +7220,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Death Valley"
  },
  {
-  "id": "vallee-des-rois",
+  "id": "valley-of-the-kings",
   "type": "valley",
   "label": "Vallée des Rois",
   "aliases": [],
@@ -6646,10 +7232,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Valley of the Kings"
  },
  {
-  "id": "vallee-de-la-loire",
+  "id": "loire-valley",
   "type": "valley",
   "label": "Vallée de la Loire",
   "aliases": [],
@@ -6657,10 +7244,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Loire Valley"
  },
  {
-  "id": "la-gabelle",
+  "id": "gabelle",
   "type": "tax",
   "label": "Gabelle",
   "aliases": [],
@@ -6668,10 +7256,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Gabelle"
  },
  {
-  "id": "la-taille-impot",
+  "id": "taille",
   "type": "tax",
   "label": "Taille",
   "aliases": [],
@@ -6679,10 +7268,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Taille"
  },
  {
-  "id": "la-corvee",
+  "id": "corvee",
   "type": "tax",
   "label": "Corvée",
   "aliases": [],
@@ -6690,10 +7280,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Corvée"
  },
  {
-  "id": "commission-rowell-sirois",
+  "id": "rowell-sirois-commission",
   "type": "commission",
   "label": "Commission Rowell-Sirois",
   "aliases": [],
@@ -6701,10 +7292,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Rowell–Sirois Commission"
  },
  {
-  "id": "commission-bouchard-taylor",
+  "id": "bouchard-taylor-commission",
   "type": "commission",
   "label": "Commission Bouchard-Taylor",
   "aliases": [],
@@ -6712,10 +7304,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Bouchard–Taylor Commission"
  },
  {
-  "id": "commission-gomery",
+  "id": "gomery-commission",
   "type": "commission",
   "label": "Commission Gomery",
   "aliases": [],
@@ -6723,10 +7316,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Gomery Commission"
  },
  {
-  "id": "commission-charbonneau",
+  "id": "charbonneau-commission",
   "type": "commission",
   "label": "Commission Charbonneau",
   "aliases": [],
@@ -6734,10 +7328,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Charbonneau Commission"
  },
  {
-  "id": "les-patriotes",
+  "id": "patriotes",
   "type": "people-group",
   "label": "Patriotes",
   "aliases": [],
@@ -6745,10 +7340,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Patriotes"
  },
  {
-  "id": "les-acadiens",
+  "id": "acadians",
   "type": "people-group",
   "label": "Acadiens",
   "aliases": [],
@@ -6756,10 +7352,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Acadians"
  },
  {
-  "id": "les-metis",
+  "id": "metis",
   "type": "people-group",
   "label": "Métis",
   "aliases": [],
@@ -6767,10 +7364,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Métis"
  },
  {
-  "id": "les-filles-du-roy",
+  "id": "filles-du-roi",
   "type": "people-group",
   "label": "Filles du Roy",
   "aliases": [],
@@ -6778,10 +7376,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Filles du Roi"
  },
  {
-  "id": "le-new-deal",
+  "id": "new-deal",
   "type": "policy",
   "label": "New Deal",
   "aliases": [],
@@ -6789,10 +7388,11 @@
    "history"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "New Deal"
  },
  {
-  "id": "la-nep",
+  "id": "new-economic-policy",
   "type": "policy",
   "label": "Nouvelle politique économique",
   "aliases": [],
@@ -6800,10 +7400,11 @@
    "history"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "New Economic Policy"
  },
  {
-  "id": "chien",
+  "id": "dog",
   "type": "animal",
   "label": "Chien",
   "aliases": [],
@@ -6811,10 +7412,11 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Dog"
  },
  {
-  "id": "taureau",
+  "id": "bull",
   "type": "animal",
   "label": "Taureau",
   "aliases": [],
@@ -6822,7 +7424,8 @@
    "culture"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Bull"
  },
  {
   "id": "iowa",
@@ -6833,7 +7436,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Iowa"
  },
  {
   "id": "arles",
@@ -6844,7 +7448,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Arles"
  },
  {
   "id": "giverny",
@@ -6855,7 +7460,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Giverny"
  },
  {
   "id": "suffolk",
@@ -6866,7 +7472,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Suffolk"
  },
  {
   "id": "nagasaki",
@@ -6877,7 +7484,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Nagasaki"
  },
  {
   "id": "seville",
@@ -6888,7 +7496,8 @@
    "geography"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Seville"
  },
  {
   "id": "lac-saint-jean",
@@ -6899,7 +7508,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Lac-Saint-Jean"
  },
  {
   "id": "hera",
@@ -6910,10 +7520,11 @@
    "mythology"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Hera"
  },
  {
-  "id": "hephaistos",
+  "id": "hephaestus",
   "type": "deity",
   "label": "Héphaïstos",
   "aliases": [],
@@ -6921,10 +7532,11 @@
    "mythology"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Hephaestus"
  },
  {
-  "id": "dark-vador",
+  "id": "darth-vader",
   "type": "fictional-character",
   "label": "Dark Vador",
   "aliases": [
@@ -6934,7 +7546,8 @@
    "cinema"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Darth Vader"
  },
  {
   "id": "marty-mcfly",
@@ -6945,7 +7558,8 @@
    "cinema"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Marty McFly"
  },
  {
   "id": "neo",
@@ -6956,7 +7570,8 @@
    "cinema"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Neo"
  },
  {
   "id": "jack-sparrow",
@@ -6967,7 +7582,8 @@
    "cinema"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Jack Sparrow"
  },
  {
   "id": "vito-corleone",
@@ -6978,7 +7594,8 @@
    "cinema"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Vito Corleone"
  },
  {
   "id": "jack-dawson",
@@ -6989,7 +7606,8 @@
    "cinema"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Jack Dawson"
  },
  {
   "id": "maximus",
@@ -7000,7 +7618,8 @@
    "cinema"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Maximus"
  },
  {
   "id": "rocky-balboa",
@@ -7011,7 +7630,8 @@
    "cinema"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Rocky Balboa"
  },
  {
   "id": "forrest-gump",
@@ -7022,7 +7642,8 @@
    "cinema"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Forrest Gump"
  },
  {
   "id": "mary-poppins",
@@ -7033,7 +7654,8 @@
    "cinema"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Mary Poppins"
  },
  {
   "id": "king-kong",
@@ -7044,7 +7666,8 @@
    "cinema"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "King Kong"
  },
  {
   "id": "che-guevara",
@@ -7057,7 +7680,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Che Guevara"
  },
  {
   "id": "emiliano-zapata",
@@ -7068,7 +7692,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Emiliano Zapata"
  },
  {
   "id": "salvador-allende",
@@ -7079,10 +7704,11 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Salvador Allende"
  },
  {
-  "id": "gengis-khan",
+  "id": "genghis-khan",
   "type": "political-figure",
   "label": "Gengis Khan",
   "aliases": [],
@@ -7090,7 +7716,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Genghis Khan"
  },
  {
   "id": "akbar",
@@ -7103,7 +7730,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Akbar"
  },
  {
   "id": "georges-pompidou",
@@ -7114,7 +7742,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Georges Pompidou"
  },
  {
   "id": "valery-giscard-destaing",
@@ -7125,7 +7754,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Valéry Giscard d’Estaing"
  },
  {
   "id": "francois-mitterrand",
@@ -7136,7 +7766,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "François Mitterrand"
  },
  {
   "id": "jacques-chirac",
@@ -7147,7 +7778,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Jacques Chirac"
  },
  {
   "id": "nicolas-sarkozy",
@@ -7158,7 +7790,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Nicolas Sarkozy"
  },
  {
   "id": "francois-hollande",
@@ -7169,7 +7802,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "François Hollande"
  },
  {
   "id": "neville-chamberlain",
@@ -7180,7 +7814,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Neville Chamberlain"
  },
  {
   "id": "tony-blair",
@@ -7191,7 +7826,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Tony Blair"
  },
  {
   "id": "boris-johnson",
@@ -7202,7 +7838,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Boris Johnson"
  },
  {
   "id": "george-iii",
@@ -7213,10 +7850,11 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "George III"
  },
  {
-  "id": "edouard-vii",
+  "id": "edward-vii",
   "type": "political-figure",
   "label": "Édouard VII",
   "aliases": [
@@ -7226,7 +7864,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Edward VII"
  },
  {
   "id": "george-v",
@@ -7237,7 +7876,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "George V"
  },
  {
   "id": "george-vi",
@@ -7248,7 +7888,8 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "George VI"
  },
  {
   "id": "charles-iii",
@@ -7259,10 +7900,11 @@
    "history"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Charles III"
  },
  {
-  "id": "l-etranger-camus",
+  "id": "the-stranger",
   "type": "book",
   "label": "L’Étranger",
   "aliases": [
@@ -7273,10 +7915,11 @@
    "literature"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "The Stranger"
  },
  {
-  "id": "le-deuxieme-sexe",
+  "id": "the-second-sex",
   "type": "book",
   "label": "Le Deuxième Sexe",
   "aliases": [
@@ -7286,10 +7929,11 @@
    "literature"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "The Second Sex"
  },
  {
-  "id": "table-ronde",
+  "id": "round-table",
   "type": "object",
   "label": "Table ronde",
   "aliases": [],
@@ -7297,24 +7941,27 @@
    "folklore"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Round Table"
  },
  {
-  "id": "le-chat-bus",
+  "id": "catbus",
   "type": "fictional-character",
   "label": "Chat-bus",
   "aliases": [
-   "Chatbus"
+   "Chatbus",
+   "Un chat-bus"
   ],
   "categoryIds": [
    "cinema",
    "culture.animation"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Catbus"
  },
  {
-  "id": "acte-constitutionnel-de-1791",
+  "id": "constitution-of-1791",
   "type": "law",
   "label": "Acte constitutionnel de 1791",
   "aliases": [
@@ -7324,10 +7971,11 @@
    "history"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Constitution of 1791"
  },
  {
-  "id": "proclamation-royale-de-1763",
+  "id": "royal-proclamation-of-1763",
   "type": "document",
   "label": "Proclamation royale de 1763",
   "aliases": [
@@ -7337,10 +7985,11 @@
    "history"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Royal Proclamation of 1763"
  },
  {
-  "id": "le-tiers-etat",
+  "id": "third-estate",
   "type": "people-group",
   "label": "Tiers état",
   "aliases": [
@@ -7350,10 +7999,11 @@
    "history"
   ],
   "verified": false,
-  "article": "le"
+  "article": "le",
+  "labelEn": "Third Estate"
  },
  {
-  "id": "epee-batarde",
+  "id": "bastard-sword",
   "type": "weapon",
   "label": "Épée bâtarde",
   "aliases": [
@@ -7363,10 +8013,11 @@
    "history"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Bastard sword"
  },
  {
-  "id": "baie-de-fundy",
+  "id": "bay-of-fundy",
   "type": "sea",
   "label": "Baie de Fundy",
   "aliases": [],
@@ -7374,10 +8025,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Bay of Fundy"
  },
  {
-  "id": "pointe-pelee",
+  "id": "point-pelee",
   "type": "place",
   "label": "Pointe Pelée",
   "aliases": [],
@@ -7385,10 +8037,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Point Pelee"
  },
  {
-  "id": "ile-manitoulin",
+  "id": "manitoulin-island",
   "type": "island",
   "label": "Île Manitoulin",
   "aliases": [
@@ -7398,10 +8051,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Manitoulin Island"
  },
  {
-  "id": "ile-de-vancouver",
+  "id": "vancouver-island",
   "type": "island",
   "label": "Île de Vancouver",
   "aliases": [],
@@ -7409,21 +8063,26 @@
    "geography"
   ],
   "verified": false,
-  "article": "l’"
+  "article": "l’",
+  "labelEn": "Vancouver Island"
  },
  {
-  "id": "les-cheminees-de-fee",
+  "id": "fairy-chimneys",
   "type": "landscape",
   "label": "Cheminées de fée",
   "aliases": [
    "Hoodoos",
-   "Demoiselles coiffées"
+   "Demoiselles coiffées",
+   "Des cheminées de fée",
+   "Des cheminées de fée (hoodoos)",
+   "hoodoos"
   ],
   "categoryIds": [
    "geography"
   ],
   "verified": false,
-  "article": "les"
+  "article": "les",
+  "labelEn": "Fairy chimneys"
  },
  {
   "id": "harold-griffith",
@@ -7436,7 +8095,8 @@
    "science"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "Harold Griffith"
  },
  {
   "id": "james-till",
@@ -7449,7 +8109,8 @@
    "science"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "James Till"
  },
  {
   "id": "the-scarlet-letter",
@@ -7463,7 +8124,8 @@
    "literature"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "The Scarlet Letter"
  },
  {
   "id": "the-crucible",
@@ -7476,17 +8138,19 @@
    "literature"
   ],
   "verified": false,
-  "article": ""
+  "article": "",
+  "labelEn": "The Crucible"
  },
  {
-  "id": "star-wars",
+  "id": "star-wars-major-franchise",
   "type": "major-franchise",
   "label": "Star Wars",
   "aliases": [],
   "categoryIds": [
    "culture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Star Wars"
  },
  {
   "id": "pokemon",
@@ -7496,7 +8160,8 @@
   "categoryIds": [
    "culture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Pokémon"
  },
  {
   "id": "star-trek",
@@ -7506,7 +8171,8 @@
   "categoryIds": [
    "culture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Star Trek"
  },
  {
   "id": "studio-ghibli",
@@ -7516,7 +8182,8 @@
   "categoryIds": [
    "culture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Studio Ghibli"
  },
  {
   "id": "dreamworks",
@@ -7526,10 +8193,11 @@
   "categoryIds": [
    "culture"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "DreamWorks"
  },
  {
-  "id": "la-crete",
+  "id": "crete",
   "type": "island",
   "label": "Crète",
   "aliases": [],
@@ -7537,10 +8205,11 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Crete"
  },
  {
-  "id": "la-sardaigne",
+  "id": "sardinia",
   "type": "island",
   "label": "Sardaigne",
   "aliases": [],
@@ -7548,7 +8217,8 @@
    "geography"
   ],
   "verified": false,
-  "article": "la"
+  "article": "la",
+  "labelEn": "Sardinia"
  },
  {
   "id": "rhodes",
@@ -7558,20 +8228,22 @@
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Rhodes"
  },
  {
-  "id": "majorque",
+  "id": "mallorca",
   "type": "island",
   "label": "Majorque",
   "aliases": [],
   "categoryIds": [
    "geography"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Mallorca"
  },
  {
-  "id": "le-wendigo",
+  "id": "wendigo",
   "type": "mythological-figure",
   "label": "Wendigo",
   "article": "le",
@@ -7581,10 +8253,11 @@
   "categoryIds": [
    "folklore"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Wendigo"
  },
  {
-  "id": "loiseau-tonnerre",
+  "id": "thunderbird",
   "type": "mythological-figure",
   "label": "L’Oiseau-tonnerre",
   "labelFr": "Oiseau-tonnerre",
@@ -7596,10 +8269,11 @@
   "categoryIds": [
    "folklore"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Thunderbird"
  },
  {
-  "id": "pandore",
+  "id": "pandora-mythological-figure",
   "type": "mythological-figure",
   "label": "Pandore",
   "article": "-",
@@ -7607,10 +8281,11 @@
   "categoryIds": [
    "folklore"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Pandora"
  },
  {
-  "id": "medee",
+  "id": "medea",
   "type": "mythological-figure",
   "label": "Médée",
   "article": "-",
@@ -7618,7 +8293,8 @@
   "categoryIds": [
    "folklore"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Medea"
  },
  {
   "id": "william-howard-taft",
@@ -7630,7 +8306,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "William Howard Taft"
  },
  {
   "id": "woodrow-wilson",
@@ -7642,7 +8319,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Woodrow Wilson"
  },
  {
   "id": "herbert-hoover",
@@ -7654,7 +8332,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Herbert Hoover"
  },
  {
   "id": "harry-s-truman",
@@ -7666,7 +8345,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Harry S. Truman"
  },
  {
   "id": "dwight-d-eisenhower",
@@ -7679,7 +8359,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Dwight D. Eisenhower"
  },
  {
   "id": "richard-nixon",
@@ -7691,7 +8372,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Richard Nixon"
  },
  {
   "id": "jimmy-carter",
@@ -7703,7 +8385,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Jimmy Carter"
  },
  {
   "id": "ronald-reagan",
@@ -7715,7 +8398,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Ronald Reagan"
  },
  {
   "id": "bill-clinton",
@@ -7727,7 +8411,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Bill Clinton"
  },
  {
   "id": "george-w-bush",
@@ -7740,7 +8425,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "George W. Bush"
  },
  {
   "id": "donald-trump",
@@ -7752,7 +8438,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Donald Trump"
  },
  {
   "id": "joe-biden",
@@ -7764,7 +8451,8 @@
   "categoryIds": [
    "history"
   ],
-  "verified": false
+  "verified": false,
+  "labelEn": "Joe Biden"
  },
  {
   "id": "pont-du-gard",
@@ -7778,10 +8466,11 @@
   ],
   "verified": false,
   "labelFr": "Pont du Gard",
-  "article": "le"
+  "article": "le",
+  "labelEn": "Pont du Gard"
  },
  {
-  "id": "arenes-de-nimes",
+  "id": "arena-of-nimes",
   "type": "building-or-site",
   "label": "Arènes de Nîmes",
   "aliases": [
@@ -7794,10 +8483,11 @@
   ],
   "verified": false,
   "labelFr": "Arènes de Nîmes",
-  "article": "les"
+  "article": "les",
+  "labelEn": "Arena of Nîmes"
  },
  {
-  "id": "theatre-antique-d-orange",
+  "id": "roman-theatre-of-orange",
   "type": "building-or-site",
   "label": "Théâtre antique d’Orange",
   "aliases": [],
@@ -7808,10 +8498,11 @@
   ],
   "verified": false,
   "labelFr": "Théâtre antique d’Orange",
-  "article": "le"
+  "article": "le",
+  "labelEn": "Roman Theatre of Orange"
  },
  {
-  "id": "aqueduc-de-segovie",
+  "id": "aqueduct-of-segovia",
   "type": "building-or-site",
   "label": "Aqueduc de Ségovie",
   "aliases": [],
@@ -7822,10 +8513,11 @@
   ],
   "verified": false,
   "labelFr": "Aqueduc de Ségovie",
-  "article": "le"
+  "article": "le",
+  "labelEn": "Aqueduct of Segovia"
  },
  {
-  "id": "thermes-de-caracalla",
+  "id": "baths-of-caracalla",
   "type": "building-or-site",
   "label": "Thermes de Caracalla",
   "aliases": [],
@@ -7836,13 +8528,16 @@
   ],
   "verified": false,
   "labelFr": "Thermes de Caracalla",
-  "article": "les"
+  "article": "les",
+  "labelEn": "Baths of Caracalla"
  },
  {
-  "id": "colonne-trajane",
+  "id": "trajans-column",
   "type": "building-or-site",
   "label": "Colonne Trajane",
-  "aliases": [],
+  "aliases": [
+   "La colonne Trajane"
+  ],
   "categoryIds": [
    "arts",
    "arts.architecture",
@@ -7850,10 +8545,11 @@
   ],
   "verified": false,
   "labelFr": "Colonne Trajane",
-  "article": "le"
+  "article": "le",
+  "labelEn": "Trajan's Column"
  },
  {
-  "id": "role-hannibal-lecter-silence-des-agneaux",
+  "id": "hannibal-lecter-in-the-silence-of-the-lambs",
   "type": "film-role",
   "label": "Hannibal Lecter dans Le Silence des agneaux",
   "aliases": [],
@@ -7861,10 +8557,11 @@
    "cinema"
   ],
   "verified": false,
-  "originalLanguage": "en"
+  "originalLanguage": "en",
+  "labelEn": "Hannibal Lecter in The Silence of the Lambs"
  },
  {
-  "id": "role-forrest-gump",
+  "id": "forrest-gump-in-forrest-gump",
   "type": "film-role",
   "label": "Forrest Gump dans Forrest Gump",
   "aliases": [],
@@ -7872,10 +8569,11 @@
    "cinema"
   ],
   "verified": false,
-  "originalLanguage": "en"
+  "originalLanguage": "en",
+  "labelEn": "Forrest Gump in Forrest Gump"
  },
  {
-  "id": "role-jack-dawson-titanic",
+  "id": "jack-dawson-in-titanic",
   "type": "film-role",
   "label": "Jack Dawson dans Titanic",
   "aliases": [],
@@ -7883,10 +8581,11 @@
    "cinema"
   ],
   "verified": false,
-  "originalLanguage": "en"
+  "originalLanguage": "en",
+  "labelEn": "Jack Dawson in Titanic"
  },
  {
-  "id": "role-ripley-alien",
+  "id": "ellen-ripley-in-alien",
   "type": "film-role",
   "label": "Ellen Ripley dans Alien",
   "aliases": [],
@@ -7894,6 +8593,7 @@
    "cinema"
   ],
   "verified": false,
-  "originalLanguage": "en"
+  "originalLanguage": "en",
+  "labelEn": "Ellen Ripley in Alien"
  }
 ]

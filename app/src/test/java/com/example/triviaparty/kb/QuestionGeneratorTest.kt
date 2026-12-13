@@ -49,7 +49,7 @@ class QuestionGeneratorTest {
     fun datesAreAskedAsYearFromTheNineteenthCenturyAndAsCenturyBefore() {
         val dates = generator.generateAll(Random(3)).filter { it.direction == PhrasedQuestion.DIRECTION_DATE }.associateBy { it.id }
         assertTrue(dates.size > 50)
-        val modern = dates.getValue("gen:date:event.date:confederation-canadienne:year")
+        val modern = dates.getValue("gen:date:event.date:canadian-confederation:year")
         assertEquals("1867", modern.answer)
         assertEquals(4, modern.options.distinct().size)
         assertTrue(modern.options.all { it.toInt() in 1..2026 })
@@ -64,7 +64,7 @@ class QuestionGeneratorTest {
         assertTrue(old.acceptableAnswers.containsAll(listOf("XVIIe", "17e siècle")))
         assertTrue(dates.keys.none { it.endsWith(":year") && dates.getValue(it).answer.toInt() < 1800 && dates.getValue(it).answer.toInt() !in setOf(476, 800, 1066, 1453, 1492, 1515, 1789) })
         // A date range is never asked as one exact year; from 1800 on it is a decade, if it fits in one.
-        assertTrue("gen:date:artwork.creation:the-kiss:year" !in dates)
+        assertTrue("gen:date:artwork.creation:the-kiss-klimt:year" !in dates)
         val decades = dates.values.filter { it.id.endsWith(":decade") }
         assertTrue(decades.isNotEmpty())
         assertTrue(decades.all { it.answer.startsWith("Années 1") && it.options.distinct().size == 4 && it.prompt.contains("décennie") })
@@ -187,7 +187,7 @@ class QuestionGeneratorTest {
         val defined = generator.generateAll(Random(16)).filter { it.direction == PhrasedQuestion.DIRECTION_DEFINITION }
         assertTrue(defined.size > 150)
         assertTrue(defined.filterNot { it.options.size == 4 }.map { it.id }.toString(), defined.all { it.options.size == 4 })
-        val cicada = defined.first { it.subjectIds == listOf("la-cigale") }
+        val cicada = defined.first { it.subjectIds == listOf("cicada") }
         assertEquals(4, cicada.options.distinct().size)
         assertEquals(cicada.answer, cicada.options[cicada.correctIndex!!])
     }
@@ -200,7 +200,7 @@ class QuestionGeneratorTest {
         val named = riddles.filter { q -> q.clues.any { " ${AnswerMatcher.key(q.answer)} " in " ${AnswerMatcher.key(it.replace(Regex("""[^\p{L}\p{N}'’]+"""), " "))} " } }
         assertTrue(named.map { it.id }.toString(), named.isEmpty())
         // An artwork is a clue through its author, without its title.
-        val horse = (1..20).flatMap { generator.riddles(kb.entitiesById.getValue("horse-in-tall-grass"), Random(it)) }.flatMap { it.clues }.toSet()
+        val horse = (1..20).flatMap { generator.riddles(kb.entitiesById.getValue("horse"), Random(it)) }.flatMap { it.clues }.toSet()
         assertTrue(horse.toString(), "Un célèbre tableau de Jacques-Louis David me représente." in horse)
         assertTrue(horse.toString(), horse.none { "Guernica" in it })
         // Topics without any hand-written clue get theirs from their relations.
@@ -208,10 +208,10 @@ class QuestionGeneratorTest {
         assertTrue(riddles.any { it.id.endsWith(":drawn") && it.subjectIds.single() !in written })
         // Four clues of one kind are no riddle, and an obscure thing is not drawn from relations alone.
         assertTrue(generator.riddles(kb.entitiesById.getValue("auguste-rodin"), Random(1)).none { it.id.endsWith(":drawn") })
-        assertTrue(riddles.none { it.id.startsWith("gen:riddle:harold-griffith:drawn") || it.id.startsWith("gen:riddle:le-tiers-etat:drawn") })
+        assertTrue(riddles.none { it.id.startsWith("gen:riddle:harold-griffith:drawn") || it.id.startsWith("gen:riddle:third-estate:drawn") })
         assertTrue(riddles.any { it.id.startsWith("gen:riddle:john-a-macdonald:original") })
         // A relation does not repeat what a hand-written clue says.
-        val malaysia = (1..20).flatMap { generator.riddles(kb.entitiesById.getValue("malaisie"), Random(it)) }.map { it.clues }
+        val malaysia = (1..20).flatMap { generator.riddles(kb.entitiesById.getValue("malaysia"), Random(it)) }.map { it.clues }
         assertTrue(malaysia.toString(), malaysia.none { clues -> clues.count { "Kuala Lumpur" in it } > 1 })
     }
 
@@ -243,12 +243,12 @@ class QuestionGeneratorTest {
     fun imagesBelongToTheThingPhotographedNotToTheAnswerOfAnotherQuestion() {
         fun imagesOf(id: String) = kb.media.filter { it.subjectId == id }
         assertTrue(imagesOf("machu-picchu").isNotEmpty())
-        assertTrue(imagesOf("le-perou").isEmpty())
+        assertTrue(imagesOf("peru").isEmpty())
         assertTrue(imagesOf("moai").isNotEmpty())
-        assertTrue(imagesOf("colosseum-building-or-site").isNotEmpty()) // rescued from a dropped placeholder
+        assertTrue(imagesOf("colosseum").isNotEmpty()) // rescued from a dropped placeholder
         // The Mona Lisa image is the painting's, not Leonardo's.
         assertTrue(imagesOf("mona-lisa").isNotEmpty())
-        assertTrue(imagesOf("leonard-de-vinci").isEmpty())
+        assertTrue(imagesOf("leonardo-da-vinci").isEmpty())
         // Every image still points at a real entity.
         assertTrue(kb.validate().toString(), kb.validate().isEmpty())
     }
@@ -263,7 +263,7 @@ class QuestionGeneratorTest {
 
     @Test
     fun answerShowsTheCoreNameAndRevealsTheFullOne() {
-        val q = generator.generateAll(Random(14)).first { it.direction == PhrasedQuestion.DIRECTION_IDENTIFY && it.subjectIds == listOf("ostrich-close-up") }
+        val q = generator.generateAll(Random(14)).first { it.direction == PhrasedQuestion.DIRECTION_IDENTIFY && it.subjectIds == listOf("ostrich") }
         assertEquals("Autruche", q.answer)
         assertEquals("Autruche d'Afrique", q.reveal)
         assertTrue(q.acceptableAnswers.containsAll(listOf("Autruche", "Autruche d'Afrique")))
@@ -364,7 +364,7 @@ class QuestionGeneratorTest {
             assertEquals(4, q.options.distinct().size)
         }
         val kennedy = periods.single { it.prompt == "Qui était président des États-Unis au début des années 1960 ?" }
-        val presidents = kb.terms.filter { it.country == "etats-unis" }.map { generator.plainName(kb.entitiesById.getValue(it.leader)) }
+        val presidents = kb.terms.filter { it.country == "united-states" }.map { generator.plainName(kb.entitiesById.getValue(it.leader)) }
         assertTrue(kennedy.options.toString(), presidents.containsAll(kennedy.options))
     }
 

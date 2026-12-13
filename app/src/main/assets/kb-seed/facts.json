@@ -1,19 +1,19 @@
 [
  {
-  "subjectId": "le-cri",
+  "subjectId": "the-scream",
   "predicate": "created_by",
   "targetId": "edvard-munch",
   "role": "painter"
  },
  {
-  "subjectId": "le-cri",
+  "subjectId": "the-scream",
   "predicate": "name",
   "value": "Edvard Munch",
   "role": "painter",
   "sourceUrl": "https://www.emunch.no/ENGART_emunch_jacobsen_2_eng.xhtml"
  },
  {
-  "subjectId": "le-cri",
+  "subjectId": "the-scream",
   "predicate": "artwork.creation",
   "year": 1893,
   "sourceUrl": "https://www.emunch.no/ENGART_emunch_jacobsen_2_eng.xhtml"
@@ -38,7 +38,7 @@
   "sourceUrl": "https://www.moma.org/collection/works/79809"
  },
  {
-  "subjectId": "les-schtroumpfs-franchise",
+  "subjectId": "the-smurfs",
   "predicate": "comics.first_appearance",
   "year": 1958,
   "sourceUrl": "https://www.smurf.com/en/news/smurfy-birthday"
@@ -70,13 +70,6 @@
   "value": "Michelangelo",
   "role": "sculptor",
   "sourceUrl": "https://www.basilicasanpietro.va/en/saint-peters/the-pieta.html"
- },
- {
-  "subjectId": "rob-vel-andre-franquin-and-later-series-artists",
-  "predicate": "name",
-  "value": "Rob-Vel; André Franquin and later series artists",
-  "role": "créateur(s) de la série",
-  "sourceUrl": "https://www.dupuis.com/univers/FR/spirou.html"
  },
  {
   "subjectId": "greg",
@@ -198,7 +191,7 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg"
  },
  {
-  "subjectId": "unknown-attributed-to-alexandros-of-antioch",
+  "subjectId": "alexandros-of-antioch",
   "predicate": "name",
   "value": "Unknown; attributed to Alexandros of Antioch",
   "role": "sculptor",
@@ -212,7 +205,7 @@
   "sourceUrl": "https://www.dupuis.com/univers/FR/marsupilami.html"
  },
  {
-  "subjectId": "jean-van-hamme-et-william-vance",
+  "subjectId": "jean-van-hamme-and-william-vance",
   "predicate": "name",
   "value": "Jean Van Hamme et William Vance",
   "role": "créateur(s) de la série",
@@ -233,7 +226,7 @@
   "sourceUrl": "https://www.citebd.org/actualites/gallica-becassine-entre-dans-le-domaine-public-en-2024"
  },
  {
-  "subjectId": "roger-lecureux-et-andre-cheret",
+  "subjectId": "roger-lecureux-and-andre-cheret",
   "predicate": "name",
   "value": "Roger Lécureux et André Chéret",
   "role": "créateur(s) de la série",
@@ -331,7 +324,7 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg"
  },
  {
-  "subjectId": "christophe-arleston-et-didier-tarquin",
+  "subjectId": "christophe-arleston-and-didier-tarquin",
   "predicate": "name",
   "value": "Christophe Arleston et Didier Tarquin",
   "role": "créateur(s) de la série",
@@ -443,39 +436,18 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
  },
  {
-  "subjectId": "rene-goscinny-et-jean-tabary",
-  "predicate": "name",
-  "value": "René Goscinny et Jean Tabary",
-  "role": "créateur(s) de la série",
-  "sourceUrl": "https://www.homemadelicensing.com/artistes/iznogoud.php"
- },
- {
-  "subjectId": "jan-van-eyck-presumably-hubert-van-eyck",
+  "subjectId": "jan-van-eyck",
   "predicate": "name",
   "value": "Jan van Eyck / Presumably Hubert van Eyck",
   "role": "painter",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghent_Altarpiece_Google_Art_Project.jpg"
  },
  {
-  "subjectId": "rene-goscinny-albert-uderzo",
-  "predicate": "name",
-  "value": "René Goscinny / Albert Uderzo",
-  "role": "creator of the original franchise",
-  "sourceUrl": "https://asterix.com/en/"
- },
- {
-  "subjectId": "jean-michel-charlier-et-jean-giraud",
+  "subjectId": "jean-michel-charlier-and-jean-giraud",
   "predicate": "name",
   "value": "Jean-Michel Charlier et Jean Giraud",
   "role": "créateur(s) de la série",
   "sourceUrl": "https://i.pinimg.com/736x/21/5f/ef/215fefc3b379b31d6f61dc4cf9a83e63--jean-giraud-blueberry.jpg"
- },
- {
-  "subjectId": "gleb-simonov",
-  "predicate": "name",
-  "value": "Gleb Simonov",
-  "role": "painter",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg"
  },
  {
   "subjectId": "unknown",
@@ -485,14 +457,7 @@
   "sourceUrl": "https://www.louvre.fr/en/explore/the-palace/winged-victory-of-samothrace"
  },
  {
-  "subjectId": "yoann",
-  "predicate": "name",
-  "value": "Yoann",
-  "role": "créateur(s) de la série",
-  "sourceUrl": "https://www.2dgalleries.com/art/fantasio-173381"
- },
- {
-  "subjectId": "francois-gilson-et-clarke",
+  "subjectId": "francois-gilson-and-clarke",
   "predicate": "name",
   "value": "François Gilson et Clarke",
   "role": "créateur(s) de la série",
@@ -534,7 +499,7 @@
   "sourceUrl": "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/building-clock-tower/key-dates-/"
  },
  {
-  "subjectId": "stephen-desberg-et-enrico-marini",
+  "subjectId": "stephen-desberg-and-enrico-marini",
   "predicate": "name",
   "value": "Stephen Desberg et Enrico Marini",
   "role": "créateur(s) de la série",
@@ -548,7 +513,7 @@
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Motherland_Calls"
  },
  {
-  "subjectId": "pieter-brueghel-the-elder",
+  "subjectId": "pieter-bruegel-the-elder",
   "predicate": "name",
   "value": "Pieter Brueghel the Elder",
   "role": "painter",
@@ -562,7 +527,7 @@
   "sourceUrl": "https://www.antonygormley.com/projects/item-view/id/211"
  },
  {
-  "subjectId": "jorn-utzon",
+  "subjectId": "j-rn-utzon",
   "predicate": "name",
   "value": "Jørn Utzon",
   "role": "architect",
@@ -590,14 +555,14 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg"
  },
  {
-  "subjectId": "francois-walthery-et-gos",
+  "subjectId": "francois-walthery-and-gos",
   "predicate": "name",
   "value": "François Walthéry et Gos",
   "role": "créateur(s) de la série",
   "sourceUrl": "https://www.dupuis.com/seriebd/natacha/89"
  },
  {
-  "subjectId": "jean-van-hamme-et-philippe-francq",
+  "subjectId": "jean-van-hamme-and-philippe-francq",
   "predicate": "name",
   "value": "Jean Van Hamme et Philippe Francq",
   "role": "créateur(s) de la série",
@@ -639,14 +604,14 @@
   "sourceUrl": "https://www.tate.org.uk/art/artworks/bourgeois-maman-t12625"
  },
  {
-  "subjectId": "job-et-derib",
+  "subjectId": "job-and-derib",
   "predicate": "name",
   "value": "Job (scénario) et Derib (dessin)",
   "role": "auteurs de la série",
   "sourceUrl": "https://www.lelombard.com/incontournable/yakari"
  },
  {
-  "subjectId": "turk-et-bob-de-groot",
+  "subjectId": "turk-and-bob-de-groot",
   "predicate": "name",
   "value": "Turk (dessin) et Bob de Groot (scénario)",
   "role": "créateurs de la série",
@@ -674,21 +639,21 @@
   "sourceUrl": "https://www.citebd.org/actualites/gallica-becassine-entre-dans-le-domaine-public-en-2024"
  },
  {
-  "subjectId": "pierre-christin-et-jean-claude-mezieres",
+  "subjectId": "pierre-christin-and-jean-claude-mezieres",
   "predicate": "name",
   "value": "Pierre Christin et Jean-Claude Mézières",
   "role": "créateur(s) de la série",
   "sourceUrl": "https://www.dargaud.com/bd/valerian"
  },
  {
-  "subjectId": "robert-e-howard-artwork-attribution-as-listed-on-wikipedia",
+  "subjectId": "robert-e-howard",
   "predicate": "name",
   "value": "Robert E. Howard; artwork attribution as listed on Wikipedia",
   "role": "créateur(s) de la série",
   "sourceUrl": "https://en.wikipedia.org/wiki/Conan_the_Barbarian"
  },
  {
-  "subjectId": "jean-van-hamme-et-grzegorz-rosinski",
+  "subjectId": "jean-van-hamme-and-grzegorz-rosinski",
   "predicate": "name",
   "value": "Jean Van Hamme (scénario) et Grzegorz Rosiński (dessin)",
   "role": "auteurs de la série",
@@ -721,32 +686,20 @@
   "sourceUrl": "https://archive.artic.edu/hopper/artwork/111628"
  },
  {
-  "subjectId": "notre-dame-de-paris-building-or-site",
-  "predicate": "named_after",
-  "targetId": "notre-dame-de-paris-building-or-site",
-  "role": "Victor Hugo novel named for the cathedral"
- },
- {
-  "subjectId": "meduse",
-  "predicate": "depicted_in",
-  "targetId": "medusa",
-  "role": "Caravaggio painting titled Medusa"
- },
- {
-  "subjectId": "la-persistance-de-la-memoire",
+  "subjectId": "the-persistence-of-memory",
   "predicate": "created_by",
   "targetId": "salvador-dali",
   "role": "painter"
  },
  {
-  "subjectId": "la-persistance-de-la-memoire",
+  "subjectId": "the-persistence-of-memory",
   "predicate": "name",
   "value": "Salvador Dalí",
   "role": "painter",
   "sourceUrl": "https://www.moma.org/collection/works/79018"
  },
  {
-  "subjectId": "la-persistance-de-la-memoire",
+  "subjectId": "the-persistence-of-memory",
   "predicate": "artwork.creation",
   "year": 1931,
   "sourceUrl": "https://www.moma.org/collection/works/79018"
@@ -797,7 +750,7 @@
  {
   "subjectId": "sylvain",
   "predicate": "part_of_franchise",
-  "targetId": "sylvain-et-sylvette"
+  "targetId": "sylvain-and-sylvette"
  },
  {
   "subjectId": "sylvain",
@@ -1058,7 +1011,7 @@
  {
   "subjectId": "heiji-hattori",
   "predicate": "part_of_franchise",
-  "targetId": "detective-conan"
+  "targetId": "case-closed"
  },
  {
   "subjectId": "heiji-hattori",
@@ -1080,13 +1033,13 @@
   "sourceUrl": "https://www.conan-portal.com/index.html"
  },
  {
-  "subjectId": "coccinella-septempunctata",
+  "subjectId": "seven-spot-ladybird",
   "predicate": "subject_title",
   "value": "Coccinella septempunctata",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg"
  },
  {
-  "subjectId": "coccinella-septempunctata",
+  "subjectId": "seven-spot-ladybird",
   "predicate": "media_creator",
   "value": "Photographer: Dominik Stodulski   Graphic Processing: User:MathKnight",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg"
@@ -1106,13 +1059,13 @@
  {
   "subjectId": "aaricia",
   "predicate": "created_by",
-  "targetId": "jean-van-hamme-et-grzegorz-rosinski",
+  "targetId": "jean-van-hamme-and-grzegorz-rosinski",
   "role": "auteurs de la série"
  },
  {
   "subjectId": "aaricia",
   "predicate": "part_of_franchise",
-  "targetId": "thorgal"
+  "targetId": "thorgal-franchise"
  },
  {
   "subjectId": "aaricia",
@@ -1134,30 +1087,25 @@
   "sourceUrl": "https://www.lelombard.com/incontournable/thorgal"
  },
  {
-  "subjectId": "velage-du-glacier-columbia",
-  "predicate": "part_of_franchise",
-  "targetId": "nature"
- },
- {
-  "subjectId": "velage-du-glacier-columbia",
+  "subjectId": "calving-of-the-columbia-glacier",
   "predicate": "subject_title",
   "value": "Vêlage du glacier Columbia",
   "sourceUrl": "https://www.usgs.gov/media/images/columbia-glacier-calving"
  },
  {
-  "subjectId": "velage-du-glacier-columbia",
+  "subjectId": "calving-of-the-columbia-glacier",
   "predicate": "location",
   "value": "Prince William Sound, Alaska",
   "sourceUrl": "https://www.usgs.gov/media/images/columbia-glacier-calving"
  },
  {
-  "subjectId": "velage-du-glacier-columbia",
+  "subjectId": "calving-of-the-columbia-glacier",
   "predicate": "phenomenon",
   "value": "Un bloc se détache du front glaciaire et émerge dans l’eau.",
   "sourceUrl": "https://www.usgs.gov/media/images/columbia-glacier-calving"
  },
  {
-  "subjectId": "velage-du-glacier-columbia",
+  "subjectId": "calving-of-the-columbia-glacier",
   "predicate": "media_creator",
   "value": "U.S. Geological Survey",
   "sourceUrl": "https://www.usgs.gov/media/images/columbia-glacier-calving"
@@ -1207,37 +1155,37 @@
   "sourceUrl": "https://fallingwater.org/media-resources/fallingwater-facts/"
  },
  {
-  "subjectId": "gaston-lagaffe",
+  "subjectId": "gaston-lagaffe-fictional-character",
   "predicate": "created_by",
   "targetId": "andre-franquin",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "gaston-lagaffe",
+  "subjectId": "gaston-lagaffe-fictional-character",
   "predicate": "part_of_franchise",
-  "targetId": "gaston"
+  "targetId": "gaston-lagaffe-franchise"
  },
  {
-  "subjectId": "gaston-lagaffe",
+  "subjectId": "gaston-lagaffe-fictional-character",
   "predicate": "subject_title",
   "value": "Gaston Lagaffe",
   "sourceUrl": "https://www.dupuis.com/univers/FR/gaston.html"
  },
  {
-  "subjectId": "gaston-lagaffe",
+  "subjectId": "gaston-lagaffe-fictional-character",
   "predicate": "franchise",
   "value": "Gaston",
   "sourceUrl": "https://www.dupuis.com/univers/FR/gaston.html"
  },
  {
-  "subjectId": "gaston-lagaffe",
+  "subjectId": "gaston-lagaffe-fictional-character",
   "predicate": "subject_creator",
   "value": "André Franquin",
   "role": "créateur(s) de la série",
   "sourceUrl": "https://www.dupuis.com/univers/FR/gaston.html"
  },
  {
-  "subjectId": "gaston-lagaffe",
+  "subjectId": "gaston-lagaffe-fictional-character",
   "predicate": "comics.first_appearance",
   "year": 1957,
   "sourceUrl": "https://www.dupuis.com/uploads/GASTON_SUPP.pdf"
@@ -1249,24 +1197,24 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_Robert_Borden,_in_the_1910%E2%80%99s_Sir_Robert_Borden,_dans_les_ann%C3%A9es_1910_(7196134714).jpg"
  },
  {
-  "subjectId": "milou",
+  "subjectId": "snowy",
   "predicate": "part_of_franchise",
   "targetId": "tintin-franchise"
  },
  {
-  "subjectId": "milou",
+  "subjectId": "snowy",
   "predicate": "subject_title",
   "value": "Milou",
   "sourceUrl": "https://www.tintin.com/en/characters/snowy"
  },
  {
-  "subjectId": "milou",
+  "subjectId": "snowy",
   "predicate": "series",
   "value": "The Adventures of Tintin",
   "sourceUrl": "https://www.tintin.com/en/characters/snowy"
  },
  {
-  "subjectId": "milou",
+  "subjectId": "snowy",
   "predicate": "media_creator",
   "value": "Hergé / Tintinimaginatio",
   "role": "official artwork copyright; not an open image license",
@@ -1275,7 +1223,7 @@
  {
   "subjectId": "vermouth",
   "predicate": "part_of_franchise",
-  "targetId": "detective-conan"
+  "targetId": "case-closed"
  },
  {
   "subjectId": "vermouth",
@@ -1321,13 +1269,13 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Igel.JPG"
  },
  {
-  "subjectId": "metropolis-building",
+  "subjectId": "edificio-metropolis",
   "predicate": "subject_title",
   "value": "Metropolis Building",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madrid_Spain_Metropolis-Building-01.jpg"
  },
  {
-  "subjectId": "metropolis-building",
+  "subjectId": "edificio-metropolis",
   "predicate": "media_creator",
   "value": "CEphoto, Uwe Aranas",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madrid_Spain_Metropolis-Building-01.jpg"
@@ -1383,7 +1331,7 @@
  {
   "subjectId": "sylvette",
   "predicate": "part_of_franchise",
-  "targetId": "sylvain-et-sylvette"
+  "targetId": "sylvain-and-sylvette"
  },
  {
   "subjectId": "sylvette",
@@ -1405,37 +1353,37 @@
   "sourceUrl": "https://www.mutualart.com/Artwork/Sylvain--Sylvette--et-leurs-amis/856101BBAE9018333F6DD5619E9BD60F"
  },
  {
-  "subjectId": "conan-le-barbare",
+  "subjectId": "conan-the-barbarian-fictional-character",
   "predicate": "created_by",
-  "targetId": "robert-e-howard-artwork-attribution-as-listed-on-wikipedia",
+  "targetId": "robert-e-howard",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "conan-le-barbare",
+  "subjectId": "conan-the-barbarian-fictional-character",
   "predicate": "part_of_franchise",
-  "targetId": "conan-the-barbarian"
+  "targetId": "conan-the-barbarian-franchise"
  },
  {
-  "subjectId": "conan-le-barbare",
+  "subjectId": "conan-the-barbarian-fictional-character",
   "predicate": "subject_title",
   "value": "Conan le Barbare",
   "sourceUrl": "https://en.wikipedia.org/wiki/Conan_the_Barbarian"
  },
  {
-  "subjectId": "conan-le-barbare",
+  "subjectId": "conan-the-barbarian-fictional-character",
   "predicate": "franchise",
   "value": "Conan the Barbarian",
   "sourceUrl": "https://en.wikipedia.org/wiki/Conan_the_Barbarian"
  },
  {
-  "subjectId": "conan-le-barbare",
+  "subjectId": "conan-the-barbarian-fictional-character",
   "predicate": "subject_creator",
   "value": "Robert E. Howard; artwork attribution as listed on Wikipedia",
   "role": "créateur(s) de la série",
   "sourceUrl": "https://en.wikipedia.org/wiki/Conan_the_Barbarian"
  },
  {
-  "subjectId": "conan-le-barbare",
+  "subjectId": "conan-the-barbarian-fictional-character",
   "predicate": "image_artist",
   "value": "John Buscema",
   "sourceUrl": "https://www.2dgalleries.com/art/conan-portrait-by-john-buscema-170866"
@@ -1648,13 +1596,13 @@
   "sourceUrl": "https://www.pngall.com/mickey-mouse-png/"
  },
  {
-  "subjectId": "cachalot",
+  "subjectId": "sperm-whale",
   "predicate": "subject_title",
   "value": "Profil complet d’un cachalot, avec sa grande tête carrée caractéristique",
   "sourceUrl": "https://www.fisheries.noaa.gov/species/sperm-whale"
  },
  {
-  "subjectId": "cachalot",
+  "subjectId": "sperm-whale",
   "predicate": "media_creator",
   "value": "NOAA Fisheries",
   "role": "illustration credit",
@@ -1736,7 +1684,7 @@
  {
   "subjectId": "natacha-fictional-character",
   "predicate": "created_by",
-  "targetId": "francois-walthery-et-gos",
+  "targetId": "francois-walthery-and-gos",
   "role": "créateur(s) de la série"
  },
  {
@@ -1822,31 +1770,31 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg"
  },
  {
-  "subjectId": "medusa",
+  "subjectId": "medusa-painting",
   "predicate": "created_by",
   "targetId": "caravaggio",
   "role": "painter"
  },
  {
-  "subjectId": "medusa",
+  "subjectId": "medusa-painting",
   "predicate": "depicts",
-  "targetId": "meduse",
+  "targetId": "medusa-fictional-character",
   "role": "mythological subject of the Caravaggio painting"
  },
  {
-  "subjectId": "medusa",
+  "subjectId": "medusa-painting",
   "predicate": "work_title",
   "value": "Medusa",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scudo_con_testa_di_Medusa,_Caravaggio_(1597).jpg"
  },
  {
-  "subjectId": "medusa",
+  "subjectId": "medusa-painting",
   "predicate": "media_creator",
   "value": "Caravaggio",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scudo_con_testa_di_Medusa,_Caravaggio_(1597).jpg"
  },
  {
-  "subjectId": "medusa",
+  "subjectId": "medusa-painting",
   "predicate": "subject_creator",
   "value": "Caravaggio",
   "role": "painter",
@@ -1877,30 +1825,30 @@
   "sourceUrl": "https://www.tintin.com/en/characters/bianca-castafiore"
  },
  {
-  "subjectId": "boule",
+  "subjectId": "billy",
   "predicate": "created_by",
   "targetId": "jean-roba",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "boule",
+  "subjectId": "billy",
   "predicate": "part_of_franchise",
-  "targetId": "boule-et-bill-franchise"
+  "targetId": "billy-and-buddy-franchise"
  },
  {
-  "subjectId": "boule",
+  "subjectId": "billy",
   "predicate": "subject_title",
   "value": "Boule",
   "sourceUrl": "https://www.dargaud.com/bd/boule-et-bill"
  },
  {
-  "subjectId": "boule",
+  "subjectId": "billy",
   "predicate": "franchise",
   "value": "Boule et Bill",
   "sourceUrl": "https://www.dargaud.com/bd/boule-et-bill"
  },
  {
-  "subjectId": "boule",
+  "subjectId": "billy",
   "predicate": "subject_creator",
   "value": "Jean Roba",
   "role": "créateur(s) de la série",
@@ -1959,7 +1907,7 @@
  {
   "subjectId": "melusine-fictional-character",
   "predicate": "created_by",
-  "targetId": "francois-gilson-et-clarke",
+  "targetId": "francois-gilson-and-clarke",
   "role": "créateur(s) de la série"
  },
  {
@@ -2063,7 +2011,7 @@
  {
   "subjectId": "hiroshi-agasa",
   "predicate": "part_of_franchise",
-  "targetId": "detective-conan"
+  "targetId": "case-closed"
  },
  {
   "subjectId": "hiroshi-agasa",
@@ -2097,13 +2045,13 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Lyon_Mackenzie_King_1942_(cropped).jpg"
  },
  {
-  "subjectId": "horse-in-tall-grass",
+  "subjectId": "horse",
   "predicate": "subject_title",
   "value": "Horse in Tall Grass",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horse_in_Tall_Grass.jpg"
  },
  {
-  "subjectId": "horse-in-tall-grass",
+  "subjectId": "horse",
   "predicate": "media_creator",
   "value": "Carl Young",
   "role": "photographer",
@@ -2199,13 +2147,13 @@
  {
   "subjectId": "yakari-fictional-character",
   "predicate": "created_by",
-  "targetId": "job-et-derib",
+  "targetId": "job-and-derib",
   "role": "auteurs de la série"
  },
  {
   "subjectId": "yakari-fictional-character",
   "predicate": "part_of_franchise",
-  "targetId": "yakari"
+  "targetId": "yakari-franchise"
  },
  {
   "subjectId": "yakari-fictional-character",
@@ -2259,7 +2207,7 @@
  {
   "subjectId": "gin",
   "predicate": "part_of_franchise",
-  "targetId": "detective-conan"
+  "targetId": "case-closed"
  },
  {
   "subjectId": "gin",
@@ -2379,13 +2327,13 @@
  {
   "subjectId": "mathurine",
   "predicate": "created_by",
-  "targetId": "turk-et-bob-de-groot",
+  "targetId": "turk-and-bob-de-groot",
   "role": "créateurs de la série"
  },
  {
   "subjectId": "mathurine",
   "predicate": "part_of_franchise",
-  "targetId": "leonard"
+  "targetId": "leonard-franchise"
  },
  {
   "subjectId": "mathurine",
@@ -2439,7 +2387,7 @@
  {
   "subjectId": "kogoro-mouri",
   "predicate": "part_of_franchise",
-  "targetId": "detective-conan"
+  "targetId": "case-closed"
  },
  {
   "subjectId": "kogoro-mouri",
@@ -2484,39 +2432,39 @@
   "sourceUrl": "https://www.deviantart.com/mikemoon1990/art/PNG-Loki---Los-Vengadores---Avengers-1111300629"
  },
  {
-  "subjectId": "the-kiss",
+  "subjectId": "the-kiss-klimt",
   "predicate": "created_by",
   "targetId": "gustav-klimt",
   "role": "painter"
  },
  {
-  "subjectId": "the-kiss",
+  "subjectId": "the-kiss-klimt",
   "predicate": "work_title",
   "value": "The Kiss",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
  },
  {
-  "subjectId": "the-kiss",
+  "subjectId": "the-kiss-klimt",
   "predicate": "media_creator",
   "value": "Gustav Klimt",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
  },
  {
-  "subjectId": "the-kiss",
+  "subjectId": "the-kiss-klimt",
   "predicate": "subject_creator",
   "value": "Gustav Klimt",
   "role": "painter",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
  },
  {
-  "subjectId": "the-kiss",
+  "subjectId": "the-kiss-klimt",
   "predicate": "name",
   "value": "Gustav Klimt",
   "role": "painter",
   "sourceUrl": "https://sammlung.belvedere.at/objects/6678/der-kuss-liebespaar"
  },
  {
-  "subjectId": "the-kiss",
+  "subjectId": "the-kiss-klimt",
   "predicate": "artwork.creation",
   "year": 1907,
   "yearEnd": 1909,
@@ -2540,30 +2488,30 @@
   "sourceUrl": "https://www.marvel.com/characters/black-panther-t-challa"
  },
  {
-  "subjectId": "valerian-et-laureline-fictional-character-pair",
+  "subjectId": "valerian-and-laureline-fictional-character-pair",
   "predicate": "created_by",
-  "targetId": "pierre-christin-et-jean-claude-mezieres",
+  "targetId": "pierre-christin-and-jean-claude-mezieres",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "valerian-et-laureline-fictional-character-pair",
+  "subjectId": "valerian-and-laureline-fictional-character-pair",
   "predicate": "part_of_franchise",
-  "targetId": "valerian-et-laureline-franchise"
+  "targetId": "valerian-and-laureline-franchise"
  },
  {
-  "subjectId": "valerian-et-laureline-fictional-character-pair",
+  "subjectId": "valerian-and-laureline-fictional-character-pair",
   "predicate": "subject_title",
   "value": "Valérian et Laureline",
   "sourceUrl": "https://www.dargaud.com/bd/valerian"
  },
  {
-  "subjectId": "valerian-et-laureline-fictional-character-pair",
+  "subjectId": "valerian-and-laureline-fictional-character-pair",
   "predicate": "franchise",
   "value": "Valérian et Laureline",
   "sourceUrl": "https://www.dargaud.com/bd/valerian"
  },
  {
-  "subjectId": "valerian-et-laureline-fictional-character-pair",
+  "subjectId": "valerian-and-laureline-fictional-character-pair",
   "predicate": "subject_creator",
   "value": "Pierre Christin et Jean-Claude Mézières",
   "role": "créateur(s) de la série",
@@ -2851,24 +2799,19 @@
   "sourceUrl": "https://pngimg.com/image/64306"
  },
  {
-  "subjectId": "eclipse-solaire-totale-du-8-avril-2024",
-  "predicate": "part_of_franchise",
-  "targetId": "nature"
- },
- {
-  "subjectId": "eclipse-solaire-totale-du-8-avril-2024",
+  "subjectId": "solar-eclipse-of-april-8-2024",
   "predicate": "subject_title",
   "value": "Éclipse solaire totale",
   "sourceUrl": "https://science.nasa.gov/solar-system/skywatching/april-8-total-solar-eclipse-through-the-eyes-of-nasa/"
  },
  {
-  "subjectId": "eclipse-solaire-totale-du-8-avril-2024",
+  "subjectId": "solar-eclipse-of-april-8-2024",
   "predicate": "phenomenon",
   "value": "La Lune passe devant le Soleil et révèle sa couronne pendant la totalité.",
   "sourceUrl": "https://science.nasa.gov/solar-system/skywatching/april-8-total-solar-eclipse-through-the-eyes-of-nasa/"
  },
  {
-  "subjectId": "eclipse-solaire-totale-du-8-avril-2024",
+  "subjectId": "solar-eclipse-of-april-8-2024",
   "predicate": "media_creator",
   "value": "NASA/Keegan Barber",
   "role": "photographe",
@@ -2968,7 +2911,7 @@
  {
   "subjectId": "ai-haibara",
   "predicate": "part_of_franchise",
-  "targetId": "detective-conan"
+  "targetId": "case-closed"
  },
  {
   "subjectId": "ai-haibara",
@@ -2990,24 +2933,19 @@
   "sourceUrl": "https://www.conan-portal.com/index.html"
  },
  {
-  "subjectId": "eclipse-lunaire-totale-a-san-jose",
-  "predicate": "part_of_franchise",
-  "targetId": "nature"
- },
- {
-  "subjectId": "eclipse-lunaire-totale-a-san-jose",
+  "subjectId": "total-lunar-eclipse-in-san-jose",
   "predicate": "subject_title",
   "value": "Éclipse lunaire totale",
   "sourceUrl": "https://science.nasa.gov/resource/total-lunar-eclipse/"
  },
  {
-  "subjectId": "eclipse-lunaire-totale-a-san-jose",
+  "subjectId": "total-lunar-eclipse-in-san-jose",
   "predicate": "phenomenon",
   "value": "La Lune paraît rougeâtre lorsqu’elle traverse l’ombre de la Terre.",
   "sourceUrl": "https://science.nasa.gov/resource/total-lunar-eclipse/"
  },
  {
-  "subjectId": "eclipse-lunaire-totale-a-san-jose",
+  "subjectId": "total-lunar-eclipse-in-san-jose",
   "predicate": "media_creator",
   "value": "NASA Ames Research Center/Brian Day",
   "sourceUrl": "https://science.nasa.gov/resource/total-lunar-eclipse/"
@@ -3134,24 +3072,19 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_(Museo_de_Orsay%2C_1857-1859._%C3%93leo_sobre_lienzo%2C_55.5_x_66_cm).jpg"
  },
  {
-  "subjectId": "feu-de-foret-dans-le-parc-national-olympic",
-  "predicate": "part_of_franchise",
-  "targetId": "nature"
- },
- {
-  "subjectId": "feu-de-foret-dans-le-parc-national-olympic",
+  "subjectId": "wildfire-in-olympic-national-park",
   "predicate": "subject_title",
   "value": "Incendie de Hayes Creek, parc national Olympic",
   "sourceUrl": "https://npgallery.nps.gov/AssetDetail/b58cb24b-4938-4997-a887-32ed73561691"
  },
  {
-  "subjectId": "feu-de-foret-dans-le-parc-national-olympic",
+  "subjectId": "wildfire-in-olympic-national-park",
   "predicate": "phenomenon",
   "value": "La fumée d’un feu de forêt s’élève au-dessus des collines boisées.",
   "sourceUrl": "https://npgallery.nps.gov/AssetDetail/b58cb24b-4938-4997-a887-32ed73561691"
  },
  {
-  "subjectId": "feu-de-foret-dans-le-parc-national-olympic",
+  "subjectId": "wildfire-in-olympic-national-park",
   "predicate": "media_creator",
   "value": "National Park Service",
   "sourceUrl": "https://npgallery.nps.gov/AssetDetail/b58cb24b-4938-4997-a887-32ed73561691"
@@ -3305,13 +3238,13 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Van-willem-vincent-gogh-die-kartoffelesser-03850.jpg"
  },
  {
-  "subjectId": "forbidden-city-building-or-site",
+  "subjectId": "forbidden-city",
   "predicate": "subject_title",
   "value": "Forbidden City",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg"
  },
  {
-  "subjectId": "forbidden-city-building-or-site",
+  "subjectId": "forbidden-city",
   "predicate": "media_creator",
   "value": "Pixelflake",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg"
@@ -3490,13 +3423,13 @@
   "sourceUrl": "https://www.musee-orsay.fr/en/artworks/naissance-de-venus-16649"
  },
  {
-  "subjectId": "forest",
+  "subjectId": "amazon-rainforest",
   "predicate": "subject_title",
   "value": "Forest",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Amazon_Rainforest.jpg"
  },
  {
-  "subjectId": "forest",
+  "subjectId": "amazon-rainforest",
   "predicate": "media_creator",
   "value": "lubasi",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Amazon_Rainforest.jpg"
@@ -3661,13 +3594,13 @@
   "value": "Agasadej"
  },
  {
-  "subjectId": "golden-gate-bridge-building-or-site",
+  "subjectId": "golden-gate-bridge",
   "predicate": "subject_title",
   "value": "Golden Gate Bridge",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg"
  },
  {
-  "subjectId": "golden-gate-bridge-building-or-site",
+  "subjectId": "golden-gate-bridge",
   "predicate": "media_creator",
   "value": "Frank Schulenburg",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg"
@@ -3809,18 +3742,18 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Death_of_Socrates_MET_DP-13139-001.jpg"
  },
  {
-  "subjectId": "cinderella",
+  "subjectId": "cinderella-fictional-character",
   "predicate": "part_of_franchise",
   "targetId": "disney"
  },
  {
-  "subjectId": "cinderella",
+  "subjectId": "cinderella-fictional-character",
   "predicate": "subject_title",
   "value": "Cinderella — official Disney character art",
   "sourceUrl": "https://princess.disney.com/"
  },
  {
-  "subjectId": "cinderella",
+  "subjectId": "cinderella-fictional-character",
   "predicate": "media_creator",
   "value": "Disney; individual artist not identified on source page",
   "sourceUrl": "https://princess.disney.com/"
@@ -3914,13 +3847,13 @@
  {
   "subjectId": "lanfeust",
   "predicate": "created_by",
-  "targetId": "christophe-arleston-et-didier-tarquin",
+  "targetId": "christophe-arleston-and-didier-tarquin",
   "role": "créateur(s) de la série"
  },
  {
   "subjectId": "lanfeust",
   "predicate": "part_of_franchise",
-  "targetId": "lanfeust-de-troy"
+  "targetId": "lanfeust-of-troy"
  },
  {
   "subjectId": "lanfeust",
@@ -3956,13 +3889,13 @@
  {
   "subjectId": "kriss-de-valnor",
   "predicate": "created_by",
-  "targetId": "jean-van-hamme-et-grzegorz-rosinski",
+  "targetId": "jean-van-hamme-and-grzegorz-rosinski",
   "role": "auteurs de la série"
  },
  {
   "subjectId": "kriss-de-valnor",
   "predicate": "part_of_franchise",
-  "targetId": "thorgal"
+  "targetId": "thorgal-franchise"
  },
  {
   "subjectId": "kriss-de-valnor",
@@ -4228,7 +4161,7 @@
  {
   "subjectId": "shuichi-akai",
   "predicate": "part_of_franchise",
-  "targetId": "detective-conan"
+  "targetId": "case-closed"
  },
  {
   "subjectId": "shuichi-akai",
@@ -4293,19 +4226,13 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roman_bronze_copy_of_Myron%E2%80%99s_Discobolos,_2nd_century_CE_(Glyptothek_Munich).jpg"
  },
  {
-  "subjectId": "notre-dame-de-paris-building-or-site",
-  "predicate": "namesake_of",
-  "targetId": "notre-dame-de-paris-building-or-site",
-  "role": "Victor Hugo novel"
- },
- {
-  "subjectId": "notre-dame-de-paris-building-or-site",
+  "subjectId": "notre-dame-de-paris",
   "predicate": "subject_title",
   "value": "Notre-Dame de Paris",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg"
  },
  {
-  "subjectId": "notre-dame-de-paris-building-or-site",
+  "subjectId": "notre-dame-de-paris",
   "predicate": "media_creator",
   "value": "Ali Sabbagh",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg"
@@ -4347,30 +4274,30 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_virginianus_06.jpg"
  },
  {
-  "subjectId": "la-schtroumpfette",
+  "subjectId": "smurfette",
   "predicate": "created_by",
   "targetId": "peyo",
   "role": "créateur des Schtroumpfs"
  },
  {
-  "subjectId": "la-schtroumpfette",
+  "subjectId": "smurfette",
   "predicate": "part_of_franchise",
-  "targetId": "les-schtroumpfs-franchise"
+  "targetId": "the-smurfs"
  },
  {
-  "subjectId": "la-schtroumpfette",
+  "subjectId": "smurfette",
   "predicate": "subject_title",
   "value": "La Schtroumpfette",
   "sourceUrl": "https://www.smurf.com/fr"
  },
  {
-  "subjectId": "la-schtroumpfette",
+  "subjectId": "smurfette",
   "predicate": "franchise",
   "value": "Les Schtroumpfs",
   "sourceUrl": "https://www.smurf.com/fr"
  },
  {
-  "subjectId": "la-schtroumpfette",
+  "subjectId": "smurfette",
   "predicate": "subject_creator",
   "value": "Peyo",
   "role": "créateur des Schtroumpfs",
@@ -4401,30 +4328,30 @@
   "sourceUrl": "https://jujutsukaisen.jp/character/index_1st.php"
  },
  {
-  "subjectId": "arc-en-ciel-fictional-character",
+  "subjectId": "rainbow",
   "predicate": "created_by",
-  "targetId": "job-et-derib",
+  "targetId": "job-and-derib",
   "role": "auteurs de la série"
  },
  {
-  "subjectId": "arc-en-ciel-fictional-character",
+  "subjectId": "rainbow",
   "predicate": "part_of_franchise",
-  "targetId": "yakari"
+  "targetId": "yakari-franchise"
  },
  {
-  "subjectId": "arc-en-ciel-fictional-character",
+  "subjectId": "rainbow",
   "predicate": "subject_title",
   "value": "Arc-en-Ciel",
   "sourceUrl": "https://www.lelombard.com/incontournable/yakari"
  },
  {
-  "subjectId": "arc-en-ciel-fictional-character",
+  "subjectId": "rainbow",
   "predicate": "franchise",
   "value": "Yakari",
   "sourceUrl": "https://www.lelombard.com/incontournable/yakari"
  },
  {
-  "subjectId": "arc-en-ciel-fictional-character",
+  "subjectId": "rainbow",
   "predicate": "subject_creator",
   "value": "Job (scénario) et Derib (dessin)",
   "role": "auteurs de la série",
@@ -4483,13 +4410,13 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_1950_Portrait_(3x4_cropped)(2).jpg"
  },
  {
-  "subjectId": "alhambra-building-or-site",
+  "subjectId": "alhambra",
   "predicate": "subject_title",
   "value": "Alhambra",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg"
  },
  {
-  "subjectId": "alhambra-building-or-site",
+  "subjectId": "alhambra",
   "predicate": "media_creator",
   "value": "Jebulon",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg"
@@ -4513,14 +4440,8 @@
  },
  {
   "subjectId": "spirou",
-  "predicate": "created_by",
-  "targetId": "rob-vel-andre-franquin-and-later-series-artists",
-  "role": "créateur(s) de la série"
- },
- {
-  "subjectId": "spirou",
   "predicate": "part_of_franchise",
-  "targetId": "spirou-et-fantasio-franchise"
+  "targetId": "spirou-and-fantasio-franchise"
  },
  {
   "subjectId": "spirou",
@@ -4532,13 +4453,6 @@
   "subjectId": "spirou",
   "predicate": "franchise",
   "value": "Spirou et Fantasio",
-  "sourceUrl": "https://www.dupuis.com/univers/FR/spirou.html"
- },
- {
-  "subjectId": "spirou",
-  "predicate": "subject_creator",
-  "value": "Rob-Vel; André Franquin and later series artists",
-  "role": "créateur(s) de la série",
   "sourceUrl": "https://www.dupuis.com/univers/FR/spirou.html"
  },
  {
@@ -4657,30 +4571,30 @@
   "sourceUrl": "https://www.dc.com/characters/the-penguin"
  },
  {
-  "subjectId": "calvin-et-hobbes-fictional-character-pair",
+  "subjectId": "calvin-and-hobbes-fictional-character-pair",
   "predicate": "created_by",
   "targetId": "bill-watterson",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "calvin-et-hobbes-fictional-character-pair",
+  "subjectId": "calvin-and-hobbes-fictional-character-pair",
   "predicate": "part_of_franchise",
-  "targetId": "calvin-et-hobbes-franchise"
+  "targetId": "calvin-and-hobbes-franchise"
  },
  {
-  "subjectId": "calvin-et-hobbes-fictional-character-pair",
+  "subjectId": "calvin-and-hobbes-fictional-character-pair",
   "predicate": "subject_title",
   "value": "Calvin et Hobbes",
   "sourceUrl": "https://www.bostonglobe.com/opinion/2013/10/30/bill-watterson-calvin-and-hobbes-creator-taught-lessons-that-still-resonate/wz0OMRRkqKEvnF0U0tY4DI/story.html"
  },
  {
-  "subjectId": "calvin-et-hobbes-fictional-character-pair",
+  "subjectId": "calvin-and-hobbes-fictional-character-pair",
   "predicate": "franchise",
   "value": "Calvin et Hobbes",
   "sourceUrl": "https://www.bostonglobe.com/opinion/2013/10/30/bill-watterson-calvin-and-hobbes-creator-taught-lessons-that-still-resonate/wz0OMRRkqKEvnF0U0tY4DI/story.html"
  },
  {
-  "subjectId": "calvin-et-hobbes-fictional-character-pair",
+  "subjectId": "calvin-and-hobbes-fictional-character-pair",
   "predicate": "subject_creator",
   "value": "Bill Watterson",
   "role": "créateur(s) de la série",
@@ -4756,24 +4670,19 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg"
  },
  {
-  "subjectId": "tornade-pres-de-cheyenne-wyoming",
-  "predicate": "part_of_franchise",
-  "targetId": "nature"
- },
- {
-  "subjectId": "tornade-pres-de-cheyenne-wyoming",
+  "subjectId": "tornado-near-cheyenne-wyoming",
   "predicate": "subject_title",
   "value": "Tornade près de Cheyenne, Wyoming",
   "sourceUrl": "https://www.noaa.gov/multimedia/photos-images/photo-story-into-heart-of-storm"
  },
  {
-  "subjectId": "tornade-pres-de-cheyenne-wyoming",
+  "subjectId": "tornado-near-cheyenne-wyoming",
   "predicate": "phenomenon",
   "value": "Colonne d’air en rotation associée à un orage.",
   "sourceUrl": "https://www.noaa.gov/jetstream/thunderstorms/thunderstorm-hazards-tornadoes"
  },
  {
-  "subjectId": "tornade-pres-de-cheyenne-wyoming",
+  "subjectId": "tornado-near-cheyenne-wyoming",
   "predicate": "media_creator",
   "value": "Sean Waugh, NOAA/NSSL",
   "sourceUrl": "https://www.noaa.gov/multimedia/photos-images/photo-story-into-heart-of-storm"
@@ -4875,7 +4784,7 @@
  {
   "subjectId": "the-tower-of-babel",
   "predicate": "created_by",
-  "targetId": "pieter-brueghel-the-elder",
+  "targetId": "pieter-bruegel-the-elder",
   "role": "painter"
  },
  {
@@ -4910,13 +4819,13 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:30_St_Mary_Axe,_'Gherkin'.JPG"
  },
  {
-  "subjectId": "buste-darles-presume-representer-jules-cesar",
+  "subjectId": "julius-caesar",
   "predicate": "subject_title",
   "value": "Buste d’Arles, présumé représenter Jules César, découvert dans le Rhône à Arles",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jules_cesar_modified.png"
  },
  {
-  "subjectId": "buste-darles-presume-representer-jules-cesar",
+  "subjectId": "julius-caesar",
   "predicate": "media_creator",
   "value": "Mcleclat; transparent-background derivative by DaniDF1995",
   "role": "photographer and derivative author",
@@ -5028,12 +4937,6 @@
   "value": "Jacques-Louis David",
   "role": "painter",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Sacre_de_Napol%C3%A9on_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3699_%3B_MR_1437.jpg"
- },
- {
-  "subjectId": "asterix-fictional-character",
-  "predicate": "created_by",
-  "targetId": "rene-goscinny-albert-uderzo",
-  "role": "creator of the original franchise"
  },
  {
   "subjectId": "asterix-fictional-character",
@@ -5175,30 +5078,30 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg"
  },
  {
-  "subjectId": "pirlouit",
+  "subjectId": "peewit",
   "predicate": "created_by",
   "targetId": "peyo",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "pirlouit",
+  "subjectId": "peewit",
   "predicate": "part_of_franchise",
-  "targetId": "johan-et-pirlouit-franchise"
+  "targetId": "johan-and-peewit-franchise"
  },
  {
-  "subjectId": "pirlouit",
+  "subjectId": "peewit",
   "predicate": "subject_title",
   "value": "Pirlouit",
   "sourceUrl": "https://www.peyo.company/en/brands/johan-and-peewit"
  },
  {
-  "subjectId": "pirlouit",
+  "subjectId": "peewit",
   "predicate": "franchise",
   "value": "Johan et Pirlouit",
   "sourceUrl": "https://www.peyo.company/en/brands/johan-and-peewit"
  },
  {
-  "subjectId": "pirlouit",
+  "subjectId": "peewit",
   "predicate": "subject_creator",
   "value": "Peyo",
   "role": "créateur(s) de la série",
@@ -5246,39 +5149,39 @@
   "sourceUrl": "https://www.pixar.com/the-incredibles"
  },
  {
-  "subjectId": "olympia",
+  "subjectId": "olympia-painting",
   "predicate": "created_by",
   "targetId": "edouard-manet",
   "role": "painter"
  },
  {
-  "subjectId": "olympia",
+  "subjectId": "olympia-painting",
   "predicate": "work_title",
   "value": "Olympia (Manet)",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg"
  },
  {
-  "subjectId": "olympia",
+  "subjectId": "olympia-painting",
   "predicate": "media_creator",
   "value": "Édouard Manet",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg"
  },
  {
-  "subjectId": "olympia",
+  "subjectId": "olympia-painting",
   "predicate": "subject_creator",
   "value": "Édouard Manet",
   "role": "painter",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg"
  },
  {
-  "subjectId": "olympia",
+  "subjectId": "olympia-painting",
   "predicate": "name",
   "value": "Édouard Manet",
   "role": "painter",
   "sourceUrl": "https://www.musee-orsay.fr/en/oeuvres/olympia-712"
  },
  {
-  "subjectId": "olympia",
+  "subjectId": "olympia-painting",
   "predicate": "artwork.creation",
   "year": 1863,
   "sourceUrl": "https://www.musee-orsay.fr/en/oeuvres/olympia-712"
@@ -5448,11 +5351,6 @@
  },
  {
   "subjectId": "shazam",
-  "predicate": "part_of_franchise",
-  "targetId": "marvel"
- },
- {
-  "subjectId": "shazam",
   "predicate": "subject_title",
   "value": "Shazam — official DC comic illustration",
   "sourceUrl": "https://www.dc.com/characters/shazam"
@@ -5498,7 +5396,7 @@
  {
   "subjectId": "xiii-fictional-character",
   "predicate": "created_by",
-  "targetId": "jean-van-hamme-et-william-vance",
+  "targetId": "jean-van-hamme-and-william-vance",
   "role": "créateur(s) de la série"
  },
  {
@@ -5582,7 +5480,7 @@
  {
   "subjectId": "johan",
   "predicate": "part_of_franchise",
-  "targetId": "johan-et-pirlouit-franchise"
+  "targetId": "johan-and-peewit-franchise"
  },
  {
   "subjectId": "johan",
@@ -5682,30 +5580,25 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg"
  },
  {
-  "subjectId": "louragan-beryl-vu-depuis-la-station-spatiale-internationale",
-  "predicate": "part_of_franchise",
-  "targetId": "nature"
- },
- {
-  "subjectId": "louragan-beryl-vu-depuis-la-station-spatiale-internationale",
+  "subjectId": "hurricane-beryl",
   "predicate": "subject_title",
   "value": "Ouragan Beryl",
   "sourceUrl": "https://www.nasa.gov/image-article/studying-hurricane-beryl-from-space/"
  },
  {
-  "subjectId": "louragan-beryl-vu-depuis-la-station-spatiale-internationale",
+  "subjectId": "hurricane-beryl",
   "predicate": "location",
   "value": "Mer des Caraïbes",
   "sourceUrl": "https://www.nasa.gov/image-article/studying-hurricane-beryl-from-space/"
  },
  {
-  "subjectId": "louragan-beryl-vu-depuis-la-station-spatiale-internationale",
+  "subjectId": "hurricane-beryl",
   "predicate": "phenomenon",
   "value": "Un cyclone tropical avec une large circulation nuageuse et un œil central.",
   "sourceUrl": "https://www.nasa.gov/image-article/studying-hurricane-beryl-from-space/"
  },
  {
-  "subjectId": "louragan-beryl-vu-depuis-la-station-spatiale-internationale",
+  "subjectId": "hurricane-beryl",
   "predicate": "media_creator",
   "value": "NASA/Matthew Dominick",
   "sourceUrl": "https://www.nasa.gov/image-article/studying-hurricane-beryl-from-space/"
@@ -5755,7 +5648,7 @@
  {
   "subjectId": "kazuha-toyama",
   "predicate": "part_of_franchise",
-  "targetId": "detective-conan"
+  "targetId": "case-closed"
  },
  {
   "subjectId": "kazuha-toyama",
@@ -5777,37 +5670,31 @@
   "sourceUrl": "https://www.conan-portal.com/index.html"
  },
  {
-  "subjectId": "idefix",
-  "predicate": "created_by",
-  "targetId": "rene-goscinny-albert-uderzo",
-  "role": "creator of the original franchise"
- },
- {
-  "subjectId": "idefix",
+  "subjectId": "dogmatix",
   "predicate": "part_of_franchise",
   "targetId": "asterix-franchise"
  },
  {
-  "subjectId": "idefix",
+  "subjectId": "dogmatix",
   "predicate": "subject_title",
   "value": "Idéfix",
   "sourceUrl": "https://asterix.com/en/the-gauls/"
  },
  {
-  "subjectId": "idefix",
+  "subjectId": "dogmatix",
   "predicate": "series",
   "value": "Astérix",
   "sourceUrl": "https://asterix.com/en/the-gauls/"
  },
  {
-  "subjectId": "idefix",
+  "subjectId": "dogmatix",
   "predicate": "subject_creator",
   "value": "René Goscinny / Albert Uderzo",
   "role": "creator of the original franchise",
   "sourceUrl": "https://asterix.com/en/"
  },
  {
-  "subjectId": "idefix",
+  "subjectId": "dogmatix",
   "predicate": "media_creator",
   "value": "Les Éditions Albert René / Goscinny-Uderzo",
   "role": "official artwork copyright holder; no open license indicated",
@@ -5816,7 +5703,7 @@
  {
   "subjectId": "rahan-fictional-character",
   "predicate": "created_by",
-  "targetId": "roger-lecureux-et-andre-cheret",
+  "targetId": "roger-lecureux-and-andre-cheret",
   "role": "créateur(s) de la série"
  },
  {
@@ -5886,14 +5773,8 @@
  },
  {
   "subjectId": "fantasio",
-  "predicate": "created_by",
-  "targetId": "yoann",
-  "role": "créateur(s) de la série"
- },
- {
-  "subjectId": "fantasio",
   "predicate": "part_of_franchise",
-  "targetId": "spirou-et-fantasio-franchise"
+  "targetId": "spirou-and-fantasio-franchise"
  },
  {
   "subjectId": "fantasio",
@@ -5905,13 +5786,6 @@
   "subjectId": "fantasio",
   "predicate": "franchise",
   "value": "Spirou et Fantasio",
-  "sourceUrl": "https://www.2dgalleries.com/art/fantasio-173381"
- },
- {
-  "subjectId": "fantasio",
-  "predicate": "subject_creator",
-  "value": "Yoann",
-  "role": "créateur(s) de la série",
   "sourceUrl": "https://www.2dgalleries.com/art/fantasio-173381"
  },
  {
@@ -5964,13 +5838,13 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_CN_Tower_bei_Nacht2.jpg"
  },
  {
-  "subjectId": "domestic-cat-portrait",
+  "subjectId": "domestic-cat",
   "predicate": "subject_title",
   "value": "Domestic cat portrait",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domestic_cat_portrait.jpg"
  },
  {
-  "subjectId": "domestic-cat-portrait",
+  "subjectId": "domestic-cat",
   "predicate": "media_creator",
   "value": "The Roving Rokibul",
   "role": "photographer",
@@ -6071,13 +5945,13 @@
  {
   "subjectId": "valerian",
   "predicate": "created_by",
-  "targetId": "pierre-christin-et-jean-claude-mezieres",
+  "targetId": "pierre-christin-and-jean-claude-mezieres",
   "role": "créateur(s) de la série"
  },
  {
   "subjectId": "valerian",
   "predicate": "part_of_franchise",
-  "targetId": "valerian-et-laureline-franchise"
+  "targetId": "valerian-and-laureline-franchise"
  },
  {
   "subjectId": "valerian",
@@ -6101,7 +5975,7 @@
  {
   "subjectId": "venus-de-milo",
   "predicate": "created_by",
-  "targetId": "unknown-attributed-to-alexandros-of-antioch",
+  "targetId": "alexandros-of-antioch",
   "role": "sculptor"
  },
  {
@@ -6126,7 +6000,7 @@
  {
   "subjectId": "blueberry-fictional-character",
   "predicate": "created_by",
-  "targetId": "jean-michel-charlier-et-jean-giraud",
+  "targetId": "jean-michel-charlier-and-jean-giraud",
   "role": "créateur(s) de la série"
  },
  {
@@ -6194,32 +6068,32 @@
   "sourceUrl": "https://www.nicepng.com/ourpic/u2q8t4o0e6i1q8t4_tom-hardy-the-dark-clip-art-free-bane/"
  },
  {
-  "subjectId": "sydney-opera-house-building-or-site",
+  "subjectId": "sydney-opera-house",
   "predicate": "created_by",
-  "targetId": "jorn-utzon",
+  "targetId": "j-rn-utzon",
   "role": "architect"
  },
  {
-  "subjectId": "sydney-opera-house-building-or-site",
+  "subjectId": "sydney-opera-house",
   "predicate": "subject_title",
   "value": "Sydney Opera House",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sydney_Australia._(21339175489).jpg"
  },
  {
-  "subjectId": "sydney-opera-house-building-or-site",
+  "subjectId": "sydney-opera-house",
   "predicate": "media_creator",
   "value": "Bernard Spragg. NZ from Christchurch, New Zealand",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sydney_Australia._(21339175489).jpg"
  },
  {
-  "subjectId": "sydney-opera-house-building-or-site",
+  "subjectId": "sydney-opera-house",
   "predicate": "subject_creator",
   "value": "Jørn Utzon",
   "role": "architect",
   "sourceUrl": "https://www.sydneyoperahouse.com/our-story"
  },
  {
-  "subjectId": "sydney-opera-house-building-or-site",
+  "subjectId": "sydney-opera-house",
   "predicate": "location",
   "value": "Australia",
   "role": "country",
@@ -6268,37 +6142,37 @@
   "sourceUrl": "https://www.pixar.com/ratatouille"
  },
  {
-  "subjectId": "tortue-geniale",
+  "subjectId": "master-roshi",
   "predicate": "created_by",
   "targetId": "akira-toriyama",
   "role": "creator of the original franchise"
  },
  {
-  "subjectId": "tortue-geniale",
+  "subjectId": "master-roshi",
   "predicate": "part_of_franchise",
   "targetId": "dragon-ball"
  },
  {
-  "subjectId": "tortue-geniale",
+  "subjectId": "master-roshi",
   "predicate": "subject_title",
   "value": "Tortue Géniale",
   "sourceUrl": "https://dragonball-super.com/en/"
  },
  {
-  "subjectId": "tortue-geniale",
+  "subjectId": "master-roshi",
   "predicate": "series",
   "value": "Dragon Ball",
   "sourceUrl": "https://dragonball-super.com/en/"
  },
  {
-  "subjectId": "tortue-geniale",
+  "subjectId": "master-roshi",
   "predicate": "subject_creator",
   "value": "Akira Toriyama",
   "role": "creator of the original franchise",
   "sourceUrl": "https://dragonball-super.com/en/"
  },
  {
-  "subjectId": "tortue-geniale",
+  "subjectId": "master-roshi",
   "predicate": "media_creator",
   "value": "Bird Studio / Shueisha / Toei Animation",
   "role": "official artwork copyright holder; no open license indicated",
@@ -6307,7 +6181,7 @@
  {
   "subjectId": "vodka",
   "predicate": "part_of_franchise",
-  "targetId": "detective-conan"
+  "targetId": "case-closed"
  },
  {
   "subjectId": "vodka",
@@ -6350,12 +6224,6 @@
   "predicate": "media_creator",
   "value": "Disney character artwork; image hosted by Laughing Place",
   "sourceUrl": "https://www.laughingplace.com/w/articles/2022/04/23/fun-facts-about-disneys-minnie-mouse/"
- },
- {
-  "subjectId": "the-scream",
-  "predicate": "created_by",
-  "targetId": "edvard-munch",
-  "role": "painter"
  },
  {
   "subjectId": "the-scream",
@@ -6527,18 +6395,18 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Honourable_Sir_Wilfrid_Laurier_Photo_A_(3x4_cropped).jpg"
  },
  {
-  "subjectId": "dingo",
+  "subjectId": "goofy",
   "predicate": "part_of_franchise",
   "targetId": "disney"
  },
  {
-  "subjectId": "dingo",
+  "subjectId": "goofy",
   "predicate": "subject_title",
   "value": "Dingo (Goofy) — personnage Disney",
   "sourceUrl": "https://pngimg.com/download/83972"
  },
  {
-  "subjectId": "dingo",
+  "subjectId": "goofy",
   "predicate": "media_creator",
   "value": "Disney character artwork; hosted by PNGimg",
   "sourceUrl": "https://pngimg.com/download/83972"
@@ -6622,30 +6490,30 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guggenheim_Museum_Bilbao_2.jpg"
  },
  {
-  "subjectId": "benoit-brisefer-fictional-character",
+  "subjectId": "benny-breakiron-fictional-character",
   "predicate": "created_by",
   "targetId": "peyo",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "benoit-brisefer-fictional-character",
+  "subjectId": "benny-breakiron-fictional-character",
   "predicate": "part_of_franchise",
-  "targetId": "benoit-brisefer-franchise"
+  "targetId": "benny-breakiron-franchise"
  },
  {
-  "subjectId": "benoit-brisefer-fictional-character",
+  "subjectId": "benny-breakiron-fictional-character",
   "predicate": "subject_title",
   "value": "Benoît Brisefer",
   "sourceUrl": "https://www.peyo.company/en/brands/benny-breakiron"
  },
  {
-  "subjectId": "benoit-brisefer-fictional-character",
+  "subjectId": "benny-breakiron-fictional-character",
   "predicate": "franchise",
   "value": "Benoît Brisefer",
   "sourceUrl": "https://www.peyo.company/en/brands/benny-breakiron"
  },
  {
-  "subjectId": "benoit-brisefer-fictional-character",
+  "subjectId": "benny-breakiron-fictional-character",
   "predicate": "subject_creator",
   "value": "Peyo",
   "role": "créateur(s) de la série",
@@ -6654,7 +6522,7 @@
  {
   "subjectId": "rei-furuya",
   "predicate": "part_of_franchise",
-  "targetId": "detective-conan"
+  "targetId": "case-closed"
  },
  {
   "subjectId": "rei-furuya",
@@ -6678,13 +6546,13 @@
  {
   "subjectId": "laureline",
   "predicate": "created_by",
-  "targetId": "pierre-christin-et-jean-claude-mezieres",
+  "targetId": "pierre-christin-and-jean-claude-mezieres",
   "role": "créateur(s) de la série"
  },
  {
   "subjectId": "laureline",
   "predicate": "part_of_franchise",
-  "targetId": "valerian-et-laureline-franchise"
+  "targetId": "valerian-and-laureline-franchise"
  },
  {
   "subjectId": "laureline",
@@ -6708,7 +6576,7 @@
  {
   "subjectId": "ghent-altarpiece",
   "predicate": "created_by",
-  "targetId": "jan-van-eyck-presumably-hubert-van-eyck",
+  "targetId": "jan-van-eyck",
   "role": "painter"
  },
  {
@@ -6731,13 +6599,13 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghent_Altarpiece_Google_Art_Project.jpg"
  },
  {
-  "subjectId": "ostrich-close-up",
+  "subjectId": "ostrich",
   "predicate": "subject_title",
   "value": "Ostrich close-up",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:OSTRICH_CLOSE_UP.jpg"
  },
  {
-  "subjectId": "ostrich-close-up",
+  "subjectId": "ostrich",
   "predicate": "media_creator",
   "value": "DipaliLath",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:OSTRICH_CLOSE_UP.jpg"
@@ -6785,13 +6653,13 @@
   "sourceUrl": "https://www.rtve.es/noticias/20170530/yoko-tsuno-primera-heroina-asiatica-del-comic-europeo/1556100.shtml"
  },
  {
-  "subjectId": "colosseum-building-or-site",
+  "subjectId": "colosseum",
   "predicate": "subject_title",
   "value": "Colosseum",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
  },
  {
-  "subjectId": "colosseum-building-or-site",
+  "subjectId": "colosseum",
   "predicate": "media_creator",
   "value": "FeaturedPics",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
@@ -6799,13 +6667,13 @@
  {
   "subjectId": "thorgal-fictional-character",
   "predicate": "created_by",
-  "targetId": "jean-van-hamme-et-grzegorz-rosinski",
+  "targetId": "jean-van-hamme-and-grzegorz-rosinski",
   "role": "auteurs de la série"
  },
  {
   "subjectId": "thorgal-fictional-character",
   "predicate": "part_of_franchise",
-  "targetId": "thorgal"
+  "targetId": "thorgal-franchise"
  },
  {
   "subjectId": "thorgal-fictional-character",
@@ -6899,37 +6767,37 @@
   "sourceUrl": "https://freepngimg.com/png/167328-aladdin-free-hq-image"
  },
  {
-  "subjectId": "krilin",
+  "subjectId": "krillin",
   "predicate": "created_by",
   "targetId": "akira-toriyama",
   "role": "creator of the original franchise"
  },
  {
-  "subjectId": "krilin",
+  "subjectId": "krillin",
   "predicate": "part_of_franchise",
   "targetId": "dragon-ball"
  },
  {
-  "subjectId": "krilin",
+  "subjectId": "krillin",
   "predicate": "subject_title",
   "value": "Krilin",
   "sourceUrl": "https://dragonball-super.com/en/"
  },
  {
-  "subjectId": "krilin",
+  "subjectId": "krillin",
   "predicate": "series",
   "value": "Dragon Ball",
   "sourceUrl": "https://dragonball-super.com/en/"
  },
  {
-  "subjectId": "krilin",
+  "subjectId": "krillin",
   "predicate": "subject_creator",
   "value": "Akira Toriyama",
   "role": "creator of the original franchise",
   "sourceUrl": "https://dragonball-super.com/en/"
  },
  {
-  "subjectId": "krilin",
+  "subjectId": "krillin",
   "predicate": "media_creator",
   "value": "Bird Studio / Shueisha / Toei Animation",
   "role": "official artwork copyright holder; no open license indicated",
@@ -6953,30 +6821,30 @@
   "sourceUrl": "https://www.pixar.com/monsters-inc"
  },
  {
-  "subjectId": "petit-tonnerre",
+  "subjectId": "little-thunder",
   "predicate": "created_by",
-  "targetId": "job-et-derib",
+  "targetId": "job-and-derib",
   "role": "auteurs de la série"
  },
  {
-  "subjectId": "petit-tonnerre",
+  "subjectId": "little-thunder",
   "predicate": "part_of_franchise",
-  "targetId": "yakari"
+  "targetId": "yakari-franchise"
  },
  {
-  "subjectId": "petit-tonnerre",
+  "subjectId": "little-thunder",
   "predicate": "subject_title",
   "value": "Petit Tonnerre",
   "sourceUrl": "https://www.lelombard.com/incontournable/yakari"
  },
  {
-  "subjectId": "petit-tonnerre",
+  "subjectId": "little-thunder",
   "predicate": "franchise",
   "value": "Yakari",
   "sourceUrl": "https://www.lelombard.com/incontournable/yakari"
  },
  {
-  "subjectId": "petit-tonnerre",
+  "subjectId": "little-thunder",
   "predicate": "subject_creator",
   "value": "Job (scénario) et Derib (dessin)",
   "role": "auteurs de la série",
@@ -7000,66 +6868,60 @@
   "sourceUrl": "https://characters.disney.com/elsa"
  },
  {
-  "subjectId": "boule-et-bill-fictional-character-pair",
+  "subjectId": "billy-and-buddy-fictional-character-pair",
   "predicate": "created_by",
   "targetId": "jean-roba",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "boule-et-bill-fictional-character-pair",
+  "subjectId": "billy-and-buddy-fictional-character-pair",
   "predicate": "part_of_franchise",
-  "targetId": "boule-et-bill-franchise"
+  "targetId": "billy-and-buddy-franchise"
  },
  {
-  "subjectId": "boule-et-bill-fictional-character-pair",
+  "subjectId": "billy-and-buddy-fictional-character-pair",
   "predicate": "subject_title",
   "value": "Boule et Bill",
   "sourceUrl": "https://www.dargaud.com/actualites/atelier-jeunesse-la-tete-de-bill-en-origami-photo"
  },
  {
-  "subjectId": "boule-et-bill-fictional-character-pair",
+  "subjectId": "billy-and-buddy-fictional-character-pair",
   "predicate": "franchise",
   "value": "Boule et Bill",
   "sourceUrl": "https://www.dargaud.com/actualites/atelier-jeunesse-la-tete-de-bill-en-origami-photo"
  },
  {
-  "subjectId": "boule-et-bill-fictional-character-pair",
+  "subjectId": "billy-and-buddy-fictional-character-pair",
   "predicate": "subject_creator",
   "value": "Jean Roba",
   "role": "créateur(s) de la série",
   "sourceUrl": "https://www.dargaud.com/actualites/atelier-jeunesse-la-tete-de-bill-en-origami-photo"
  },
  {
-  "subjectId": "boule-et-bill-fictional-character-pair",
+  "subjectId": "billy-and-buddy-fictional-character-pair",
   "predicate": "comics.first_appearance",
   "year": 1959,
   "sourceUrl": "https://www.dargaud.com/bd/boule-bill/boule-bill"
  },
  {
-  "subjectId": "spirou-et-fantasio-fictional-character-pair",
-  "predicate": "created_by",
-  "targetId": "rob-vel-andre-franquin-and-later-series-artists",
-  "role": "créateur(s) de la série"
- },
- {
-  "subjectId": "spirou-et-fantasio-fictional-character-pair",
+  "subjectId": "spirou-and-fantasio-fictional-character-pair",
   "predicate": "part_of_franchise",
-  "targetId": "spirou-et-fantasio-franchise"
+  "targetId": "spirou-and-fantasio-franchise"
  },
  {
-  "subjectId": "spirou-et-fantasio-fictional-character-pair",
+  "subjectId": "spirou-and-fantasio-fictional-character-pair",
   "predicate": "subject_title",
   "value": "Spirou et Fantasio",
   "sourceUrl": "https://www.dupuis.com/seriebd/spirou-et-fantasio/124"
  },
  {
-  "subjectId": "spirou-et-fantasio-fictional-character-pair",
+  "subjectId": "spirou-and-fantasio-fictional-character-pair",
   "predicate": "franchise",
   "value": "Spirou et Fantasio",
   "sourceUrl": "https://www.dupuis.com/seriebd/spirou-et-fantasio/124"
  },
  {
-  "subjectId": "spirou-et-fantasio-fictional-character-pair",
+  "subjectId": "spirou-and-fantasio-fictional-character-pair",
   "predicate": "subject_creator",
   "value": "Rob-Vel; André Franquin and later series artists",
   "role": "créateur(s) de la série",
@@ -7069,12 +6931,6 @@
   "subjectId": "the-night-watch",
   "predicate": "created_by",
   "targetId": "rembrandt",
-  "role": "painter"
- },
- {
-  "subjectId": "the-night-watch",
-  "predicate": "created_by",
-  "targetId": "rembrandt-van-rijn",
   "role": "painter"
  },
  {
@@ -7136,7 +6992,7 @@
  {
   "subjectId": "largo-winch-fictional-character",
   "predicate": "created_by",
-  "targetId": "jean-van-hamme-et-philippe-francq",
+  "targetId": "jean-van-hamme-and-philippe-francq",
   "role": "créateur(s) de la série"
  },
  {
@@ -7172,13 +7028,13 @@
  {
   "subjectId": "leonard-fictional-character",
   "predicate": "created_by",
-  "targetId": "turk-et-bob-de-groot",
+  "targetId": "turk-and-bob-de-groot",
   "role": "créateurs de la série"
  },
  {
   "subjectId": "leonard-fictional-character",
   "predicate": "part_of_franchise",
-  "targetId": "leonard"
+  "targetId": "leonard-franchise"
  },
  {
   "subjectId": "leonard-fictional-character",
@@ -7263,30 +7119,30 @@
   "sourceUrl": "https://www.toureiffel.paris/en/the-monument/history"
  },
  {
-  "subjectId": "le-scorpion-fictional-character",
+  "subjectId": "the-scorpion-fictional-character",
   "predicate": "created_by",
-  "targetId": "stephen-desberg-et-enrico-marini",
+  "targetId": "stephen-desberg-and-enrico-marini",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "le-scorpion-fictional-character",
+  "subjectId": "the-scorpion-fictional-character",
   "predicate": "part_of_franchise",
-  "targetId": "le-scorpion-franchise"
+  "targetId": "the-scorpion-franchise"
  },
  {
-  "subjectId": "le-scorpion-fictional-character",
+  "subjectId": "the-scorpion-fictional-character",
   "predicate": "subject_title",
   "value": "Le Scorpion",
   "sourceUrl": "https://www.2dgalleries.com/art/le-scorpion-1-216952"
  },
  {
-  "subjectId": "le-scorpion-fictional-character",
+  "subjectId": "the-scorpion-fictional-character",
   "predicate": "franchise",
   "value": "Le Scorpion",
   "sourceUrl": "https://www.2dgalleries.com/art/le-scorpion-1-216952"
  },
  {
-  "subjectId": "le-scorpion-fictional-character",
+  "subjectId": "the-scorpion-fictional-character",
   "predicate": "subject_creator",
   "value": "Stephen Desberg et Enrico Marini",
   "role": "créateur(s) de la série",
@@ -7343,13 +7199,13 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonardo_Da_Vinci_-_Vergine_delle_Rocce_(Louvre).jpg"
  },
  {
-  "subjectId": "oresund-bridge",
+  "subjectId": "resund-bridge",
   "predicate": "subject_title",
   "value": "Øresund Bridge",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%98resund_Bridge_from_the_air_in_September_2015.jpg"
  },
  {
-  "subjectId": "oresund-bridge",
+  "subjectId": "resund-bridge",
   "predicate": "media_creator",
   "value": "Nick-D",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%98resund_Bridge_from_the_air_in_September_2015.jpg"
@@ -7517,37 +7373,31 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_2024-02.jpg"
  },
  {
-  "subjectId": "panoramix",
-  "predicate": "created_by",
-  "targetId": "rene-goscinny-albert-uderzo",
-  "role": "creator of the original franchise"
- },
- {
-  "subjectId": "panoramix",
+  "subjectId": "getafix",
   "predicate": "part_of_franchise",
   "targetId": "asterix-franchise"
  },
  {
-  "subjectId": "panoramix",
+  "subjectId": "getafix",
   "predicate": "subject_title",
   "value": "Panoramix",
   "sourceUrl": "https://asterix.com/en/the-gauls/"
  },
  {
-  "subjectId": "panoramix",
+  "subjectId": "getafix",
   "predicate": "series",
   "value": "Astérix",
   "sourceUrl": "https://asterix.com/en/the-gauls/"
  },
  {
-  "subjectId": "panoramix",
+  "subjectId": "getafix",
   "predicate": "subject_creator",
   "value": "René Goscinny / Albert Uderzo",
   "role": "creator of the original franchise",
   "sourceUrl": "https://asterix.com/en/"
  },
  {
-  "subjectId": "panoramix",
+  "subjectId": "getafix",
   "predicate": "media_creator",
   "value": "Les Éditions Albert René / Goscinny-Uderzo",
   "role": "official artwork copyright holder; no open license indicated",
@@ -7579,37 +7429,31 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Transfigurazione_(Raffaello)_September_2015-1a.jpg"
  },
  {
-  "subjectId": "falbala",
-  "predicate": "created_by",
-  "targetId": "rene-goscinny-albert-uderzo",
-  "role": "creator of the original franchise"
- },
- {
-  "subjectId": "falbala",
+  "subjectId": "panacea",
   "predicate": "part_of_franchise",
   "targetId": "asterix-franchise"
  },
  {
-  "subjectId": "falbala",
+  "subjectId": "panacea",
   "predicate": "subject_title",
   "value": "Falbala",
   "sourceUrl": "https://asterix.com/en/the-gauls/"
  },
  {
-  "subjectId": "falbala",
+  "subjectId": "panacea",
   "predicate": "series",
   "value": "Astérix",
   "sourceUrl": "https://asterix.com/en/the-gauls/"
  },
  {
-  "subjectId": "falbala",
+  "subjectId": "panacea",
   "predicate": "subject_creator",
   "value": "René Goscinny / Albert Uderzo",
   "role": "creator of the original franchise",
   "sourceUrl": "https://asterix.com/en/"
  },
  {
-  "subjectId": "falbala",
+  "subjectId": "panacea",
   "predicate": "media_creator",
   "value": "Les Éditions Albert René / Goscinny-Uderzo",
   "role": "official artwork copyright holder; no open license indicated",
@@ -7681,33 +7525,22 @@
   "value": "Imbehind"
  },
  {
-  "subjectId": "eruption-du-geyser-old-faithful",
-  "predicate": "part_of_franchise",
-  "targetId": "nature"
- },
- {
-  "subjectId": "eruption-du-geyser-old-faithful",
+  "subjectId": "eruption-of-old-faithful-geyser",
   "predicate": "subject_title",
   "value": "Old Faithful",
   "sourceUrl": "https://npgallery.nps.gov/AssetDetail/DC517F2C-1DD8-B71B-0B893BE7E38134DF"
  },
  {
-  "subjectId": "eruption-du-geyser-old-faithful",
+  "subjectId": "eruption-of-old-faithful-geyser",
   "predicate": "location",
   "value": "Parc national de Yellowstone, États-Unis",
   "sourceUrl": "https://npgallery.nps.gov/AssetDetail/DC517F2C-1DD8-B71B-0B893BE7E38134DF"
  },
  {
-  "subjectId": "eruption-du-geyser-old-faithful",
+  "subjectId": "eruption-of-old-faithful-geyser",
   "predicate": "media_creator",
   "value": "NPS/Jim Peaco",
   "sourceUrl": "https://npgallery.nps.gov/AssetDetail/DC517F2C-1DD8-B71B-0B893BE7E38134DF"
- },
- {
-  "subjectId": "the-calling-of-saint-matthew",
-  "predicate": "created_by",
-  "targetId": "gleb-simonov",
-  "role": "painter"
  },
  {
   "subjectId": "the-calling-of-saint-matthew",
@@ -7722,13 +7555,6 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg"
  },
  {
-  "subjectId": "the-calling-of-saint-matthew",
-  "predicate": "subject_creator",
-  "value": "Gleb Simonov",
-  "role": "painter",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg"
- },
- {
   "subjectId": "golda-meir",
   "predicate": "subject_title",
   "value": "Golda Meir",
@@ -7739,12 +7565,6 @@
   "predicate": "subject_title",
   "value": "Komodo dragon",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg"
- },
- {
-  "subjectId": "obelix",
-  "predicate": "created_by",
-  "targetId": "rene-goscinny-albert-uderzo",
-  "role": "creator of the original franchise"
  },
  {
   "subjectId": "obelix",
@@ -7792,7 +7612,7 @@
  {
   "subjectId": "shinichi-kudo",
   "predicate": "part_of_franchise",
-  "targetId": "detective-conan"
+  "targetId": "case-closed"
  },
  {
   "subjectId": "shinichi-kudo",
@@ -7869,30 +7689,30 @@
   "sourceUrl": "Disney official character image"
  },
  {
-  "subjectId": "bill",
+  "subjectId": "buddy",
   "predicate": "created_by",
   "targetId": "jean-roba",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "bill",
+  "subjectId": "buddy",
   "predicate": "part_of_franchise",
-  "targetId": "boule-et-bill-franchise"
+  "targetId": "billy-and-buddy-franchise"
  },
  {
-  "subjectId": "bill",
+  "subjectId": "buddy",
   "predicate": "subject_title",
   "value": "Bill",
   "sourceUrl": "https://www.pinterest.com/pin/21673641945701204/"
  },
  {
-  "subjectId": "bill",
+  "subjectId": "buddy",
   "predicate": "franchise",
   "value": "Boule et Bill",
   "sourceUrl": "https://www.pinterest.com/pin/21673641945701204/"
  },
  {
-  "subjectId": "bill",
+  "subjectId": "buddy",
   "predicate": "subject_creator",
   "value": "Jean Roba",
   "role": "créateur(s) de la série",
@@ -8182,7 +8002,7 @@
  {
   "subjectId": "hobbes",
   "predicate": "part_of_franchise",
-  "targetId": "calvin-et-hobbes-franchise"
+  "targetId": "calvin-and-hobbes-franchise"
  },
  {
   "subjectId": "hobbes",
@@ -8228,30 +8048,30 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casa_Batll%C3%B3_01.jpg"
  },
  {
-  "subjectId": "basile",
+  "subjectId": "basil",
   "predicate": "created_by",
-  "targetId": "turk-et-bob-de-groot",
+  "targetId": "turk-and-bob-de-groot",
   "role": "créateurs de la série"
  },
  {
-  "subjectId": "basile",
+  "subjectId": "basil",
   "predicate": "part_of_franchise",
-  "targetId": "leonard"
+  "targetId": "leonard-franchise"
  },
  {
-  "subjectId": "basile",
+  "subjectId": "basil",
   "predicate": "subject_title",
   "value": "Basile",
   "sourceUrl": "https://www.lelombard.com/incontournable/leonard"
  },
  {
-  "subjectId": "basile",
+  "subjectId": "basil",
   "predicate": "franchise",
   "value": "Léonard",
   "sourceUrl": "https://www.lelombard.com/incontournable/leonard"
  },
  {
-  "subjectId": "basile",
+  "subjectId": "basil",
   "predicate": "subject_creator",
   "value": "Turk (dessin) et Bob de Groot (scénario)",
   "role": "créateurs de la série",
@@ -8431,18 +8251,18 @@
   "sourceUrl": "https://www.louvre.fr/en/explore/the-palace/winged-victory-of-samothrace"
  },
  {
-  "subjectId": "m-indestructible",
+  "subjectId": "mr-incredible",
   "predicate": "part_of_franchise",
   "targetId": "pixar"
  },
  {
-  "subjectId": "m-indestructible",
+  "subjectId": "mr-incredible",
   "predicate": "subject_title",
   "value": "M. Indestructible (Mr. Incredible) — personnage des Indestructibles",
   "sourceUrl": "https://www.pixar.com/the-incredibles"
  },
  {
-  "subjectId": "m-indestructible",
+  "subjectId": "mr-incredible",
   "predicate": "media_creator",
   "value": "Disney/Pixar; individual artist or photographer not identified on source page",
   "sourceUrl": "https://www.pixar.com/the-incredibles"
@@ -8497,24 +8317,18 @@
  },
  {
   "subjectId": "paris",
-  "predicate": "contains",
-  "targetId": "eiffel-tower",
-  "role": "landmark"
- },
- {
-  "subjectId": "paris",
   "predicate": "capital_of",
   "value": "France",
   "sourceUrl": "https://cdn.paris.fr/paris/2025/07/08/document-d-information-emtn-de-la-ville-de-paris-en-date-du-7-jullet-2025-compresse-qSF3.pdf"
  },
  {
-  "subjectId": "pantheon-rome",
+  "subjectId": "pantheon",
   "predicate": "subject_title",
   "value": "Pantheon Rome",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rome_Pantheon_front.jpg"
  },
  {
-  "subjectId": "pantheon-rome",
+  "subjectId": "pantheon",
   "predicate": "media_creator",
   "value": "Roberta Dragan",
   "role": "photographer",
@@ -8583,30 +8397,30 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Napoleon_at_the_Great_St._Bernard_-_Jacques-Louis_David_-_Google_Cultural_Institute.jpg"
  },
  {
-  "subjectId": "johan-et-pirlouit-fictional-character-pair",
+  "subjectId": "johan-and-peewit-fictional-character-pair",
   "predicate": "created_by",
   "targetId": "peyo",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "johan-et-pirlouit-fictional-character-pair",
+  "subjectId": "johan-and-peewit-fictional-character-pair",
   "predicate": "part_of_franchise",
-  "targetId": "johan-et-pirlouit-franchise"
+  "targetId": "johan-and-peewit-franchise"
  },
  {
-  "subjectId": "johan-et-pirlouit-fictional-character-pair",
+  "subjectId": "johan-and-peewit-fictional-character-pair",
   "predicate": "subject_title",
   "value": "Johan et Pirlouit",
   "sourceUrl": "https://www.dupuis.com/seriebd/johan-et-pirlouit/54"
  },
  {
-  "subjectId": "johan-et-pirlouit-fictional-character-pair",
+  "subjectId": "johan-and-peewit-fictional-character-pair",
   "predicate": "franchise",
   "value": "Johan et Pirlouit",
   "sourceUrl": "https://www.dupuis.com/seriebd/johan-et-pirlouit/54"
  },
  {
-  "subjectId": "johan-et-pirlouit-fictional-character-pair",
+  "subjectId": "johan-and-peewit-fictional-character-pair",
   "predicate": "subject_creator",
   "value": "Peyo",
   "role": "créateur(s) de la série",
@@ -8753,33 +8567,33 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corvus_corax_clarionensis,_Point_Reyes_National_Seashore.jpg"
  },
  {
-  "subjectId": "hong-kong-skyline-jpg",
+  "subjectId": "hong-kong",
   "predicate": "subject_title",
   "value": "Hong-Kong skyline.JPG",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong-Kong_skyline.JPG"
  },
  {
-  "subjectId": "mikhail-gorbatchev",
+  "subjectId": "mikhail-gorbachev",
   "predicate": "subject_title",
   "value": "Mikhaïl Gorbatchev",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikhail_Gorbachev.jpg"
  },
  {
-  "subjectId": "mikhail-gorbatchev",
+  "subjectId": "mikhail-gorbachev",
   "predicate": "media_creator",
   "value": "Вени Марковски (Veni Markovski)",
   "role": "photographer",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikhail_Gorbachev.jpg"
  },
  {
-  "subjectId": "mikhail-gorbatchev",
+  "subjectId": "mikhail-gorbachev",
   "predicate": "location",
   "value": "Union soviétique",
   "role": "country",
   "sourceUrl": "https://www.nobelprize.org/prizes/peace/1990/gorbachev/facts/"
  },
  {
-  "subjectId": "mikhail-gorbatchev",
+  "subjectId": "mikhail-gorbachev",
   "predicate": "political_role",
   "value": "Président de l’Union soviétique, 1990–1991; secrétaire général du PCUS, 1985–1991",
   "sourceUrl": "https://www.nobelprize.org/prizes/peace/1990/gorbachev/facts/"
@@ -8991,24 +8805,24 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danaus_plexippus_(7).jpg"
  },
  {
-  "subjectId": "tchang",
+  "subjectId": "chang",
   "predicate": "part_of_franchise",
   "targetId": "tintin-franchise"
  },
  {
-  "subjectId": "tchang",
+  "subjectId": "chang",
   "predicate": "subject_title",
   "value": "Tchang",
   "sourceUrl": "https://www.tintin.com/en/characters/tchang"
  },
  {
-  "subjectId": "tchang",
+  "subjectId": "chang",
   "predicate": "series",
   "value": "The Adventures of Tintin",
   "sourceUrl": "https://www.tintin.com/en/characters/tchang"
  },
  {
-  "subjectId": "tchang",
+  "subjectId": "chang",
   "predicate": "media_creator",
   "value": "Hergé / Tintinimaginatio",
   "role": "official artwork copyright; not an open image license",
@@ -9136,7 +8950,7 @@
  {
   "subjectId": "kir",
   "predicate": "part_of_franchise",
-  "targetId": "detective-conan"
+  "targetId": "case-closed"
  },
  {
   "subjectId": "kir",
@@ -9275,13 +9089,13 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sainte_Anne_Leonard.jpg"
  },
  {
-  "subjectId": "sacre-coeur-basilica",
+  "subjectId": "basilica-of-the-sacre-c-ur",
   "predicate": "subject_title",
   "value": "Sacré-Cœur Basilica",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basilique_du_Sacr%C3%A9-C%C5%93ur_de_Montmartre_-_Paris_-_GT-01_-_2024.jpg"
  },
  {
-  "subjectId": "sacre-coeur-basilica",
+  "subjectId": "basilica-of-the-sacre-c-ur",
   "predicate": "media_creator",
   "value": "Terragio67",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basilique_du_Sacr%C3%A9-C%C5%93ur_de_Montmartre_-_Paris_-_GT-01_-_2024.jpg"
@@ -9313,7 +9127,7 @@
  {
   "subjectId": "kaito-kid",
   "predicate": "part_of_franchise",
-  "targetId": "detective-conan"
+  "targetId": "case-closed"
  },
  {
   "subjectId": "kaito-kid",
@@ -9335,24 +9149,19 @@
   "sourceUrl": "https://www.conan-portal.com/index.html"
  },
  {
-  "subjectId": "eruption-du-kilauea",
-  "predicate": "part_of_franchise",
-  "targetId": "nature"
- },
- {
-  "subjectId": "eruption-du-kilauea",
+  "subjectId": "eruption-of-kilauea",
   "predicate": "subject_title",
   "value": "Éruption du Kīlauea",
   "sourceUrl": "https://www.usgs.gov/media/images/kilauea-volcano-2"
  },
  {
-  "subjectId": "eruption-du-kilauea",
+  "subjectId": "eruption-of-kilauea",
   "predicate": "location",
   "value": "Hawaï, États-Unis",
   "sourceUrl": "https://www.usgs.gov/media/images/kilauea-volcano-2"
  },
  {
-  "subjectId": "eruption-du-kilauea",
+  "subjectId": "eruption-of-kilauea",
   "predicate": "media_creator",
   "value": "U.S. Geological Survey",
   "sourceUrl": "https://www.usgs.gov/media/images/kilauea-volcano-2"
@@ -9501,37 +9310,37 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basilique-Saint-Pierre-Vatican.jpg"
  },
  {
-  "subjectId": "achille-talon-fictional-character",
+  "subjectId": "achilles-talon-fictional-character",
   "predicate": "created_by",
   "targetId": "greg",
   "role": "créateur(s) de la série"
  },
  {
-  "subjectId": "achille-talon-fictional-character",
+  "subjectId": "achilles-talon-fictional-character",
   "predicate": "part_of_franchise",
-  "targetId": "achille-talon-franchise"
+  "targetId": "achilles-talon-franchise"
  },
  {
-  "subjectId": "achille-talon-fictional-character",
+  "subjectId": "achilles-talon-fictional-character",
   "predicate": "subject_title",
   "value": "Achille Talon",
   "sourceUrl": "https://www.realclipart.com/png/middle/252-2521928_achilles-clipart-talon-achille-talon.png"
  },
  {
-  "subjectId": "achille-talon-fictional-character",
+  "subjectId": "achilles-talon-fictional-character",
   "predicate": "franchise",
   "value": "Achille Talon",
   "sourceUrl": "https://www.realclipart.com/png/middle/252-2521928_achilles-clipart-talon-achille-talon.png"
  },
  {
-  "subjectId": "achille-talon-fictional-character",
+  "subjectId": "achilles-talon-fictional-character",
   "predicate": "subject_creator",
   "value": "Greg",
   "role": "créateur(s) de la série",
   "sourceUrl": "https://www.realclipart.com/png/middle/252-2521928_achilles-clipart-talon-achille-talon.png"
  },
  {
-  "subjectId": "achille-talon-fictional-character",
+  "subjectId": "achilles-talon-fictional-character",
   "predicate": "comics.first_appearance",
   "year": 1963,
   "sourceUrl": "https://www.dargaud.com/bd/achille-talon/achille-talon-integrales"
@@ -9607,12 +9416,6 @@
   "value": "Édouard Manet",
   "role": "painter",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg"
- },
- {
-  "subjectId": "iznogoud-fictional-character",
-  "predicate": "created_by",
-  "targetId": "rene-goscinny-et-jean-tabary",
-  "role": "créateur(s) de la série"
  },
  {
   "subjectId": "iznogoud-fictional-character",
@@ -9780,13 +9583,13 @@
   "sourceUrl": "https://www.tintin.com/en/characters/rascar-capac"
  },
  {
-  "subjectId": "mallard-drake",
+  "subjectId": "mallard",
   "predicate": "subject_title",
   "value": "Mallard Drake",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mallard_Drake._(13962535717).jpg"
  },
  {
-  "subjectId": "mallard-drake",
+  "subjectId": "mallard",
   "predicate": "media_creator",
   "value": "Bernard Spragg. NZ",
   "role": "photographer",
@@ -9936,7 +9739,7 @@
  {
   "subjectId": "calvin",
   "predicate": "part_of_franchise",
-  "targetId": "calvin-et-hobbes-franchise"
+  "targetId": "calvin-and-hobbes-franchise"
  },
  {
   "subjectId": "calvin",
@@ -10021,7 +9824,7 @@
  {
   "subjectId": "conan-edogawa",
   "predicate": "part_of_franchise",
-  "targetId": "detective-conan"
+  "targetId": "case-closed"
  },
  {
   "subjectId": "conan-edogawa",
@@ -10043,24 +9846,24 @@
   "sourceUrl": "https://www.conan-portal.com/index.html"
  },
  {
-  "subjectId": "professeur-tournesol",
+  "subjectId": "professor-calculus",
   "predicate": "part_of_franchise",
   "targetId": "tintin-franchise"
  },
  {
-  "subjectId": "professeur-tournesol",
+  "subjectId": "professor-calculus",
   "predicate": "subject_title",
   "value": "Professeur Tournesol",
   "sourceUrl": "https://www.tintin.com/en/characters/professor-calculus"
  },
  {
-  "subjectId": "professeur-tournesol",
+  "subjectId": "professor-calculus",
   "predicate": "series",
   "value": "The Adventures of Tintin",
   "sourceUrl": "https://www.tintin.com/en/characters/professor-calculus"
  },
  {
-  "subjectId": "professeur-tournesol",
+  "subjectId": "professor-calculus",
   "predicate": "media_creator",
   "value": "Hergé / Tintinimaginatio",
   "role": "official artwork copyright; not an open image license",
@@ -10135,24 +9938,24 @@
   "sourceUrl": "https://www.marvel.com/characters/doctor-strange-stephen-strange"
  },
  {
-  "subjectId": "capitaine-haddock",
+  "subjectId": "captain-haddock",
   "predicate": "part_of_franchise",
   "targetId": "tintin-franchise"
  },
  {
-  "subjectId": "capitaine-haddock",
+  "subjectId": "captain-haddock",
   "predicate": "subject_title",
   "value": "Capitaine Haddock",
   "sourceUrl": "https://www.tintin.com/en/characters/captain-haddock"
  },
  {
-  "subjectId": "capitaine-haddock",
+  "subjectId": "captain-haddock",
   "predicate": "series",
   "value": "The Adventures of Tintin",
   "sourceUrl": "https://www.tintin.com/en/characters/captain-haddock"
  },
  {
-  "subjectId": "capitaine-haddock",
+  "subjectId": "captain-haddock",
   "predicate": "media_creator",
   "value": "Hergé / Tintinimaginatio",
   "role": "official artwork copyright; not an open image license",
@@ -10196,13 +9999,13 @@
   "sourceUrl": "https://dragonball-super.com/en/"
  },
  {
-  "subjectId": "goat-portrait",
+  "subjectId": "goat",
   "predicate": "subject_title",
   "value": "Goat portrait",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Closeup_goat_portrait.jpg"
  },
  {
-  "subjectId": "goat-portrait",
+  "subjectId": "goat",
   "predicate": "media_creator",
   "value": "Ali",
   "role": "photographer",
@@ -10236,43 +10039,43 @@
   "value": "Pugilist"
  },
  {
-  "subjectId": "becassine",
+  "subjectId": "becassine-fictional-character",
   "predicate": "created_by",
   "targetId": "joseph-pinchon",
   "role": "character illustrator"
  },
  {
-  "subjectId": "becassine",
+  "subjectId": "becassine-fictional-character",
   "predicate": "created_by",
   "targetId": "jacqueline-riviere",
   "role": "first story writer"
  },
  {
-  "subjectId": "becassine",
+  "subjectId": "becassine-fictional-character",
   "predicate": "part_of_franchise",
   "targetId": "becassine-franchise"
  },
  {
-  "subjectId": "becassine",
+  "subjectId": "becassine-fictional-character",
   "predicate": "subject_title",
   "value": "Bécassine (Joseph Pinchon illustration)",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Becassine_chez_les_Turcs_p11-a4.jpg"
  },
  {
-  "subjectId": "becassine",
+  "subjectId": "becassine-fictional-character",
   "predicate": "media_creator",
   "value": "Texte : Caumery (Maurice Languereau) (1867-1941)\n\nIllustration : Pinchon, Joseph Porphyre (1871-1953)",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Becassine_chez_les_Turcs_p11-a4.jpg"
  },
  {
-  "subjectId": "becassine",
+  "subjectId": "becassine-fictional-character",
   "predicate": "subject_creator",
   "value": "Joseph Pinchon",
   "role": "character illustrator",
   "sourceUrl": "https://www.citebd.org/actualites/gallica-becassine-entre-dans-le-domaine-public-en-2024"
  },
  {
-  "subjectId": "becassine",
+  "subjectId": "becassine-fictional-character",
   "predicate": "subject_creator",
   "value": "Jacqueline Rivière",
   "role": "first story writer",
@@ -10303,30 +10106,30 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg"
  },
  {
-  "subjectId": "le-grand-schtroumpf",
+  "subjectId": "papa-smurf",
   "predicate": "created_by",
   "targetId": "peyo",
   "role": "créateur des Schtroumpfs"
  },
  {
-  "subjectId": "le-grand-schtroumpf",
+  "subjectId": "papa-smurf",
   "predicate": "part_of_franchise",
-  "targetId": "les-schtroumpfs-franchise"
+  "targetId": "the-smurfs"
  },
  {
-  "subjectId": "le-grand-schtroumpf",
+  "subjectId": "papa-smurf",
   "predicate": "subject_title",
   "value": "Le Grand Schtroumpf",
   "sourceUrl": "https://www.smurf.com/fr"
  },
  {
-  "subjectId": "le-grand-schtroumpf",
+  "subjectId": "papa-smurf",
   "predicate": "franchise",
   "value": "Les Schtroumpfs",
   "sourceUrl": "https://www.smurf.com/fr"
  },
  {
-  "subjectId": "le-grand-schtroumpf",
+  "subjectId": "papa-smurf",
   "predicate": "subject_creator",
   "value": "Peyo",
   "role": "créateur des Schtroumpfs",
@@ -10471,18 +10274,18 @@
   "sourceUrl": "https://www.marvel.com/characters/wolverine-james-howlett"
  },
  {
-  "subjectId": "joie",
+  "subjectId": "joy",
   "predicate": "part_of_franchise",
   "targetId": "pixar"
  },
  {
-  "subjectId": "joie",
+  "subjectId": "joy",
   "predicate": "subject_title",
   "value": "Joie (Joy) — personnage d’Inside Out",
   "sourceUrl": "https://www.pixar.com/inside-out"
  },
  {
-  "subjectId": "joie",
+  "subjectId": "joy",
   "predicate": "media_creator",
   "value": "Disney/Pixar; individual artist or photographer not identified on source page",
   "sourceUrl": "https://www.pixar.com/inside-out"
@@ -10490,7 +10293,7 @@
  {
   "subjectId": "ran-mouri",
   "predicate": "part_of_franchise",
-  "targetId": "detective-conan"
+  "targetId": "case-closed"
  },
  {
   "subjectId": "ran-mouri",
@@ -10679,46 +10482,28 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_des_jardins_du_ch%C3%A2teau_de_Versailles.jpg"
  },
  {
-  "subjectId": "les-aventures-de-blake-et-mortimer",
+  "subjectId": "the-adventures-of-blake-and-mortimer",
   "predicate": "series_title",
   "value": "Blake et Mortimer",
   "sourceUrl": "https://www.dargaud.com/actualites/jove-blake-et-mortimer-fetent-leurs-75-ans-photo"
  },
  {
-  "subjectId": "les-aventures-de-blake-et-mortimer",
+  "subjectId": "the-adventures-of-blake-and-mortimer",
   "predicate": "comics.first_appearance",
   "year": 1946,
   "sourceUrl": "https://www.dargaud.com/actualites/jove-blake-et-mortimer-fetent-leurs-75-ans-photo"
  },
  {
-  "subjectId": "le-chat",
+  "subjectId": "the-cat",
   "predicate": "series_title",
   "value": "Le Chat de Geluck",
   "sourceUrl": "https://lechat.com/philippe-geluck/"
  },
  {
-  "subjectId": "le-chat",
+  "subjectId": "the-cat",
   "predicate": "comics.first_appearance",
   "year": 1983,
   "sourceUrl": "https://lechat.com/philippe-geluck/"
- },
- {
-  "subjectId": "lou",
-  "predicate": "series_title",
-  "value": "Lou !",
-  "sourceUrl": "https://www.citebd.org/neuvieme-art/lou-et-titeuf-grandir-avec-la-bande-dessinee-de-jeunesse"
- },
- {
-  "subjectId": "lou",
-  "predicate": "comics.first_appearance",
-  "year": 2003,
-  "sourceUrl": "https://www.citebd.org/neuvieme-art/lou-et-titeuf-grandir-avec-la-bande-dessinee-de-jeunesse"
- },
- {
-  "subjectId": "the-creation-of-adam",
-  "predicate": "created_by",
-  "targetId": "michelangelo",
-  "role": "artist"
  },
  {
   "subjectId": "the-creation-of-adam",

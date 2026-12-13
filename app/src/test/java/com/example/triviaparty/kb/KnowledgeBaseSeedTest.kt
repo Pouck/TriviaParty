@@ -35,8 +35,8 @@ class KnowledgeBaseSeedTest {
     @Test
     fun seedHasTheDocumentedSizes() {
         assertEquals(32, kb.categories.size)
-        assertEquals(2577, kb.entities.size) // seed plus added entities, less dropped and merged ones
-        assertEquals(3406, kb.facts.size) // seed plus the reviewed relations and facts, after the overlays
+        assertEquals(2570, kb.entities.size) // seed plus added entities, less dropped and merged ones
+        assertEquals(3405, kb.facts.size) // seed plus the reviewed relations and facts, after the overlays
         assertEquals(1430, kb.questions.size)
         assertEquals(540, kb.media.size) // without picture puzzles and pictures waiting to be replaced
     }
@@ -82,10 +82,10 @@ class KnowledgeBaseSeedTest {
         assertTrue(kb.facts.any { it.subjectId == "the-calling-of-saint-matthew" && it.targetId == "caravaggio" })
         assertFalse(kb.facts.any { it.targetId == "gleb-simonov" })
         assertFalse("Michelangelo" in kb.entitiesById.getValue("david").aliases)
-        assertEquals("captain-marvel-carol-danvers", kb.media.first { it.path == "media/30509d5e975f19a09a5c2b87.webp" }.subjectId)
+        assertEquals("captain-marvel", kb.media.first { it.path == "media/30509d5e975f19a09a5c2b87.webp" }.subjectId)
         assertTrue(kb.facts.any { it.subjectId == "puppy" && it.predicate == "created_by" && it.targetId == "jeff-koons" })
-        assertEquals("alhambra-building-or-site", kb.media.first { it.path == "media/08580910839f9dfced02bcdf.jpg" }.subjectId)
-        assertEquals("forbidden-city-building-or-site", kb.media.first { it.path == "media/4a4187890b0580c8b2ea862b.jpg" }.subjectId)
+        assertEquals("alhambra", kb.media.first { it.path == "media/08580910839f9dfced02bcdf.jpg" }.subjectId)
+        assertEquals("forbidden-city", kb.media.first { it.path == "media/4a4187890b0580c8b2ea862b.jpg" }.subjectId)
         val portrait = kb.entities.first { it.id == "self-portrait" }
         assertEquals("Autoportrait", portrait.displayName)
         assertEquals("Autoportrait (1889)", portrait.revealName)

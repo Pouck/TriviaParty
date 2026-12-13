@@ -486,3 +486,11 @@ sea border on the Caspian). "Well known" flags and the regional groupings are ju
 - **Complete lists:** `COMPLETE_LISTS` names things whose known answers are all of them (Mount Rushmore): "which of these is not on it" may then use any intruder.
 - **Difficulty:** `difficulty.json` holds the ratings given in the sampler review (id -> 1 to 3); they win over `difficultyOf`. The guess itself agreed with the reviewer on 88 of 176 cards, so it is only a fallback. Odd-one-out and identify-a-picture are one level easier, visual puzzles medium, true/false two levels easier than its source.
 - **Retired:** the title odd-one-out (`title_groups.json` is empty), "Lou !", "Cité libre", the sabre laser definition.
+
+## One database, English ids
+
+- **Each thing is stored once.** `dropped.json`, `merged.json` and `facts_removed.json` are applied and now empty; the seed files hold the consolidated data (2,570 entities, 3,405 facts). The tool is `game-library/kb-seed/tools/consolidate_ids.py`; the old to new ids are in `game-library/kb-seed/id_migration.json`.
+- **Ids come from the English name.** Every entity has `labelEn` and its id is the slug of it (`mars-deity`, `mars-planet` when two different things share a name). Names in other languages are properties (`label`, `labelFr`, `originalTitle`, aliases), never part of a key. Placeholders for answers that are no thing keep `...-question-anchor-N`.
+- **The loader checks it** (`validate()`): an id must come from its `labelEn`, and two entities of one type cannot share an English name. A new import that stores a thing twice fails the seed test.
+- **Phrasing golden fixture:** 28 cases about merged or dropped entities were removed from `phrasing-golden.json`; the rest still match the old Python reference.
+

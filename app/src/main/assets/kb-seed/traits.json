@@ -9,12 +9,12 @@
   "year": 1809
  },
  {
-  "id": "achille",
+  "id": "achilles",
   "gender": "m",
   "role": "heros"
  },
  {
-  "id": "achille-talon-fictional-character",
+  "id": "achilles-talon-fictional-character",
   "gender": "m"
  },
  {
@@ -23,12 +23,12 @@
   "year": 1944
  },
  {
-  "id": "agasias-ephese",
+  "id": "agasias-of-ephesus",
   "gender": "m",
   "year": -100
  },
  {
-  "id": "ahmad-lahauri",
+  "id": "ustad-ahmad-lahauri",
   "gender": "m",
   "year": 1580
  },
@@ -86,7 +86,7 @@
   "year": 1802
  },
  {
-  "id": "alexandre-le-grand",
+  "id": "alexander-the-great",
   "gender": "m",
   "year": -356
  },
@@ -147,7 +147,7 @@
   "gender": "m"
  },
  {
-  "id": "anthemius-de-tralles",
+  "id": "anthemius-of-tralles",
   "gender": "m",
   "year": 474
  },
@@ -162,7 +162,7 @@
   "year": 1841
  },
  {
-  "id": "antonin-le-pieux",
+  "id": "antoninus-pius",
   "gender": "m",
   "year": 86
  },
@@ -212,7 +212,7 @@
   "gender": "f"
  },
  {
-  "id": "aristote",
+  "id": "aristotle",
   "gender": "m",
   "year": -384
  },
@@ -221,7 +221,7 @@
   "gender": "f"
  },
  {
-  "id": "arthur",
+  "id": "king-arthur",
   "gender": "m",
   "role": "souverain"
  },
@@ -247,7 +247,7 @@
   "gender": "m"
  },
  {
-  "id": "auguste",
+  "id": "augustus",
   "gender": "m",
   "year": -63
  },
@@ -302,7 +302,7 @@
   "year": 1930
  },
  {
-  "id": "basile",
+  "id": "basil",
   "gender": "m"
  },
  {
@@ -318,7 +318,7 @@
   "gender": "f"
  },
  {
-  "id": "becassine",
+  "id": "becassine-fictional-character",
   "gender": "f"
  },
  {
@@ -345,7 +345,7 @@
   "year": 1953
  },
  {
-  "id": "benoit-brisefer-fictional-character",
+  "id": "benny-breakiron-fictional-character",
   "gender": "m"
  },
  {
@@ -362,11 +362,11 @@
   "gender": "f"
  },
  {
-  "id": "bilbo-sacquet",
+  "id": "bilbo-baggins",
   "gender": "m"
  },
  {
-  "id": "bill",
+  "id": "buddy",
   "gender": "m"
  },
  {
@@ -424,11 +424,11 @@
   "gender": "m"
  },
  {
-  "id": "boucle-dor",
+  "id": "goldilocks",
   "gender": "m"
  },
  {
-  "id": "boule",
+  "id": "billy",
   "gender": "m"
  },
  {
@@ -486,11 +486,11 @@
   "year": 1835
  },
  {
-  "id": "capitaine-haddock",
+  "id": "captain-haddock",
   "gender": "m"
  },
  {
-  "id": "capitaine-nemo",
+  "id": "captain-nemo",
   "gender": "m"
  },
  {
@@ -498,7 +498,7 @@
   "gender": "m"
  },
  {
-  "id": "captain-marvel-carol-danvers",
+  "id": "captain-marvel",
   "gender": "f"
  },
  {
@@ -517,12 +517,12 @@
   "year": 1826
  },
  {
-  "id": "catherine-de-medicis",
+  "id": "catherine-de-medici",
   "gender": "f",
   "year": 1519
  },
  {
-  "id": "caton-le-jeune",
+  "id": "cato-the-younger",
   "gender": "m",
   "year": -95
  },
@@ -536,7 +536,7 @@
   "year": 1968
  },
  {
-  "id": "cerbere",
+  "id": "cerberus",
   "role": "monstre"
  },
  {
@@ -622,7 +622,7 @@
   "gender": "f"
  },
  {
-  "id": "chopin",
+  "id": "frederic-chopin",
   "gender": "m",
   "year": 1810
  },
@@ -632,11 +632,11 @@
   "year": 1135
  },
  {
-  "id": "christophe-arleston-et-didier-tarquin",
+  "id": "christophe-arleston-and-didier-tarquin",
   "gender": "m"
  },
  {
-  "id": "christophe-colomb",
+  "id": "christopher-columbus",
   "gender": "m",
   "year": 1451
  },
@@ -646,7 +646,7 @@
   "year": 1632
  },
  {
-  "id": "cinderella",
+  "id": "cinderella-fictional-character",
   "gender": "f"
  },
  {
@@ -682,7 +682,7 @@
   "gender": "m"
  },
  {
-  "id": "conan-le-barbare",
+  "id": "conan-the-barbarian-fictional-character",
   "gender": "m"
  },
  {
@@ -700,7 +700,7 @@
   "gender": "m"
  },
  {
-  "id": "cyclope",
+  "id": "cyclops",
   "role": "monstre"
  },
  {
@@ -713,7 +713,7 @@
   "gender": "m"
  },
  {
-  "id": "dark-vador",
+  "id": "darth-vader",
   "gender": "m"
  },
  {
@@ -729,7 +729,7 @@
   "gender": "m"
  },
  {
-  "id": "dedale",
+  "id": "daedalus",
   "gender": "m",
   "role": "heros"
  },
@@ -744,7 +744,7 @@
   "year": 1944
  },
  {
-  "id": "diane",
+  "id": "diana",
   "gender": "f"
  },
  {
@@ -753,16 +753,16 @@
   "year": 1599
  },
  {
-  "id": "dingo",
+  "id": "goofy",
   "gender": "m"
  },
  {
-  "id": "diogene-de-sinope",
+  "id": "diogenes",
   "gender": "m",
   "year": -412
  },
  {
-  "id": "dionysos",
+  "id": "dionysus",
   "gender": "m"
  },
  {
@@ -806,7 +806,7 @@
   "year": 1832
  },
  {
-  "id": "edouard-vii",
+  "id": "edward-vii",
   "gender": "m",
   "year": 1841
  },
@@ -924,7 +924,7 @@
   "year": 1977
  },
  {
-  "id": "enee",
+  "id": "aeneas",
   "gender": "m",
   "role": "heros"
  },
@@ -966,7 +966,7 @@
   "year": 1896
  },
  {
-  "id": "falbala",
+  "id": "panacea",
   "gender": "f"
  },
  {
@@ -979,7 +979,7 @@
   "year": 1914
  },
  {
-  "id": "fernand-de-magellan",
+  "id": "ferdinand-magellan",
   "gender": "m",
   "year": 1480
  },
@@ -1017,7 +1017,7 @@
   "year": 1955
  },
  {
-  "id": "francois-gilson-et-clarke",
+  "id": "francois-gilson-and-clarke",
   "gender": "m"
  },
  {
@@ -1026,12 +1026,12 @@
   "year": 1954
  },
  {
-  "id": "francois-ier",
+  "id": "francis-i-of-france",
   "gender": "m",
   "year": 1494
  },
  {
-  "id": "francois-ii",
+  "id": "francis-ii-of-france",
   "gender": "m",
   "year": 1544
  },
@@ -1041,7 +1041,7 @@
   "year": 1916
  },
  {
-  "id": "francois-walthery-et-gos",
+  "id": "francois-walthery-and-gos",
   "gender": "m"
  },
  {
@@ -1069,10 +1069,6 @@
   "gender": "m"
  },
  {
-  "id": "franquin",
-  "gender": "m"
- },
- {
   "id": "freddie-mercury",
   "gender": "m",
   "year": 1946
@@ -1088,11 +1084,11 @@
   "year": 1891
  },
  {
-  "id": "frere-tuck",
+  "id": "friar-tuck",
   "gender": "m"
  },
  {
-  "id": "frodon",
+  "id": "frodo-baggins",
   "gender": "m"
  },
  {
@@ -1117,7 +1113,7 @@
   "gender": "m"
  },
  {
-  "id": "gaston-lagaffe",
+  "id": "gaston-lagaffe-fictional-character",
   "gender": "m"
  },
  {
@@ -1140,7 +1136,7 @@
   "gender": "m"
  },
  {
-  "id": "gengis-khan",
+  "id": "genghis-khan",
   "gender": "m",
   "year": 1162
  },
@@ -1150,7 +1146,7 @@
   "year": 1343
  },
  {
-  "id": "georg-friedrich-haendel",
+  "id": "george-frideric-handel",
   "gender": "m",
   "year": 1685
  },
@@ -1243,14 +1239,6 @@
   "year": 1813
  },
  {
-  "id": "gleb-simonov",
-  "gender": "m"
- },
- {
-  "id": "glooscap",
-  "gender": "m"
- },
- {
   "id": "golda-meir",
   "gender": "f",
   "year": 1898
@@ -1292,7 +1280,7 @@
   "year": 1941
  },
  {
-  "id": "guenievre",
+  "id": "guinevere",
   "gender": "f",
   "role": "souverain"
  },
@@ -1307,7 +1295,7 @@
   "year": 1821
  },
  {
-  "id": "gutenberg",
+  "id": "johannes-gutenberg",
   "gender": "m",
   "year": 1400
  },
@@ -1316,7 +1304,7 @@
   "gender": "m"
  },
  {
-  "id": "hadrien",
+  "id": "hadrian",
   "gender": "m",
   "year": 76
  },
@@ -1361,17 +1349,17 @@
   "gender": "m"
  },
  {
-  "id": "henri-ii",
+  "id": "henry-ii-of-france",
   "gender": "m",
   "year": 1519
  },
  {
-  "id": "henri-iii",
+  "id": "henry-iii-of-france",
   "gender": "m",
   "year": 1551
  },
  {
-  "id": "henri-iv",
+  "id": "henry-iv-of-france",
   "gender": "m",
   "year": 1553
  },
@@ -1391,7 +1379,7 @@
   "year": 1741
  },
  {
-  "id": "hephaistos",
+  "id": "hephaestus",
   "gender": "m"
  },
  {
@@ -1404,7 +1392,7 @@
   "role": "heros"
  },
  {
-  "id": "hercule",
+  "id": "hercules",
   "gender": "m",
   "role": "heros"
  },
@@ -1427,7 +1415,7 @@
   "year": 1450
  },
  {
-  "id": "hippocrate",
+  "id": "hippocrates",
   "gender": "m",
   "year": -460
  },
@@ -1449,7 +1437,7 @@
   "gender": "m"
  },
  {
-  "id": "homere",
+  "id": "homer",
   "gender": "m",
   "year": -800
  },
@@ -1486,12 +1474,12 @@
   "year": 1304
  },
  {
-  "id": "ictinos",
+  "id": "ictinus",
   "gender": "m",
   "year": -480
  },
  {
-  "id": "idefix",
+  "id": "dogmatix",
   "gender": "m"
  },
  {
@@ -1519,7 +1507,7 @@
   "year": 1917
  },
  {
-  "id": "iouri-gagarine",
+  "id": "yuri-gagarin",
   "gender": "m",
   "year": 1934
  },
@@ -1528,7 +1516,7 @@
   "gender": "m"
  },
  {
-  "id": "isidore-de-milet",
+  "id": "isidore-of-miletus",
   "gender": "m",
   "year": 442
  },
@@ -1626,10 +1614,6 @@
   "year": 1390
  },
  {
-  "id": "jan-van-eyck-presumably-hubert-van-eyck",
-  "gender": "m"
- },
- {
   "id": "jane-austen",
   "gender": "f",
   "year": 1775
@@ -1654,7 +1638,7 @@
   "year": 1780
  },
  {
-  "id": "jean-cabot",
+  "id": "john-cabot",
   "gender": "m",
   "year": 1450
  },
@@ -1683,7 +1667,7 @@
   "year": 1732
  },
  {
-  "id": "jean-michel-charlier-et-jean-giraud",
+  "id": "jean-michel-charlier-and-jean-giraud",
   "gender": "m"
  },
  {
@@ -1707,7 +1691,7 @@
   "year": 1930
  },
  {
-  "id": "jean-sebastien-bach",
+  "id": "johann-sebastian-bach",
   "gender": "m",
   "year": 1685
  },
@@ -1726,19 +1710,19 @@
   "year": 1939
  },
  {
-  "id": "jean-van-hamme-et-grzegorz-rosinski",
+  "id": "jean-van-hamme-and-grzegorz-rosinski",
   "gender": "m"
  },
  {
-  "id": "jean-van-hamme-et-philippe-francq",
+  "id": "jean-van-hamme-and-philippe-francq",
   "gender": "m"
  },
  {
-  "id": "jean-van-hamme-et-william-vance",
+  "id": "jean-van-hamme-and-william-vance",
   "gender": "m"
  },
  {
-  "id": "jeanne-darc",
+  "id": "joan-of-arc",
   "gender": "f",
   "year": 1412
  },
@@ -1748,7 +1732,7 @@
   "year": 1955
  },
  {
-  "id": "jerome-duquesnoy",
+  "id": "jerome-duquesnoy-the-elder",
   "gender": "m",
   "year": 1602
  },
@@ -1761,7 +1745,7 @@
   "gender": "m"
  },
  {
-  "id": "jk-rowling",
+  "id": "j-k-rowling",
   "gender": "f",
   "year": 1965
  },
@@ -1776,7 +1760,7 @@
   "year": 1948
  },
  {
-  "id": "job-et-derib",
+  "id": "job-and-derib",
   "gender": "m"
  },
  {
@@ -1798,7 +1782,7 @@
   "year": 1653
  },
  {
-  "id": "johann-strauss-fils",
+  "id": "johann-strauss-ii",
   "gender": "m",
   "year": 1825
  },
@@ -1868,7 +1852,7 @@
   "year": 1943
  },
  {
-  "id": "joie",
+  "id": "joy",
   "gender": "f"
  },
  {
@@ -1876,7 +1860,7 @@
   "gender": "m"
  },
  {
-  "id": "jorn-utzon",
+  "id": "j-rn-utzon",
   "gender": "m",
   "year": 1918
  },
@@ -1906,7 +1890,7 @@
   "year": 1870
  },
  {
-  "id": "jrr-tolkien",
+  "id": "j-r-r-tolkien",
   "gender": "m",
   "year": 1892
  },
@@ -1934,7 +1918,7 @@
   "year": 1872
  },
  {
-  "id": "junon",
+  "id": "juno",
   "gender": "f"
  },
  {
@@ -1947,7 +1931,7 @@
   "year": 1971
  },
  {
-  "id": "justinien",
+  "id": "justinian-i",
   "gender": "m",
   "year": 482
  },
@@ -1990,7 +1974,7 @@
   "gender": "m"
  },
  {
-  "id": "krilin",
+  "id": "krillin",
   "gender": "m"
  },
  {
@@ -1998,33 +1982,29 @@
   "gender": "f"
  },
  {
-  "id": "kubilai-khan",
+  "id": "kublai-khan",
   "gender": "m",
   "year": 1215
  },
  {
-  "id": "la-bete-du-gevaudan",
+  "id": "beast-of-gevaudan",
   "role": "monstre"
  },
  {
-  "id": "la-fee-marraine",
+  "id": "fairy-godmother",
   "gender": "f"
  },
  {
-  "id": "la-femme-du-ciel",
-  "gender": "m"
- },
- {
-  "id": "la-reine-victoria",
+  "id": "queen-victoria",
   "gender": "f",
   "year": 1819
  },
  {
-  "id": "la-schtroumpfette",
+  "id": "smurfette",
   "gender": "f"
  },
  {
-  "id": "la-tarasque",
+  "id": "tarasque",
   "role": "monstre"
  },
  {
@@ -2049,24 +2029,24 @@
   "gender": "f"
  },
  {
-  "id": "le-bernin",
+  "id": "bernini",
   "gender": "m",
   "year": 1598
  },
  {
-  "id": "le-grand-schtroumpf",
+  "id": "papa-smurf",
   "gender": "m"
  },
  {
-  "id": "le-petit-poucet",
+  "id": "hop-o-my-thumb",
   "gender": "m"
  },
  {
-  "id": "le-phenix",
+  "id": "phoenix-mythological-figure",
   "role": "bete"
  },
  {
-  "id": "le-scorpion-fictional-character",
+  "id": "the-scorpion-fictional-character",
   "gender": "m"
  },
  {
@@ -2074,11 +2054,11 @@
   "gender": "m"
  },
  {
-  "id": "le-wendigo",
+  "id": "wendigo",
   "role": "monstre"
  },
  {
-  "id": "lech-walesa",
+  "id": "lech-wa-esa",
   "gender": "m",
   "year": 1943
  },
@@ -2092,7 +2072,7 @@
   "year": 1934
  },
  {
-  "id": "leonard-de-vinci",
+  "id": "leonardo-da-vinci",
   "gender": "m"
  },
  {
@@ -2100,12 +2080,7 @@
   "gender": "m"
  },
  {
-  "id": "leonardo-da-vinci",
-  "gender": "m",
-  "year": 1452
- },
- {
-  "id": "les-sirenes",
+  "id": "sirens",
   "role": "monstre"
  },
  {
@@ -2135,7 +2110,7 @@
   "gender": "m"
  },
  {
-  "id": "loiseau-tonnerre",
+  "id": "thunderbird",
   "role": "bete"
  },
  {
@@ -2216,7 +2191,7 @@
   "gender": "m"
  },
  {
-  "id": "m-indestructible",
+  "id": "mr-incredible",
   "gender": "m"
  },
  {
@@ -2247,7 +2222,7 @@
   "year": 1893
  },
  {
-  "id": "marc-antoine",
+  "id": "mark-antony",
   "gender": "m",
   "year": -83
  },
@@ -2281,7 +2256,7 @@
   "year": 1835
  },
  {
-  "id": "mars",
+  "id": "mars-deity",
   "gender": "m"
  },
  {
@@ -2316,7 +2291,7 @@
   "year": 1875
  },
  {
-  "id": "maximilien-de-robespierre",
+  "id": "maximilien-robespierre",
   "gender": "m",
   "year": 1758
  },
@@ -2325,11 +2300,11 @@
   "gender": "m"
  },
  {
-  "id": "medee",
+  "id": "medea",
   "gender": "f"
  },
  {
-  "id": "meduse",
+  "id": "medusa-fictional-character",
   "gender": "f",
   "role": "monstre"
  },
@@ -2346,7 +2321,7 @@
   "gender": "f"
  },
  {
-  "id": "mercury",
+  "id": "mercury-deity",
   "gender": "m"
  },
  {
@@ -2392,7 +2367,7 @@
   "gender": "m"
  },
  {
-  "id": "mikhail-gorbatchev",
+  "id": "mikhail-gorbachev",
   "gender": "m",
   "year": 1931
  },
@@ -2402,11 +2377,11 @@
   "year": 1926
  },
  {
-  "id": "milou",
+  "id": "snowy",
   "gender": "m"
  },
  {
-  "id": "minerve",
+  "id": "minerva",
   "gender": "f"
  },
  {
@@ -2414,7 +2389,7 @@
   "gender": "f"
  },
  {
-  "id": "minotaure",
+  "id": "minotaur",
   "role": "monstre"
  },
  {
@@ -2575,11 +2550,11 @@
   "year": 1881
  },
  {
-  "id": "pandore",
+  "id": "pandora-mythological-figure",
   "gender": "f"
  },
  {
-  "id": "panoramix",
+  "id": "getafix",
   "gender": "m"
  },
  {
@@ -2607,7 +2582,7 @@
   "year": 1875
  },
  {
-  "id": "pegase",
+  "id": "pegasus",
   "role": "bete"
  },
  {
@@ -2615,7 +2590,7 @@
   "gender": "f"
  },
  {
-  "id": "perceval",
+  "id": "percival",
   "gender": "m"
  },
  {
@@ -2624,7 +2599,7 @@
   "year": -495
  },
  {
-  "id": "persee",
+  "id": "perseus",
   "gender": "m",
   "role": "heros"
  },
@@ -2642,11 +2617,11 @@
   "gender": "m"
  },
  {
-  "id": "petit-jean",
+  "id": "little-john",
   "gender": "m"
  },
  {
-  "id": "petit-tonnerre",
+  "id": "little-thunder",
   "gender": "m"
  },
  {
@@ -2655,7 +2630,7 @@
   "year": 1928
  },
  {
-  "id": "philippe-ii",
+  "id": "philip-ii-of-macedon",
   "gender": "m",
   "year": -382
  },
@@ -2669,7 +2644,7 @@
   "year": 1841
  },
  {
-  "id": "pierre-christin-et-jean-claude-mezieres",
+  "id": "pierre-christin-and-jean-claude-mezieres",
   "gender": "m"
  },
  {
@@ -2678,7 +2653,7 @@
   "year": 1524
  },
  {
-  "id": "pierre-dugua-de-mons",
+  "id": "pierre-dugua-sieur-de-mons",
   "gender": "m",
   "year": 1558
  },
@@ -2688,7 +2663,7 @@
   "year": 1919
  },
  {
-  "id": "pieter-brueghel-the-elder",
+  "id": "pieter-bruegel-the-elder",
   "gender": "m",
   "year": 1525
  },
@@ -2697,11 +2672,11 @@
   "gender": "m"
  },
  {
-  "id": "pirlouit",
+  "id": "peewit",
   "gender": "m"
  },
  {
-  "id": "platon",
+  "id": "plato",
   "gender": "m",
   "year": -428
  },
@@ -2714,7 +2689,7 @@
   "gender": "f"
  },
  {
-  "id": "pompee",
+  "id": "pompey",
   "gender": "m",
   "year": -106
  },
@@ -2732,7 +2707,7 @@
   "year": 1520
  },
  {
-  "id": "professeur-tournesol",
+  "id": "professor-calculus",
   "gender": "m"
  },
  {
@@ -2775,10 +2750,6 @@
   "year": 1606
  },
  {
-  "id": "rembrandt-van-rijn",
-  "gender": "m"
- },
- {
   "id": "remy",
   "gender": "m"
  },
@@ -2786,14 +2757,6 @@
   "id": "rene-goscinny",
   "gender": "m",
   "year": 1926
- },
- {
-  "id": "rene-goscinny-albert-uderzo",
-  "gender": "m"
- },
- {
-  "id": "rene-goscinny-et-jean-tabary",
-  "gender": "m"
  },
  {
   "id": "rene-levesque",
@@ -2824,10 +2787,6 @@
   "id": "rob-vel",
   "gender": "m",
   "year": 1909
- },
- {
-  "id": "rob-vel-andre-franquin-and-later-series-artists",
-  "gender": "m"
  },
  {
   "id": "robert-baldwin",
@@ -2863,7 +2822,7 @@
   "gender": "m"
  },
  {
-  "id": "robin-des-bois",
+  "id": "robin-hood",
   "gender": "m"
  },
  {
@@ -2875,7 +2834,7 @@
   "gender": "m"
  },
  {
-  "id": "roger-lecureux-et-andre-cheret",
+  "id": "roger-lecureux-and-andre-cheret",
   "gender": "m"
  },
  {
@@ -2902,7 +2861,7 @@
   "year": 1913
  },
  {
-  "id": "rouget-de-lisle",
+  "id": "claude-joseph-rouget-de-lisle",
   "gender": "m",
   "year": 1760
  },
@@ -2916,7 +2875,7 @@
   "year": 1788
  },
  {
-  "id": "sacha",
+  "id": "ash-ketchum",
   "gender": "m"
  },
  {
@@ -2942,7 +2901,7 @@
   "year": 1904
  },
  {
-  "id": "sam-gamegie",
+  "id": "samwise-gamgee",
   "gender": "m"
  },
  {
@@ -3035,7 +2994,7 @@
   "gender": "f"
  },
  {
-  "id": "socrate",
+  "id": "socrates",
   "gender": "m",
   "year": -470
  },
@@ -3087,7 +3046,7 @@
   "year": 1783
  },
  {
-  "id": "stephen-desberg-et-enrico-marini",
+  "id": "stephen-desberg-and-enrico-marini",
   "gender": "m"
  },
  {
@@ -3122,16 +3081,16 @@
   "gender": "f"
  },
  {
-  "id": "tchaikovski",
+  "id": "tchaikovsky",
   "gender": "m",
   "year": 1840
  },
  {
-  "id": "tchang",
+  "id": "chang",
   "gender": "m"
  },
  {
-  "id": "telemaque",
+  "id": "telemachus",
   "gender": "m",
   "role": "heros"
  },
@@ -3168,7 +3127,7 @@
   "year": 1858
  },
  {
-  "id": "thesee",
+  "id": "theseus",
   "gender": "m",
   "role": "heros"
  },
@@ -3192,7 +3151,7 @@
   "gender": "m"
  },
  {
-  "id": "thucydide",
+  "id": "thucydides",
   "gender": "m",
   "year": -460
  },
@@ -3223,7 +3182,7 @@
   "gender": "m"
  },
  {
-  "id": "tom-pouce",
+  "id": "tom-thumb",
   "gender": "m"
  },
  {
@@ -3254,7 +3213,7 @@
   "gender": "m"
  },
  {
-  "id": "tortue-geniale",
+  "id": "master-roshi",
   "gender": "m"
  },
  {
@@ -3267,11 +3226,11 @@
   "year": 1946
  },
  {
-  "id": "turk-et-bob-de-groot",
+  "id": "turk-and-bob-de-groot",
   "gender": "m"
  },
  {
-  "id": "ulysse",
+  "id": "odysseus",
   "gender": "m",
   "role": "heros"
  },
@@ -3289,7 +3248,7 @@
   "year": 1926
  },
  {
-  "id": "vasco-de-gama",
+  "id": "vasco-da-gama",
   "gender": "m",
   "year": 1469
  },
@@ -3306,7 +3265,7 @@
   "gender": "f"
  },
  {
-  "id": "vera-moukhina",
+  "id": "vera-mukhina",
   "gender": "m",
   "year": 1889
  },
@@ -3315,7 +3274,7 @@
   "gender": "f"
  },
  {
-  "id": "vespasien",
+  "id": "vespasian",
   "gender": "m",
   "year": 9
  },
@@ -3338,7 +3297,7 @@
   "year": 1853
  },
  {
-  "id": "vishnou",
+  "id": "vishnu",
   "gender": "m"
  },
  {
@@ -3360,7 +3319,7 @@
   "year": 1694
  },
  {
-  "id": "vulcain",
+  "id": "vulcan",
   "gender": "m"
  },
  {
@@ -3440,10 +3399,6 @@
   "id": "yevgeny-vuchetich",
   "gender": "m",
   "year": 1908
- },
- {
-  "id": "yoann",
-  "gender": "m"
  },
  {
   "id": "yoko-tsuno-fictional-character",
@@ -3527,39 +3482,39 @@
   "year": 1942
  },
  {
-  "id": "role-gandalf-seigneur-des-anneaux",
+  "id": "gandalf-in-the-lord-of-the-rings",
   "gender": "m"
  },
  {
-  "id": "role-furiosa-mad-max",
+  "id": "furiosa-in-mad-max-fury-road",
   "gender": "f"
  },
  {
-  "id": "role-lefort-grande-vadrouille",
+  "id": "stanislas-lefort-in-la-grande-vadrouille",
   "gender": "m"
  },
  {
-  "id": "role-philippe-intouchables",
+  "id": "philippe-in-the-intouchables",
   "gender": "m"
  },
  {
-  "id": "role-godefroy-visiteurs",
+  "id": "godfrey-de-montmirail-in-the-visitors",
   "gender": "m"
  },
  {
-  "id": "role-hannibal-lecter-silence-des-agneaux",
+  "id": "hannibal-lecter-in-the-silence-of-the-lambs",
   "gender": "m"
  },
  {
-  "id": "role-forrest-gump",
+  "id": "forrest-gump-in-forrest-gump",
   "gender": "m"
  },
  {
-  "id": "role-jack-dawson-titanic",
+  "id": "jack-dawson-in-titanic",
   "gender": "m"
  },
  {
-  "id": "role-ripley-alien",
+  "id": "ellen-ripley-in-alien",
   "gender": "f"
  }
 ]

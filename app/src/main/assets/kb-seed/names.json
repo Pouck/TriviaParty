@@ -19,7 +19,7 @@
   "labelFr": "Caméléon"
  },
  {
-  "id": "coccinella-septempunctata",
+  "id": "seven-spot-ladybird",
   "labelFr": "Coccinelle"
  },
  {
@@ -38,7 +38,7 @@
   "revealName": "Grand corbeau"
  },
  {
-  "id": "domestic-cat-portrait",
+  "id": "domestic-cat",
   "labelFr": "Chat"
  },
  {
@@ -51,7 +51,7 @@
   "labelFr": "Fossa"
  },
  {
-  "id": "goat-portrait",
+  "id": "goat",
   "labelFr": "Chèvre"
  },
  {
@@ -68,7 +68,7 @@
   "revealName": "Phoque commun"
  },
  {
-  "id": "horse-in-tall-grass",
+  "id": "horse",
   "labelFr": "Cheval",
   "article": "le"
  },
@@ -87,7 +87,7 @@
   "revealName": "Tapir de Malaisie"
  },
  {
-  "id": "mallard-drake",
+  "id": "mallard",
   "labelFr": "Canard colvert",
   "aliases": [
    "Colvert"
@@ -113,7 +113,7 @@
   "revealName": "Castor du Canada"
  },
  {
-  "id": "ostrich-close-up",
+  "id": "ostrich",
   "labelFr": "Autruche",
   "revealName": "Autruche d'Afrique"
  },
@@ -220,7 +220,7 @@
   ]
  },
  {
-  "id": "golden-gate-bridge-building-or-site",
+  "id": "golden-gate-bridge",
   "labelFr": "Pont du Golden Gate",
   "aliases": [
    "[Pont du/Pont] Golden Gate [Bridge]"
@@ -237,20 +237,20 @@
   ]
  },
  {
-  "id": "metropolis-building",
+  "id": "edificio-metropolis",
   "labelFr": "Immeuble Metrópolis"
  },
  {
-  "id": "notre-dame-de-paris-building-or-site",
+  "id": "notre-dame-de-paris",
   "labelFr": "Notre-Dame de Paris",
   "revealName": "Cathédrale Notre-Dame de Paris"
  },
  {
-  "id": "oresund-bridge",
+  "id": "resund-bridge",
   "labelFr": "Pont de l'Øresund"
  },
  {
-  "id": "sacre-coeur-basilica",
+  "id": "basilica-of-the-sacre-c-ur",
   "labelFr": "Basilique du Sacré-Cœur",
   "revealName": "Basilique du Sacré-Cœur de Montmartre",
   "aliases": [
@@ -273,7 +273,7 @@
   ]
  },
  {
-  "id": "hong-kong-skyline-jpg",
+  "id": "hong-kong",
   "labelFr": "Hong Kong"
  },
  {
@@ -285,7 +285,7 @@
   ]
  },
  {
-  "id": "mercury",
+  "id": "mercury-deity",
   "labelFr": "Mercure",
   "removeAliases": [
    "Roman god"
@@ -313,7 +313,7 @@
   ]
  },
  {
-  "id": "forest",
+  "id": "amazon-rainforest",
   "labelFr": "forêt amazonienne",
   "type": "landscape",
   "article": "la",
@@ -385,7 +385,7 @@
   ]
  },
  {
-  "id": "le-louvre",
+  "id": "louvre",
   "labelFr": "Le Louvre",
   "revealName": "Musée du Louvre",
   "aliases": [
@@ -401,7 +401,7 @@
   "labelFr": "Les Iris"
  },
  {
-  "id": "medusa",
+  "id": "medusa-painting",
   "labelFr": "Méduse"
  },
  {
@@ -510,7 +510,7 @@
   "labelFr": "L'Ouvrier et la Kolkhozienne"
  },
  {
-  "id": "lart-deco",
+  "id": "art-deco",
   "labelFr": "Art déco",
   "aliases": [
    "L'Art déco"
@@ -545,7 +545,7 @@
   ]
  },
  {
-  "id": "la-sagrada-familia",
+  "id": "sagrada-familia",
   "aliases": [
    "[La] Sainte Famille",
    "La Sagrada Família"
@@ -576,15 +576,15 @@
   ]
  },
  {
-  "id": "la-guitare",
+  "id": "guitar",
   "labelFr": "Guitare"
  },
  {
-  "id": "le-piano",
+  "id": "piano",
   "labelFr": "Piano"
  },
  {
-  "id": "eclipse-lunaire-totale-a-san-jose",
+  "id": "total-lunar-eclipse-in-san-jose",
   "labelFr": "Éclipse lunaire",
   "revealName": "Éclipse lunaire totale à San José",
   "aliases": [
@@ -593,7 +593,7 @@
   ]
  },
  {
-  "id": "eclipse-solaire-totale-du-8-avril-2024",
+  "id": "solar-eclipse-of-april-8-2024",
   "labelFr": "Éclipse solaire",
   "revealName": "Éclipse solaire totale du 8 avril 2024",
   "aliases": [
@@ -603,7 +603,7 @@
   ]
  },
  {
-  "id": "eruption-du-geyser-old-faithful",
+  "id": "eruption-of-old-faithful-geyser",
   "labelFr": "Geyser",
   "revealName": "Éruption du geyser Old Faithful",
   "aliases": [
@@ -612,7 +612,7 @@
   ]
  },
  {
-  "id": "eruption-du-kilauea",
+  "id": "eruption-of-kilauea",
   "labelFr": "Éruption volcanique",
   "revealName": "Éruption du Kīlauea",
   "aliases": [
@@ -622,7 +622,7 @@
   ]
  },
  {
-  "id": "feu-de-foret-dans-le-parc-national-olympic",
+  "id": "wildfire-in-olympic-national-park",
   "labelFr": "Feu de forêt",
   "revealName": "Feu de forêt dans le parc national Olympic",
   "aliases": [
@@ -630,7 +630,7 @@
   ]
  },
  {
-  "id": "louragan-beryl-vu-depuis-la-station-spatiale-internationale",
+  "id": "hurricane-beryl",
   "labelFr": "Ouragan",
   "revealName": "Ouragan Beryl vu depuis la Station spatiale internationale",
   "aliases": [
@@ -639,12 +639,12 @@
   ]
  },
  {
-  "id": "tornade-pres-de-cheyenne-wyoming",
+  "id": "tornado-near-cheyenne-wyoming",
   "labelFr": "Tornade",
   "revealName": "Tornade près de Cheyenne, Wyoming"
  },
  {
-  "id": "velage-du-glacier-columbia",
+  "id": "calving-of-the-columbia-glacier",
   "labelFr": "Vêlage",
   "revealName": "Vêlage du glacier Columbia",
   "aliases": [
@@ -677,7 +677,7 @@
   ]
  },
  {
-  "id": "le-chateau-de-chambord",
+  "id": "chateau-de-chambord",
   "labelFr": "Château de Chambord",
   "aliases": [
    "Chambord"
@@ -706,32 +706,32 @@
   ]
  },
  {
-  "id": "alhambra-building-or-site",
+  "id": "alhambra",
   "removeAliases": [
    "Grenade, en Andalousie",
    "Granada"
   ]
  },
  {
-  "id": "arc-en-ciel-fictional-character",
+  "id": "rainbow",
   "removeAliases": [
    "Yakari"
   ]
  },
  {
-  "id": "basile",
+  "id": "basil",
   "removeAliases": [
    "Léonard"
   ]
  },
  {
-  "id": "bill",
+  "id": "buddy",
   "removeAliases": [
    "Boule et Bill"
   ]
  },
  {
-  "id": "boule",
+  "id": "billy",
   "removeAliases": [
    "Boule et Bill"
   ]
@@ -750,7 +750,7 @@
   "kind": "une statue"
  },
  {
-  "id": "colosseum-building-or-site",
+  "id": "colosseum",
   "removeAliases": [
    "Rome"
   ]
@@ -775,7 +775,7 @@
   ]
  },
  {
-  "id": "forbidden-city-building-or-site",
+  "id": "forbidden-city",
   "removeAliases": [
    "Pékin",
    "Beijing"
@@ -802,13 +802,13 @@
   ]
  },
  {
-  "id": "la-schtroumpfette",
+  "id": "smurfette",
   "removeAliases": [
    "Les Schtroumpfs"
   ]
  },
  {
-  "id": "laraignee",
+  "id": "spider",
   "labelFr": "Araignée",
   "article": "l’",
   "type": "animal"
@@ -820,13 +820,13 @@
   ]
  },
  {
-  "id": "le-grand-schtroumpf",
+  "id": "papa-smurf",
   "removeAliases": [
    "Les Schtroumpfs"
   ]
  },
  {
-  "id": "lelephant",
+  "id": "elephant",
   "labelFr": "Éléphant",
   "article": "l’",
   "type": "animal"
@@ -836,7 +836,7 @@
   "labelFr": "Léonard de Vinci"
  },
  {
-  "id": "locean-pacifique",
+  "id": "pacific-ocean",
   "labelFr": "océan Pacifique",
   "article": "l’",
   "type": "sea",
@@ -852,7 +852,7 @@
   ]
  },
  {
-  "id": "mars",
+  "id": "mars-deity",
   "removeAliases": [
    "Roman god"
   ]
@@ -874,7 +874,7 @@
   "labelFr": "Michel-Ange"
  },
  {
-  "id": "montagnes-rocheuses",
+  "id": "rocky-mountains",
   "labelFr": "montagnes Rocheuses",
   "article": "les",
   "type": "landscape",
@@ -886,19 +886,19 @@
   ]
  },
  {
-  "id": "olympia",
+  "id": "olympia-painting",
   "removeAliases": [
    "Manet"
   ]
  },
  {
-  "id": "petit-tonnerre",
+  "id": "little-thunder",
   "removeAliases": [
    "Yakari"
   ]
  },
  {
-  "id": "pirlouit",
+  "id": "peewit",
   "removeAliases": [
    "Johan et Pirlouit"
   ]
@@ -923,7 +923,7 @@
   ]
  },
  {
-  "id": "sydney-opera-house-building-or-site",
+  "id": "sydney-opera-house",
   "removeAliases": [
    "Sydney"
   ]
@@ -965,7 +965,7 @@
   "removeAliases": []
  },
  {
-  "id": "philippe-ii",
+  "id": "philip-ii-of-macedon",
   "labelFr": "Philippe II de Macédoine",
   "aliases": [
    "Philippe II"
@@ -980,13 +980,13 @@
   ]
  },
  {
-  "id": "barcelone",
+  "id": "barcelona",
   "type": "city",
   "labelFr": "Barcelone",
   "aliases": []
  },
  {
-  "id": "athenes",
+  "id": "athens",
   "type": "city",
   "labelFr": "Athènes",
   "aliases": []
@@ -1022,7 +1022,7 @@
   "aliases": []
  },
  {
-  "id": "le-perou",
+  "id": "peru",
   "type": "country",
   "labelFr": "Pérou",
   "article": "le",
@@ -1031,7 +1031,7 @@
   ]
  },
  {
-  "id": "legypte",
+  "id": "egypt",
   "type": "country",
   "labelFr": "Égypte",
   "article": "l’",
@@ -1040,7 +1040,7 @@
   ]
  },
  {
-  "id": "la-chine",
+  "id": "china",
   "type": "country",
   "labelFr": "Chine",
   "article": "la",
@@ -1049,7 +1049,7 @@
   ]
  },
  {
-  "id": "la-russie",
+  "id": "russia",
   "type": "country",
   "labelFr": "Russie",
   "article": "la",
@@ -1058,7 +1058,7 @@
   ]
  },
  {
-  "id": "le-japon",
+  "id": "japan",
   "type": "country",
   "labelFr": "Japon",
   "article": "le",
@@ -1067,7 +1067,7 @@
   ]
  },
  {
-  "id": "linde",
+  "id": "india",
   "type": "country",
   "labelFr": "Inde",
   "article": "l’",
@@ -1076,7 +1076,7 @@
   ]
  },
  {
-  "id": "la-france",
+  "id": "france",
   "type": "country",
   "labelFr": "France",
   "article": "la",
@@ -1085,7 +1085,7 @@
   ]
  },
  {
-  "id": "le-yukon",
+  "id": "yukon",
   "type": "region",
   "labelFr": "Yukon",
   "article": "le",
@@ -1094,7 +1094,7 @@
   ]
  },
  {
-  "id": "le-quebec",
+  "id": "quebec",
   "type": "region",
   "labelFr": "Québec",
   "article": "le",
@@ -1103,7 +1103,7 @@
   ]
  },
  {
-  "id": "lile-de-paques",
+  "id": "easter-island",
   "type": "landscape",
   "labelFr": "île de Pâques",
   "article": "l’",
@@ -1118,7 +1118,7 @@
   "aliases": []
  },
  {
-  "id": "la-loire",
+  "id": "loire",
   "type": "river",
   "labelFr": "Loire",
   "article": "la",
@@ -1127,7 +1127,7 @@
   ]
  },
  {
-  "id": "les-nabateens",
+  "id": "nabataeans",
   "type": "civilization",
   "labelFr": "Nabatéens",
   "article": "les",
@@ -1136,7 +1136,7 @@
   ]
  },
  {
-  "id": "grenade",
+  "id": "granada",
   "type": "city",
   "labelFr": "Grenade",
   "aliases": [
@@ -1205,7 +1205,7 @@
   ]
  },
  {
-  "id": "galerie-des-offices",
+  "id": "uffizi-gallery",
   "aliases": [
    "Musée des Offices"
   ]
@@ -1218,7 +1218,7 @@
   ]
  },
  {
-  "id": "pieter-brueghel-the-elder",
+  "id": "pieter-bruegel-the-elder",
   "labelFr": "Pieter Bruegel l’Ancien",
   "aliases": [
    "Pieter Brueghel l’Ancien",
@@ -1236,13 +1236,13 @@
   ]
  },
  {
-  "id": "la-grande-pyramide-de-kheops",
+  "id": "great-pyramid-of-giza",
   "type": "building-or-site",
   "labelFr": "Grande pyramide de Khéops",
   "article": "la"
  },
  {
-  "id": "pyramides-de-gizeh",
+  "id": "giza-pyramid-complex",
   "type": "building-or-site",
   "labelFr": "Pyramides de Gizeh",
   "article": "les"
@@ -1258,7 +1258,7 @@
   "labelFr": "Agra"
  },
  {
-  "id": "cambodge",
+  "id": "cambodia",
   "type": "country",
   "labelFr": "Cambodge",
   "article": "le"
@@ -1277,7 +1277,7 @@
   ]
  },
  {
-  "id": "18e-amendement",
+  "id": "eighteenth-amendment-to-the-united-states-constitution",
   "aliases": [
    "18e amendement",
    "Dix-huitième amendement"
@@ -1286,7 +1286,7 @@
   "article": "le"
  },
  {
-  "id": "loi-constitutionnelle-de-1982",
+  "id": "constitution-act-1982",
   "aliases": [
    "Loi constitutionnelle de 1982"
   ],
@@ -1294,7 +1294,7 @@
   "article": "la"
  },
  {
-  "id": "conference-de-berlin",
+  "id": "berlin-conference",
   "aliases": [
    "Conférence de Berlin"
   ],
@@ -1302,7 +1302,7 @@
   "article": "la"
  },
  {
-  "id": "la-loi-du-service-militaire",
+  "id": "military-service-act",
   "aliases": [
    "La Loi du service militaire"
   ],
@@ -1363,7 +1363,7 @@
   "type": "fictional-character"
  },
  {
-  "id": "meduse",
+  "id": "medusa-fictional-character",
   "type": "fictional-character"
  },
  {
@@ -1391,7 +1391,7 @@
   "type": "political-figure"
  },
  {
-  "id": "francois-ier",
+  "id": "francis-i-of-france",
   "type": "person"
  },
  {
@@ -1407,11 +1407,11 @@
   "type": "political-figure"
  },
  {
-  "id": "alexandre-le-grand",
+  "id": "alexander-the-great",
   "type": "political-figure"
  },
  {
-  "id": "auguste",
+  "id": "augustus",
   "type": "political-figure"
  },
  {
@@ -1419,15 +1419,15 @@
   "type": "political-figure"
  },
  {
-  "id": "antonin-le-pieux",
+  "id": "antoninus-pius",
   "type": "political-figure"
  },
  {
-  "id": "caton-le-jeune",
+  "id": "cato-the-younger",
   "type": "political-figure"
  },
  {
-  "id": "catherine-de-medicis",
+  "id": "catherine-de-medici",
   "type": "political-figure"
  },
  {
@@ -1435,7 +1435,7 @@
   "type": "political-figure"
  },
  {
-  "id": "lech-walesa",
+  "id": "lech-wa-esa",
   "type": "political-figure"
  },
  {
@@ -1459,7 +1459,7 @@
   "type": "person"
  },
  {
-  "id": "marguerite-therese",
+  "id": "margarita-teresa-of-spain",
   "type": "person"
  },
  {
@@ -1479,15 +1479,15 @@
   "type": "person"
  },
  {
-  "id": "socrate",
+  "id": "socrates",
   "type": "person"
  },
  {
-  "id": "platon",
+  "id": "plato",
   "type": "person"
  },
  {
-  "id": "aristote",
+  "id": "aristotle",
   "type": "person"
  },
  {
@@ -1499,7 +1499,7 @@
   "type": "person"
  },
  {
-  "id": "jeanne-darc",
+  "id": "joan-of-arc",
   "type": "person"
  },
  {
@@ -1507,15 +1507,15 @@
   "type": "person"
  },
  {
-  "id": "gutenberg",
+  "id": "johannes-gutenberg",
   "type": "person"
  },
  {
-  "id": "christophe-colomb",
+  "id": "christopher-columbus",
   "type": "person"
  },
  {
-  "id": "vasco-de-gama",
+  "id": "vasco-da-gama",
   "type": "person"
  },
  {
@@ -1531,7 +1531,7 @@
   "type": "person"
  },
  {
-  "id": "fernand-de-magellan",
+  "id": "ferdinand-magellan",
   "type": "person"
  },
  {
@@ -1547,7 +1547,7 @@
   "type": "deity"
  },
  {
-  "id": "delphes",
+  "id": "delphi",
   "type": "city"
  },
  {
@@ -1555,7 +1555,7 @@
   "type": "city"
  },
  {
-  "id": "terre-neuve",
+  "id": "newfoundland",
   "type": "region"
  },
  {
@@ -1563,7 +1563,7 @@
   "type": "place"
  },
  {
-  "id": "le-mont-saint-michel",
+  "id": "mont-saint-michel",
   "type": "building-or-site",
   "article": "le",
   "labelFr": "Mont-Saint-Michel",
@@ -1578,7 +1578,7 @@
   "article": "l’"
  },
  {
-  "id": "la-statue-de-la-liberte",
+  "id": "statue-of-liberty",
   "type": "sculpture",
   "kind": "une statue"
  },
@@ -1587,7 +1587,7 @@
   "type": "building-or-site"
  },
  {
-  "id": "le-bouddhisme",
+  "id": "buddhism",
   "type": "religion",
   "article": "le",
   "labelFr": "bouddhisme",
@@ -1596,7 +1596,7 @@
   ]
  },
  {
-  "id": "le-cher",
+  "id": "cher",
   "type": "river",
   "article": "le",
   "labelFr": "Cher",
@@ -1609,7 +1609,7 @@
   "type": "city"
  },
  {
-  "id": "le-musee-de-lorangerie",
+  "id": "musee-de-lorangerie",
   "type": "museum",
   "article": "le",
   "labelFr": "Musée de l’Orangerie",
@@ -1618,12 +1618,12 @@
   ]
  },
  {
-  "id": "le-david-en-bronze-de-donatello",
+  "id": "david-donatello",
   "type": "sculpture",
   "kind": "une statue"
  },
  {
-  "id": "le-senat-du-canada",
+  "id": "senate-of-canada",
   "type": "organization",
   "article": "le",
   "labelFr": "Sénat du Canada",
@@ -1632,7 +1632,7 @@
   ]
  },
  {
-  "id": "la-reine-victoria",
+  "id": "queen-victoria",
   "type": "political-figure",
   "article": "la",
   "labelFr": "reine Victoria",
@@ -1645,7 +1645,7 @@
   "type": "song"
  },
  {
-  "id": "la-politique-nationale",
+  "id": "national-policy",
   "type": "policy",
   "article": "la",
   "labelFr": "Politique nationale",
@@ -1654,7 +1654,7 @@
   ]
  },
  {
-  "id": "la-voie-maritime-du-saint-laurent",
+  "id": "saint-lawrence-seaway",
   "type": "building-or-site",
   "article": "la",
   "labelFr": "Voie maritime du Saint-Laurent",
@@ -1663,7 +1663,7 @@
   ]
  },
  {
-  "id": "la-charte-canadienne-des-droits-et-libertes",
+  "id": "canadian-charter-of-rights-and-freedoms",
   "type": "law",
   "article": "la",
   "labelFr": "Charte canadienne des droits et libertés",
@@ -1672,7 +1672,7 @@
   ]
  },
  {
-  "id": "linsuline",
+  "id": "insulin",
   "type": "invention",
   "article": "l’",
   "labelFr": "insuline",
@@ -1681,7 +1681,7 @@
   ]
  },
  {
-  "id": "la-colonne-trajane",
+  "id": "trajans-column",
   "type": "building-or-site",
   "article": "la",
   "labelFr": "Colonne Trajane",
@@ -1690,7 +1690,7 @@
   ]
  },
  {
-  "id": "la-convention-de-seneca-falls",
+  "id": "seneca-falls-convention",
   "type": "event",
   "article": "la",
   "labelFr": "convention de Seneca Falls",
@@ -1703,7 +1703,7 @@
   "type": "event"
  },
  {
-  "id": "la-lune",
+  "id": "moon",
   "type": "celestial-body",
   "article": "la",
   "labelFr": "Lune",
@@ -1712,7 +1712,7 @@
   ]
  },
  {
-  "id": "la-sorbonne",
+  "id": "sorbonne",
   "type": "school",
   "article": "la",
   "labelFr": "Sorbonne",
@@ -1730,7 +1730,7 @@
   ]
  },
  {
-  "id": "la-revolte-des-taiping",
+  "id": "taiping-rebellion",
   "type": "event",
   "article": "la",
   "labelFr": "révolte des Taiping",
@@ -1739,7 +1739,7 @@
   ]
  },
  {
-  "id": "la-glasnost",
+  "id": "glasnost",
   "type": "policy",
   "article": "la",
   "labelFr": "glasnost",
@@ -1748,7 +1748,7 @@
   ]
  },
  {
-  "id": "legypte-antique",
+  "id": "ancient-egypt",
   "type": "civilization",
   "article": "l’",
   "labelFr": "Égypte antique",
@@ -1761,7 +1761,7 @@
   "type": "song"
  },
  {
-  "id": "le-club-des-jacobins",
+  "id": "jacobin-club",
   "type": "organization",
   "article": "le",
   "labelFr": "club des Jacobins",
@@ -1770,7 +1770,7 @@
   ]
  },
  {
-  "id": "le-mont-rushmore",
+  "id": "mount-rushmore",
   "type": "landscape",
   "article": "le",
   "labelFr": "mont Rushmore",
@@ -1786,15 +1786,15 @@
   ]
  },
  {
-  "id": "hongrie",
+  "id": "hungary",
   "article": "la"
  },
  {
-  "id": "confederation-canadienne",
+  "id": "canadian-confederation",
   "article": "la"
  },
  {
-  "id": "lamerique-du-nord",
+  "id": "north-america",
   "type": "continent",
   "article": "l’",
   "labelFr": "Amérique du Nord",
@@ -1803,7 +1803,7 @@
   ]
  },
  {
-  "id": "lamerique-du-sud",
+  "id": "south-america",
   "type": "continent",
   "article": "l’",
   "labelFr": "Amérique du Sud",
@@ -1818,7 +1818,7 @@
   "labelFr": "Sri Lanka"
  },
  {
-  "id": "laustralie",
+  "id": "australia",
   "type": "country",
   "article": "l’",
   "labelFr": "Australie",
@@ -1840,7 +1840,7 @@
   "type": "city"
  },
  {
-  "id": "vienne",
+  "id": "vienna",
   "type": "city"
  },
  {
@@ -1868,11 +1868,11 @@
   "labelFr": "Victoria"
  },
  {
-  "id": "le-grand-sudbury",
+  "id": "greater-sudbury",
   "type": "city"
  },
  {
-  "id": "tigre",
+  "id": "tigris",
   "type": "river",
   "article": "le"
  },
@@ -1882,12 +1882,12 @@
   "article": "la"
  },
  {
-  "id": "tibre",
+  "id": "tiber",
   "type": "river",
   "article": "le"
  },
  {
-  "id": "tamise",
+  "id": "thames",
   "type": "river",
   "article": "la"
  },
@@ -1907,12 +1907,12 @@
   "article": "la"
  },
  {
-  "id": "huangpu",
+  "id": "huangpu-river",
   "type": "river",
   "article": "le"
  },
  {
-  "id": "tage",
+  "id": "tagus",
   "type": "river",
   "article": "le"
  },
@@ -1922,7 +1922,7 @@
   "article": "le"
  },
  {
-  "id": "le-mackenzie",
+  "id": "mackenzie-river",
   "type": "river",
   "article": "le"
  },
@@ -1946,13 +1946,13 @@
   "labelFr": "Oahu"
  },
  {
-  "id": "sicile",
+  "id": "sicily",
   "type": "island",
   "article": "la",
   "labelFr": "Sicile"
  },
  {
-  "id": "lile-du-cap-breton",
+  "id": "cape-breton-island",
   "type": "island",
   "article": "l’",
   "labelFr": "île du Cap-Breton",
@@ -1961,7 +1961,7 @@
   ]
  },
  {
-  "id": "lile-de-baffin",
+  "id": "baffin-island",
   "type": "island",
   "article": "l’",
   "labelFr": "île de Baffin",
@@ -1970,7 +1970,7 @@
   ]
  },
  {
-  "id": "apennins",
+  "id": "apennine-mountains",
   "type": "mountain-range",
   "article": "les"
  },
@@ -1980,22 +1980,22 @@
   "article": "les"
  },
  {
-  "id": "oural",
+  "id": "ural-mountains",
   "type": "mountain-range",
   "article": "l’"
  },
  {
-  "id": "lhimalaya",
+  "id": "himalayas",
   "type": "mountain-range",
   "article": "l’"
  },
  {
-  "id": "vesuve",
+  "id": "mount-vesuvius",
   "type": "landscape",
   "article": "le"
  },
  {
-  "id": "montagne-de-la-table",
+  "id": "table-mountain",
   "type": "landscape",
   "article": "la"
  },
@@ -2019,7 +2019,7 @@
   "article": "le"
  },
  {
-  "id": "lac-victoria",
+  "id": "lake-victoria",
   "type": "landscape",
   "article": "le",
   "labelFr": "lac Victoria",
@@ -2028,18 +2028,18 @@
   ]
  },
  {
-  "id": "le-bouclier-canadien",
+  "id": "canadian-shield",
   "type": "landscape",
   "article": "le",
   "labelFr": "Bouclier canadien"
  },
  {
-  "id": "le-grand-lac-de-lours",
+  "id": "great-bear-lake",
   "type": "landscape",
   "article": "le"
  },
  {
-  "id": "locean-arctique",
+  "id": "arctic-ocean",
   "type": "sea",
   "labelFr": "océan Arctique",
   "article": "l’",
@@ -2049,7 +2049,7 @@
   ]
  },
  {
-  "id": "la-mediterranee",
+  "id": "mediterranean-sea",
   "type": "sea",
   "labelFr": "mer Méditerranée",
   "article": "la",
@@ -2058,7 +2058,7 @@
   ]
  },
  {
-  "id": "mer-du-nord",
+  "id": "north-sea",
   "type": "sea",
   "labelFr": "mer du Nord",
   "article": "la",
@@ -2131,7 +2131,7 @@
   "type": "person"
  },
  {
-  "id": "jean-sebastien-bach",
+  "id": "johann-sebastian-bach",
   "type": "person"
  },
  {
@@ -2231,7 +2231,7 @@
   "originalLanguage": "en"
  },
  {
-  "id": "le-vieil-homme-et-la-mer",
+  "id": "the-old-man-and-the-sea",
   "type": "book",
   "aliases": [],
   "originalTitle": "The Old Man and the Sea",
@@ -2250,7 +2250,7 @@
   "type": "book"
  },
  {
-  "id": "orgueil-et-prejuges",
+  "id": "pride-and-prejudice",
   "type": "book",
   "aliases": [],
   "originalTitle": "Pride and Prejudice",
@@ -2273,7 +2273,7 @@
   "type": "book"
  },
  {
-  "id": "vingt-mille-lieues-sous-les-mers",
+  "id": "twenty-thousand-leagues-under-the-seas",
   "type": "book"
  },
  {
@@ -2289,7 +2289,7 @@
   "type": "musical"
  },
  {
-  "id": "the-phantom-of-the-opera",
+  "id": "the-phantom-of-the-opera-musical",
   "type": "musical",
   "aliases": [
    "Le Fantôme de l’Opéra"
@@ -2300,7 +2300,7 @@
   "type": "musical"
  },
  {
-  "id": "les-gardiens-de-la-galaxie",
+  "id": "guardians-of-the-galaxy",
   "type": "fictional-group"
  },
  {
@@ -2308,7 +2308,7 @@
   "type": "film"
  },
  {
-  "id": "le-fabuleux-destin-damelie-poulain",
+  "id": "amelie",
   "type": "film"
  },
  {
@@ -2324,7 +2324,7 @@
   "type": "person"
  },
  {
-  "id": "tchaikovski",
+  "id": "tchaikovsky",
   "type": "person"
  },
  {
@@ -2417,7 +2417,7 @@
   "originalLanguage": "en"
  },
  {
-  "id": "alice-au-pays-des-merveilles",
+  "id": "alices-adventures-in-wonderland",
   "type": "book",
   "originalTitle": "Alice’s Adventures in Wonderland",
   "originalLanguage": "en"
@@ -2427,11 +2427,11 @@
   "type": "book"
  },
  {
-  "id": "le-rouge-et-le-noir",
+  "id": "the-red-and-the-black",
   "type": "book"
  },
  {
-  "id": "la-comedie-humaine",
+  "id": "the-human-comedy",
   "type": "book",
   "kind": "un ensemble de romans",
   "aliases": [
@@ -2456,7 +2456,7 @@
   "type": "book"
  },
  {
-  "id": "bonheur-doccasion",
+  "id": "the-tin-flute",
   "type": "book",
   "kind": "un roman"
  },
@@ -2517,7 +2517,7 @@
   "type": "fictional-character"
  },
  {
-  "id": "frodon",
+  "id": "frodo-baggins",
   "type": "fictional-character",
   "labelFr": "Frodon Sacquet",
   "aliases": [
@@ -2532,11 +2532,11 @@
   ]
  },
  {
-  "id": "jk-rowling",
+  "id": "j-k-rowling",
   "type": "person"
  },
  {
-  "id": "poudlard",
+  "id": "hogwarts",
   "type": "fictional-place"
  },
  {
@@ -2548,7 +2548,7 @@
   "type": "city"
  },
  {
-  "id": "les-carpates",
+  "id": "carpathian-mountains",
   "type": "mountain-range",
   "labelFr": "Carpates",
   "aliases": [
@@ -2557,7 +2557,7 @@
   "article": "les"
  },
  {
-  "id": "lalgerie",
+  "id": "algeria",
   "type": "country",
   "labelFr": "Algérie",
   "aliases": [
@@ -2566,7 +2566,7 @@
   "article": "l’"
  },
  {
-  "id": "lempire-romain",
+  "id": "roman-empire",
   "type": "civilization",
   "labelFr": "Empire romain",
   "aliases": [
@@ -2608,7 +2608,7 @@
   "type": "planet"
  },
  {
-  "id": "le-wakanda",
+  "id": "wakanda",
   "type": "fictional-place",
   "article": "le"
  },
@@ -2617,7 +2617,7 @@
   "type": "object"
  },
  {
-  "id": "le-death-note",
+  "id": "death-note",
   "type": "object",
   "labelFr": "Death Note",
   "aliases": [
@@ -2630,11 +2630,11 @@
   "type": "film"
  },
  {
-  "id": "le-chateau-ambulant",
+  "id": "howls-moving-castle",
   "type": "film"
  },
  {
-  "id": "kiki-la-petite-sorciere",
+  "id": "kikis-delivery-service",
   "type": "film"
  },
  {
@@ -2646,7 +2646,7 @@
   "type": "fictional-character"
  },
  {
-  "id": "le-roi-lion",
+  "id": "the-lion-king",
   "type": "film"
  },
  {
@@ -2677,7 +2677,7 @@
   "type": "film"
  },
  {
-  "id": "pandora",
+  "id": "pandora-fictional-place",
   "type": "fictional-place"
  },
  {
@@ -2713,11 +2713,11 @@
   "type": "fictional-place"
  },
  {
-  "id": "la-reine-des-neiges",
+  "id": "frozen",
   "type": "film"
  },
  {
-  "id": "ode-a-la-joie",
+  "id": "ode-to-joy",
   "kind": "un morceau"
  },
  {
@@ -2729,7 +2729,7 @@
   "type": "deity"
  },
  {
-  "id": "minerve",
+  "id": "minerva",
   "type": "deity"
  },
  {
@@ -2745,7 +2745,7 @@
   "type": "deity"
  },
  {
-  "id": "thesee",
+  "id": "theseus",
   "type": "mythological-figure"
  },
  {
@@ -2753,19 +2753,19 @@
   "type": "mythological-figure"
  },
  {
-  "id": "ulysse",
+  "id": "odysseus",
   "type": "mythological-figure"
  },
  {
-  "id": "telemaque",
+  "id": "telemachus",
   "type": "mythological-figure"
  },
  {
-  "id": "cerbere",
+  "id": "cerberus",
   "type": "mythological-figure"
  },
  {
-  "id": "pegase",
+  "id": "pegasus",
   "type": "mythological-figure"
  },
  {
@@ -2777,16 +2777,16 @@
   ]
  },
  {
-  "id": "ithaque",
+  "id": "ithaca",
   "type": "island",
   "article": ""
  },
  {
-  "id": "homere",
+  "id": "homer",
   "type": "person"
  },
  {
-  "id": "lodyssee",
+  "id": "the-odyssey",
   "type": "book",
   "article": "l’",
   "kind": "un poème épique"
@@ -2796,43 +2796,43 @@
   "type": "person"
  },
  {
-  "id": "le-petit-chaperon-rouge",
+  "id": "little-red-riding-hood",
   "type": "book",
   "kind": "un conte"
  },
  {
-  "id": "peau-dane",
+  "id": "donkeyskin",
   "type": "book",
   "kind": "un conte"
  },
  {
-  "id": "le-chat-botte",
+  "id": "puss-in-boots",
   "type": "book",
   "kind": "un conte"
  },
  {
-  "id": "barbe-bleue",
+  "id": "bluebeard",
   "type": "book",
   "kind": "un conte"
  },
  {
-  "id": "la-belle-au-bois-dormant",
+  "id": "sleeping-beauty",
   "type": "book",
   "kind": "un conte"
  },
  {
-  "id": "robin-des-bois",
+  "id": "robin-hood",
   "type": "fictional-character"
  },
  {
-  "id": "petit-jean",
+  "id": "little-john",
   "type": "fictional-character",
   "aliases": [
    "Little John"
   ]
  },
  {
-  "id": "arthur",
+  "id": "king-arthur",
   "type": "fictional-character",
   "aliases": [
    "Roi Arthur",
@@ -2840,7 +2840,7 @@
   ]
  },
  {
-  "id": "guenievre",
+  "id": "guinevere",
   "type": "fictional-character"
  },
  {
@@ -2853,7 +2853,7 @@
   "type": "fictional-character"
  },
  {
-  "id": "perceval",
+  "id": "percival",
   "type": "fictional-character",
   "aliases": [
    "Percival",
@@ -2865,7 +2865,7 @@
   "type": "fictional-place"
  },
  {
-  "id": "la-bretagne",
+  "id": "brittany",
   "type": "region",
   "labelFr": "Bretagne",
   "aliases": [
@@ -2892,7 +2892,7 @@
   "type": "person"
  },
  {
-  "id": "ledit-de-nantes",
+  "id": "edict-of-nantes",
   "type": "law",
   "labelFr": "Édit de Nantes",
   "aliases": [
@@ -2901,7 +2901,7 @@
   "article": "l’"
  },
  {
-  "id": "la-societe-des-nations",
+  "id": "league-of-nations",
   "type": "organization",
   "labelFr": "Société des Nations",
   "aliases": [
@@ -2911,16 +2911,16 @@
   "article": "la"
  },
  {
-  "id": "bataille-de-marignan",
+  "id": "battle-of-marignano",
   "type": "event"
  },
  {
-  "id": "gaule",
+  "id": "gaul",
   "type": "historical-region",
   "article": "la"
  },
  {
-  "id": "la-revolution-francaise",
+  "id": "french-revolution",
   "type": "event",
   "labelFr": "Révolution française",
   "aliases": [
@@ -2929,7 +2929,7 @@
   "article": "la"
  },
  {
-  "id": "le-comite-de-salut-public",
+  "id": "committee-of-public-safety",
   "type": "organization",
   "labelFr": "Comité de salut public",
   "aliases": [
@@ -2938,11 +2938,11 @@
   "article": "le"
  },
  {
-  "id": "minotaure",
+  "id": "minotaur",
   "article": "le"
  },
  {
-  "id": "terre-neuve-aujourdhui-terre-neuve-et-labrador",
+  "id": "newfoundland-and-labrador",
   "type": "region",
   "labelFr": "Terre-Neuve-et-Labrador",
   "aliases": [
@@ -2952,11 +2952,11 @@
   "article": "-"
  },
  {
-  "id": "drapeau-du-canada",
+  "id": "flag-of-canada",
   "article": "le"
  },
  {
-  "id": "le-plan-marshall",
+  "id": "marshall-plan",
   "type": "policy",
   "labelFr": "Plan Marshall",
   "aliases": [
@@ -2965,7 +2965,7 @@
   "article": "le"
  },
  {
-  "id": "la-commission-laurendeau-dunton",
+  "id": "laurendeau-dunton-commission",
   "type": "commission",
   "labelFr": "Commission Laurendeau-Dunton",
   "aliases": [
@@ -3059,7 +3059,7 @@
   "type": "song"
  },
  {
-  "id": "les-beatles",
+  "id": "the-beatles",
   "type": "band",
   "article": "les"
  },
@@ -3084,11 +3084,11 @@
   "type": "fictional-character"
  },
  {
-  "id": "le-petit-poucet",
+  "id": "hop-o-my-thumb",
   "type": "fictional-character"
  },
  {
-  "id": "boucle-dor",
+  "id": "goldilocks",
   "type": "fictional-character"
  },
  {
@@ -3120,22 +3120,22 @@
   "article": "-"
  },
  {
-  "id": "cyclope",
+  "id": "cyclops",
   "type": "mythological-figure",
   "article": "le"
  },
  {
-  "id": "la-tarasque",
+  "id": "tarasque",
   "type": "mythological-figure",
   "article": "la"
  },
  {
-  "id": "la-bete-du-gevaudan",
+  "id": "beast-of-gevaudan",
   "type": "mythological-figure",
   "article": "la"
  },
  {
-  "id": "les-korrigans",
+  "id": "korrigans",
   "type": "mythological-figure",
   "article": "les"
  },
@@ -3149,7 +3149,7 @@
   "article": "la"
  },
  {
-  "id": "le-couscous",
+  "id": "couscous",
   "type": "dish",
   "labelFr": "Couscous",
   "aliases": [
@@ -3158,7 +3158,7 @@
   "article": "le"
  },
  {
-  "id": "la-poutine",
+  "id": "poutine",
   "type": "dish",
   "labelFr": "Poutine",
   "aliases": [
@@ -3167,7 +3167,7 @@
   "article": "la"
  },
  {
-  "id": "une-pizza",
+  "id": "a-pizza",
   "type": "dish",
   "labelFr": "Pizza",
   "aliases": [
@@ -3176,7 +3176,7 @@
   "article": "la"
  },
  {
-  "id": "le-sushi",
+  "id": "sushi",
   "type": "dish",
   "labelFr": "Sushi",
   "aliases": [
@@ -3185,7 +3185,7 @@
   "article": "le"
  },
  {
-  "id": "un-taco",
+  "id": "a-taco",
   "type": "dish",
   "labelFr": "Taco",
   "aliases": [
@@ -3194,7 +3194,7 @@
   "article": "le"
  },
  {
-  "id": "le-tiramisu",
+  "id": "tiramisu",
   "type": "dish",
   "labelFr": "Tiramisu",
   "aliases": [
@@ -3203,7 +3203,7 @@
   "article": "le"
  },
  {
-  "id": "le-macaron",
+  "id": "macaron",
   "type": "dish",
   "labelFr": "Macaron",
   "aliases": [
@@ -3212,7 +3212,7 @@
   "article": "le"
  },
  {
-  "id": "le-mochi",
+  "id": "mochi",
   "type": "dish",
   "labelFr": "Mochi",
   "aliases": [
@@ -3221,7 +3221,7 @@
   "article": "le"
  },
  {
-  "id": "une-crepe",
+  "id": "a-crepe",
   "type": "dish",
   "labelFr": "Crêpe",
   "aliases": [
@@ -3230,7 +3230,7 @@
   "article": "la"
  },
  {
-  "id": "une-baguette",
+  "id": "a-baguette",
   "type": "dish",
   "labelFr": "Baguette",
   "aliases": [
@@ -3239,7 +3239,7 @@
   "article": "la"
  },
  {
-  "id": "un-croissant",
+  "id": "a-croissant",
   "type": "dish",
   "labelFr": "Croissant",
   "aliases": [
@@ -3248,7 +3248,7 @@
   "article": "le"
  },
  {
-  "id": "le-sirop-derable",
+  "id": "maple-syrup",
   "type": "ingredient",
   "labelFr": "Sirop d’érable",
   "aliases": [
@@ -3257,7 +3257,7 @@
   "article": "le"
  },
  {
-  "id": "la-feve-de-cacao",
+  "id": "cocoa-bean",
   "type": "ingredient",
   "labelFr": "Fève de cacao",
   "aliases": [
@@ -3266,7 +3266,7 @@
   "article": "la"
  },
  {
-  "id": "le-pois-chiche",
+  "id": "chickpea",
   "type": "ingredient",
   "labelFr": "Pois chiche",
   "aliases": [
@@ -3275,7 +3275,7 @@
   "article": "le"
  },
  {
-  "id": "lamande",
+  "id": "almond",
   "type": "ingredient",
   "labelFr": "Amande",
   "aliases": [
@@ -3284,7 +3284,7 @@
   "article": "l’"
  },
  {
-  "id": "lavocat",
+  "id": "avocado",
   "type": "ingredient",
   "labelFr": "Avocat",
   "aliases": [
@@ -3293,7 +3293,7 @@
   "article": "l’"
  },
  {
-  "id": "le-safran",
+  "id": "saffron",
   "type": "ingredient",
   "labelFr": "Safran",
   "aliases": [
@@ -3302,7 +3302,7 @@
   "article": "le"
  },
  {
-  "id": "lorque",
+  "id": "orca",
   "type": "animal",
   "labelFr": "Orque",
   "aliases": [
@@ -3311,7 +3311,7 @@
   "article": "l’"
  },
  {
-  "id": "le-requin",
+  "id": "shark",
   "type": "animal",
   "labelFr": "Requin",
   "aliases": [
@@ -3320,7 +3320,7 @@
   "article": "le"
  },
  {
-  "id": "le-corail",
+  "id": "coral",
   "type": "animal",
   "labelFr": "Corail",
   "aliases": [
@@ -3329,7 +3329,7 @@
   "article": "le"
  },
  {
-  "id": "la-baleine-bleue",
+  "id": "blue-whale",
   "type": "animal",
   "labelFr": "Baleine bleue",
   "aliases": [
@@ -3338,7 +3338,7 @@
   "article": "la"
  },
  {
-  "id": "un-grand-marlin",
+  "id": "a-large-marlin",
   "type": "animal",
   "labelFr": "Marlin",
   "aliases": [
@@ -3347,7 +3347,7 @@
   "article": "le"
  },
  {
-  "id": "un-poisson-clown",
+  "id": "a-clownfish",
   "type": "animal",
   "labelFr": "Poisson-clown",
   "aliases": [
@@ -3356,7 +3356,7 @@
   "article": "le"
  },
  {
-  "id": "une-baleine",
+  "id": "a-whale",
   "type": "animal",
   "labelFr": "Baleine",
   "aliases": [
@@ -3365,7 +3365,7 @@
   "article": "la"
  },
  {
-  "id": "la-cigale",
+  "id": "cicada",
   "type": "animal",
   "labelFr": "Cigale",
   "aliases": [
@@ -3374,7 +3374,7 @@
   "article": "la"
  },
  {
-  "id": "la-luciole",
+  "id": "firefly",
   "type": "animal",
   "labelFr": "Luciole",
   "aliases": [
@@ -3383,7 +3383,7 @@
   "article": "la"
  },
  {
-  "id": "le-phasme",
+  "id": "stick-insect",
   "type": "animal",
   "labelFr": "Phasme",
   "aliases": [
@@ -3392,7 +3392,7 @@
   "article": "le"
  },
  {
-  "id": "la-chenille",
+  "id": "caterpillar",
   "type": "animal",
   "labelFr": "Chenille",
   "aliases": [
@@ -3401,7 +3401,7 @@
   "article": "la"
  },
  {
-  "id": "le-colibri",
+  "id": "hummingbird",
   "type": "animal",
   "labelFr": "Colibri",
   "aliases": [
@@ -3410,7 +3410,7 @@
   "article": "le"
  },
  {
-  "id": "le-manchot",
+  "id": "penguin",
   "type": "animal",
   "labelFr": "Manchot",
   "aliases": [
@@ -3419,7 +3419,7 @@
   "article": "le"
  },
  {
-  "id": "le-pic",
+  "id": "woodpecker",
   "type": "animal",
   "labelFr": "Pic",
   "aliases": [
@@ -3428,7 +3428,7 @@
   "article": "le"
  },
  {
-  "id": "la-poule",
+  "id": "hen",
   "type": "animal",
   "labelFr": "Poule",
   "aliases": [
@@ -3437,7 +3437,7 @@
   "article": "la"
  },
  {
-  "id": "le-plongeon-huard",
+  "id": "common-loon",
   "type": "animal",
   "labelFr": "Plongeon huard",
   "aliases": [
@@ -3447,7 +3447,7 @@
   "article": "le"
  },
  {
-  "id": "lours-polaire",
+  "id": "polar-bear",
   "type": "animal",
   "labelFr": "Ours polaire",
   "aliases": [
@@ -3456,7 +3456,7 @@
   "article": "l’"
  },
  {
-  "id": "le-kangourou",
+  "id": "kangaroo",
   "type": "animal",
   "labelFr": "Kangourou",
   "aliases": [
@@ -3465,7 +3465,7 @@
   "article": "le"
  },
  {
-  "id": "le-renard",
+  "id": "fox",
   "type": "animal",
   "labelFr": "Renard",
   "aliases": [
@@ -3474,7 +3474,7 @@
   "article": "le"
  },
  {
-  "id": "le-rat-musque",
+  "id": "muskrat",
   "type": "animal",
   "labelFr": "Rat musqué",
   "aliases": [
@@ -3483,7 +3483,7 @@
   "article": "le"
  },
  {
-  "id": "la-chauve-souris",
+  "id": "bat",
   "type": "animal",
   "labelFr": "Chauve-souris",
   "aliases": [
@@ -3492,7 +3492,7 @@
   "article": "la"
  },
  {
-  "id": "une-souris",
+  "id": "a-mouse",
   "type": "animal",
   "labelFr": "Souris",
   "aliases": [
@@ -3501,7 +3501,7 @@
   "article": "la"
  },
  {
-  "id": "une-louve",
+  "id": "a-she-wolf",
   "type": "animal",
   "labelFr": "Louve",
   "aliases": [
@@ -3510,7 +3510,7 @@
   "article": "la"
  },
  {
-  "id": "des-cochons",
+  "id": "pigs",
   "type": "animal",
   "labelFr": "Cochons",
   "aliases": [
@@ -3519,7 +3519,7 @@
   "article": "les"
  },
  {
-  "id": "un-laurier",
+  "id": "a-laurel",
   "type": "plant",
   "labelFr": "Laurier",
   "aliases": [
@@ -3528,7 +3528,7 @@
   "article": "le"
  },
  {
-  "id": "une-rose",
+  "id": "a-rose",
   "type": "plant",
   "labelFr": "Rose",
   "aliases": [
@@ -3537,7 +3537,7 @@
   "article": "la"
  },
  {
-  "id": "le-bambou",
+  "id": "bamboo",
   "type": "plant",
   "labelFr": "Bambou",
   "aliases": [
@@ -3546,7 +3546,7 @@
   "article": "le"
  },
  {
-  "id": "la-feuille-derable",
+  "id": "maple-leaf",
   "type": "plant",
   "labelFr": "Feuille d’érable",
   "aliases": [
@@ -3555,7 +3555,7 @@
   "article": "la"
  },
  {
-  "id": "des-montres",
+  "id": "watches",
   "type": "everyday-object",
   "labelFr": "Montres",
   "aliases": [
@@ -3564,7 +3564,7 @@
   "article": "les"
  },
  {
-  "id": "une-coquille",
+  "id": "a-shell",
   "type": "everyday-object",
   "labelFr": "Coquillage",
   "aliases": [
@@ -3574,7 +3574,7 @@
   "article": "le"
  },
  {
-  "id": "une-toupie",
+  "id": "a-spinning-top",
   "type": "everyday-object",
   "labelFr": "Toupie",
   "aliases": [
@@ -3583,7 +3583,7 @@
   "article": "la"
  },
  {
-  "id": "un-tapis",
+  "id": "a-rug",
   "type": "everyday-object",
   "labelFr": "Tapis",
   "aliases": [
@@ -3592,7 +3592,7 @@
   "article": "le"
  },
  {
-  "id": "des-livres",
+  "id": "books",
   "type": "everyday-object",
   "labelFr": "Livres",
   "aliases": [
@@ -3601,7 +3601,7 @@
   "article": "les"
  },
  {
-  "id": "les-bottes-de-sept-lieues",
+  "id": "seven-league-boots",
   "type": "everyday-object",
   "labelFr": "Bottes de sept lieues",
   "aliases": [
@@ -3610,7 +3610,7 @@
   "article": "les"
  },
  {
-  "id": "un-sabre-laser",
+  "id": "a-lightsaber",
   "type": "everyday-object",
   "labelFr": "Sabre laser",
   "aliases": [
@@ -3619,7 +3619,7 @@
   "article": "le"
  },
  {
-  "id": "la-guillotine",
+  "id": "guillotine",
   "type": "everyday-object",
   "labelFr": "Guillotine",
   "aliases": [
@@ -3628,7 +3628,7 @@
   "article": "la"
  },
  {
-  "id": "un-violon",
+  "id": "a-violin",
   "type": "musical-instrument",
   "labelFr": "Violon",
   "aliases": [
@@ -3637,7 +3637,7 @@
   "article": "le"
  },
  {
-  "id": "une-harpe",
+  "id": "a-harp",
   "type": "musical-instrument",
   "labelFr": "Harpe",
   "aliases": [
@@ -3646,7 +3646,7 @@
   "article": "la"
  },
  {
-  "id": "un-accordeon",
+  "id": "an-accordion",
   "type": "musical-instrument",
   "labelFr": "Accordéon",
   "aliases": [
@@ -3655,7 +3655,7 @@
   "article": "l’"
  },
  {
-  "id": "le-trombone",
+  "id": "trombone",
   "type": "musical-instrument",
   "labelFr": "Trombone",
   "aliases": [
@@ -3664,7 +3664,7 @@
   "article": "le"
  },
  {
-  "id": "la-flute-traversiere",
+  "id": "transverse-flute",
   "type": "musical-instrument",
   "labelFr": "Flûte traversière",
   "aliases": [
@@ -3673,7 +3673,7 @@
   "article": "la"
  },
  {
-  "id": "la-trompette",
+  "id": "trumpet",
   "type": "musical-instrument",
   "labelFr": "Trompette",
   "aliases": [
@@ -3682,7 +3682,7 @@
   "article": "la"
  },
  {
-  "id": "un-saxophone",
+  "id": "a-saxophone",
   "type": "musical-instrument",
   "labelFr": "Saxophone",
   "aliases": [
@@ -3691,7 +3691,7 @@
   "article": "le"
  },
  {
-  "id": "un-harmonica",
+  "id": "a-harmonica",
   "type": "musical-instrument",
   "labelFr": "Harmonica",
   "aliases": [
@@ -3700,7 +3700,7 @@
   "article": "l’"
  },
  {
-  "id": "une-batterie",
+  "id": "a-drum-kit",
   "type": "musical-instrument",
   "labelFr": "Batterie",
   "aliases": [
@@ -3709,7 +3709,7 @@
   "article": "la"
  },
  {
-  "id": "un-archet",
+  "id": "a-bow",
   "type": "musical-instrument",
   "labelFr": "Archet",
   "aliases": [
@@ -3727,7 +3727,7 @@
   "article": "le"
  },
  {
-  "id": "le-reggae",
+  "id": "reggae",
   "type": "music-genre",
   "labelFr": "Reggae",
   "aliases": [
@@ -3736,7 +3736,7 @@
   "article": "le"
  },
  {
-  "id": "le-scat",
+  "id": "scat-singing",
   "type": "music-genre",
   "labelFr": "Scat",
   "aliases": [
@@ -3745,7 +3745,7 @@
   "article": "le"
  },
  {
-  "id": "le-chant-choral",
+  "id": "choral-singing",
   "type": "music-genre",
   "labelFr": "Chant choral",
   "aliases": [
@@ -3754,7 +3754,7 @@
   "article": "le"
  },
  {
-  "id": "le-basketball",
+  "id": "basketball",
   "type": "sport",
   "labelFr": "Basketball",
   "aliases": [
@@ -3763,7 +3763,7 @@
   "article": "le"
  },
  {
-  "id": "les-quilles-a-cinq",
+  "id": "five-pin-bowling",
   "type": "sport",
   "labelFr": "Quilles à cinq",
   "aliases": [
@@ -3772,7 +3772,7 @@
   "article": "les"
  },
  {
-  "id": "le-hockey-sur-glace",
+  "id": "ice-hockey",
   "type": "sport",
   "labelFr": "Hockey sur glace",
   "aliases": [
@@ -3791,7 +3791,7 @@
   "article": "-"
  },
  {
-  "id": "le-stimulateur-cardiaque",
+  "id": "pacemaker",
   "type": "invention",
   "labelFr": "Stimulateur cardiaque",
   "aliases": [
@@ -3800,7 +3800,7 @@
   "article": "le"
  },
  {
-  "id": "le-vaccin-bcg",
+  "id": "bcg-vaccine",
   "type": "invention",
   "labelFr": "Vaccin BCG",
   "aliases": [
@@ -3809,7 +3809,7 @@
   "article": "le"
  },
  {
-  "id": "la-souffleuse-a-neige",
+  "id": "snowblower",
   "type": "invention",
   "labelFr": "Souffleuse à neige",
   "aliases": [
@@ -3818,7 +3818,7 @@
   "article": "la"
  },
  {
-  "id": "lautoneige-b7",
+  "id": "b7-snowmobile",
   "type": "invention",
   "labelFr": "Autoneige B7",
   "aliases": [
@@ -3827,7 +3827,7 @@
   "article": "l’"
  },
  {
-  "id": "une-lampe-a-incandescence",
+  "id": "an-incandescent-lamp",
   "type": "invention",
   "labelFr": "Lampe à incandescence",
   "aliases": [
@@ -3836,7 +3836,7 @@
   "article": "la"
  },
  {
-  "id": "le-blackberry",
+  "id": "blackberry",
   "type": "invention",
   "labelFr": "BlackBerry",
   "aliases": [
@@ -3845,7 +3845,7 @@
   "article": "le"
  },
  {
-  "id": "le-fauteuil-roulant-electrique",
+  "id": "electric-wheelchair",
   "type": "invention",
   "labelFr": "Fauteuil roulant électrique",
   "aliases": [
@@ -3854,7 +3854,7 @@
   "article": "le"
  },
  {
-  "id": "le-chasse-neige-rotatif",
+  "id": "rotary-snowplow",
   "type": "invention",
   "labelFr": "Chasse-neige rotatif",
   "aliases": [
@@ -3863,7 +3863,7 @@
   "article": "le"
  },
  {
-  "id": "le-microscope",
+  "id": "microscope",
   "type": "invention",
   "labelFr": "Microscope",
   "aliases": [
@@ -3872,7 +3872,7 @@
   "article": "le"
  },
  {
-  "id": "le-canadarm",
+  "id": "canadarm",
   "type": "invention",
   "labelFr": "Canadarm",
   "aliases": [
@@ -3886,7 +3886,7 @@
   "article": "l’"
  },
  {
-  "id": "la-solidification",
+  "id": "solidification",
   "type": "science-concept",
   "labelFr": "Solidification",
   "aliases": [
@@ -3895,7 +3895,7 @@
   "article": "la"
  },
  {
-  "id": "levaporation",
+  "id": "evaporation",
   "type": "science-concept",
   "labelFr": "Évaporation",
   "aliases": [
@@ -3904,7 +3904,7 @@
   "article": "l’"
  },
  {
-  "id": "la-gravite",
+  "id": "gravity",
   "type": "science-concept",
   "labelFr": "Gravité",
   "aliases": [
@@ -3913,7 +3913,7 @@
   "article": "la"
  },
  {
-  "id": "la-migration",
+  "id": "migration",
   "type": "science-concept",
   "labelFr": "Migration",
   "aliases": [
@@ -3922,7 +3922,7 @@
   "article": "la"
  },
  {
-  "id": "le-degre-celsius",
+  "id": "degree-celsius",
   "type": "unit",
   "labelFr": "Degré Celsius",
   "aliases": [
@@ -3931,7 +3931,7 @@
   "article": "le"
  },
  {
-  "id": "loxygene",
+  "id": "oxygen",
   "type": "chemical-element",
   "labelFr": "Oxygène",
   "aliases": [
@@ -3940,7 +3940,7 @@
   "article": "l’"
  },
  {
-  "id": "le-fer",
+  "id": "iron",
   "type": "chemical-element",
   "labelFr": "Fer",
   "aliases": [
@@ -3949,7 +3949,7 @@
   "article": "le"
  },
  {
-  "id": "le-cuivre",
+  "id": "copper",
   "type": "chemical-element",
   "labelFr": "Cuivre",
   "aliases": [
@@ -3958,12 +3958,12 @@
   "article": "le"
  },
  {
-  "id": "au",
+  "id": "gold",
   "type": "chemical-symbol",
   "article": "-"
  },
  {
-  "id": "les-branchies",
+  "id": "gills",
   "type": "body-part",
   "labelFr": "Branchies",
   "aliases": [
@@ -3972,7 +3972,7 @@
   "article": "les"
  },
  {
-  "id": "le-bec",
+  "id": "beak",
   "type": "body-part",
   "labelFr": "Bec",
   "aliases": [
@@ -3981,7 +3981,7 @@
   "article": "le"
  },
  {
-  "id": "aux-mammiferes",
+  "id": "mammals",
   "type": "animal-class",
   "labelFr": "Mammifères",
   "aliases": [
@@ -3990,7 +3990,7 @@
   "article": "les"
  },
  {
-  "id": "le-soleil",
+  "id": "sun",
   "type": "celestial-body",
   "labelFr": "Soleil",
   "aliases": [
@@ -4004,27 +4004,27 @@
   "article": "-"
  },
  {
-  "id": "desert-des-mojaves",
+  "id": "mojave-desert",
   "type": "desert",
   "article": "le"
  },
  {
-  "id": "desert-datacama",
+  "id": "atacama-desert",
   "type": "desert",
   "article": "le"
  },
  {
-  "id": "desert-de-gobi",
+  "id": "gobi-desert",
   "type": "desert",
   "article": "le"
  },
  {
-  "id": "desert-darabie",
+  "id": "arabian-desert",
   "type": "desert",
   "article": "le"
  },
  {
-  "id": "le-sahara",
+  "id": "sahara",
   "type": "desert",
   "labelFr": "Sahara",
   "aliases": [
@@ -4033,12 +4033,12 @@
   "article": "le"
  },
  {
-  "id": "mer-caspienne",
+  "id": "caspian-sea",
   "type": "sea",
   "article": "la"
  },
  {
-  "id": "la-baie-dhudson",
+  "id": "hudson-bay",
   "type": "sea",
   "labelFr": "Baie d’Hudson",
   "aliases": [
@@ -4047,7 +4047,7 @@
   "article": "la"
  },
  {
-  "id": "lac-michigan",
+  "id": "lake-michigan",
   "type": "lake",
   "article": "le"
  },
@@ -4057,7 +4057,7 @@
   "article": "les"
  },
  {
-  "id": "lantarctique",
+  "id": "antarctica",
   "type": "continent",
   "labelFr": "Antarctique",
   "aliases": [
@@ -4066,7 +4066,7 @@
   "article": "l’"
  },
  {
-  "id": "le-mont-logan",
+  "id": "mount-logan",
   "type": "landscape",
   "labelFr": "Mont Logan",
   "aliases": [
@@ -4075,7 +4075,7 @@
   "article": "le"
  },
  {
-  "id": "la-vallee-de-lokanagan",
+  "id": "okanagan-valley",
   "type": "valley",
   "labelFr": "Vallée de l’Okanagan",
   "aliases": [
@@ -4084,7 +4084,7 @@
   "article": "la"
  },
  {
-  "id": "le-palais-garnier",
+  "id": "palais-garnier",
   "type": "building-or-site",
   "labelFr": "Palais Garnier",
   "aliases": [
@@ -4093,7 +4093,7 @@
   "article": "le"
  },
  {
-  "id": "le-palais-de-la-cite",
+  "id": "palais-de-la-cite",
   "type": "building-or-site",
   "labelFr": "Palais de la Cité",
   "aliases": [
@@ -4102,7 +4102,7 @@
   "article": "le"
  },
  {
-  "id": "la-forteresse-de-louisbourg",
+  "id": "fortress-of-louisbourg",
   "type": "building-or-site",
   "labelFr": "Forteresse de Louisbourg",
   "aliases": [
@@ -4111,7 +4111,7 @@
   "article": "la"
  },
  {
-  "id": "le-canal-de-suez",
+  "id": "suez-canal",
   "type": "building-or-site",
   "labelFr": "Canal de Suez",
   "aliases": [
@@ -4120,7 +4120,7 @@
   "article": "le"
  },
  {
-  "id": "le-mur-de-berlin",
+  "id": "berlin-wall",
   "type": "building-or-site",
   "labelFr": "Mur de Berlin",
   "aliases": [
@@ -4129,7 +4129,7 @@
   "article": "le"
  },
  {
-  "id": "la-guerre-de-1812",
+  "id": "war-of-1812",
   "type": "event",
   "labelFr": "Guerre de 1812",
   "aliases": [
@@ -4138,7 +4138,7 @@
   "article": "la"
  },
  {
-  "id": "les-guerres-de-lopium",
+  "id": "opium-wars",
   "type": "event",
   "labelFr": "Guerres de l’opium",
   "aliases": [
@@ -4147,7 +4147,7 @@
   "article": "les"
  },
  {
-  "id": "la-crete-de-vimy",
+  "id": "battle-of-vimy-ridge",
   "type": "event",
   "labelFr": "Crête de Vimy",
   "aliases": [
@@ -4156,7 +4156,7 @@
   "article": "la"
  },
  {
-  "id": "la-bataille-de-verdun",
+  "id": "battle-of-verdun",
   "type": "event",
   "labelFr": "Bataille de Verdun",
   "aliases": [
@@ -4165,7 +4165,7 @@
   "article": "la"
  },
  {
-  "id": "la-peste-noire",
+  "id": "black-death",
   "type": "event",
   "labelFr": "Peste noire",
   "aliases": [
@@ -4174,7 +4174,7 @@
   "article": "la"
  },
  {
-  "id": "le-congres-de-vienne",
+  "id": "congress-of-vienna",
   "type": "event",
   "labelFr": "Congrès de Vienne",
   "aliases": [
@@ -4183,7 +4183,7 @@
   "article": "le"
  },
  {
-  "id": "le-projet-manhattan",
+  "id": "manhattan-project",
   "type": "event",
   "labelFr": "Projet Manhattan",
   "aliases": [
@@ -4192,7 +4192,7 @@
   "article": "le"
  },
  {
-  "id": "la-dime",
+  "id": "tithe",
   "type": "tax",
   "labelFr": "Dîme",
   "aliases": [
@@ -4201,7 +4201,7 @@
   "article": "la"
  },
  {
-  "id": "les-loyalistes",
+  "id": "loyalists",
   "type": "people-group",
   "labelFr": "Loyalistes",
   "aliases": [
@@ -4210,18 +4210,13 @@
   "article": "les"
  },
  {
-  "id": "le-phenix",
+  "id": "phoenix-mythological-figure",
   "type": "mythological-figure",
   "labelFr": "Phénix",
   "aliases": [
    "Le phénix"
   ],
   "article": "le"
- },
- {
-  "id": "glooscap",
-  "type": "mythological-figure",
-  "article": "-"
  },
  {
   "id": "kiki",
@@ -4234,7 +4229,7 @@
   "article": "-"
  },
  {
-  "id": "la-fee-marraine",
+  "id": "fairy-godmother",
   "type": "fictional-character",
   "labelFr": "Fée marraine",
   "aliases": [
@@ -4243,7 +4238,7 @@
   "article": "la"
  },
  {
-  "id": "le-graal",
+  "id": "holy-grail",
   "type": "object",
   "labelFr": "Graal",
   "aliases": [
@@ -4282,17 +4277,17 @@
   "article": "-"
  },
  {
-  "id": "thucydide",
+  "id": "thucydides",
   "type": "person",
   "article": "-"
  },
  {
-  "id": "hippocrate",
+  "id": "hippocrates",
   "type": "person",
   "article": "-"
  },
  {
-  "id": "diogene-de-sinope",
+  "id": "diogenes",
   "type": "person",
   "article": "-"
  },
@@ -4307,7 +4302,7 @@
   "article": "-"
  },
  {
-  "id": "chopin",
+  "id": "frederic-chopin",
   "type": "person",
   "article": "-",
   "labelFr": "Frédéric Chopin",
@@ -4413,7 +4408,7 @@
   "originalLanguage": "en"
  },
  {
-  "id": "pirates-des-caraibes-la-malediction-du-black-pearl",
+  "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
   "type": "film",
   "article": "-",
   "originalTitle": "Pirates of the Caribbean: The Curse of the Black Pearl",
@@ -4439,11 +4434,11 @@
   "type": "book"
  },
  {
-  "id": "le-petit-prince",
+  "id": "the-little-prince",
   "type": "book"
  },
  {
-  "id": "le-comte-de-monte-cristo",
+  "id": "the-count-of-monte-cristo",
   "type": "book"
  },
  {
@@ -4451,7 +4446,7 @@
   "type": "video-game"
  },
  {
-  "id": "les-trois-petits-cochons",
+  "id": "the-three-little-pigs",
   "type": "fictional-group",
   "article": "les",
   "labelFr": "Trois Petits Cochons",
@@ -4460,7 +4455,7 @@
   ]
  },
  {
-  "id": "dionysos",
+  "id": "dionysus",
   "type": "deity",
   "article": "-"
  },
@@ -4480,17 +4475,17 @@
   "article": "-"
  },
  {
-  "id": "junon",
+  "id": "juno",
   "type": "deity",
   "article": "-"
  },
  {
-  "id": "vulcain",
+  "id": "vulcan",
   "type": "deity",
   "article": "-"
  },
  {
-  "id": "diane",
+  "id": "diana",
   "type": "deity",
   "article": "-"
  },
@@ -4500,22 +4495,22 @@
   "article": "-"
  },
  {
-  "id": "dedale",
+  "id": "daedalus",
   "type": "mythological-figure",
   "article": "-"
  },
  {
-  "id": "persee",
+  "id": "perseus",
   "type": "mythological-figure",
   "article": "-"
  },
  {
-  "id": "achille",
+  "id": "achilles",
   "type": "mythological-figure",
   "article": "-"
  },
  {
-  "id": "enee",
+  "id": "aeneas",
   "type": "mythological-figure",
   "article": "-"
  },
@@ -4530,12 +4525,12 @@
   "article": "-"
  },
  {
-  "id": "romulus-et-remus",
+  "id": "romulus-and-remus",
   "type": "mythological-figure",
   "article": "-"
  },
  {
-  "id": "les-sirenes",
+  "id": "sirens",
   "type": "mythological-figure",
   "article": "les",
   "labelFr": "Sirènes",
@@ -4544,16 +4539,7 @@
   ]
  },
  {
-  "id": "la-femme-du-ciel",
-  "type": "mythological-figure",
-  "article": "la",
-  "labelFr": "Femme du Ciel",
-  "aliases": [
-   "La Femme du Ciel"
-  ]
- },
- {
-  "id": "le-bouclier-dachille",
+  "id": "shield-of-achilles",
   "type": "object",
   "article": "le",
   "labelFr": "Bouclier d’Achille",
@@ -4562,7 +4548,7 @@
   ]
  },
  {
-  "id": "une-bougie",
+  "id": "a-candle",
   "type": "everyday-object",
   "article": "la",
   "labelFr": "Bougie",
@@ -4571,7 +4557,7 @@
   ]
  },
  {
-  "id": "un-miroir",
+  "id": "a-mirror",
   "type": "everyday-object",
   "article": "le",
   "labelFr": "Miroir",
@@ -4580,7 +4566,7 @@
   ]
  },
  {
-  "id": "un-parapluie",
+  "id": "an-umbrella",
   "type": "everyday-object",
   "article": "le",
   "labelFr": "Parapluie",
@@ -4589,7 +4575,7 @@
   ]
  },
  {
-  "id": "un-livre",
+  "id": "a-book",
   "type": "everyday-object",
   "article": "le",
   "labelFr": "Livre",
@@ -4598,7 +4584,7 @@
   ]
  },
  {
-  "id": "un-peigne",
+  "id": "a-comb",
   "type": "everyday-object",
   "article": "le",
   "labelFr": "Peigne",
@@ -4607,7 +4593,7 @@
   ]
  },
  {
-  "id": "un-aimant",
+  "id": "a-magnet",
   "type": "everyday-object",
   "article": "l’",
   "labelFr": "Aimant",
@@ -4616,7 +4602,7 @@
   ]
  },
  {
-  "id": "le-chocolat",
+  "id": "chocolate",
   "type": "ingredient",
   "article": "le",
   "labelFr": "Chocolat",
@@ -4625,7 +4611,7 @@
   ]
  },
  {
-  "id": "la-mante-religieuse",
+  "id": "praying-mantis",
   "type": "animal",
   "article": "la",
   "labelFr": "Mante religieuse",
@@ -4634,7 +4620,7 @@
   ]
  },
  {
-  "id": "la-libellule",
+  "id": "dragonfly",
   "type": "animal",
   "article": "la",
   "labelFr": "Libellule",
@@ -4643,7 +4629,7 @@
   ]
  },
  {
-  "id": "le-zero",
+  "id": "zero",
   "type": "math-concept",
   "article": "le",
   "labelFr": "Zéro",
@@ -4652,7 +4638,7 @@
   ]
  },
  {
-  "id": "un-triangle",
+  "id": "a-triangle",
   "type": "math-concept",
   "article": "le",
   "labelFr": "Triangle",
@@ -4661,7 +4647,7 @@
   ]
  },
  {
-  "id": "un-nombre-pair",
+  "id": "an-even-number",
   "type": "math-concept",
   "article": "le",
   "labelFr": "Nombre pair",
@@ -4670,7 +4656,7 @@
   ]
  },
  {
-  "id": "un-carre",
+  "id": "a-square",
   "type": "math-concept",
   "article": "le",
   "labelFr": "Carré",
@@ -4679,7 +4665,7 @@
   ]
  },
  {
-  "id": "la-moitie",
+  "id": "half",
   "type": "math-concept",
   "article": "la",
   "labelFr": "Moitié",
@@ -4717,7 +4703,7 @@
   ]
  },
  {
-  "id": "wallace-et-gromit-le-mystere-du-lapin-garou",
+  "id": "wallace-and-gromit-the-curse-of-the-were-rabbit",
   "type": "film",
   "labelFr": "Wallace et Gromit : Le Mystère du lapin-garou",
   "article": "-",
@@ -4736,7 +4722,7 @@
   ]
  },
  {
-  "id": "les-invasions-barbares",
+  "id": "the-barbarian-invasions",
   "type": "film",
   "labelFr": "Les Invasions barbares",
   "article": "-"
@@ -4752,7 +4738,7 @@
   ]
  },
  {
-  "id": "tom-pouce",
+  "id": "tom-thumb",
   "type": "fictional-character",
   "labelFr": "Tom Pouce",
   "article": "-",
@@ -4780,31 +4766,31 @@
   ]
  },
  {
-  "id": "radeau",
+  "id": "raft",
   "type": "object",
   "labelFr": "Radeau",
   "article": "le"
  },
  {
-  "id": "cartable",
+  "id": "schoolbag",
   "type": "object",
   "labelFr": "Cartable",
   "article": "le"
  },
  {
-  "id": "chapeau",
+  "id": "hat",
   "type": "object",
   "labelFr": "Chapeau",
   "article": "le"
  },
  {
-  "id": "pinceau",
+  "id": "paintbrush",
   "type": "object",
   "labelFr": "Pinceau",
   "article": "le"
  },
  {
-  "id": "les-felix",
+  "id": "felix-awards",
   "type": "award",
   "labelFr": "Félix",
   "article": "les",
@@ -4842,7 +4828,7 @@
   ]
  },
  {
-  "id": "jean-cabot",
+  "id": "john-cabot",
   "type": "person",
   "labelFr": "Jean Cabot",
   "article": "-",
@@ -4862,7 +4848,7 @@
   ]
  },
  {
-  "id": "iouri-gagarine",
+  "id": "yuri-gagarin",
   "type": "person",
   "labelFr": "Iouri Gagarine",
   "article": "-",
@@ -4872,7 +4858,7 @@
   ]
  },
  {
-  "id": "la-gendarmerie-royale-du-canada",
+  "id": "royal-canadian-mounted-police",
   "type": "organization",
   "labelFr": "Gendarmerie royale du Canada",
   "article": "la",
@@ -4884,7 +4870,7 @@
   ]
  },
  {
-  "id": "le-bluenose",
+  "id": "bluenose",
   "type": "ship",
   "labelFr": "Bluenose",
   "article": "le",
@@ -4893,7 +4879,7 @@
   ]
  },
  {
-  "id": "le-canadien-pacifique",
+  "id": "canadian-pacific",
   "type": "company",
   "labelFr": "Canadien Pacifique",
   "article": "le",
@@ -4903,7 +4889,7 @@
   ]
  },
  {
-  "id": "la-compagnie-de-la-baie-dhudson",
+  "id": "hudsons-bay-company",
   "type": "company",
   "labelFr": "Compagnie de la Baie d’Hudson",
   "article": "la",
@@ -4913,19 +4899,19 @@
   ]
  },
  {
-  "id": "lacte-de-quebec",
+  "id": "quebec-act",
   "type": "law",
   "labelFr": "Acte de Québec",
   "article": "l’"
  },
  {
-  "id": "le-statut-de-westminster",
+  "id": "statute-of-westminster-1931",
   "type": "law",
   "labelFr": "Statut de Westminster",
   "article": "le"
  },
  {
-  "id": "laccord-du-lac-meech",
+  "id": "meech-lake-accord",
   "type": "document",
   "labelFr": "Accord du lac Meech",
   "article": "l’",
@@ -4934,7 +4920,7 @@
   ]
  },
  {
-  "id": "laccord-de-libre-echange-canadaetats-unis",
+  "id": "canada-united-states-free-trade-agreement",
   "type": "document",
   "labelFr": "Accord de libre-échange Canada–États-Unis",
   "article": "l’",
@@ -4944,7 +4930,7 @@
   ]
  },
  {
-  "id": "laffaire-king-byng",
+  "id": "king-byng-affair",
   "type": "event",
   "labelFr": "Affaire King-Byng",
   "article": "l’",
@@ -4953,7 +4939,7 @@
   ]
  },
  {
-  "id": "laffaire-personne",
+  "id": "persons-case",
   "type": "event",
   "labelFr": "Affaire « personne »",
   "article": "l’",
@@ -4963,7 +4949,7 @@
   ]
  },
  {
-  "id": "la-grande-depression",
+  "id": "great-depression",
   "type": "event",
   "labelFr": "Grande Dépression",
   "article": "la",
@@ -4973,13 +4959,13 @@
   ]
  },
  {
-  "id": "la-bastille",
+  "id": "bastille",
   "type": "building-or-site",
   "labelFr": "Bastille",
   "article": "la"
  },
  {
-  "id": "la-venalite-des-offices",
+  "id": "venality-of-offices",
   "type": "policy",
   "labelFr": "Vénalité des offices",
   "article": "la",
@@ -4988,13 +4974,13 @@
   ]
  },
  {
-  "id": "les-lois-somptuaires",
+  "id": "sumptuary-laws",
   "type": "policy",
   "labelFr": "Lois somptuaires",
   "article": "les"
  },
  {
-  "id": "le-nouveau-brunswick",
+  "id": "new-brunswick",
   "type": "region",
   "labelFr": "Nouveau-Brunswick",
   "article": "le",
@@ -5003,7 +4989,7 @@
   ]
  },
  {
-  "id": "lile-du-prince-edouard",
+  "id": "prince-edward-island",
   "labelFr": "Île-du-Prince-Édouard",
   "article": "l’"
  },
@@ -5014,7 +5000,7 @@
   ]
  },
  {
-  "id": "les-cordes",
+  "id": "strings",
   "type": "instrument-family",
   "labelFr": "Cordes",
   "article": "les",
@@ -5043,7 +5029,7 @@
   "type": "deity"
  },
  {
-  "id": "le-seigneur-des-anneaux",
+  "id": "the-lord-of-the-rings",
   "kind": "une trilogie"
  }
 ]

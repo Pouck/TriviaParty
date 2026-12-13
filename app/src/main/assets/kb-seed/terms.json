@@ -1,7 +1,7 @@
 [
  {
   "leader": "george-washington",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -17,7 +17,7 @@
  },
  {
   "leader": "thomas-jefferson",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -33,7 +33,7 @@
  },
  {
   "leader": "abraham-lincoln",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -49,7 +49,7 @@
  },
  {
   "leader": "theodore-roosevelt",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -65,7 +65,7 @@
  },
  {
   "leader": "franklin-d-roosevelt",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -81,7 +81,7 @@
  },
  {
   "leader": "john-f-kennedy",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -97,7 +97,7 @@
  },
  {
   "leader": "barack-obama",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -268,7 +268,7 @@
   "prompt": "Qui était à la tête du gouvernement du Canada à la fin des années 2010 ?"
  },
  {
-  "leader": "la-reine-victoria",
+  "leader": "queen-victoria",
   "country": "canada",
   "office": "monarch",
   "spans": [
@@ -300,8 +300,8 @@
   "prompt": "Qui régnait sur le Canada dans les années 1980 ?"
  },
  {
-  "leader": "francois-ier",
-  "country": "la-france",
+  "leader": "francis-i-of-france",
+  "country": "france",
   "office": "king",
   "spans": [
    [
@@ -316,8 +316,8 @@
   "prompt": "Quel roi régnait sur la France dans les années 1520 et 1530 ?"
  },
  {
-  "leader": "henri-ii",
-  "country": "la-france",
+  "leader": "henry-ii-of-france",
+  "country": "france",
   "office": "king",
   "spans": [
    [
@@ -332,8 +332,8 @@
   "prompt": "Quel roi régnait sur la France dans les années 1550 ?"
  },
  {
-  "leader": "francois-ii",
-  "country": "la-france",
+  "leader": "francis-ii-of-france",
+  "country": "france",
   "office": "king",
   "spans": [
    [
@@ -349,7 +349,7 @@
  },
  {
   "leader": "charles-ix",
-  "country": "la-france",
+  "country": "france",
   "office": "king",
   "spans": [
    [
@@ -364,8 +364,8 @@
   "prompt": "Quel roi régnait sur la France lors du massacre de la Saint-Barthélemy (1572) ?"
  },
  {
-  "leader": "henri-iii",
-  "country": "la-france",
+  "leader": "henry-iii-of-france",
+  "country": "france",
   "office": "king",
   "spans": [
    [
@@ -380,8 +380,8 @@
   "prompt": "Quel roi régnait sur la France dans les années 1580 ?"
  },
  {
-  "leader": "henri-iv",
-  "country": "la-france",
+  "leader": "henry-iv-of-france",
+  "country": "france",
   "office": "king",
   "spans": [
    [
@@ -397,7 +397,7 @@
  },
  {
   "leader": "louis-xiii",
-  "country": "la-france",
+  "country": "france",
   "office": "king",
   "spans": [
    [
@@ -413,7 +413,7 @@
  },
  {
   "leader": "louis-xiv",
-  "country": "la-france",
+  "country": "france",
   "office": "king",
   "spans": [
    [
@@ -429,7 +429,7 @@
  },
  {
   "leader": "louis-xvi",
-  "country": "la-france",
+  "country": "france",
   "office": "king",
   "spans": [
    [
@@ -445,7 +445,7 @@
  },
  {
   "leader": "napoleon",
-  "country": "la-france",
+  "country": "france",
   "office": "ruler",
   "spans": [
    [
@@ -461,7 +461,7 @@
  },
  {
   "leader": "charles-de-gaulle",
-  "country": "la-france",
+  "country": "france",
   "office": "president",
   "spans": [
    [
@@ -481,7 +481,7 @@
  },
  {
   "leader": "georges-pompidou",
-  "country": "la-france",
+  "country": "france",
   "office": "president",
   "spans": [
    [
@@ -497,7 +497,7 @@
  },
  {
   "leader": "valery-giscard-destaing",
-  "country": "la-france",
+  "country": "france",
   "office": "president",
   "spans": [
    [
@@ -513,7 +513,7 @@
  },
  {
   "leader": "francois-mitterrand",
-  "country": "la-france",
+  "country": "france",
   "office": "president",
   "spans": [
    [
@@ -529,7 +529,7 @@
  },
  {
   "leader": "jacques-chirac",
-  "country": "la-france",
+  "country": "france",
   "office": "president",
   "spans": [
    [
@@ -545,7 +545,7 @@
  },
  {
   "leader": "nicolas-sarkozy",
-  "country": "la-france",
+  "country": "france",
   "office": "president",
   "spans": [
    [
@@ -561,7 +561,7 @@
  },
  {
   "leader": "francois-hollande",
-  "country": "la-france",
+  "country": "france",
   "office": "president",
   "spans": [
    [
@@ -577,7 +577,7 @@
  },
  {
   "leader": "emmanuel-macron",
-  "country": "la-france",
+  "country": "france",
   "office": "president",
   "spans": [
    [
@@ -593,7 +593,7 @@
  },
  {
   "leader": "neville-chamberlain",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "office": "prime-minister",
   "spans": [
    [
@@ -609,7 +609,7 @@
  },
  {
   "leader": "winston-churchill",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "office": "prime-minister",
   "spans": [
    [
@@ -629,7 +629,7 @@
  },
  {
   "leader": "margaret-thatcher",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "office": "prime-minister",
   "spans": [
    [
@@ -645,7 +645,7 @@
  },
  {
   "leader": "tony-blair",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "office": "prime-minister",
   "spans": [
    [
@@ -661,7 +661,7 @@
  },
  {
   "leader": "boris-johnson",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "office": "prime-minister",
   "spans": [
    [
@@ -676,8 +676,8 @@
   "prompt": "Qui était à la tête du gouvernement britannique au début de la pandémie de Covid-19 ?"
  },
  {
-  "leader": "la-reine-victoria",
-  "country": "royaume-uni",
+  "leader": "queen-victoria",
+  "country": "united-kingdom",
   "office": "monarch",
   "spans": [
    [
@@ -693,7 +693,7 @@
  },
  {
   "leader": "elizabeth-ii",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "office": "monarch",
   "spans": [
    [
@@ -709,7 +709,7 @@
  },
  {
   "leader": "jawaharlal-nehru",
-  "country": "linde",
+  "country": "india",
   "office": "prime-minister",
   "spans": [
    [
@@ -725,7 +725,7 @@
  },
  {
   "leader": "indira-gandhi",
-  "country": "linde",
+  "country": "india",
   "office": "prime-minister",
   "spans": [
    [
@@ -745,7 +745,7 @@
  },
  {
   "leader": "george-iii",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "office": "monarch",
   "spans": [
    [
@@ -760,8 +760,8 @@
   "prompt": "Qui régnait sur la Grande-Bretagne pendant la guerre d’indépendance des États-Unis ?"
  },
  {
-  "leader": "edouard-vii",
-  "country": "royaume-uni",
+  "leader": "edward-vii",
+  "country": "united-kingdom",
   "office": "monarch",
   "spans": [
    [
@@ -777,7 +777,7 @@
  },
  {
   "leader": "george-v",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "office": "monarch",
   "spans": [
    [
@@ -793,7 +793,7 @@
  },
  {
   "leader": "george-vi",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "office": "monarch",
   "spans": [
    [
@@ -809,7 +809,7 @@
  },
  {
   "leader": "charles-iii",
-  "country": "royaume-uni",
+  "country": "united-kingdom",
   "office": "monarch",
   "spans": [
    [
@@ -824,7 +824,7 @@
   "prompt": "Qui est monté sur le trône britannique en 2022 ?"
  },
  {
-  "leader": "edouard-vii",
+  "leader": "edward-vii",
   "country": "canada",
   "office": "monarch",
   "spans": [
@@ -889,7 +889,7 @@
  },
  {
   "leader": "william-howard-taft",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -905,7 +905,7 @@
  },
  {
   "leader": "woodrow-wilson",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -921,7 +921,7 @@
  },
  {
   "leader": "herbert-hoover",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -937,7 +937,7 @@
  },
  {
   "leader": "harry-s-truman",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -953,7 +953,7 @@
  },
  {
   "leader": "dwight-d-eisenhower",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -969,7 +969,7 @@
  },
  {
   "leader": "richard-nixon",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -985,7 +985,7 @@
  },
  {
   "leader": "jimmy-carter",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -1001,7 +1001,7 @@
  },
  {
   "leader": "ronald-reagan",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -1017,7 +1017,7 @@
  },
  {
   "leader": "bill-clinton",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -1033,7 +1033,7 @@
  },
  {
   "leader": "george-w-bush",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -1049,7 +1049,7 @@
  },
  {
   "leader": "donald-trump",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [
@@ -1065,7 +1065,7 @@
  },
  {
   "leader": "joe-biden",
-  "country": "etats-unis",
+  "country": "united-states",
   "office": "president",
   "spans": [
    [

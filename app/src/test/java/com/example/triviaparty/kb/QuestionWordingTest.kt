@@ -109,7 +109,7 @@ class QuestionWordingTest {
             }
         }
         assertTrue(report(problems), problems.isEmpty())
-        val continent = all.filter { it.angle.endsWith("(intrus)") && it.fact?.targetId == "asie" }
+        val continent = all.filter { it.angle.endsWith("(intrus)") && it.fact?.targetId == "asia" }
         assertTrue(continent.map { it.prompt }.toString(), continent.any { it.prompt == "Lequel de ces pays ne se trouve pas en Asie ?" })
     }
 }

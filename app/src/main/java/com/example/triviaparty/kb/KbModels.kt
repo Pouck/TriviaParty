@@ -32,7 +32,12 @@ data class KbEntity(
      * What this thing is when the default word for its type is wrong, with its indefinite article
      * ("une fresque", "une estampe"); empty for no word at all.
      */
-    val kind: String? = null
+    val kind: String? = null,
+    /**
+     * English name, the one the id is made from (see [slugOf]): the keys of the knowledge base are English so the same
+     * thing cannot be stored twice under two languages. Null only for the placeholders of questions whose answer is no thing.
+     */
+    val labelEn: String? = null
 ) {
     /**
      * Every title a player may type for this entity: French, original and the stored label.
@@ -89,6 +94,27 @@ data class KbDefinition(
     val exclude: List<String> = emptyList(),
     /** Wrong options written by hand (three or more), for a clue whose answer no other entity resembles. */
     val wrong: List<String> = emptyList()
+)
+
+/**
+ * A question built on a "hook" (hooks.json): two things that share a name, a title that lies about a number, a
+ * city named after someone. Hooks are found by the review (see game-library/kb-seed/review) and written down
+ * once; [pattern] says which template of the generator they belong to. [wrong] are three or more options of
+ * the same kind as the [answer]; [note] is the twist, shown with the answer; [about] are the entities involved.
+ */
+@Serializable
+data class KbHook(
+    val id: String,
+    val pattern: String,
+    val prompt: String,
+    val answer: String,
+    val wrong: List<String>,
+    val accept: List<String> = emptyList(),
+    val about: List<String> = emptyList(),
+    val categories: List<String> = emptyList(),
+    val note: String? = null,
+    /** 1 easy, 2 medium, 3 hard. */
+    val difficulty: Int = 2
 )
 
 /**

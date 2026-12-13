@@ -13,6 +13,7 @@ class KnowledgeBase(
     val questions: List<KbQuestion>,
     val media: List<KbMedia>,
     val definitions: List<KbDefinition> = emptyList(),
+    val hooks: List<KbHook> = emptyList(),
     val titleGroups: List<KbTitleGroup> = emptyList(),
     val riddles: List<KbRiddle> = emptyList(),
     val circles: List<KbCircle> = emptyList(),
@@ -102,6 +103,20 @@ class KnowledgeBase(
             }
             if (m.regions.map { it.id }.distinct().size != m.regions.size) problems += "map ${m.id}: duplicate regions"
         }
+        entities.filter { it.labelEn == null && !PLACEHOLDER_ID.containsMatchIn(it.id) }
+            .forEach { problems += "entity ${it.id} has no English name" }
+        entities.filter { it.labelEn != null }.forEach { e ->
+            val s = slugOf(e.labelEn!!)
+            if (e.id != s && !e.id.startsWith("$s-")) problems += "entity ${e.id}: id does not come from its English name \"${e.labelEn}\""
+        }
+        entities.filter { it.labelEn != null }.groupBy { slugOf(it.labelEn!!) to it.type }.filter { it.value.size > 1 }
+            .forEach { (key, same) -> problems += "same English name and type ${key.first}/${key.second}: ${same.joinToString { it.id }}" }
+        hooks.forEach { h ->
+            h.about.filter { it !in entitiesById }.forEach { problems += "hook ${h.id}: unknown entity $it" }
+            if (h.wrong.size < 3) problems += "hook ${h.id}: fewer than three wrong options"
+            if (h.answer in h.wrong) problems += "hook ${h.id}: the answer is also a wrong option"
+        }
+        if (hooks.map { it.id }.distinct().size != hooks.size) problems += "hooks: duplicate ids"
         definitions.filter { it.id !in entitiesById }.forEach { problems += "definition of unknown entity ${it.id}" }
         riddles.filter { it.id !in entitiesById }.forEach { problems += "riddle of unknown entity ${it.id}" }
         val questionIds = questions.map { it.id }.toSet()
@@ -114,6 +129,14 @@ class KnowledgeBase(
     }
 
     companion object {
+        /** The generated ids of answers that are no thing ("a-question-anchor-1"). */
+        private val PLACEHOLDER_ID = Regex("-question-anchor-\\d+$")
+
+        /** The id an English name gives: lower case, no accents, no apostrophes, words joined by hyphens. */
+        fun slugOf(name: String): String =
+            java.text.Normalizer.normalize(name.replace("’", "").replace("'", "").lowercase(), java.text.Normalizer.Form.NFD)
+                .replace(Regex("\\p{Mn}+"), "").replace("&", " and ").replace(Regex("[^a-z0-9]+"), "-").trim('-')
+
         private val json = Json { ignoreUnknownKeys = true }
         /** A trailing "(Botticelli)" on a stored name. */
         private val NAME_SUFFIX = Regex("""\s*\([^)]*\)\s*$""")
@@ -176,6 +199,9 @@ class KnowledgeBase(
                     .map { m -> m.copy(subjectId = target(mediaSubjects[m.path] ?: m.subjectId)) }
                     .filter { it.subjectId !in dropped && it.path !in puzzleImages && it.path !in excluded },
                 definitions = definitions(read).filter { it.id !in dropped }.map { it.copy(id = target(it.id)) },
+                hooks = optionalList(read, "hooks.json", KbHook.serializer(), loadProblems).map { h ->
+                    h.copy(about = h.about.filter { it !in dropped }.map(::target))
+                },
                 titleGroups = titleGroups(read).map { g ->
                     g.copy(members = g.members.filter { it !in dropped }.map(::target), intruders = g.intruders.filter { it !in dropped }.map(::target))
                 },

@@ -41,7 +41,7 @@ class DistractorTraitsTest {
         assertTrue(kb.traits.size > 1000)
         assertEquals(emptyList<String>(), kb.traits.map { it.id }.filter { it !in kb.entitiesById })
         assertEquals("f", kb.traitsById.getValue("marie-antoinette").gender)
-        assertEquals("monstre", kb.traitsById.getValue("minotaure").role)
+        assertEquals("monstre", kb.traitsById.getValue("minotaur").role)
         assertEquals("europe", kb.traitsById.getValue("liffey").region)
     }
 
@@ -89,13 +89,13 @@ class DistractorTraitsTest {
     fun anOddOneOutAmongCountriesComesFromANeighbouringContinent() {
         val odd = generator.generateAll(Random(3)).first { it.prompt == "Lequel de ces pays ne se trouve pas en Amérique du Nord ?" }
         val intruder = kb.entities.first { generator.plainName(it) == odd.answer && kb.traitsById[it.id]?.region != null }
-        assertEquals("lamerique-du-sud", kb.traitsById.getValue(intruder.id).region)
+        assertEquals("south-america", kb.traitsById.getValue(intruder.id).region)
     }
 
     @Test
     fun aCharacterQuestionSaysWhichWorkTheCharacterComesFrom() {
         val all = generator.generateAll(Random(3))
-        val asked = all.single { it.id == "gen:born_in:bachir-lazhar:lalgerie::→ cible" }
+        val asked = all.single { it.id == "gen:born_in:bachir-lazhar:algeria::→ cible" }
         assertEquals("Bachir Lazhar est un personnage de « Monsieur Lazhar ».", asked.reveal)
         // ... and nobody is asked which character appears in the work whose title is in the answer.
         assertTrue(all.none { it.fact?.predicate == "appears_in" && it.fact?.subjectId == "bachir-lazhar" })

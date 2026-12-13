@@ -9,7 +9,7 @@
    "height": 666,
    "regions": [
     {
-     "id": "lalgerie",
+     "id": "algeria",
      "name": "Algérie",
      "det": "l’Algérie",
      "a": "à l’Algérie",
@@ -19,12 +19,12 @@
      "island": false,
      "subregion": "d’Afrique du Nord",
      "neighbours": [
-      "libye",
+      "libya",
       "mali",
-      "maroc",
-      "mauritanie",
+      "morocco",
+      "mauritania",
       "niger",
-      "tunisie"
+      "tunisia"
      ],
      "towards": {},
      "centre": [
@@ -38,7 +38,7 @@
      "tiny": false
     },
     {
-     "id": "legypte",
+     "id": "egypt",
      "name": "Égypte",
      "det": "l’Égypte",
      "a": "à l’Égypte",
@@ -49,12 +49,12 @@
      "subregion": "d’Afrique du Nord",
      "neighbours": [
       "israel",
-      "libye",
-      "soudan"
+      "libya",
+      "sudan"
      ],
      "towards": {
-      "sud": "soudan",
-      "ouest": "libye"
+      "sud": "sudan",
+      "ouest": "libya"
      },
      "centre": [
       503,
@@ -67,7 +67,7 @@
      "tiny": false
     },
     {
-     "id": "libye",
+     "id": "libya",
      "name": "Libye",
      "det": "la Libye",
      "a": "à la Libye",
@@ -77,12 +77,12 @@
      "island": false,
      "subregion": "d’Afrique du Nord",
      "neighbours": [
-      "lalgerie",
-      "legypte",
+      "algeria",
+      "egypt",
       "niger",
-      "soudan",
-      "tchad",
-      "tunisie"
+      "sudan",
+      "chad",
+      "tunisia"
      ],
      "towards": {},
      "centre": [
@@ -96,7 +96,7 @@
      "tiny": false
     },
     {
-     "id": "maroc",
+     "id": "morocco",
      "name": "Maroc",
      "det": "le Maroc",
      "a": "au Maroc",
@@ -106,7 +106,7 @@
      "island": false,
      "subregion": "d’Afrique du Nord",
      "neighbours": [
-      "lalgerie"
+      "algeria"
      ],
      "towards": {},
      "centre": [
@@ -120,7 +120,7 @@
      "tiny": false
     },
     {
-     "id": "tunisie",
+     "id": "tunisia",
      "name": "Tunisie",
      "det": "la Tunisie",
      "a": "à la Tunisie",
@@ -130,8 +130,8 @@
      "island": false,
      "subregion": "d’Afrique du Nord",
      "neighbours": [
-      "lalgerie",
-      "libye"
+      "algeria",
+      "libya"
      ],
      "towards": {},
      "centre": [
@@ -183,7 +183,7 @@
      "subregion": "d’Afrique de l’Ouest",
      "neighbours": [
       "benin",
-      "cote-d-ivoire",
+      "ivory-coast",
       "ghana",
       "mali",
       "niger",
@@ -201,7 +201,7 @@
      "tiny": false
     },
     {
-     "id": "cap-vert",
+     "id": "cape-verde",
      "name": "Cap-Vert",
      "det": "le Cap-Vert",
      "a": "au Cap-Vert",
@@ -223,7 +223,7 @@
      "tiny": true
     },
     {
-     "id": "cote-d-ivoire",
+     "id": "ivory-coast",
      "name": "Côte d’Ivoire",
      "det": "la Côte d’Ivoire",
      "a": "à la Côte d’Ivoire",
@@ -235,7 +235,7 @@
      "neighbours": [
       "burkina-faso",
       "ghana",
-      "guinee",
+      "guinea",
       "liberia",
       "mali"
      ],
@@ -251,7 +251,7 @@
      "tiny": false
     },
     {
-     "id": "gambie",
+     "id": "the-gambia",
      "name": "Gambie",
      "det": "la Gambie",
      "a": "à la Gambie",
@@ -286,13 +286,13 @@
      "subregion": "d’Afrique de l’Ouest",
      "neighbours": [
       "burkina-faso",
-      "cote-d-ivoire",
+      "ivory-coast",
       "togo"
      ],
      "towards": {
       "nord": "burkina-faso",
       "est": "togo",
-      "ouest": "cote-d-ivoire"
+      "ouest": "ivory-coast"
      },
      "centre": [
       223,
@@ -305,7 +305,7 @@
      "tiny": false
     },
     {
-     "id": "guinee",
+     "id": "guinea",
      "name": "Guinée",
      "det": "la Guinée",
      "a": "à la Guinée",
@@ -315,8 +315,8 @@
      "island": false,
      "subregion": "d’Afrique de l’Ouest",
      "neighbours": [
-      "cote-d-ivoire",
-      "guinee-bissau",
+      "ivory-coast",
+      "guinea-bissau",
       "liberia",
       "mali",
       "senegal",
@@ -334,7 +334,7 @@
      "tiny": false
     },
     {
-     "id": "guinee-bissau",
+     "id": "guinea-bissau",
      "name": "Guinée-Bissau",
      "det": "la Guinée-Bissau",
      "a": "à la Guinée-Bissau",
@@ -344,7 +344,7 @@
      "island": false,
      "subregion": "d’Afrique de l’Ouest",
      "neighbours": [
-      "guinee",
+      "guinea",
       "senegal"
      ],
      "towards": {},
@@ -369,12 +369,12 @@
      "island": false,
      "subregion": "d’Afrique de l’Ouest",
      "neighbours": [
-      "cote-d-ivoire",
-      "guinee",
+      "ivory-coast",
+      "guinea",
       "sierra-leone"
      ],
      "towards": {
-      "est": "cote-d-ivoire"
+      "est": "ivory-coast"
      },
      "centre": [
       150,
@@ -398,10 +398,10 @@
      "subregion": "d’Afrique de l’Ouest",
      "neighbours": [
       "burkina-faso",
-      "cote-d-ivoire",
-      "guinee",
-      "lalgerie",
-      "mauritanie",
+      "ivory-coast",
+      "guinea",
+      "algeria",
+      "mauritania",
       "niger",
       "senegal"
      ],
@@ -417,7 +417,7 @@
      "tiny": false
     },
     {
-     "id": "mauritanie",
+     "id": "mauritania",
      "name": "Mauritanie",
      "det": "la Mauritanie",
      "a": "à la Mauritanie",
@@ -427,7 +427,7 @@
      "island": false,
      "subregion": "d’Afrique de l’Ouest",
      "neighbours": [
-      "lalgerie",
+      "algeria",
       "mali",
       "senegal"
      ],
@@ -455,11 +455,11 @@
      "neighbours": [
       "benin",
       "burkina-faso",
-      "lalgerie",
-      "libye",
+      "algeria",
+      "libya",
       "mali",
       "nigeria",
-      "tchad"
+      "chad"
      ],
      "towards": {},
      "centre": [
@@ -484,9 +484,9 @@
      "subregion": "d’Afrique de l’Ouest",
      "neighbours": [
       "benin",
-      "cameroun",
+      "cameroon",
       "niger",
-      "tchad"
+      "chad"
      ],
      "towards": {
       "ouest": "benin"
@@ -512,11 +512,11 @@
      "island": false,
      "subregion": "d’Afrique de l’Ouest",
      "neighbours": [
-      "gambie",
-      "guinee",
-      "guinee-bissau",
+      "the-gambia",
+      "guinea",
+      "guinea-bissau",
       "mali",
-      "mauritanie"
+      "mauritania"
      ],
      "towards": {},
      "centre": [
@@ -540,7 +540,7 @@
      "island": false,
      "subregion": "d’Afrique de l’Ouest",
      "neighbours": [
-      "guinee",
+      "guinea",
       "liberia"
      ],
      "towards": {},
@@ -581,7 +581,7 @@
      "tiny": false
     },
     {
-     "id": "cameroun",
+     "id": "cameroon",
      "name": "Cameroun",
      "det": "le Cameroun",
      "a": "au Cameroun",
@@ -592,11 +592,11 @@
      "subregion": "d’Afrique centrale",
      "neighbours": [
       "gabon",
-      "guinee-equatoriale",
+      "equatorial-guinea",
       "nigeria",
-      "republique-centrafricaine",
-      "republique-du-congo",
-      "tchad"
+      "central-african-republic",
+      "republic-of-the-congo",
+      "chad"
      ],
      "towards": {},
      "centre": [
@@ -610,7 +610,7 @@
      "tiny": false
     },
     {
-     "id": "republique-centrafricaine",
+     "id": "central-african-republic",
      "name": "République centrafricaine",
      "det": "la République centrafricaine",
      "a": "à la République centrafricaine",
@@ -620,12 +620,12 @@
      "island": false,
      "subregion": "d’Afrique centrale",
      "neighbours": [
-      "cameroun",
-      "republique-democratique-du-congo",
-      "republique-du-congo",
-      "soudan",
-      "soudan-du-sud",
-      "tchad"
+      "cameroon",
+      "democratic-republic-of-the-congo",
+      "republic-of-the-congo",
+      "sudan",
+      "south-sudan",
+      "chad"
      ],
      "towards": {},
      "centre": [
@@ -639,7 +639,7 @@
      "tiny": false
     },
     {
-     "id": "tchad",
+     "id": "chad",
      "name": "Tchad",
      "det": "le Tchad",
      "a": "au Tchad",
@@ -649,16 +649,16 @@
      "island": false,
      "subregion": "d’Afrique centrale",
      "neighbours": [
-      "cameroun",
-      "libye",
+      "cameroon",
+      "libya",
       "niger",
       "nigeria",
-      "republique-centrafricaine",
-      "soudan"
+      "central-african-republic",
+      "sudan"
      ],
      "towards": {
-      "nord": "libye",
-      "est": "soudan"
+      "nord": "libya",
+      "est": "sudan"
      },
      "centre": [
       402,
@@ -671,7 +671,7 @@
      "tiny": false
     },
     {
-     "id": "republique-du-congo",
+     "id": "republic-of-the-congo",
      "name": "République du Congo",
      "det": "la République du Congo",
      "a": "à la République du Congo",
@@ -682,10 +682,10 @@
      "subregion": "d’Afrique centrale",
      "neighbours": [
       "angola",
-      "cameroun",
+      "cameroon",
       "gabon",
-      "republique-centrafricaine",
-      "republique-democratique-du-congo"
+      "central-african-republic",
+      "democratic-republic-of-the-congo"
      ],
      "towards": {
       "sud": "angola"
@@ -701,7 +701,7 @@
      "tiny": false
     },
     {
-     "id": "republique-democratique-du-congo",
+     "id": "democratic-republic-of-the-congo",
      "name": "République démocratique du Congo",
      "det": "la République démocratique du Congo",
      "a": "à la République démocratique du Congo",
@@ -713,13 +713,13 @@
      "neighbours": [
       "angola",
       "burundi",
-      "ouganda",
-      "republique-centrafricaine",
-      "republique-du-congo",
+      "uganda",
+      "central-african-republic",
+      "republic-of-the-congo",
       "rwanda",
-      "soudan-du-sud",
-      "tanzanie",
-      "zambie"
+      "south-sudan",
+      "tanzania",
+      "zambia"
      ],
      "towards": {},
      "centre": [
@@ -733,7 +733,7 @@
      "tiny": false
     },
     {
-     "id": "guinee-equatoriale",
+     "id": "equatorial-guinea",
      "name": "Guinée équatoriale",
      "det": "la Guinée équatoriale",
      "a": "à la Guinée équatoriale",
@@ -743,7 +743,7 @@
      "island": false,
      "subregion": "d’Afrique centrale",
      "neighbours": [
-      "cameroun",
+      "cameroon",
       "gabon"
      ],
      "towards": {},
@@ -768,12 +768,12 @@
      "island": false,
      "subregion": "d’Afrique centrale",
      "neighbours": [
-      "cameroun",
-      "guinee-equatoriale",
-      "republique-du-congo"
+      "cameroon",
+      "equatorial-guinea",
+      "republic-of-the-congo"
      ],
      "towards": {
-      "est": "republique-du-congo"
+      "est": "republic-of-the-congo"
      },
      "centre": [
       340,
@@ -786,7 +786,7 @@
      "tiny": false
     },
     {
-     "id": "sao-tome-et-principe",
+     "id": "sao-tome-and-principe",
      "name": "Sao Tomé-et-Principe",
      "det": "Sao Tomé-et-Principe",
      "a": "à Sao Tomé-et-Principe",
@@ -818,14 +818,14 @@
      "island": false,
      "subregion": "d’Afrique de l’Est",
      "neighbours": [
-      "republique-democratique-du-congo",
+      "democratic-republic-of-the-congo",
       "rwanda",
-      "tanzanie"
+      "tanzania"
      ],
      "towards": {
       "nord": "rwanda",
-      "est": "tanzanie",
-      "ouest": "republique-democratique-du-congo"
+      "est": "tanzania",
+      "ouest": "democratic-republic-of-the-congo"
      },
      "centre": [
       503,
@@ -848,9 +848,9 @@
      "island": false,
      "subregion": "d’Afrique de l’Est",
      "neighbours": [
-      "erythree",
-      "ethiopie",
-      "somalie"
+      "eritrea",
+      "ethiopia",
+      "somalia"
      ],
      "towards": {},
      "centre": [
@@ -864,7 +864,7 @@
      "tiny": false
     },
     {
-     "id": "erythree",
+     "id": "eritrea",
      "name": "Érythrée",
      "det": "l’Érythrée",
      "a": "à l’Érythrée",
@@ -875,8 +875,8 @@
      "subregion": "d’Afrique de l’Est",
      "neighbours": [
       "djibouti",
-      "ethiopie",
-      "soudan"
+      "ethiopia",
+      "sudan"
      ],
      "towards": {},
      "centre": [
@@ -890,7 +890,7 @@
      "tiny": false
     },
     {
-     "id": "ethiopie",
+     "id": "ethiopia",
      "name": "Éthiopie",
      "det": "l’Éthiopie",
      "a": "à l’Éthiopie",
@@ -901,11 +901,11 @@
      "subregion": "d’Afrique de l’Est",
      "neighbours": [
       "djibouti",
-      "erythree",
+      "eritrea",
       "kenya",
-      "somalie",
-      "soudan",
-      "soudan-du-sud"
+      "somalia",
+      "sudan",
+      "south-sudan"
      ],
      "towards": {},
      "centre": [
@@ -929,15 +929,15 @@
      "island": false,
      "subregion": "d’Afrique de l’Est",
      "neighbours": [
-      "ethiopie",
-      "ouganda",
-      "somalie",
-      "soudan-du-sud",
-      "tanzanie"
+      "ethiopia",
+      "uganda",
+      "somalia",
+      "south-sudan",
+      "tanzania"
      ],
      "towards": {
-      "est": "somalie",
-      "sud": "tanzanie"
+      "est": "somalia",
+      "sud": "tanzania"
      },
      "centre": [
       574,
@@ -961,12 +961,12 @@
      "subregion": "d’Afrique de l’Est",
      "neighbours": [
       "burundi",
-      "ouganda",
-      "republique-democratique-du-congo",
-      "tanzanie"
+      "uganda",
+      "democratic-republic-of-the-congo",
+      "tanzania"
      ],
      "towards": {
-      "ouest": "republique-democratique-du-congo"
+      "ouest": "democratic-republic-of-the-congo"
      },
      "centre": [
       503,
@@ -979,7 +979,7 @@
      "tiny": false
     },
     {
-     "id": "soudan-du-sud",
+     "id": "south-sudan",
      "name": "Soudan du Sud",
      "det": "le Soudan du Sud",
      "a": "au Soudan du Sud",
@@ -989,15 +989,15 @@
      "island": false,
      "subregion": "d’Afrique de l’Est",
      "neighbours": [
-      "ethiopie",
+      "ethiopia",
       "kenya",
-      "ouganda",
-      "republique-centrafricaine",
-      "republique-democratique-du-congo",
-      "soudan"
+      "uganda",
+      "central-african-republic",
+      "democratic-republic-of-the-congo",
+      "sudan"
      ],
      "towards": {
-      "nord": "soudan"
+      "nord": "sudan"
      },
      "centre": [
       506,
@@ -1010,7 +1010,7 @@
      "tiny": false
     },
     {
-     "id": "somalie",
+     "id": "somalia",
      "name": "Somalie",
      "det": "la Somalie",
      "a": "à la Somalie",
@@ -1021,7 +1021,7 @@
      "subregion": "d’Afrique de l’Est",
      "neighbours": [
       "djibouti",
-      "ethiopie",
+      "ethiopia",
       "kenya"
      ],
      "towards": {},
@@ -1036,7 +1036,7 @@
      "tiny": false
     },
     {
-     "id": "soudan",
+     "id": "sudan",
      "name": "Soudan",
      "det": "le Soudan",
      "a": "au Soudan",
@@ -1046,13 +1046,13 @@
      "island": false,
      "subregion": "d’Afrique du Nord",
      "neighbours": [
-      "erythree",
-      "ethiopie",
-      "legypte",
-      "libye",
-      "republique-centrafricaine",
-      "soudan-du-sud",
-      "tchad"
+      "eritrea",
+      "ethiopia",
+      "egypt",
+      "libya",
+      "central-african-republic",
+      "south-sudan",
+      "chad"
      ],
      "towards": {},
      "centre": [
@@ -1066,7 +1066,7 @@
      "tiny": false
     },
     {
-     "id": "tanzanie",
+     "id": "tanzania",
      "name": "Tanzanie",
      "det": "la Tanzanie",
      "a": "à la Tanzanie",
@@ -1080,10 +1080,10 @@
       "kenya",
       "malawi",
       "mozambique",
-      "ouganda",
-      "republique-democratique-du-congo",
+      "uganda",
+      "democratic-republic-of-the-congo",
       "rwanda",
-      "zambie"
+      "zambia"
      ],
      "towards": {},
      "centre": [
@@ -1097,7 +1097,7 @@
      "tiny": false
     },
     {
-     "id": "ouganda",
+     "id": "uganda",
      "name": "Ouganda",
      "det": "l’Ouganda",
      "a": "à l’Ouganda",
@@ -1108,13 +1108,13 @@
      "subregion": "d’Afrique de l’Est",
      "neighbours": [
       "kenya",
-      "republique-democratique-du-congo",
+      "democratic-republic-of-the-congo",
       "rwanda",
-      "soudan-du-sud",
-      "tanzanie"
+      "south-sudan",
+      "tanzania"
      ],
      "towards": {
-      "nord": "soudan-du-sud",
+      "nord": "south-sudan",
       "est": "kenya"
      },
      "centre": [
@@ -1138,13 +1138,13 @@
      "island": false,
      "subregion": "d’Afrique australe",
      "neighbours": [
-      "namibie",
-      "republique-democratique-du-congo",
-      "republique-du-congo",
-      "zambie"
+      "namibia",
+      "democratic-republic-of-the-congo",
+      "republic-of-the-congo",
+      "zambia"
      ],
      "towards": {
-      "sud": "namibie"
+      "sud": "namibia"
      },
      "centre": [
       392,
@@ -1167,13 +1167,13 @@
      "island": false,
      "subregion": "d’Afrique australe",
      "neighbours": [
-      "afrique-du-sud",
-      "namibie",
+      "south-africa",
+      "namibia",
       "zimbabwe"
      ],
      "towards": {
       "est": "zimbabwe",
-      "sud": "afrique-du-sud"
+      "sud": "south-africa"
      },
      "centre": [
       448,
@@ -1218,7 +1218,7 @@
      "island": false,
      "subregion": "d’Afrique australe",
      "neighbours": [
-      "afrique-du-sud",
+      "south-africa",
       "mozambique"
      ],
      "towards": {},
@@ -1243,7 +1243,7 @@
      "island": false,
      "subregion": "d’Afrique australe",
      "neighbours": [
-      "afrique-du-sud"
+      "south-africa"
      ],
      "towards": {},
      "centre": [
@@ -1290,8 +1290,8 @@
      "subregion": "d’Afrique australe",
      "neighbours": [
       "mozambique",
-      "tanzanie",
-      "zambie"
+      "tanzania",
+      "zambia"
      ],
      "towards": {},
      "centre": [
@@ -1305,7 +1305,7 @@
      "tiny": false
     },
     {
-     "id": "maurice",
+     "id": "mauritius",
      "name": "Maurice",
      "det": "Maurice",
      "a": "à Maurice",
@@ -1337,11 +1337,11 @@
      "island": false,
      "subregion": "d’Afrique australe",
      "neighbours": [
-      "afrique-du-sud",
+      "south-africa",
       "eswatini",
       "malawi",
-      "tanzanie",
-      "zambie",
+      "tanzania",
+      "zambia",
       "zimbabwe"
      ],
      "towards": {},
@@ -1356,7 +1356,7 @@
      "tiny": false
     },
     {
-     "id": "namibie",
+     "id": "namibia",
      "name": "Namibie",
      "det": "la Namibie",
      "a": "à la Namibie",
@@ -1366,10 +1366,10 @@
      "island": false,
      "subregion": "d’Afrique australe",
      "neighbours": [
-      "afrique-du-sud",
+      "south-africa",
       "angola",
       "botswana",
-      "zambie"
+      "zambia"
      ],
      "towards": {},
      "centre": [
@@ -1405,7 +1405,7 @@
      "tiny": true
     },
     {
-     "id": "afrique-du-sud",
+     "id": "south-africa",
      "name": "Afrique du Sud",
      "det": "l’Afrique du Sud",
      "a": "à l’Afrique du Sud",
@@ -1419,7 +1419,7 @@
       "eswatini",
       "lesotho",
       "mozambique",
-      "namibie",
+      "namibia",
       "zimbabwe"
      ],
      "towards": {},
@@ -1434,7 +1434,7 @@
      "tiny": false
     },
     {
-     "id": "zambie",
+     "id": "zambia",
      "name": "Zambie",
      "det": "la Zambie",
      "a": "à la Zambie",
@@ -1447,9 +1447,9 @@
       "angola",
       "malawi",
       "mozambique",
-      "namibie",
-      "republique-democratique-du-congo",
-      "tanzanie",
+      "namibia",
+      "democratic-republic-of-the-congo",
+      "tanzania",
       "zimbabwe"
      ],
      "towards": {},
@@ -1474,10 +1474,10 @@
      "island": false,
      "subregion": "d’Afrique australe",
      "neighbours": [
-      "afrique-du-sud",
+      "south-africa",
       "botswana",
       "mozambique",
-      "zambie"
+      "zambia"
      ],
      "towards": {
       "est": "mozambique"
@@ -1503,7 +1503,7 @@
    "height": 429,
    "regions": [
     {
-     "id": "albanie",
+     "id": "albania",
      "name": "Albanie",
      "det": "l’Albanie",
      "a": "à l’Albanie",
@@ -1513,8 +1513,8 @@
      "island": false,
      "subregion": "d’Europe du Sud",
      "neighbours": [
-      "grece",
-      "macedoine-du-nord",
+      "greece",
+      "north-macedonia",
       "montenegro"
      ],
      "towards": {},
@@ -1529,7 +1529,7 @@
      "tiny": false
     },
     {
-     "id": "andorre",
+     "id": "andorra",
      "name": "Andorre",
      "det": "Andorre",
      "a": "à Andorre",
@@ -1539,8 +1539,8 @@
      "island": false,
      "subregion": "d’Europe du Sud",
      "neighbours": [
-      "espagne",
-      "la-france"
+      "spain",
+      "france"
      ],
      "towards": {},
      "centre": [
@@ -1554,7 +1554,7 @@
      "tiny": true
     },
     {
-     "id": "autriche",
+     "id": "austria",
      "name": "Autriche",
      "det": "l’Autriche",
      "a": "à l’Autriche",
@@ -1564,14 +1564,14 @@
      "island": false,
      "subregion": "d’Europe centrale",
      "neighbours": [
-      "allemagne",
-      "hongrie",
-      "italie",
+      "germany",
+      "hungary",
+      "italy",
       "liechtenstein",
-      "slovaquie",
-      "slovenie",
-      "suisse",
-      "tchequie"
+      "slovakia",
+      "slovenia",
+      "switzerland",
+      "czechia"
      ],
      "towards": {},
      "centre": [
@@ -1585,7 +1585,7 @@
      "tiny": false
     },
     {
-     "id": "bielorussie",
+     "id": "belarus",
      "name": "Biélorussie",
      "det": "la Biélorussie",
      "a": "à la Biélorussie",
@@ -1595,10 +1595,10 @@
      "island": false,
      "subregion": "d’Europe de l’Est",
      "neighbours": [
-      "la-russie",
-      "lettonie",
-      "lituanie",
-      "pologne",
+      "russia",
+      "latvia",
+      "lithuania",
+      "poland",
       "ukraine"
      ],
      "towards": {
@@ -1615,7 +1615,7 @@
      "tiny": false
     },
     {
-     "id": "belgique",
+     "id": "belgium",
      "name": "Belgique",
      "det": "la Belgique",
      "a": "à la Belgique",
@@ -1625,13 +1625,13 @@
      "island": false,
      "subregion": "d’Europe de l’Ouest",
      "neighbours": [
-      "allemagne",
-      "la-france",
+      "germany",
+      "france",
       "luxembourg",
-      "pays-bas"
+      "netherlands"
      ],
      "towards": {
-      "nord": "pays-bas"
+      "nord": "netherlands"
      },
      "centre": [
       198,
@@ -1644,7 +1644,7 @@
      "tiny": false
     },
     {
-     "id": "bosnie-herzegovine",
+     "id": "bosnia-and-herzegovina",
      "name": "Bosnie-Herzégovine",
      "det": "la Bosnie-Herzégovine",
      "a": "à la Bosnie-Herzégovine",
@@ -1654,9 +1654,9 @@
      "island": false,
      "subregion": "d’Europe du Sud",
      "neighbours": [
-      "croatie",
+      "croatia",
       "montenegro",
-      "serbie"
+      "serbia"
      ],
      "towards": {
       "sud": "montenegro"
@@ -1672,7 +1672,7 @@
      "tiny": false
     },
     {
-     "id": "bulgarie",
+     "id": "bulgaria",
      "name": "Bulgarie",
      "det": "la Bulgarie",
      "a": "à la Bulgarie",
@@ -1682,11 +1682,11 @@
      "island": false,
      "subregion": "d’Europe de l’Est",
      "neighbours": [
-      "grece",
-      "macedoine-du-nord",
-      "roumanie",
-      "serbie",
-      "turquie"
+      "greece",
+      "north-macedonia",
+      "romania",
+      "serbia",
+      "turkey"
      ],
      "towards": {},
      "centre": [
@@ -1700,7 +1700,7 @@
      "tiny": false
     },
     {
-     "id": "croatie",
+     "id": "croatia",
      "name": "Croatie",
      "det": "la Croatie",
      "a": "à la Croatie",
@@ -1710,11 +1710,11 @@
      "island": false,
      "subregion": "d’Europe du Sud",
      "neighbours": [
-      "bosnie-herzegovine",
-      "hongrie",
+      "bosnia-and-herzegovina",
+      "hungary",
       "montenegro",
-      "serbie",
-      "slovenie"
+      "serbia",
+      "slovenia"
      ],
      "towards": {},
      "centre": [
@@ -1728,7 +1728,7 @@
      "tiny": false
     },
     {
-     "id": "tchequie",
+     "id": "czechia",
      "name": "Tchéquie",
      "det": "la Tchéquie",
      "a": "à la Tchéquie",
@@ -1738,13 +1738,13 @@
      "island": false,
      "subregion": "d’Europe centrale",
      "neighbours": [
-      "allemagne",
-      "autriche",
-      "pologne",
-      "slovaquie"
+      "germany",
+      "austria",
+      "poland",
+      "slovakia"
      ],
      "towards": {
-      "ouest": "allemagne"
+      "ouest": "germany"
      },
      "centre": [
       270,
@@ -1757,7 +1757,7 @@
      "tiny": false
     },
     {
-     "id": "danemark",
+     "id": "denmark",
      "name": "Danemark",
      "det": "le Danemark",
      "a": "au Danemark",
@@ -1767,7 +1767,7 @@
      "island": false,
      "subregion": "d’Europe du Nord",
      "neighbours": [
-      "allemagne"
+      "germany"
      ],
      "towards": {},
      "centre": [
@@ -1781,7 +1781,7 @@
      "tiny": false
     },
     {
-     "id": "estonie",
+     "id": "estonia",
      "name": "Estonie",
      "det": "l’Estonie",
      "a": "à l’Estonie",
@@ -1791,8 +1791,8 @@
      "island": false,
      "subregion": "d’Europe du Nord",
      "neighbours": [
-      "la-russie",
-      "lettonie"
+      "russia",
+      "latvia"
      ],
      "towards": {},
      "centre": [
@@ -1806,7 +1806,7 @@
      "tiny": false
     },
     {
-     "id": "finlande",
+     "id": "finland",
      "name": "Finlande",
      "det": "la Finlande",
      "a": "à la Finlande",
@@ -1816,12 +1816,12 @@
      "island": false,
      "subregion": "d’Europe du Nord",
      "neighbours": [
-      "la-russie",
-      "norvege",
-      "suede"
+      "russia",
+      "norway",
+      "sweden"
      ],
      "towards": {
-      "est": "la-russie"
+      "est": "russia"
      },
      "centre": [
       343,
@@ -1834,7 +1834,7 @@
      "tiny": false
     },
     {
-     "id": "la-france",
+     "id": "france",
      "name": "France",
      "det": "la France",
      "a": "à la France",
@@ -1844,15 +1844,15 @@
      "island": false,
      "subregion": "d’Europe de l’Ouest",
      "neighbours": [
-      "allemagne",
-      "andorre",
-      "belgique",
-      "bresil",
-      "espagne",
-      "italie",
+      "germany",
+      "andorra",
+      "belgium",
+      "brazil",
+      "spain",
+      "italy",
       "luxembourg",
       "monaco",
-      "suisse",
+      "switzerland",
       "suriname"
      ],
      "towards": {},
@@ -1867,7 +1867,7 @@
      "tiny": false
     },
     {
-     "id": "allemagne",
+     "id": "germany",
      "name": "Allemagne",
      "det": "l’Allemagne",
      "a": "à l’Allemagne",
@@ -1877,15 +1877,15 @@
      "island": false,
      "subregion": "d’Europe centrale",
      "neighbours": [
-      "autriche",
-      "belgique",
-      "danemark",
-      "la-france",
+      "austria",
+      "belgium",
+      "denmark",
+      "france",
       "luxembourg",
-      "pays-bas",
-      "pologne",
-      "suisse",
-      "tchequie"
+      "netherlands",
+      "poland",
+      "switzerland",
+      "czechia"
      ],
      "towards": {},
      "centre": [
@@ -1899,7 +1899,7 @@
      "tiny": false
     },
     {
-     "id": "grece",
+     "id": "greece",
      "name": "Grèce",
      "det": "la Grèce",
      "a": "à la Grèce",
@@ -1909,10 +1909,10 @@
      "island": false,
      "subregion": "d’Europe du Sud",
      "neighbours": [
-      "albanie",
-      "bulgarie",
-      "macedoine-du-nord",
-      "turquie"
+      "albania",
+      "bulgaria",
+      "north-macedonia",
+      "turkey"
      ],
      "towards": {},
      "centre": [
@@ -1926,7 +1926,7 @@
      "tiny": false
     },
     {
-     "id": "hongrie",
+     "id": "hungary",
      "name": "Hongrie",
      "det": "la Hongrie",
      "a": "à la Hongrie",
@@ -1936,16 +1936,16 @@
      "island": false,
      "subregion": "d’Europe centrale",
      "neighbours": [
-      "autriche",
-      "croatie",
-      "roumanie",
-      "serbie",
-      "slovaquie",
-      "slovenie",
+      "austria",
+      "croatia",
+      "romania",
+      "serbia",
+      "slovakia",
+      "slovenia",
       "ukraine"
      ],
      "towards": {
-      "nord": "slovaquie"
+      "nord": "slovakia"
      },
      "centre": [
       297,
@@ -1958,7 +1958,7 @@
      "tiny": false
     },
     {
-     "id": "islande",
+     "id": "iceland",
      "name": "Islande",
      "det": "l’Islande",
      "a": "à l’Islande",
@@ -1980,7 +1980,7 @@
      "tiny": false
     },
     {
-     "id": "irlande",
+     "id": "ireland",
      "name": "Irlande",
      "det": "l’Irlande",
      "a": "à l’Irlande",
@@ -1990,7 +1990,7 @@
      "island": true,
      "subregion": "d’Europe de l’Ouest",
      "neighbours": [
-      "royaume-uni"
+      "united-kingdom"
      ],
      "towards": {},
      "centre": [
@@ -2004,7 +2004,7 @@
      "tiny": false
     },
     {
-     "id": "italie",
+     "id": "italy",
      "name": "Italie",
      "det": "l’Italie",
      "a": "à l’Italie",
@@ -2014,15 +2014,15 @@
      "island": false,
      "subregion": "d’Europe du Sud",
      "neighbours": [
-      "autriche",
-      "cite-du-vatican-country",
-      "la-france",
-      "saint-marin",
-      "slovenie",
-      "suisse"
+      "austria",
+      "vatican-city",
+      "france",
+      "san-marino",
+      "slovenia",
+      "switzerland"
      ],
      "towards": {
-      "sud": "cite-du-vatican-country"
+      "sud": "vatican-city"
      },
      "centre": [
       249,
@@ -2035,7 +2035,7 @@
      "tiny": false
     },
     {
-     "id": "lettonie",
+     "id": "latvia",
      "name": "Lettonie",
      "det": "la Lettonie",
      "a": "à la Lettonie",
@@ -2045,13 +2045,13 @@
      "island": false,
      "subregion": "d’Europe du Nord",
      "neighbours": [
-      "bielorussie",
-      "estonie",
-      "la-russie",
-      "lituanie"
+      "belarus",
+      "estonia",
+      "russia",
+      "lithuania"
      ],
      "towards": {
-      "nord": "estonie"
+      "nord": "estonia"
      },
      "centre": [
       334,
@@ -2074,8 +2074,8 @@
      "island": false,
      "subregion": "d’Europe centrale",
      "neighbours": [
-      "autriche",
-      "suisse"
+      "austria",
+      "switzerland"
      ],
      "towards": {},
      "centre": [
@@ -2089,7 +2089,7 @@
      "tiny": true
     },
     {
-     "id": "lituanie",
+     "id": "lithuania",
      "name": "Lituanie",
      "det": "la Lituanie",
      "a": "à la Lituanie",
@@ -2099,13 +2099,13 @@
      "island": false,
      "subregion": "d’Europe du Nord",
      "neighbours": [
-      "bielorussie",
-      "la-russie",
-      "lettonie",
-      "pologne"
+      "belarus",
+      "russia",
+      "latvia",
+      "poland"
      ],
      "towards": {
-      "nord": "lettonie"
+      "nord": "latvia"
      },
      "centre": [
       327,
@@ -2128,13 +2128,13 @@
      "island": false,
      "subregion": "d’Europe de l’Ouest",
      "neighbours": [
-      "allemagne",
-      "belgique",
-      "la-france"
+      "germany",
+      "belgium",
+      "france"
      ],
      "towards": {
-      "est": "allemagne",
-      "sud": "la-france"
+      "est": "germany",
+      "sud": "france"
      },
      "centre": [
       208,
@@ -2147,7 +2147,7 @@
      "tiny": true
     },
     {
-     "id": "macedoine-du-nord",
+     "id": "north-macedonia",
      "name": "Macédoine du Nord",
      "det": "la Macédoine du Nord",
      "a": "à la Macédoine du Nord",
@@ -2157,14 +2157,14 @@
      "island": false,
      "subregion": "d’Europe du Sud",
      "neighbours": [
-      "albanie",
-      "bulgarie",
-      "grece",
-      "serbie"
+      "albania",
+      "bulgaria",
+      "greece",
+      "serbia"
      ],
      "towards": {
-      "est": "bulgarie",
-      "ouest": "albanie"
+      "est": "bulgaria",
+      "ouest": "albania"
      },
      "centre": [
       313,
@@ -2177,7 +2177,7 @@
      "tiny": false
     },
     {
-     "id": "malte",
+     "id": "malta",
      "name": "Malte",
      "det": "Malte",
      "a": "à Malte",
@@ -2199,7 +2199,7 @@
      "tiny": true
     },
     {
-     "id": "moldavie",
+     "id": "moldova",
      "name": "Moldavie",
      "det": "la Moldavie",
      "a": "à la Moldavie",
@@ -2209,7 +2209,7 @@
      "island": false,
      "subregion": "d’Europe de l’Est",
      "neighbours": [
-      "roumanie",
+      "romania",
       "ukraine"
      ],
      "towards": {},
@@ -2234,7 +2234,7 @@
      "island": false,
      "subregion": "d’Europe de l’Ouest",
      "neighbours": [
-      "la-france"
+      "france"
      ],
      "towards": {},
      "centre": [
@@ -2258,13 +2258,13 @@
      "island": false,
      "subregion": "d’Europe du Sud",
      "neighbours": [
-      "albanie",
-      "bosnie-herzegovine",
-      "croatie",
-      "serbie"
+      "albania",
+      "bosnia-and-herzegovina",
+      "croatia",
+      "serbia"
      ],
      "towards": {
-      "sud": "albanie"
+      "sud": "albania"
      },
      "centre": [
       296,
@@ -2277,7 +2277,7 @@
      "tiny": true
     },
     {
-     "id": "pays-bas",
+     "id": "netherlands",
      "name": "Pays-Bas",
      "det": "les Pays-Bas",
      "a": "aux Pays-Bas",
@@ -2287,8 +2287,8 @@
      "island": false,
      "subregion": "d’Europe de l’Ouest",
      "neighbours": [
-      "allemagne",
-      "belgique"
+      "germany",
+      "belgium"
      ],
      "towards": {},
      "centre": [
@@ -2302,7 +2302,7 @@
      "tiny": false
     },
     {
-     "id": "norvege",
+     "id": "norway",
      "name": "Norvège",
      "det": "la Norvège",
      "a": "à la Norvège",
@@ -2312,9 +2312,9 @@
      "island": false,
      "subregion": "d’Europe du Nord",
      "neighbours": [
-      "finlande",
-      "la-russie",
-      "suede"
+      "finland",
+      "russia",
+      "sweden"
      ],
      "towards": {},
      "centre": [
@@ -2328,7 +2328,7 @@
      "tiny": false
     },
     {
-     "id": "pologne",
+     "id": "poland",
      "name": "Pologne",
      "det": "la Pologne",
      "a": "à la Pologne",
@@ -2338,12 +2338,12 @@
      "island": false,
      "subregion": "d’Europe de l’Est",
      "neighbours": [
-      "allemagne",
-      "bielorussie",
-      "la-russie",
-      "lituanie",
-      "slovaquie",
-      "tchequie",
+      "germany",
+      "belarus",
+      "russia",
+      "lithuania",
+      "slovakia",
+      "czechia",
       "ukraine"
      ],
      "towards": {},
@@ -2368,7 +2368,7 @@
      "island": false,
      "subregion": "d’Europe du Sud",
      "neighbours": [
-      "espagne"
+      "spain"
      ],
      "towards": {},
      "centre": [
@@ -2382,7 +2382,7 @@
      "tiny": false
     },
     {
-     "id": "roumanie",
+     "id": "romania",
      "name": "Roumanie",
      "det": "la Roumanie",
      "a": "à la Roumanie",
@@ -2392,10 +2392,10 @@
      "island": false,
      "subregion": "d’Europe de l’Est",
      "neighbours": [
-      "bulgarie",
-      "hongrie",
-      "moldavie",
-      "serbie",
+      "bulgaria",
+      "hungary",
+      "moldova",
+      "serbia",
       "ukraine"
      ],
      "towards": {},
@@ -2410,7 +2410,7 @@
      "tiny": false
     },
     {
-     "id": "saint-marin",
+     "id": "san-marino",
      "name": "Saint-Marin",
      "det": "Saint-Marin",
      "a": "à Saint-Marin",
@@ -2420,7 +2420,7 @@
      "island": false,
      "subregion": "d’Europe du Sud",
      "neighbours": [
-      "italie"
+      "italy"
      ],
      "towards": {},
      "centre": [
@@ -2434,7 +2434,7 @@
      "tiny": true
     },
     {
-     "id": "serbie",
+     "id": "serbia",
      "name": "Serbie",
      "det": "la Serbie",
      "a": "à la Serbie",
@@ -2444,13 +2444,13 @@
      "island": false,
      "subregion": "d’Europe du Sud",
      "neighbours": [
-      "bosnie-herzegovine",
-      "bulgarie",
-      "croatie",
-      "hongrie",
-      "macedoine-du-nord",
+      "bosnia-and-herzegovina",
+      "bulgaria",
+      "croatia",
+      "hungary",
+      "north-macedonia",
       "montenegro",
-      "roumanie"
+      "romania"
      ],
      "towards": {},
      "centre": [
@@ -2464,7 +2464,7 @@
      "tiny": false
     },
     {
-     "id": "slovaquie",
+     "id": "slovakia",
      "name": "Slovaquie",
      "det": "la Slovaquie",
      "a": "à la Slovaquie",
@@ -2474,15 +2474,15 @@
      "island": false,
      "subregion": "d’Europe centrale",
      "neighbours": [
-      "autriche",
-      "hongrie",
-      "pologne",
-      "tchequie",
+      "austria",
+      "hungary",
+      "poland",
+      "czechia",
       "ukraine"
      ],
      "towards": {
       "est": "ukraine",
-      "sud": "hongrie"
+      "sud": "hungary"
      },
      "centre": [
       298,
@@ -2495,7 +2495,7 @@
      "tiny": false
     },
     {
-     "id": "slovenie",
+     "id": "slovenia",
      "name": "Slovénie",
      "det": "la Slovénie",
      "a": "à la Slovénie",
@@ -2505,10 +2505,10 @@
      "island": false,
      "subregion": "d’Europe centrale",
      "neighbours": [
-      "autriche",
-      "croatie",
-      "hongrie",
-      "italie"
+      "austria",
+      "croatia",
+      "hungary",
+      "italy"
      ],
      "towards": {},
      "centre": [
@@ -2522,7 +2522,7 @@
      "tiny": false
     },
     {
-     "id": "espagne",
+     "id": "spain",
      "name": "Espagne",
      "det": "l’Espagne",
      "a": "à l’Espagne",
@@ -2532,8 +2532,8 @@
      "island": false,
      "subregion": "d’Europe du Sud",
      "neighbours": [
-      "andorre",
-      "la-france",
+      "andorra",
+      "france",
       "portugal"
      ],
      "towards": {
@@ -2550,7 +2550,7 @@
      "tiny": false
     },
     {
-     "id": "suede",
+     "id": "sweden",
      "name": "Suède",
      "det": "la Suède",
      "a": "à la Suède",
@@ -2560,8 +2560,8 @@
      "island": false,
      "subregion": "d’Europe du Nord",
      "neighbours": [
-      "finlande",
-      "norvege"
+      "finland",
+      "norway"
      ],
      "towards": {},
      "centre": [
@@ -2575,7 +2575,7 @@
      "tiny": false
     },
     {
-     "id": "suisse",
+     "id": "switzerland",
      "name": "Suisse",
      "det": "la Suisse",
      "a": "à la Suisse",
@@ -2585,14 +2585,14 @@
      "island": false,
      "subregion": "d’Europe centrale",
      "neighbours": [
-      "allemagne",
-      "autriche",
-      "italie",
-      "la-france",
+      "germany",
+      "austria",
+      "italy",
+      "france",
       "liechtenstein"
      ],
      "towards": {
-      "ouest": "la-france"
+      "ouest": "france"
      },
      "centre": [
       222,
@@ -2615,16 +2615,16 @@
      "island": false,
      "subregion": "d’Europe de l’Est",
      "neighbours": [
-      "bielorussie",
-      "hongrie",
-      "la-russie",
-      "moldavie",
-      "pologne",
-      "roumanie",
-      "slovaquie"
+      "belarus",
+      "hungary",
+      "russia",
+      "moldova",
+      "poland",
+      "romania",
+      "slovakia"
      ],
      "towards": {
-      "est": "la-russie"
+      "est": "russia"
      },
      "centre": [
       377,
@@ -2637,7 +2637,7 @@
      "tiny": false
     },
     {
-     "id": "royaume-uni",
+     "id": "united-kingdom",
      "name": "Royaume-Uni",
      "det": "le Royaume-Uni",
      "a": "au Royaume-Uni",
@@ -2647,7 +2647,7 @@
      "island": true,
      "subregion": "d’Europe de l’Ouest",
      "neighbours": [
-      "irlande"
+      "ireland"
      ],
      "towards": {},
      "centre": [
@@ -2661,7 +2661,7 @@
      "tiny": false
     },
     {
-     "id": "cite-du-vatican-country",
+     "id": "vatican-city",
      "name": "Cité du Vatican",
      "det": "la Cité du Vatican",
      "a": "à la Cité du Vatican",
@@ -2671,7 +2671,7 @@
      "island": false,
      "subregion": "d’Europe du Sud",
      "neighbours": [
-      "italie"
+      "italy"
      ],
      "towards": {},
      "centre": [
@@ -2685,7 +2685,7 @@
      "tiny": true
     },
     {
-     "id": "chypre",
+     "id": "cyprus",
      "name": "Chypre",
      "det": "Chypre",
      "a": "à Chypre",
@@ -2707,7 +2707,7 @@
      "tiny": true
     },
     {
-     "id": "la-russie",
+     "id": "russia",
      "name": "Russie",
      "det": "la Russie",
      "a": "à la Russie",
@@ -2717,19 +2717,19 @@
      "island": false,
      "subregion": "d’Europe de l’Est",
      "neighbours": [
-      "azerbaidjan",
-      "bielorussie",
-      "coree-du-nord",
-      "estonie",
-      "finlande",
-      "georgie",
+      "azerbaijan",
+      "belarus",
+      "north-korea",
+      "estonia",
+      "finland",
+      "georgia-country",
       "kazakhstan",
-      "la-chine",
-      "lettonie",
-      "lituanie",
-      "mongolie",
-      "norvege",
-      "pologne",
+      "china",
+      "latvia",
+      "lithuania",
+      "mongolia",
+      "norway",
+      "poland",
       "ukraine"
      ],
      "towards": {},
@@ -2754,7 +2754,7 @@
    "height": 518,
    "regions": [
     {
-     "id": "la-russie",
+     "id": "russia",
      "name": "Russie",
      "det": "la Russie",
      "a": "à la Russie",
@@ -2764,19 +2764,19 @@
      "island": false,
      "subregion": "d’Europe de l’Est",
      "neighbours": [
-      "azerbaidjan",
-      "bielorussie",
-      "coree-du-nord",
-      "estonie",
-      "finlande",
-      "georgie",
+      "azerbaijan",
+      "belarus",
+      "north-korea",
+      "estonia",
+      "finland",
+      "georgia-country",
       "kazakhstan",
-      "la-chine",
-      "lettonie",
-      "lituanie",
-      "mongolie",
-      "norvege",
-      "pologne",
+      "china",
+      "latvia",
+      "lithuania",
+      "mongolia",
+      "norway",
+      "poland",
       "ukraine"
      ],
      "towards": {},
@@ -2802,10 +2802,10 @@
      "subregion": "d’Asie du Sud",
      "neighbours": [
       "iran",
-      "la-chine",
-      "ouzbekistan",
+      "china",
+      "uzbekistan",
       "pakistan",
-      "tadjikistan",
+      "tajikistan",
       "turkmenistan"
      ],
      "towards": {},
@@ -2820,7 +2820,7 @@
      "tiny": false
     },
     {
-     "id": "armenie",
+     "id": "armenia",
      "name": "Arménie",
      "det": "l’Arménie",
      "a": "à l’Arménie",
@@ -2830,13 +2830,13 @@
      "island": false,
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
-      "azerbaidjan",
-      "georgie",
+      "azerbaijan",
+      "georgia-country",
       "iran",
-      "turquie"
+      "turkey"
      ],
      "towards": {
-      "nord": "georgie"
+      "nord": "georgia-country"
      },
      "centre": [
       126,
@@ -2849,7 +2849,7 @@
      "tiny": true
     },
     {
-     "id": "azerbaidjan",
+     "id": "azerbaijan",
      "name": "Azerbaïdjan",
      "det": "l’Azerbaïdjan",
      "a": "à l’Azerbaïdjan",
@@ -2859,11 +2859,11 @@
      "island": false,
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
-      "armenie",
-      "georgie",
+      "armenia",
+      "georgia-country",
       "iran",
-      "la-russie",
-      "turquie"
+      "russia",
+      "turkey"
      ],
      "towards": {},
      "centre": [
@@ -2877,7 +2877,7 @@
      "tiny": false
     },
     {
-     "id": "bahrein",
+     "id": "bahrain",
      "name": "Bahreïn",
      "det": "Bahreïn",
      "a": "à Bahreïn",
@@ -2909,8 +2909,8 @@
      "island": false,
      "subregion": "d’Asie du Sud",
      "neighbours": [
-      "birmanie",
-      "linde"
+      "myanmar",
+      "india"
      ],
      "towards": {},
      "centre": [
@@ -2924,7 +2924,7 @@
      "tiny": false
     },
     {
-     "id": "bhoutan",
+     "id": "bhutan",
      "name": "Bhoutan",
      "det": "le Bhoutan",
      "a": "au Bhoutan",
@@ -2934,8 +2934,8 @@
      "island": false,
      "subregion": "d’Asie du Sud",
      "neighbours": [
-      "la-chine",
-      "linde"
+      "china",
+      "india"
      ],
      "towards": {},
      "centre": [
@@ -2959,7 +2959,7 @@
      "island": false,
      "subregion": "d’Asie du Sud-Est",
      "neighbours": [
-      "malaisie"
+      "malaysia"
      ],
      "towards": {},
      "centre": [
@@ -2973,7 +2973,7 @@
      "tiny": true
     },
     {
-     "id": "cambodge",
+     "id": "cambodia",
      "name": "Cambodge",
      "det": "le Cambodge",
      "a": "au Cambodge",
@@ -2984,8 +2984,8 @@
      "subregion": "d’Asie du Sud-Est",
      "neighbours": [
       "laos",
-      "thailande",
-      "viet-nam"
+      "thailand",
+      "vietnam"
      ],
      "towards": {},
      "centre": [
@@ -2999,7 +2999,7 @@
      "tiny": false
     },
     {
-     "id": "la-chine",
+     "id": "china",
      "name": "Chine",
      "det": "la Chine",
      "a": "à la Chine",
@@ -3010,22 +3010,22 @@
      "subregion": "d’Asie de l’Est",
      "neighbours": [
       "afghanistan",
-      "bhoutan",
-      "birmanie",
-      "coree-du-nord",
+      "bhutan",
+      "myanmar",
+      "north-korea",
       "kazakhstan",
-      "kirghizistan",
-      "la-russie",
+      "kyrgyzstan",
+      "russia",
       "laos",
-      "linde",
-      "mongolie",
+      "india",
+      "mongolia",
       "nepal",
       "pakistan",
-      "tadjikistan",
-      "viet-nam"
+      "tajikistan",
+      "vietnam"
      ],
      "towards": {
-      "est": "coree-du-nord"
+      "est": "north-korea"
      },
      "centre": [
       500,
@@ -3038,7 +3038,7 @@
      "tiny": false
     },
     {
-     "id": "georgie",
+     "id": "georgia-country",
      "name": "Géorgie",
      "det": "la Géorgie",
      "a": "à la Géorgie",
@@ -3048,10 +3048,10 @@
      "island": false,
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
-      "armenie",
-      "azerbaidjan",
-      "la-russie",
-      "turquie"
+      "armenia",
+      "azerbaijan",
+      "russia",
+      "turkey"
      ],
      "towards": {},
      "centre": [
@@ -3065,7 +3065,7 @@
      "tiny": false
     },
     {
-     "id": "linde",
+     "id": "india",
      "name": "Inde",
      "det": "l’Inde",
      "a": "à l’Inde",
@@ -3076,9 +3076,9 @@
      "subregion": "d’Asie du Sud",
      "neighbours": [
       "bangladesh",
-      "bhoutan",
-      "birmanie",
-      "la-chine",
+      "bhutan",
+      "myanmar",
+      "china",
       "nepal",
       "pakistan"
      ],
@@ -3094,7 +3094,7 @@
      "tiny": false
     },
     {
-     "id": "indonesie",
+     "id": "indonesia",
      "name": "Indonésie",
      "det": "l’Indonésie",
      "a": "à l’Indonésie",
@@ -3104,12 +3104,12 @@
      "island": true,
      "subregion": "d’Asie du Sud-Est",
      "neighbours": [
-      "malaisie",
-      "papouasie-nouvelle-guinee",
-      "timor-oriental"
+      "malaysia",
+      "papua-new-guinea",
+      "east-timor"
      ],
      "towards": {
-      "nord": "malaisie"
+      "nord": "malaysia"
      },
      "centre": [
       565,
@@ -3133,12 +3133,12 @@
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
       "afghanistan",
-      "armenie",
-      "azerbaidjan",
-      "irak",
+      "armenia",
+      "azerbaijan",
+      "iraq",
       "pakistan",
       "turkmenistan",
-      "turquie"
+      "turkey"
      ],
      "towards": {},
      "centre": [
@@ -3152,7 +3152,7 @@
      "tiny": false
     },
     {
-     "id": "irak",
+     "id": "iraq",
      "name": "Irak",
      "det": "l’Irak",
      "a": "à l’Irak",
@@ -3162,12 +3162,12 @@
      "island": false,
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
-      "arabie-saoudite",
+      "saudi-arabia",
       "iran",
-      "jordanie",
-      "koweit",
-      "syrie",
-      "turquie"
+      "jordan",
+      "kuwait",
+      "syria",
+      "turkey"
      ],
      "towards": {},
      "centre": [
@@ -3191,10 +3191,10 @@
      "island": false,
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
-      "jordanie",
-      "legypte",
-      "liban",
-      "syrie"
+      "jordan",
+      "egypt",
+      "lebanon",
+      "syria"
      ],
      "towards": {},
      "centre": [
@@ -3208,7 +3208,7 @@
      "tiny": true
     },
     {
-     "id": "le-japon",
+     "id": "japan",
      "name": "Japon",
      "det": "le Japon",
      "a": "au Japon",
@@ -3230,7 +3230,7 @@
      "tiny": false
     },
     {
-     "id": "jordanie",
+     "id": "jordan",
      "name": "Jordanie",
      "det": "la Jordanie",
      "a": "à la Jordanie",
@@ -3240,13 +3240,13 @@
      "island": false,
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
-      "arabie-saoudite",
-      "irak",
+      "saudi-arabia",
+      "iraq",
       "israel",
-      "syrie"
+      "syria"
      ],
      "towards": {
-      "nord": "syrie",
+      "nord": "syria",
       "ouest": "israel"
      },
      "centre": [
@@ -3270,10 +3270,10 @@
      "island": false,
      "subregion": "d’Asie centrale",
      "neighbours": [
-      "kirghizistan",
-      "la-chine",
-      "la-russie",
-      "ouzbekistan",
+      "kyrgyzstan",
+      "china",
+      "russia",
+      "uzbekistan",
       "turkmenistan"
      ],
      "towards": {},
@@ -3288,7 +3288,7 @@
      "tiny": false
     },
     {
-     "id": "koweit",
+     "id": "kuwait",
      "name": "Koweït",
      "det": "le Koweït",
      "a": "au Koweït",
@@ -3298,8 +3298,8 @@
      "island": false,
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
-      "arabie-saoudite",
-      "irak"
+      "saudi-arabia",
+      "iraq"
      ],
      "towards": {},
      "centre": [
@@ -3313,7 +3313,7 @@
      "tiny": true
     },
     {
-     "id": "kirghizistan",
+     "id": "kyrgyzstan",
      "name": "Kirghizistan",
      "det": "le Kirghizistan",
      "a": "au Kirghizistan",
@@ -3324,9 +3324,9 @@
      "subregion": "d’Asie centrale",
      "neighbours": [
       "kazakhstan",
-      "la-chine",
-      "ouzbekistan",
-      "tadjikistan"
+      "china",
+      "uzbekistan",
+      "tajikistan"
      ],
      "towards": {},
      "centre": [
@@ -3350,11 +3350,11 @@
      "island": false,
      "subregion": "d’Asie du Sud-Est",
      "neighbours": [
-      "birmanie",
-      "cambodge",
-      "la-chine",
-      "thailande",
-      "viet-nam"
+      "myanmar",
+      "cambodia",
+      "china",
+      "thailand",
+      "vietnam"
      ],
      "towards": {},
      "centre": [
@@ -3368,7 +3368,7 @@
      "tiny": false
     },
     {
-     "id": "liban",
+     "id": "lebanon",
      "name": "Liban",
      "det": "le Liban",
      "a": "au Liban",
@@ -3379,7 +3379,7 @@
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
       "israel",
-      "syrie"
+      "syria"
      ],
      "towards": {},
      "centre": [
@@ -3393,7 +3393,7 @@
      "tiny": true
     },
     {
-     "id": "malaisie",
+     "id": "malaysia",
      "name": "Malaisie",
      "det": "la Malaisie",
      "a": "à la Malaisie",
@@ -3404,11 +3404,11 @@
      "subregion": "d’Asie du Sud-Est",
      "neighbours": [
       "brunei",
-      "indonesie",
-      "thailande"
+      "indonesia",
+      "thailand"
      ],
      "towards": {
-      "sud": "indonesie"
+      "sud": "indonesia"
      },
      "centre": [
       569,
@@ -3443,7 +3443,7 @@
      "tiny": true
     },
     {
-     "id": "mongolie",
+     "id": "mongolia",
      "name": "Mongolie",
      "det": "la Mongolie",
      "a": "à la Mongolie",
@@ -3453,8 +3453,8 @@
      "island": false,
      "subregion": "d’Asie de l’Est",
      "neighbours": [
-      "la-chine",
-      "la-russie"
+      "china",
+      "russia"
      ],
      "towards": {},
      "centre": [
@@ -3468,7 +3468,7 @@
      "tiny": false
     },
     {
-     "id": "birmanie",
+     "id": "myanmar",
      "name": "Birmanie",
      "det": "la Birmanie",
      "a": "à la Birmanie",
@@ -3479,10 +3479,10 @@
      "subregion": "d’Asie du Sud-Est",
      "neighbours": [
       "bangladesh",
-      "la-chine",
+      "china",
       "laos",
-      "linde",
-      "thailande"
+      "india",
+      "thailand"
      ],
      "towards": {},
      "centre": [
@@ -3506,8 +3506,8 @@
      "island": false,
      "subregion": "d’Asie du Sud",
      "neighbours": [
-      "la-chine",
-      "linde"
+      "china",
+      "india"
      ],
      "towards": {},
      "centre": [
@@ -3521,7 +3521,7 @@
      "tiny": false
     },
     {
-     "id": "coree-du-nord",
+     "id": "north-korea",
      "name": "Corée du Nord",
      "det": "la Corée du Nord",
      "a": "à la Corée du Nord",
@@ -3531,12 +3531,12 @@
      "island": false,
      "subregion": "d’Asie de l’Est",
      "neighbours": [
-      "coree-du-sud",
-      "la-chine",
-      "la-russie"
+      "south-korea",
+      "china",
+      "russia"
      ],
      "towards": {
-      "sud": "coree-du-sud"
+      "sud": "south-korea"
      },
      "centre": [
       648,
@@ -3559,12 +3559,12 @@
      "island": false,
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
-      "arabie-saoudite",
-      "emirats-arabes-unis",
+      "saudi-arabia",
+      "united-arab-emirates",
       "yemen"
      ],
      "towards": {
-      "nord": "emirats-arabes-unis"
+      "nord": "united-arab-emirates"
      },
      "centre": [
       197,
@@ -3589,8 +3589,8 @@
      "neighbours": [
       "afghanistan",
       "iran",
-      "la-chine",
-      "linde"
+      "china",
+      "india"
      ],
      "towards": {},
      "centre": [
@@ -3636,7 +3636,7 @@
      "island": false,
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
-      "arabie-saoudite"
+      "saudi-arabia"
      ],
      "towards": {},
      "centre": [
@@ -3650,7 +3650,7 @@
      "tiny": true
     },
     {
-     "id": "arabie-saoudite",
+     "id": "saudi-arabia",
      "name": "Arabie saoudite",
      "det": "l’Arabie saoudite",
      "a": "à l’Arabie saoudite",
@@ -3660,10 +3660,10 @@
      "island": false,
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
-      "emirats-arabes-unis",
-      "irak",
-      "jordanie",
-      "koweit",
+      "united-arab-emirates",
+      "iraq",
+      "jordan",
+      "kuwait",
       "oman",
       "qatar",
       "yemen"
@@ -3682,7 +3682,7 @@
      "tiny": false
     },
     {
-     "id": "singapour",
+     "id": "singapore",
      "name": "Singapour",
      "det": "Singapour",
      "a": "à Singapour",
@@ -3704,7 +3704,7 @@
      "tiny": true
     },
     {
-     "id": "coree-du-sud",
+     "id": "south-korea",
      "name": "Corée du Sud",
      "det": "la Corée du Sud",
      "a": "à la Corée du Sud",
@@ -3714,7 +3714,7 @@
      "island": false,
      "subregion": "d’Asie de l’Est",
      "neighbours": [
-      "coree-du-nord"
+      "north-korea"
      ],
      "towards": {},
      "centre": [
@@ -3750,7 +3750,7 @@
      "tiny": false
     },
     {
-     "id": "syrie",
+     "id": "syria",
      "name": "Syrie",
      "det": "la Syrie",
      "a": "à la Syrie",
@@ -3760,14 +3760,14 @@
      "island": false,
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
-      "irak",
+      "iraq",
       "israel",
-      "jordanie",
-      "liban",
-      "turquie"
+      "jordan",
+      "lebanon",
+      "turkey"
      ],
      "towards": {
-      "est": "irak"
+      "est": "iraq"
      },
      "centre": [
       86,
@@ -3802,7 +3802,7 @@
      "tiny": false
     },
     {
-     "id": "tadjikistan",
+     "id": "tajikistan",
      "name": "Tadjikistan",
      "det": "le Tadjikistan",
      "a": "au Tadjikistan",
@@ -3813,9 +3813,9 @@
      "subregion": "d’Asie centrale",
      "neighbours": [
       "afghanistan",
-      "kirghizistan",
-      "la-chine",
-      "ouzbekistan"
+      "kyrgyzstan",
+      "china",
+      "uzbekistan"
      ],
      "towards": {},
      "centre": [
@@ -3829,7 +3829,7 @@
      "tiny": false
     },
     {
-     "id": "thailande",
+     "id": "thailand",
      "name": "Thaïlande",
      "det": "la Thaïlande",
      "a": "à la Thaïlande",
@@ -3839,10 +3839,10 @@
      "island": false,
      "subregion": "d’Asie du Sud-Est",
      "neighbours": [
-      "birmanie",
-      "cambodge",
+      "myanmar",
+      "cambodia",
       "laos",
-      "malaisie"
+      "malaysia"
      ],
      "towards": {},
      "centre": [
@@ -3856,7 +3856,7 @@
      "tiny": false
     },
     {
-     "id": "timor-oriental",
+     "id": "east-timor",
      "name": "Timor oriental",
      "det": "le Timor oriental",
      "a": "au Timor oriental",
@@ -3866,7 +3866,7 @@
      "island": true,
      "subregion": "d’Asie du Sud-Est",
      "neighbours": [
-      "indonesie"
+      "indonesia"
      ],
      "towards": {},
      "centre": [
@@ -3880,7 +3880,7 @@
      "tiny": true
     },
     {
-     "id": "turquie",
+     "id": "turkey",
      "name": "Turquie",
      "det": "la Turquie",
      "a": "à la Turquie",
@@ -3890,14 +3890,14 @@
      "island": false,
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
-      "armenie",
-      "azerbaidjan",
-      "bulgarie",
-      "georgie",
-      "grece",
-      "irak",
+      "armenia",
+      "azerbaijan",
+      "bulgaria",
+      "georgia-country",
+      "greece",
+      "iraq",
       "iran",
-      "syrie"
+      "syria"
      ],
      "towards": {},
      "centre": [
@@ -3924,7 +3924,7 @@
       "afghanistan",
       "iran",
       "kazakhstan",
-      "ouzbekistan"
+      "uzbekistan"
      ],
      "towards": {},
      "centre": [
@@ -3938,7 +3938,7 @@
      "tiny": false
     },
     {
-     "id": "emirats-arabes-unis",
+     "id": "united-arab-emirates",
      "name": "Émirats arabes unis",
      "det": "les Émirats arabes unis",
      "a": "aux Émirats arabes unis",
@@ -3948,7 +3948,7 @@
      "island": false,
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
-      "arabie-saoudite",
+      "saudi-arabia",
       "oman"
      ],
      "towards": {},
@@ -3963,7 +3963,7 @@
      "tiny": false
     },
     {
-     "id": "ouzbekistan",
+     "id": "uzbekistan",
      "name": "Ouzbékistan",
      "det": "l’Ouzbékistan",
      "a": "à l’Ouzbékistan",
@@ -3975,8 +3975,8 @@
      "neighbours": [
       "afghanistan",
       "kazakhstan",
-      "kirghizistan",
-      "tadjikistan",
+      "kyrgyzstan",
+      "tajikistan",
       "turkmenistan"
      ],
      "towards": {
@@ -3993,7 +3993,7 @@
      "tiny": false
     },
     {
-     "id": "viet-nam",
+     "id": "vietnam",
      "name": "Viêt Nam",
      "det": "le Viêt Nam",
      "a": "au Viêt Nam",
@@ -4003,8 +4003,8 @@
      "island": false,
      "subregion": "d’Asie du Sud-Est",
      "neighbours": [
-      "cambodge",
-      "la-chine",
+      "cambodia",
+      "china",
       "laos"
      ],
      "towards": {},
@@ -4029,7 +4029,7 @@
      "island": false,
      "subregion": "d’Asie de l’Ouest",
      "neighbours": [
-      "arabie-saoudite",
+      "saudi-arabia",
       "oman"
      ],
      "towards": {},
@@ -4064,7 +4064,7 @@
      "island": false,
      "subregion": "d’Amérique du Nord",
      "neighbours": [
-      "etats-unis"
+      "united-states"
      ],
      "towards": {},
      "centre": [
@@ -4078,7 +4078,7 @@
      "tiny": false
     },
     {
-     "id": "etats-unis",
+     "id": "united-states",
      "name": "États-Unis",
      "det": "les États-Unis",
      "a": "aux États-Unis",
@@ -4089,7 +4089,7 @@
      "subregion": "d’Amérique du Nord",
      "neighbours": [
       "canada",
-      "mexique"
+      "mexico"
      ],
      "towards": {},
      "centre": [
@@ -4103,7 +4103,7 @@
      "tiny": false
     },
     {
-     "id": "mexique",
+     "id": "mexico",
      "name": "Mexique",
      "det": "le Mexique",
      "a": "au Mexique",
@@ -4114,11 +4114,11 @@
      "subregion": "d’Amérique du Nord",
      "neighbours": [
       "belize",
-      "etats-unis",
+      "united-states",
       "guatemala"
      ],
      "towards": {
-      "nord": "etats-unis"
+      "nord": "united-states"
      },
      "centre": [
       423,
@@ -4142,7 +4142,7 @@
      "subregion": "d’Amérique centrale",
      "neighbours": [
       "guatemala",
-      "mexique"
+      "mexico"
      ],
      "towards": {},
      "centre": [
@@ -4181,7 +4181,7 @@
      "tiny": false
     },
     {
-     "id": "salvador",
+     "id": "el-salvador",
      "name": "Salvador",
      "det": "le Salvador",
      "a": "au Salvador",
@@ -4218,11 +4218,11 @@
      "neighbours": [
       "belize",
       "honduras",
-      "mexique",
-      "salvador"
+      "mexico",
+      "el-salvador"
      ],
      "towards": {
-      "sud": "salvador"
+      "sud": "el-salvador"
      },
      "centre": [
       499,
@@ -4247,7 +4247,7 @@
      "neighbours": [
       "guatemala",
       "nicaragua",
-      "salvador"
+      "el-salvador"
      ],
      "towards": {},
      "centre": [
@@ -4296,7 +4296,7 @@
      "island": false,
      "subregion": "d’Amérique centrale",
      "neighbours": [
-      "colombie",
+      "colombia",
       "costa-rica"
      ],
      "towards": {},
@@ -4311,7 +4311,7 @@
      "tiny": false
     },
     {
-     "id": "antigua-et-barbuda",
+     "id": "antigua-and-barbuda",
      "name": "Antigua-et-Barbuda",
      "det": "Antigua-et-Barbuda",
      "a": "à Antigua-et-Barbuda",
@@ -4355,7 +4355,7 @@
      "tiny": true
     },
     {
-     "id": "barbade",
+     "id": "barbados",
      "name": "Barbade",
      "det": "la Barbade",
      "a": "à la Barbade",
@@ -4399,7 +4399,7 @@
      "tiny": false
     },
     {
-     "id": "dominique",
+     "id": "dominica",
      "name": "Dominique",
      "det": "la Dominique",
      "a": "à la Dominique",
@@ -4421,7 +4421,7 @@
      "tiny": true
     },
     {
-     "id": "republique-dominicaine",
+     "id": "dominican-republic",
      "name": "République dominicaine",
      "det": "la République dominicaine",
      "a": "à la République dominicaine",
@@ -4445,7 +4445,7 @@
      "tiny": false
     },
     {
-     "id": "grenade-country",
+     "id": "grenada",
      "name": "Grenade",
      "det": "la Grenade",
      "a": "à la Grenade",
@@ -4477,7 +4477,7 @@
      "island": true,
      "subregion": "des Caraïbes",
      "neighbours": [
-      "republique-dominicaine"
+      "dominican-republic"
      ],
      "towards": {},
      "centre": [
@@ -4491,7 +4491,7 @@
      "tiny": true
     },
     {
-     "id": "jamaique",
+     "id": "jamaica",
      "name": "Jamaïque",
      "det": "la Jamaïque",
      "a": "à la Jamaïque",
@@ -4513,7 +4513,7 @@
      "tiny": true
     },
     {
-     "id": "saint-christophe-et-nieves",
+     "id": "saint-kitts-and-nevis",
      "name": "Saint-Christophe-et-Niévès",
      "det": "Saint-Christophe-et-Niévès",
      "a": "à Saint-Christophe-et-Niévès",
@@ -4535,7 +4535,7 @@
      "tiny": true
     },
     {
-     "id": "sainte-lucie",
+     "id": "saint-lucia",
      "name": "Sainte-Lucie",
      "det": "Sainte-Lucie",
      "a": "à Sainte-Lucie",
@@ -4557,7 +4557,7 @@
      "tiny": true
     },
     {
-     "id": "saint-vincent-et-les-grenadines",
+     "id": "saint-vincent-and-the-grenadines",
      "name": "Saint-Vincent-et-les-Grenadines",
      "det": "Saint-Vincent-et-les-Grenadines",
      "a": "à Saint-Vincent-et-les-Grenadines",
@@ -4579,7 +4579,7 @@
      "tiny": true
     },
     {
-     "id": "trinite-et-tobago",
+     "id": "trinidad-and-tobago",
      "name": "Trinité-et-Tobago",
      "det": "Trinité-et-Tobago",
      "a": "à Trinité-et-Tobago",
@@ -4611,7 +4611,7 @@
    "height": 781,
    "regions": [
     {
-     "id": "argentine",
+     "id": "argentina",
      "name": "Argentine",
      "det": "l’Argentine",
      "a": "à l’Argentine",
@@ -4621,9 +4621,9 @@
      "island": false,
      "subregion": "d’Amérique du Sud",
      "neighbours": [
-      "bolivie",
-      "bresil",
-      "chili",
+      "bolivia",
+      "brazil",
+      "chile",
       "paraguay",
       "uruguay"
      ],
@@ -4639,7 +4639,7 @@
      "tiny": false
     },
     {
-     "id": "bolivie",
+     "id": "bolivia",
      "name": "Bolivie",
      "det": "la Bolivie",
      "a": "à la Bolivie",
@@ -4649,10 +4649,10 @@
      "island": false,
      "subregion": "d’Amérique du Sud",
      "neighbours": [
-      "argentine",
-      "bresil",
-      "chili",
-      "le-perou",
+      "argentina",
+      "brazil",
+      "chile",
+      "peru",
       "paraguay"
      ],
      "towards": {},
@@ -4667,7 +4667,7 @@
      "tiny": false
     },
     {
-     "id": "bresil",
+     "id": "brazil",
      "name": "Brésil",
      "det": "le Brésil",
      "a": "au Brésil",
@@ -4677,12 +4677,12 @@
      "island": false,
      "subregion": "d’Amérique du Sud",
      "neighbours": [
-      "argentine",
-      "bolivie",
-      "colombie",
+      "argentina",
+      "bolivia",
+      "colombia",
       "guyana",
-      "la-france",
-      "le-perou",
+      "france",
+      "peru",
       "paraguay",
       "suriname",
       "uruguay",
@@ -4700,7 +4700,7 @@
      "tiny": false
     },
     {
-     "id": "chili",
+     "id": "chile",
      "name": "Chili",
      "det": "le Chili",
      "a": "au Chili",
@@ -4710,9 +4710,9 @@
      "island": false,
      "subregion": "d’Amérique du Sud",
      "neighbours": [
-      "argentine",
-      "bolivie",
-      "le-perou"
+      "argentina",
+      "bolivia",
+      "peru"
      ],
      "towards": {},
      "centre": [
@@ -4726,7 +4726,7 @@
      "tiny": false
     },
     {
-     "id": "colombie",
+     "id": "colombia",
      "name": "Colombie",
      "det": "la Colombie",
      "a": "à la Colombie",
@@ -4736,9 +4736,9 @@
      "island": false,
      "subregion": "d’Amérique du Sud",
      "neighbours": [
-      "bresil",
-      "le-perou",
-      "lequateur",
+      "brazil",
+      "peru",
+      "ecuador",
       "panama",
       "venezuela"
      ],
@@ -4754,7 +4754,7 @@
      "tiny": false
     },
     {
-     "id": "lequateur",
+     "id": "ecuador",
      "name": "Équateur",
      "det": "l’Équateur",
      "a": "à l’Équateur",
@@ -4764,8 +4764,8 @@
      "island": false,
      "subregion": "d’Amérique du Sud",
      "neighbours": [
-      "colombie",
-      "le-perou"
+      "colombia",
+      "peru"
      ],
      "towards": {},
      "centre": [
@@ -4789,13 +4789,13 @@
      "island": false,
      "subregion": "d’Amérique du Sud",
      "neighbours": [
-      "bresil",
+      "brazil",
       "suriname",
       "venezuela"
      ],
      "towards": {
       "est": "suriname",
-      "sud": "bresil"
+      "sud": "brazil"
      },
      "centre": [
       266,
@@ -4818,12 +4818,12 @@
      "island": false,
      "subregion": "d’Amérique du Sud",
      "neighbours": [
-      "argentine",
-      "bolivie",
-      "bresil"
+      "argentina",
+      "bolivia",
+      "brazil"
      ],
      "towards": {
-      "sud": "argentine"
+      "sud": "argentina"
      },
      "centre": [
       272,
@@ -4836,7 +4836,7 @@
      "tiny": false
     },
     {
-     "id": "le-perou",
+     "id": "peru",
      "name": "Pérou",
      "det": "le Pérou",
      "a": "au Pérou",
@@ -4846,11 +4846,11 @@
      "island": false,
      "subregion": "d’Amérique du Sud",
      "neighbours": [
-      "bolivie",
-      "bresil",
-      "chili",
-      "colombie",
-      "lequateur"
+      "bolivia",
+      "brazil",
+      "chile",
+      "colombia",
+      "ecuador"
      ],
      "towards": {},
      "centre": [
@@ -4874,12 +4874,12 @@
      "island": false,
      "subregion": "d’Amérique du Sud",
      "neighbours": [
-      "bresil",
+      "brazil",
       "guyana",
-      "la-france"
+      "france"
      ],
      "towards": {
-      "sud": "bresil",
+      "sud": "brazil",
       "ouest": "guyana"
      },
      "centre": [
@@ -4903,8 +4903,8 @@
      "island": false,
      "subregion": "d’Amérique du Sud",
      "neighbours": [
-      "argentine",
-      "bresil"
+      "argentina",
+      "brazil"
      ],
      "towards": {},
      "centre": [
@@ -4928,12 +4928,12 @@
      "island": false,
      "subregion": "d’Amérique du Sud",
      "neighbours": [
-      "bresil",
-      "colombie",
+      "brazil",
+      "colombia",
       "guyana"
      ],
      "towards": {
-      "ouest": "colombie"
+      "ouest": "colombia"
      },
      "centre": [
       193,
@@ -4956,7 +4956,7 @@
    "height": 512,
    "regions": [
     {
-     "id": "laustralie",
+     "id": "australia",
      "name": "Australie",
      "det": "l’Australie",
      "a": "à l’Australie",
@@ -4978,7 +4978,7 @@
      "tiny": false
     },
     {
-     "id": "nouvelle-zelande",
+     "id": "new-zealand",
      "name": "Nouvelle-Zélande",
      "det": "la Nouvelle-Zélande",
      "a": "à la Nouvelle-Zélande",
@@ -5000,7 +5000,7 @@
      "tiny": false
     },
     {
-     "id": "papouasie-nouvelle-guinee",
+     "id": "papua-new-guinea",
      "name": "Papouasie-Nouvelle-Guinée",
      "det": "la Papouasie-Nouvelle-Guinée",
      "a": "à la Papouasie-Nouvelle-Guinée",
@@ -5010,7 +5010,7 @@
      "island": true,
      "subregion": "de Mélanésie",
      "neighbours": [
-      "indonesie"
+      "indonesia"
      ],
      "towards": {},
      "centre": [
@@ -5024,7 +5024,7 @@
      "tiny": false
     },
     {
-     "id": "fidji",
+     "id": "fiji",
      "name": "Fidji",
      "det": "les Fidji",
      "a": "aux Fidji",
@@ -5046,7 +5046,7 @@
      "tiny": true
     },
     {
-     "id": "iles-salomon",
+     "id": "solomon-islands",
      "name": "Îles Salomon",
      "det": "les îles Salomon",
      "a": "aux îles Salomon",
@@ -5178,7 +5178,7 @@
      "tiny": true
     },
     {
-     "id": "palaos",
+     "id": "palau",
      "name": "Palaos",
      "det": "les Palaos",
      "a": "aux Palaos",
@@ -5200,7 +5200,7 @@
      "tiny": true
     },
     {
-     "id": "iles-marshall",
+     "id": "marshall-islands",
      "name": "Îles Marshall",
      "det": "les îles Marshall",
      "a": "aux îles Marshall",
@@ -5222,7 +5222,7 @@
      "tiny": true
     },
     {
-     "id": "micronesie",
+     "id": "micronesia",
      "name": "Micronésie",
      "det": "la Micronésie",
      "a": "à la Micronésie",
@@ -5264,8 +5264,8 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "etat-de-georgie",
-      "floride",
+      "georgia-us-state",
+      "florida",
       "mississippi",
       "tennessee"
      ],
@@ -5316,13 +5316,13 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "californie",
+      "california",
       "nevada",
-      "nouveau-mexique",
+      "new-mexico",
       "utah"
      ],
      "towards": {
-      "est": "nouveau-mexique"
+      "est": "new-mexico"
      },
      "centre": [
       181,
@@ -5345,7 +5345,7 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "louisiane",
+      "louisiana",
       "mississippi",
       "missouri",
       "oklahoma",
@@ -5366,7 +5366,7 @@
      "tiny": false
     },
     {
-     "id": "californie",
+     "id": "california",
      "name": "Californie",
      "det": "l’État de la Californie",
      "a": "à l’État de la Californie",
@@ -5404,7 +5404,7 @@
      "neighbours": [
       "kansas",
       "nebraska",
-      "nouveau-mexique",
+      "new-mexico",
       "oklahoma",
       "utah",
       "wyoming"
@@ -5462,7 +5462,7 @@
      "subregion": "",
      "neighbours": [
       "maryland",
-      "pennsylvanie"
+      "pennsylvania"
      ],
      "towards": {},
      "centre": [
@@ -5476,7 +5476,7 @@
      "tiny": false
     },
     {
-     "id": "floride",
+     "id": "florida",
      "name": "Floride",
      "det": "l’État de la Floride",
      "a": "à l’État de la Floride",
@@ -5487,7 +5487,7 @@
      "subregion": "",
      "neighbours": [
       "alabama",
-      "etat-de-georgie"
+      "georgia-us-state"
      ],
      "towards": {},
      "centre": [
@@ -5501,7 +5501,7 @@
      "tiny": false
     },
     {
-     "id": "etat-de-georgie",
+     "id": "georgia-us-state",
      "name": "État de Géorgie",
      "det": "l’État de Géorgie",
      "a": "à l’État de Géorgie",
@@ -5512,13 +5512,13 @@
      "subregion": "",
      "neighbours": [
       "alabama",
-      "caroline-du-nord",
-      "caroline-du-sud",
-      "floride",
+      "north-carolina",
+      "south-carolina",
+      "florida",
       "tennessee"
      ],
      "towards": {
-      "sud": "floride"
+      "sud": "florida"
      },
      "centre": [
       651,
@@ -5531,7 +5531,7 @@
      "tiny": false
     },
     {
-     "id": "hawai",
+     "id": "hawaii",
      "name": "Hawaï",
      "det": "l’État d’Hawaï",
      "a": "à l’État d’Hawaï",
@@ -5651,7 +5651,7 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "dakota-du-sud",
+      "south-dakota",
       "illinois",
       "minnesota",
       "missouri",
@@ -5717,8 +5717,8 @@
       "missouri",
       "ohio",
       "tennessee",
-      "virginie",
-      "virginie-occidentale"
+      "virginia",
+      "west-virginia"
      ],
      "towards": {},
      "centre": [
@@ -5732,7 +5732,7 @@
      "tiny": false
     },
     {
-     "id": "louisiane",
+     "id": "louisiana",
      "name": "Louisiane",
      "det": "l’État de la Louisiane",
      "a": "à l’État de la Louisiane",
@@ -5795,9 +5795,9 @@
      "subregion": "",
      "neighbours": [
       "delaware",
-      "pennsylvanie",
-      "virginie",
-      "virginie-occidentale"
+      "pennsylvania",
+      "virginia",
+      "west-virginia"
      ],
      "towards": {
       "est": "delaware"
@@ -5879,8 +5879,8 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "dakota-du-nord",
-      "dakota-du-sud",
+      "north-dakota",
+      "south-dakota",
       "iowa",
       "michigan",
       "wisconsin"
@@ -5909,7 +5909,7 @@
      "neighbours": [
       "alabama",
       "arkansas",
-      "louisiane",
+      "louisiana",
       "tennessee"
      ],
      "towards": {},
@@ -5965,8 +5965,8 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "dakota-du-nord",
-      "dakota-du-sud",
+      "north-dakota",
+      "south-dakota",
       "idaho",
       "wyoming"
      ],
@@ -5995,14 +5995,14 @@
      "subregion": "",
      "neighbours": [
       "colorado",
-      "dakota-du-sud",
+      "south-dakota",
       "iowa",
       "kansas",
       "missouri",
       "wyoming"
      ],
      "towards": {
-      "nord": "dakota-du-sud"
+      "nord": "south-dakota"
      },
      "centre": [
       383,
@@ -6026,13 +6026,13 @@
      "subregion": "",
      "neighbours": [
       "arizona",
-      "californie",
+      "california",
       "idaho",
       "oregon",
       "utah"
      ],
      "towards": {
-      "ouest": "californie"
+      "ouest": "california"
      },
      "centre": [
       123,
@@ -6086,7 +6086,7 @@
      "subregion": "",
      "neighbours": [
       "new-york",
-      "pennsylvanie"
+      "pennsylvania"
      ],
      "towards": {},
      "centre": [
@@ -6100,7 +6100,7 @@
      "tiny": false
     },
     {
-     "id": "nouveau-mexique",
+     "id": "new-mexico",
      "name": "Nouveau-Mexique",
      "det": "l’État du Nouveau-Mexique",
      "a": "à l’État du Nouveau-Mexique",
@@ -6143,7 +6143,7 @@
       "connecticut",
       "massachusetts",
       "new-jersey",
-      "pennsylvanie",
+      "pennsylvania",
       "vermont"
      ],
      "towards": {},
@@ -6158,7 +6158,7 @@
      "tiny": false
     },
     {
-     "id": "caroline-du-nord",
+     "id": "north-carolina",
      "name": "Caroline du Nord",
      "det": "l’État de la Caroline du Nord",
      "a": "à l’État de la Caroline du Nord",
@@ -6168,10 +6168,10 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "caroline-du-sud",
-      "etat-de-georgie",
+      "south-carolina",
+      "georgia-us-state",
       "tennessee",
-      "virginie"
+      "virginia"
      ],
      "towards": {},
      "centre": [
@@ -6185,7 +6185,7 @@
      "tiny": false
     },
     {
-     "id": "dakota-du-nord",
+     "id": "north-dakota",
      "name": "Dakota du Nord",
      "det": "l’État du Dakota du Nord",
      "a": "à l’État du Dakota du Nord",
@@ -6195,13 +6195,13 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "dakota-du-sud",
+      "south-dakota",
       "minnesota",
       "montana"
      ],
      "towards": {
       "est": "minnesota",
-      "sud": "dakota-du-sud",
+      "sud": "south-dakota",
       "ouest": "montana"
      },
      "centre": [
@@ -6228,8 +6228,8 @@
       "indiana",
       "kentucky",
       "michigan",
-      "pennsylvanie",
-      "virginie-occidentale"
+      "pennsylvania",
+      "west-virginia"
      ],
      "towards": {},
      "centre": [
@@ -6257,7 +6257,7 @@
       "colorado",
       "kansas",
       "missouri",
-      "nouveau-mexique",
+      "new-mexico",
       "texas"
      ],
      "towards": {
@@ -6284,7 +6284,7 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "californie",
+      "california",
       "idaho",
       "nevada",
       "washington-region"
@@ -6304,7 +6304,7 @@
      "tiny": false
     },
     {
-     "id": "pennsylvanie",
+     "id": "pennsylvania",
      "name": "Pennsylvanie",
      "det": "l’État de la Pennsylvanie",
      "a": "à l’État de la Pennsylvanie",
@@ -6319,7 +6319,7 @@
       "new-jersey",
       "new-york",
       "ohio",
-      "virginie-occidentale"
+      "west-virginia"
      ],
      "towards": {
       "nord": "new-york"
@@ -6360,7 +6360,7 @@
      "tiny": true
     },
     {
-     "id": "caroline-du-sud",
+     "id": "south-carolina",
      "name": "Caroline du Sud",
      "det": "l’État de la Caroline du Sud",
      "a": "à l’État de la Caroline du Sud",
@@ -6370,8 +6370,8 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "caroline-du-nord",
-      "etat-de-georgie"
+      "north-carolina",
+      "georgia-us-state"
      ],
      "towards": {},
      "centre": [
@@ -6385,7 +6385,7 @@
      "tiny": false
     },
     {
-     "id": "dakota-du-sud",
+     "id": "south-dakota",
      "name": "Dakota du Sud",
      "det": "l’État du Dakota du Sud",
      "a": "à l’État du Dakota du Sud",
@@ -6395,7 +6395,7 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "dakota-du-nord",
+      "north-dakota",
       "iowa",
       "minnesota",
       "montana",
@@ -6426,12 +6426,12 @@
      "neighbours": [
       "alabama",
       "arkansas",
-      "caroline-du-nord",
-      "etat-de-georgie",
+      "north-carolina",
+      "georgia-us-state",
       "kentucky",
       "mississippi",
       "missouri",
-      "virginie"
+      "virginia"
      ],
      "towards": {},
      "centre": [
@@ -6456,12 +6456,12 @@
      "subregion": "",
      "neighbours": [
       "arkansas",
-      "louisiane",
-      "nouveau-mexique",
+      "louisiana",
+      "new-mexico",
       "oklahoma"
      ],
      "towards": {
-      "ouest": "nouveau-mexique"
+      "ouest": "new-mexico"
      },
      "centre": [
       382,
@@ -6531,7 +6531,7 @@
      "tiny": false
     },
     {
-     "id": "virginie",
+     "id": "virginia",
      "name": "Virginie",
      "det": "l’État de la Virginie",
      "a": "à l’État de la Virginie",
@@ -6541,11 +6541,11 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "caroline-du-nord",
+      "north-carolina",
       "kentucky",
       "maryland",
       "tennessee",
-      "virginie-occidentale"
+      "west-virginia"
      ],
      "towards": {},
      "centre": [
@@ -6584,7 +6584,7 @@
      "tiny": false
     },
     {
-     "id": "virginie-occidentale",
+     "id": "west-virginia",
      "name": "Virginie-Occidentale",
      "det": "l’État de la Virginie-Occidentale",
      "a": "à l’État de la Virginie-Occidentale",
@@ -6597,8 +6597,8 @@
       "kentucky",
       "maryland",
       "ohio",
-      "pennsylvanie",
-      "virginie"
+      "pennsylvania",
+      "virginia"
      ],
      "towards": {},
      "centre": [
@@ -6650,7 +6650,7 @@
      "subregion": "",
      "neighbours": [
       "colorado",
-      "dakota-du-sud",
+      "south-dakota",
       "idaho",
       "montana",
       "nebraska",
@@ -6688,12 +6688,12 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "la-colombie-britannique",
-      "les-territoires-du-nord-ouest",
+      "british-columbia",
+      "northwest-territories",
       "saskatchewan"
      ],
      "towards": {
-      "nord": "les-territoires-du-nord-ouest",
+      "nord": "northwest-territories",
       "est": "saskatchewan"
      },
      "centre": [
@@ -6707,7 +6707,7 @@
      "tiny": false
     },
     {
-     "id": "la-colombie-britannique",
+     "id": "british-columbia",
      "name": "Colombie-Britannique",
      "det": "la Colombie-Britannique",
      "a": "à la Colombie-Britannique",
@@ -6718,8 +6718,8 @@
      "subregion": "",
      "neighbours": [
       "alberta",
-      "le-yukon",
-      "les-territoires-du-nord-ouest"
+      "yukon",
+      "northwest-territories"
      ],
      "towards": {},
      "centre": [
@@ -6743,12 +6743,12 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "le-nunavut",
+      "nunavut",
       "ontario",
       "saskatchewan"
      ],
      "towards": {
-      "nord": "le-nunavut",
+      "nord": "nunavut",
       "est": "ontario",
       "ouest": "saskatchewan"
      },
@@ -6763,7 +6763,7 @@
      "tiny": false
     },
     {
-     "id": "le-nouveau-brunswick",
+     "id": "new-brunswick",
      "name": "Nouveau-Brunswick",
      "det": "le Nouveau-Brunswick",
      "a": "au Nouveau-Brunswick",
@@ -6773,8 +6773,8 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "le-quebec",
-      "nouvelle-ecosse"
+      "quebec",
+      "nova-scotia"
      ],
      "towards": {},
      "centre": [
@@ -6788,7 +6788,7 @@
      "tiny": false
     },
     {
-     "id": "terre-neuve-aujourdhui-terre-neuve-et-labrador",
+     "id": "newfoundland-and-labrador",
      "name": "Terre-Neuve-et-Labrador",
      "det": "Terre-Neuve-et-Labrador",
      "a": "à Terre-Neuve-et-Labrador",
@@ -6798,7 +6798,7 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "le-quebec"
+      "quebec"
      ],
      "towards": {},
      "centre": [
@@ -6812,7 +6812,7 @@
      "tiny": false
     },
     {
-     "id": "nouvelle-ecosse",
+     "id": "nova-scotia",
      "name": "Nouvelle-Écosse",
      "det": "la Nouvelle-Écosse",
      "a": "à la Nouvelle-Écosse",
@@ -6822,7 +6822,7 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "le-nouveau-brunswick"
+      "new-brunswick"
      ],
      "towards": {},
      "centre": [
@@ -6836,7 +6836,7 @@
      "tiny": false
     },
     {
-     "id": "les-territoires-du-nord-ouest",
+     "id": "northwest-territories",
      "name": "Territoires du Nord-Ouest",
      "det": "les Territoires du Nord-Ouest",
      "a": "aux Territoires du Nord-Ouest",
@@ -6847,13 +6847,13 @@
      "subregion": "",
      "neighbours": [
       "alberta",
-      "la-colombie-britannique",
-      "le-nunavut",
-      "le-yukon",
+      "british-columbia",
+      "nunavut",
+      "yukon",
       "saskatchewan"
      ],
      "towards": {
-      "est": "le-nunavut"
+      "est": "nunavut"
      },
      "centre": [
       209,
@@ -6866,7 +6866,7 @@
      "tiny": false
     },
     {
-     "id": "le-nunavut",
+     "id": "nunavut",
      "name": "Nunavut",
      "det": "le Nunavut",
      "a": "au Nunavut",
@@ -6876,7 +6876,7 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "les-territoires-du-nord-ouest",
+      "northwest-territories",
       "manitoba"
      ],
      "towards": {},
@@ -6901,7 +6901,7 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "le-quebec",
+      "quebec",
       "manitoba"
      ],
      "towards": {},
@@ -6916,7 +6916,7 @@
      "tiny": false
     },
     {
-     "id": "lile-du-prince-edouard",
+     "id": "prince-edward-island",
      "name": "Île-du-Prince-Édouard",
      "det": "l’Île-du-Prince-Édouard",
      "a": "à l’Île-du-Prince-Édouard",
@@ -6938,7 +6938,7 @@
      "tiny": false
     },
     {
-     "id": "le-quebec",
+     "id": "quebec",
      "name": "Québec",
      "det": "le Québec",
      "a": "au Québec",
@@ -6948,9 +6948,9 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "le-nouveau-brunswick",
+      "new-brunswick",
       "ontario",
-      "terre-neuve-aujourdhui-terre-neuve-et-labrador"
+      "newfoundland-and-labrador"
      ],
      "towards": {},
      "centre": [
@@ -6975,7 +6975,7 @@
      "subregion": "",
      "neighbours": [
       "alberta",
-      "les-territoires-du-nord-ouest",
+      "northwest-territories",
       "manitoba"
      ],
      "towards": {
@@ -6993,7 +6993,7 @@
      "tiny": false
     },
     {
-     "id": "le-yukon",
+     "id": "yukon",
      "name": "Yukon",
      "det": "le Yukon",
      "a": "au Yukon",
@@ -7003,8 +7003,8 @@
      "island": false,
      "subregion": "",
      "neighbours": [
-      "la-colombie-britannique",
-      "les-territoires-du-nord-ouest"
+      "british-columbia",
+      "northwest-territories"
      ],
      "towards": {},
      "centre": [
