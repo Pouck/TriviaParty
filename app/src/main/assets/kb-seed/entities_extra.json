@@ -8595,5 +8595,867 @@
   "verified": false,
   "originalLanguage": "en",
   "labelEn": "Ellen Ripley in Alien"
+ },
+ {
+  "id": "arthurian-legend",
+  "type": "legend",
+  "label": "Légende arthurienne",
+  "labelEn": "Arthurian legend",
+  "article": "la",
+  "aliases": [
+   "Cycle arthurien",
+   "Matière de Bretagne",
+   "Légende du roi Arthur"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "uther-pendragon",
+  "type": "fictional-character",
+  "label": "Uther Pendragon",
+  "labelEn": "Uther Pendragon",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "igraine",
+  "type": "fictional-character",
+  "label": "Ygraine",
+  "labelEn": "Igraine",
+  "article": "",
+  "aliases": [
+   "Igraine",
+   "Ygerne"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "mordred",
+  "type": "fictional-character",
+  "label": "Mordred",
+  "labelEn": "Mordred",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "morgan-le-fay",
+  "type": "fictional-character",
+  "label": "Morgane",
+  "labelEn": "Morgan le Fay",
+  "article": "",
+  "aliases": [
+   "Morgane la fée",
+   "Morgan le Fay",
+   "Morgane le Fay"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "morgause",
+  "type": "fictional-character",
+  "label": "Morgause",
+  "labelEn": "Morgause",
+  "article": "",
+  "aliases": [
+   "Margause",
+   "Anna"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "lady-of-the-lake",
+  "type": "fictional-character",
+  "label": "La Dame du Lac",
+  "labelEn": "Lady of the Lake",
+  "article": "la",
+  "aliases": [
+   "Viviane",
+   "Vivianne",
+   "Nimue",
+   "Dame du Lac"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "gawain",
+  "type": "fictional-character",
+  "label": "Gauvain",
+  "labelEn": "Gawain",
+  "article": "",
+  "aliases": [
+   "Gawain"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "sir-kay",
+  "type": "fictional-character",
+  "label": "Keu",
+  "labelEn": "Sir Kay",
+  "article": "",
+  "aliases": [
+   "Sire Keu",
+   "Kay",
+   "Sir Kay"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "bedivere",
+  "type": "fictional-character",
+  "label": "Bédivère",
+  "labelEn": "Bedivere",
+  "article": "",
+  "aliases": [
+   "Bedivere"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "fisher-king",
+  "type": "fictional-character",
+  "label": "Le Roi Pêcheur",
+  "labelEn": "Fisher King",
+  "article": "le",
+  "aliases": [
+   "Roi Pêcheur",
+   "Fisher King"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "knights-of-the-round-table",
+  "type": "organization",
+  "label": "Chevaliers de la Table ronde",
+  "labelEn": "Knights of the Round Table",
+  "article": "les",
+  "aliases": [
+   "Chevaliers de la Table Ronde"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "avalon",
+  "type": "fictional-place",
+  "label": "Avalon",
+  "labelEn": "Avalon",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "logres",
+  "type": "fictional-place",
+  "label": "Logres",
+  "labelEn": "Logres",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "corbenic-castle",
+  "type": "fictional-place",
+  "label": "Château du Graal",
+  "labelEn": "Corbenic Castle",
+  "article": "le",
+  "aliases": [
+   "Corbenic",
+   "Château de Corbenic"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "tintagel",
+  "type": "place",
+  "label": "Tintagel",
+  "labelEn": "Tintagel",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "glastonbury",
+  "type": "city",
+  "label": "Glastonbury",
+  "labelEn": "Glastonbury",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "cornwall",
+  "type": "region",
+  "label": "Cornouailles",
+  "labelEn": "Cornwall",
+  "article": "la",
+  "aliases": [
+   "Cornwall"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "battle-of-camlann",
+  "type": "event",
+  "label": "Bataille de Camlann",
+  "labelEn": "Battle of Camlann",
+  "article": "la",
+  "aliases": [
+   "Camlann"
+  ],
+  "categoryIds": [
+   "history",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "sword-in-the-stone",
+  "type": "object",
+  "label": "L’épée dans la pierre",
+  "labelEn": "Sword in the Stone",
+  "article": "l’",
+  "aliases": [
+   "Épée dans la pierre",
+   "Epee dans la pierre"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "geoffrey-of-monmouth",
+  "type": "person",
+  "label": "Geoffroy de Monmouth",
+  "labelEn": "Geoffrey of Monmouth",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "people",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "thomas-malory",
+  "type": "person",
+  "label": "Thomas Malory",
+  "labelEn": "Thomas Malory",
+  "article": "",
+  "aliases": [
+   "Malory"
+  ],
+  "categoryIds": [
+   "people",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "history-of-the-kings-of-britain",
+  "type": "book",
+  "label": "Histoire des rois de Bretagne",
+  "labelEn": "History of the Kings of Britain",
+  "article": "l’",
+  "aliases": [
+   "Historia regum Britanniae"
+  ],
+  "categoryIds": [
+   "literature",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "le-morte-darthur",
+  "type": "book",
+  "label": "La Mort d’Arthur",
+  "labelEn": "Le Morte d'Arthur",
+  "article": "la",
+  "aliases": [
+   "Le Morte d’Arthur",
+   "La Mort d'Arthur"
+  ],
+  "categoryIds": [
+   "literature",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "lancelot-the-knight-of-the-cart",
+  "type": "book",
+  "label": "Lancelot ou le Chevalier de la charrette",
+  "labelEn": "Lancelot, the Knight of the Cart",
+  "article": "",
+  "aliases": [
+   "Le Chevalier de la charrette"
+  ],
+  "categoryIds": [
+   "literature",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "the-sword-in-the-stone-1963-film",
+  "type": "film",
+  "label": "Merlin l’Enchanteur",
+  "labelEn": "The Sword in the Stone (1963 film)",
+  "article": "",
+  "aliases": [
+   "Merlin l'Enchanteur"
+  ],
+  "categoryIds": [
+   "cinema",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "monty-python-and-the-holy-grail",
+  "type": "film",
+  "label": "Sacré Graal !",
+  "labelEn": "Monty Python and the Holy Grail",
+  "article": "",
+  "aliases": [
+   "Monty Python : Sacré Graal",
+   "Monty Python and the Holy Grail"
+  ],
+  "categoryIds": [
+   "cinema",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "excalibur-1981-film",
+  "type": "film",
+  "label": "Excalibur",
+  "labelEn": "Excalibur (1981 film)",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "cinema",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "john-boorman",
+  "type": "person",
+  "label": "John Boorman",
+  "labelEn": "John Boorman",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "people",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "wolfgang-reitherman",
+  "type": "person",
+  "label": "Wolfgang Reitherman",
+  "labelEn": "Wolfgang Reitherman",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "people",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "terry-gilliam",
+  "type": "person",
+  "label": "Terry Gilliam",
+  "labelEn": "Terry Gilliam",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "people",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "terry-jones",
+  "type": "person",
+  "label": "Terry Jones",
+  "labelEn": "Terry Jones",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "people",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "arthurian"
+ },
+ {
+  "id": "robin-hood-legend",
+  "type": "legend",
+  "label": "Légende de Robin des Bois",
+  "labelEn": "Robin Hood legend",
+  "article": "la",
+  "aliases": [
+   "Robin des Bois"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "maid-marian",
+  "type": "fictional-character",
+  "label": "Marianne",
+  "labelEn": "Maid Marian",
+  "article": "",
+  "aliases": [
+   "Lady Marianne",
+   "Lady Marian",
+   "Maid Marian",
+   "Marianne"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "much-the-millers-son",
+  "type": "fictional-character",
+  "label": "Much, fils du meunier",
+  "labelEn": "Much the Miller's Son",
+  "article": "",
+  "aliases": [
+   "Much"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "alan-a-dale",
+  "type": "fictional-character",
+  "label": "Alan-a-Dale",
+  "labelEn": "Alan-a-Dale",
+  "article": "",
+  "aliases": [
+   "Alan a Dale"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "sheriff-of-nottingham",
+  "type": "fictional-character",
+  "label": "Le shérif de Nottingham",
+  "labelEn": "Sheriff of Nottingham",
+  "article": "le",
+  "aliases": [
+   "Shérif de Nottingham"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "guy-of-gisborne",
+  "type": "fictional-character",
+  "label": "Guy de Gisbourne",
+  "labelEn": "Guy of Gisborne",
+  "article": "",
+  "aliases": [
+   "Guy de Gisborne",
+   "Guy of Gisborne"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "prince-john",
+  "type": "fictional-character",
+  "label": "Le prince Jean",
+  "labelEn": "Prince John",
+  "article": "le",
+  "aliases": [
+   "Jean sans Terre",
+   "Prince Jean",
+   "Jean Ier d’Angleterre"
+  ],
+  "categoryIds": [
+   "history",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "richard-the-lionheart",
+  "type": "political-figure",
+  "label": "Richard Cœur de Lion",
+  "labelEn": "Richard the Lionheart",
+  "article": "",
+  "aliases": [
+   "Richard Ier",
+   "Richard Ier d’Angleterre",
+   "Richard Coeur de Lion"
+  ],
+  "categoryIds": [
+   "history",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "sherwood-forest",
+  "type": "place",
+  "label": "Forêt de Sherwood",
+  "labelEn": "Sherwood Forest",
+  "article": "la",
+  "aliases": [
+   "Sherwood"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "nottingham",
+  "type": "city",
+  "label": "Nottingham",
+  "labelEn": "Nottingham",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "nottinghamshire",
+  "type": "region",
+  "label": "Nottinghamshire",
+  "labelEn": "Nottinghamshire",
+  "article": "",
+  "aliases": [
+   "Comté de Nottingham"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "nottingham-castle",
+  "type": "building-or-site",
+  "label": "Château de Nottingham",
+  "labelEn": "Nottingham Castle",
+  "article": "le",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "major-oak",
+  "type": "place",
+  "label": "Le Major Oak",
+  "labelEn": "Major Oak",
+  "article": "le",
+  "aliases": [
+   "Major Oak"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "ivanhoe",
+  "type": "book",
+  "label": "Ivanhoé",
+  "labelEn": "Ivanhoe",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "walter-scott",
+  "type": "person",
+  "label": "Walter Scott",
+  "labelEn": "Walter Scott",
+  "article": "",
+  "aliases": [
+   "Sir Walter Scott"
+  ],
+  "categoryIds": [
+   "people",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "the-merry-adventures-of-robin-hood",
+  "type": "book",
+  "label": "Les Joyeuses Aventures de Robin des Bois",
+  "labelEn": "The Merry Adventures of Robin Hood",
+  "article": "les",
+  "aliases": [],
+  "categoryIds": [
+   "literature",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "howard-pyle",
+  "type": "person",
+  "label": "Howard Pyle",
+  "labelEn": "Howard Pyle",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "people",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "the-adventures-of-robin-hood-1938-film",
+  "type": "film",
+  "label": "Les Aventures de Robin des Bois",
+  "labelEn": "The Adventures of Robin Hood (1938 film)",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "cinema",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "robin-hood-1973-disney-film",
+  "type": "film",
+  "label": "Robin des Bois de Disney",
+  "labelEn": "Robin Hood (1973 Disney film)",
+  "article": "",
+  "aliases": [
+   "Robin des Bois (Disney)"
+  ],
+  "categoryIds": [
+   "cinema",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "robin-hood-prince-of-thieves",
+  "type": "film",
+  "label": "Robin des Bois, prince des voleurs",
+  "labelEn": "Robin Hood: Prince of Thieves",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "cinema",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "robin-hood-men-in-tights",
+  "type": "film",
+  "label": "Sacré Robin des Bois",
+  "labelEn": "Robin Hood: Men in Tights",
+  "article": "",
+  "aliases": [
+   "Robin des Bois : Héros en collants"
+  ],
+  "categoryIds": [
+   "cinema",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "robin-hood-2010-film",
+  "type": "film",
+  "label": "Robin des Bois de Ridley Scott",
+  "labelEn": "Robin Hood (2010 film)",
+  "article": "",
+  "aliases": [
+   "Robin des Bois (2010)"
+  ],
+  "categoryIds": [
+   "cinema",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "michael-curtiz",
+  "type": "person",
+  "label": "Michael Curtiz",
+  "labelEn": "Michael Curtiz",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "people",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "kevin-reynolds",
+  "type": "person",
+  "label": "Kevin Reynolds",
+  "labelEn": "Kevin Reynolds",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "people",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
+ },
+ {
+  "id": "mel-brooks",
+  "type": "person",
+  "label": "Mel Brooks",
+  "labelEn": "Mel Brooks",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "people",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "robin-hood"
  }
 ]

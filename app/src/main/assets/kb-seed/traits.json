@@ -3516,5 +3516,145 @@
  {
   "id": "ellen-ripley-in-alien",
   "gender": "f"
+ },
+ {
+  "id": "uther-pendragon",
+  "gender": "m",
+  "fw": "arthurian"
+ },
+ {
+  "id": "igraine",
+  "gender": "f",
+  "fw": "arthurian"
+ },
+ {
+  "id": "mordred",
+  "gender": "m",
+  "fw": "arthurian"
+ },
+ {
+  "id": "morgan-le-fay",
+  "gender": "f",
+  "fw": "arthurian"
+ },
+ {
+  "id": "morgause",
+  "gender": "f",
+  "fw": "arthurian"
+ },
+ {
+  "id": "lady-of-the-lake",
+  "gender": "f",
+  "fw": "arthurian"
+ },
+ {
+  "id": "gawain",
+  "gender": "m",
+  "fw": "arthurian"
+ },
+ {
+  "id": "sir-kay",
+  "gender": "m",
+  "fw": "arthurian"
+ },
+ {
+  "id": "bedivere",
+  "gender": "m",
+  "fw": "arthurian"
+ },
+ {
+  "id": "fisher-king",
+  "gender": "m",
+  "fw": "arthurian"
+ },
+ {
+  "id": "geoffrey-of-monmouth",
+  "gender": "m",
+  "fw": "arthurian"
+ },
+ {
+  "id": "thomas-malory",
+  "gender": "m",
+  "fw": "arthurian"
+ },
+ {
+  "id": "john-boorman",
+  "gender": "m",
+  "fw": "arthurian"
+ },
+ {
+  "id": "wolfgang-reitherman",
+  "gender": "m",
+  "fw": "arthurian"
+ },
+ {
+  "id": "terry-gilliam",
+  "gender": "m",
+  "fw": "arthurian"
+ },
+ {
+  "id": "terry-jones",
+  "gender": "m",
+  "fw": "arthurian"
+ },
+ {
+  "id": "maid-marian",
+  "gender": "f",
+  "fw": "robin-hood"
+ },
+ {
+  "id": "much-the-millers-son",
+  "gender": "m",
+  "fw": "robin-hood"
+ },
+ {
+  "id": "alan-a-dale",
+  "gender": "m",
+  "fw": "robin-hood"
+ },
+ {
+  "id": "sheriff-of-nottingham",
+  "gender": "m",
+  "fw": "robin-hood"
+ },
+ {
+  "id": "guy-of-gisborne",
+  "gender": "m",
+  "fw": "robin-hood"
+ },
+ {
+  "id": "prince-john",
+  "gender": "m",
+  "fw": "robin-hood"
+ },
+ {
+  "id": "richard-the-lionheart",
+  "gender": "m",
+  "fw": "robin-hood"
+ },
+ {
+  "id": "walter-scott",
+  "gender": "m",
+  "fw": "robin-hood"
+ },
+ {
+  "id": "howard-pyle",
+  "gender": "m",
+  "fw": "robin-hood"
+ },
+ {
+  "id": "michael-curtiz",
+  "gender": "m",
+  "fw": "robin-hood"
+ },
+ {
+  "id": "kevin-reynolds",
+  "gender": "m",
+  "fw": "robin-hood"
+ },
+ {
+  "id": "mel-brooks",
+  "gender": "m",
+  "fw": "robin-hood"
  }
 ]

@@ -1,0 +1,716 @@
+{
+ "name": "robin-hood",
+ "entities": [
+  {
+   "id": "robin-hood-legend",
+   "type": "legend",
+   "label": "Légende de Robin des Bois",
+   "labelEn": "Robin Hood legend",
+   "article": "la",
+   "aliases": [
+    "Robin des Bois"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "maid-marian",
+   "type": "fictional-character",
+   "label": "Marianne",
+   "labelEn": "Maid Marian",
+   "article": "",
+   "aliases": [
+    "Lady Marianne",
+    "Lady Marian",
+    "Maid Marian",
+    "Marianne"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "much-the-millers-son",
+   "type": "fictional-character",
+   "label": "Much, fils du meunier",
+   "labelEn": "Much the Miller's Son",
+   "article": "",
+   "aliases": [
+    "Much"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "alan-a-dale",
+   "type": "fictional-character",
+   "label": "Alan-a-Dale",
+   "labelEn": "Alan-a-Dale",
+   "article": "",
+   "aliases": [
+    "Alan a Dale"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "sheriff-of-nottingham",
+   "type": "fictional-character",
+   "label": "Le shérif de Nottingham",
+   "labelEn": "Sheriff of Nottingham",
+   "article": "le",
+   "aliases": [
+    "Shérif de Nottingham"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "guy-of-gisborne",
+   "type": "fictional-character",
+   "label": "Guy de Gisbourne",
+   "labelEn": "Guy of Gisborne",
+   "article": "",
+   "aliases": [
+    "Guy de Gisborne",
+    "Guy of Gisborne"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "prince-john",
+   "type": "fictional-character",
+   "label": "Le prince Jean",
+   "labelEn": "Prince John",
+   "article": "le",
+   "aliases": [
+    "Jean sans Terre",
+    "Prince Jean",
+    "Jean Ier d’Angleterre"
+   ],
+   "categoryIds": [
+    "history",
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "richard-the-lionheart",
+   "type": "political-figure",
+   "label": "Richard Cœur de Lion",
+   "labelEn": "Richard the Lionheart",
+   "article": "",
+   "aliases": [
+    "Richard Ier",
+    "Richard Ier d’Angleterre",
+    "Richard Coeur de Lion"
+   ],
+   "categoryIds": [
+    "history",
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "sherwood-forest",
+   "type": "place",
+   "label": "Forêt de Sherwood",
+   "labelEn": "Sherwood Forest",
+   "article": "la",
+   "aliases": [
+    "Sherwood"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "nottingham",
+   "type": "city",
+   "label": "Nottingham",
+   "labelEn": "Nottingham",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "nottinghamshire",
+   "type": "region",
+   "label": "Nottinghamshire",
+   "labelEn": "Nottinghamshire",
+   "article": "",
+   "aliases": [
+    "Comté de Nottingham"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "nottingham-castle",
+   "type": "building-or-site",
+   "label": "Château de Nottingham",
+   "labelEn": "Nottingham Castle",
+   "article": "le",
+   "aliases": [],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "major-oak",
+   "type": "place",
+   "label": "Le Major Oak",
+   "labelEn": "Major Oak",
+   "article": "le",
+   "aliases": [
+    "Major Oak"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "ivanhoe",
+   "type": "book",
+   "label": "Ivanhoé",
+   "labelEn": "Ivanhoe",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "folklore"
+   ]
+  },
+  {
+   "id": "walter-scott",
+   "type": "person",
+   "label": "Walter Scott",
+   "labelEn": "Walter Scott",
+   "article": "",
+   "aliases": [
+    "Sir Walter Scott"
+   ],
+   "categoryIds": [
+    "people",
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "the-merry-adventures-of-robin-hood",
+   "type": "book",
+   "label": "Les Joyeuses Aventures de Robin des Bois",
+   "labelEn": "The Merry Adventures of Robin Hood",
+   "article": "les",
+   "aliases": [],
+   "categoryIds": [
+    "literature",
+    "folklore"
+   ]
+  },
+  {
+   "id": "howard-pyle",
+   "type": "person",
+   "label": "Howard Pyle",
+   "labelEn": "Howard Pyle",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "people",
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "the-adventures-of-robin-hood-1938-film",
+   "type": "film",
+   "label": "Les Aventures de Robin des Bois",
+   "labelEn": "The Adventures of Robin Hood (1938 film)",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "cinema",
+    "folklore"
+   ]
+  },
+  {
+   "id": "robin-hood-1973-disney-film",
+   "type": "film",
+   "label": "Robin des Bois de Disney",
+   "labelEn": "Robin Hood (1973 Disney film)",
+   "article": "",
+   "aliases": [
+    "Robin des Bois (Disney)"
+   ],
+   "categoryIds": [
+    "cinema",
+    "folklore"
+   ]
+  },
+  {
+   "id": "robin-hood-prince-of-thieves",
+   "type": "film",
+   "label": "Robin des Bois, prince des voleurs",
+   "labelEn": "Robin Hood: Prince of Thieves",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "cinema",
+    "folklore"
+   ]
+  },
+  {
+   "id": "robin-hood-men-in-tights",
+   "type": "film",
+   "label": "Sacré Robin des Bois",
+   "labelEn": "Robin Hood: Men in Tights",
+   "article": "",
+   "aliases": [
+    "Robin des Bois : Héros en collants"
+   ],
+   "categoryIds": [
+    "cinema",
+    "folklore"
+   ]
+  },
+  {
+   "id": "robin-hood-2010-film",
+   "type": "film",
+   "label": "Robin des Bois de Ridley Scott",
+   "labelEn": "Robin Hood (2010 film)",
+   "article": "",
+   "aliases": [
+    "Robin des Bois (2010)"
+   ],
+   "categoryIds": [
+    "cinema",
+    "folklore"
+   ]
+  },
+  {
+   "id": "michael-curtiz",
+   "type": "person",
+   "label": "Michael Curtiz",
+   "labelEn": "Michael Curtiz",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "people",
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "kevin-reynolds",
+   "type": "person",
+   "label": "Kevin Reynolds",
+   "labelEn": "Kevin Reynolds",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "people",
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "mel-brooks",
+   "type": "person",
+   "label": "Mel Brooks",
+   "labelEn": "Mel Brooks",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "people",
+    "folklore"
+   ],
+   "gender": "m"
+  }
+ ],
+ "facts": [
+  {
+   "s": "much-the-millers-son",
+   "p": "companion_of",
+   "t": "robin-hood"
+  },
+  {
+   "s": "alan-a-dale",
+   "p": "companion_of",
+   "t": "robin-hood"
+  },
+  {
+   "s": "maid-marian",
+   "p": "partner_of",
+   "t": "robin-hood"
+  },
+  {
+   "s": "sheriff-of-nottingham",
+   "p": "enemy_of",
+   "t": "robin-hood",
+   "role": "principal adversaire"
+  },
+  {
+   "s": "guy-of-gisborne",
+   "p": "enemy_of",
+   "t": "robin-hood",
+   "role": "adversaire"
+  },
+  {
+   "s": "prince-john",
+   "p": "enemy_of",
+   "t": "robin-hood",
+   "role": "usurpateur du trône (versions tardives)"
+  },
+  {
+   "s": "sheriff-of-nottingham",
+   "p": "related_to",
+   "t": "prince-john",
+   "role": "au service du prince Jean"
+  },
+  {
+   "s": "robin-hood",
+   "p": "related_to",
+   "t": "richard-the-lionheart",
+   "role": "fidèle au roi absent"
+  },
+  {
+   "s": "sherwood-forest",
+   "p": "located_in",
+   "t": "nottinghamshire"
+  },
+  {
+   "s": "nottinghamshire",
+   "p": "located_in",
+   "t": "united-kingdom"
+  },
+  {
+   "s": "nottingham",
+   "p": "located_in",
+   "t": "nottinghamshire"
+  },
+  {
+   "s": "nottingham-castle",
+   "p": "located_in",
+   "t": "nottingham"
+  },
+  {
+   "s": "major-oak",
+   "p": "located_in",
+   "t": "sherwood-forest"
+  },
+  {
+   "s": "sherwood-forest",
+   "p": "related_to",
+   "t": "robin-hood",
+   "role": "repaire du hors-la-loi"
+  },
+  {
+   "s": "robin-hood",
+   "p": "appears_in",
+   "t": "ivanhoe"
+  },
+  {
+   "s": "robin-hood",
+   "p": "appears_in",
+   "t": "the-merry-adventures-of-robin-hood"
+  },
+  {
+   "s": "ivanhoe",
+   "p": "created_by",
+   "t": "walter-scott",
+   "role": "écrivain"
+  },
+  {
+   "s": "the-merry-adventures-of-robin-hood",
+   "p": "created_by",
+   "t": "howard-pyle",
+   "role": "écrivain"
+  },
+  {
+   "s": "the-adventures-of-robin-hood-1938-film",
+   "p": "created_by",
+   "t": "michael-curtiz",
+   "role": "réalisateur"
+  },
+  {
+   "s": "robin-hood-1973-disney-film",
+   "p": "created_by",
+   "t": "wolfgang-reitherman",
+   "role": "réalisateur"
+  },
+  {
+   "s": "robin-hood-prince-of-thieves",
+   "p": "created_by",
+   "t": "kevin-reynolds",
+   "role": "réalisateur"
+  },
+  {
+   "s": "robin-hood-men-in-tights",
+   "p": "created_by",
+   "t": "mel-brooks",
+   "role": "réalisateur"
+  },
+  {
+   "s": "robin-hood-2010-film",
+   "p": "created_by",
+   "t": "ridley-scott",
+   "role": "réalisateur"
+  },
+  {
+   "s": "robin-hood",
+   "p": "appears_in",
+   "t": "the-adventures-of-robin-hood-1938-film"
+  },
+  {
+   "s": "robin-hood",
+   "p": "appears_in",
+   "t": "robin-hood-1973-disney-film"
+  },
+  {
+   "s": "robin-hood",
+   "p": "appears_in",
+   "t": "robin-hood-prince-of-thieves"
+  },
+  {
+   "s": "robin-hood",
+   "p": "appears_in",
+   "t": "robin-hood-men-in-tights"
+  },
+  {
+   "s": "robin-hood",
+   "p": "appears_in",
+   "t": "robin-hood-2010-film"
+  },
+  {
+   "s": "sheriff-of-nottingham",
+   "p": "appears_in",
+   "t": "the-adventures-of-robin-hood-1938-film"
+  },
+  {
+   "s": "sheriff-of-nottingham",
+   "p": "appears_in",
+   "t": "robin-hood-prince-of-thieves"
+  },
+  {
+   "s": "prince-john",
+   "p": "appears_in",
+   "t": "the-adventures-of-robin-hood-1938-film"
+  },
+  {
+   "s": "prince-john",
+   "p": "appears_in",
+   "t": "robin-hood-1973-disney-film"
+  },
+  {
+   "s": "robin-hood",
+   "p": "part_of_franchise",
+   "t": "robin-hood-legend"
+  },
+  {
+   "s": "little-john",
+   "p": "part_of_franchise",
+   "t": "robin-hood-legend"
+  },
+  {
+   "s": "friar-tuck",
+   "p": "part_of_franchise",
+   "t": "robin-hood-legend"
+  },
+  {
+   "s": "will-scarlet",
+   "p": "part_of_franchise",
+   "t": "robin-hood-legend"
+  },
+  {
+   "s": "much-the-millers-son",
+   "p": "part_of_franchise",
+   "t": "robin-hood-legend"
+  },
+  {
+   "s": "alan-a-dale",
+   "p": "part_of_franchise",
+   "t": "robin-hood-legend"
+  },
+  {
+   "s": "maid-marian",
+   "p": "part_of_franchise",
+   "t": "robin-hood-legend"
+  },
+  {
+   "s": "sheriff-of-nottingham",
+   "p": "part_of_franchise",
+   "t": "robin-hood-legend"
+  },
+  {
+   "s": "guy-of-gisborne",
+   "p": "part_of_franchise",
+   "t": "robin-hood-legend"
+  },
+  {
+   "s": "prince-john",
+   "p": "part_of_franchise",
+   "t": "robin-hood-legend"
+  },
+  {
+   "s": "richard-the-lionheart",
+   "p": "part_of_franchise",
+   "t": "robin-hood-legend"
+  },
+  {
+   "s": "sherwood-forest",
+   "p": "part_of_franchise",
+   "t": "robin-hood-legend"
+  },
+  {
+   "s": "nottingham",
+   "p": "part_of_franchise",
+   "t": "robin-hood-legend"
+  },
+  {
+   "s": "nottingham-castle",
+   "p": "part_of_franchise",
+   "t": "robin-hood-legend"
+  },
+  {
+   "s": "major-oak",
+   "p": "part_of_franchise",
+   "t": "robin-hood-legend"
+  },
+  {
+   "s": "ivanhoe",
+   "p": "publication",
+   "year": 1819
+  },
+  {
+   "s": "the-merry-adventures-of-robin-hood",
+   "p": "publication",
+   "year": 1883
+  },
+  {
+   "s": "the-adventures-of-robin-hood-1938-film",
+   "p": "event.date",
+   "year": 1938
+  },
+  {
+   "s": "robin-hood-1973-disney-film",
+   "p": "event.date",
+   "year": 1973
+  },
+  {
+   "s": "robin-hood-prince-of-thieves",
+   "p": "event.date",
+   "year": 1991
+  },
+  {
+   "s": "robin-hood-men-in-tights",
+   "p": "event.date",
+   "year": 1993
+  },
+  {
+   "s": "robin-hood-2010-film",
+   "p": "event.date",
+   "year": 2010
+  }
+ ],
+ "riddles": [
+  {
+   "id": "robin-hood",
+   "hard": [
+    "Dans « Ivanhoé », on m’appelle Locksley."
+   ],
+   "medium": [
+    "Je vis dans une forêt avec une bande de hors-la-loi.",
+    "Mon adversaire principal est un shérif."
+   ],
+   "easy": [
+    "Je suis célèbre pour mon arc et ma générosité envers les pauvres."
+   ]
+  },
+  {
+   "id": "friar-tuck",
+   "hard": [
+    "Je suis un homme d’Église qui sait se battre."
+   ],
+   "medium": [
+    "Je partage la table de hors-la-loi."
+   ],
+   "easy": [
+    "Je suis le moine joyeux de la forêt de Sherwood."
+   ]
+  },
+  {
+   "id": "maid-marian",
+   "hard": [
+    "Mon nom est aussi celui d’un symbole de la France."
+   ],
+   "medium": [
+    "J’aime un hors-la-loi qui vit dans une forêt."
+   ],
+   "easy": [
+    "Je suis la bien-aimée de Robin des Bois."
+   ]
+  },
+  {
+   "id": "sheriff-of-nottingham",
+   "hard": [
+    "Je lève des impôts pour un prince qui a volé le trône."
+   ],
+   "medium": [
+    "Je poursuis un archer hors-la-loi depuis mon château."
+   ],
+   "easy": [
+    "Je suis l’ennemi juré de Robin des Bois."
+   ]
+  },
+  {
+   "id": "prince-john",
+   "hard": [
+    "Je signe plus tard la Grande Charte."
+   ],
+   "medium": [
+    "Je prends le trône pendant que mon frère part en croisade."
+   ],
+   "easy": [
+    "Je suis le méchant prince des histoires de Robin des Bois."
+   ]
+  },
+  {
+   "id": "richard-the-lionheart",
+   "hard": [
+    "Je suis un roi qui a passé très peu de temps dans son royaume."
+   ],
+   "medium": [
+    "Je pars en croisade."
+   ],
+   "easy": [
+    "Je suis le roi absent des légendes de Robin des Bois."
+   ]
+  }
+ ],
+ "circles": [
+  {
+   "id": "compagnons-de-robin",
+   "members": [
+    "little-john",
+    "friar-tuck",
+    "will-scarlet",
+    "much-the-millers-son",
+    "alan-a-dale"
+   ]
+  }
+ ]
+}

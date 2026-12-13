@@ -35,8 +35,8 @@ class KnowledgeBaseSeedTest {
     @Test
     fun seedHasTheDocumentedSizes() {
         assertEquals(32, kb.categories.size)
-        assertEquals(2570, kb.entities.size) // seed plus added entities, less dropped and merged ones
-        assertEquals(3405, kb.facts.size) // seed plus the reviewed relations and facts, after the overlays
+        assertEquals(2627, kb.entities.size) // seed plus added entities, less dropped and merged ones
+        assertEquals(3549, kb.facts.size) // seed plus the reviewed relations and facts, after the overlays
         assertEquals(1430, kb.questions.size)
         assertEquals(540, kb.media.size) // without picture puzzles and pictures waiting to be replaced
     }

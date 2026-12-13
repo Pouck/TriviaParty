@@ -1,0 +1,1044 @@
+{
+ "name": "arthurian",
+ "entities": [
+  {
+   "id": "arthurian-legend",
+   "type": "legend",
+   "label": "Légende arthurienne",
+   "labelEn": "Arthurian legend",
+   "article": "la",
+   "aliases": [
+    "Cycle arthurien",
+    "Matière de Bretagne",
+    "Légende du roi Arthur"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "uther-pendragon",
+   "type": "fictional-character",
+   "label": "Uther Pendragon",
+   "labelEn": "Uther Pendragon",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "igraine",
+   "type": "fictional-character",
+   "label": "Ygraine",
+   "labelEn": "Igraine",
+   "article": "",
+   "aliases": [
+    "Igraine",
+    "Ygerne"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "mordred",
+   "type": "fictional-character",
+   "label": "Mordred",
+   "labelEn": "Mordred",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "morgan-le-fay",
+   "type": "fictional-character",
+   "label": "Morgane",
+   "labelEn": "Morgan le Fay",
+   "article": "",
+   "aliases": [
+    "Morgane la fée",
+    "Morgan le Fay",
+    "Morgane le Fay"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "morgause",
+   "type": "fictional-character",
+   "label": "Morgause",
+   "labelEn": "Morgause",
+   "article": "",
+   "aliases": [
+    "Margause",
+    "Anna"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "lady-of-the-lake",
+   "type": "fictional-character",
+   "label": "La Dame du Lac",
+   "labelEn": "Lady of the Lake",
+   "article": "la",
+   "aliases": [
+    "Viviane",
+    "Vivianne",
+    "Nimue",
+    "Dame du Lac"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "gawain",
+   "type": "fictional-character",
+   "label": "Gauvain",
+   "labelEn": "Gawain",
+   "article": "",
+   "aliases": [
+    "Gawain"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "sir-kay",
+   "type": "fictional-character",
+   "label": "Keu",
+   "labelEn": "Sir Kay",
+   "article": "",
+   "aliases": [
+    "Sire Keu",
+    "Kay",
+    "Sir Kay"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "bedivere",
+   "type": "fictional-character",
+   "label": "Bédivère",
+   "labelEn": "Bedivere",
+   "article": "",
+   "aliases": [
+    "Bedivere"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "fisher-king",
+   "type": "fictional-character",
+   "label": "Le Roi Pêcheur",
+   "labelEn": "Fisher King",
+   "article": "le",
+   "aliases": [
+    "Roi Pêcheur",
+    "Fisher King"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "knights-of-the-round-table",
+   "type": "organization",
+   "label": "Chevaliers de la Table ronde",
+   "labelEn": "Knights of the Round Table",
+   "article": "les",
+   "aliases": [
+    "Chevaliers de la Table Ronde"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "avalon",
+   "type": "fictional-place",
+   "label": "Avalon",
+   "labelEn": "Avalon",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "logres",
+   "type": "fictional-place",
+   "label": "Logres",
+   "labelEn": "Logres",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "corbenic-castle",
+   "type": "fictional-place",
+   "label": "Château du Graal",
+   "labelEn": "Corbenic Castle",
+   "article": "le",
+   "aliases": [
+    "Corbenic",
+    "Château de Corbenic"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "tintagel",
+   "type": "place",
+   "label": "Tintagel",
+   "labelEn": "Tintagel",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "glastonbury",
+   "type": "city",
+   "label": "Glastonbury",
+   "labelEn": "Glastonbury",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "cornwall",
+   "type": "region",
+   "label": "Cornouailles",
+   "labelEn": "Cornwall",
+   "article": "la",
+   "aliases": [
+    "Cornwall"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "battle-of-camlann",
+   "type": "event",
+   "label": "Bataille de Camlann",
+   "labelEn": "Battle of Camlann",
+   "article": "la",
+   "aliases": [
+    "Camlann"
+   ],
+   "categoryIds": [
+    "history",
+    "folklore"
+   ]
+  },
+  {
+   "id": "sword-in-the-stone",
+   "type": "object",
+   "label": "L’épée dans la pierre",
+   "labelEn": "Sword in the Stone",
+   "article": "l’",
+   "aliases": [
+    "Épée dans la pierre",
+    "Epee dans la pierre"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "geoffrey-of-monmouth",
+   "type": "person",
+   "label": "Geoffroy de Monmouth",
+   "labelEn": "Geoffrey of Monmouth",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "people",
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "thomas-malory",
+   "type": "person",
+   "label": "Thomas Malory",
+   "labelEn": "Thomas Malory",
+   "article": "",
+   "aliases": [
+    "Malory"
+   ],
+   "categoryIds": [
+    "people",
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "history-of-the-kings-of-britain",
+   "type": "book",
+   "label": "Histoire des rois de Bretagne",
+   "labelEn": "History of the Kings of Britain",
+   "article": "l’",
+   "aliases": [
+    "Historia regum Britanniae"
+   ],
+   "categoryIds": [
+    "literature",
+    "folklore"
+   ]
+  },
+  {
+   "id": "le-morte-darthur",
+   "type": "book",
+   "label": "La Mort d’Arthur",
+   "labelEn": "Le Morte d'Arthur",
+   "article": "la",
+   "aliases": [
+    "Le Morte d’Arthur",
+    "La Mort d'Arthur"
+   ],
+   "categoryIds": [
+    "literature",
+    "folklore"
+   ]
+  },
+  {
+   "id": "lancelot-the-knight-of-the-cart",
+   "type": "book",
+   "label": "Lancelot ou le Chevalier de la charrette",
+   "labelEn": "Lancelot, the Knight of the Cart",
+   "article": "",
+   "aliases": [
+    "Le Chevalier de la charrette"
+   ],
+   "categoryIds": [
+    "literature",
+    "folklore"
+   ]
+  },
+  {
+   "id": "the-sword-in-the-stone-1963-film",
+   "type": "film",
+   "label": "Merlin l’Enchanteur",
+   "labelEn": "The Sword in the Stone (1963 film)",
+   "article": "",
+   "aliases": [
+    "Merlin l'Enchanteur"
+   ],
+   "categoryIds": [
+    "cinema",
+    "folklore"
+   ]
+  },
+  {
+   "id": "monty-python-and-the-holy-grail",
+   "type": "film",
+   "label": "Sacré Graal !",
+   "labelEn": "Monty Python and the Holy Grail",
+   "article": "",
+   "aliases": [
+    "Monty Python : Sacré Graal",
+    "Monty Python and the Holy Grail"
+   ],
+   "categoryIds": [
+    "cinema",
+    "folklore"
+   ]
+  },
+  {
+   "id": "excalibur-1981-film",
+   "type": "film",
+   "label": "Excalibur",
+   "labelEn": "Excalibur (1981 film)",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "cinema",
+    "folklore"
+   ]
+  },
+  {
+   "id": "john-boorman",
+   "type": "person",
+   "label": "John Boorman",
+   "labelEn": "John Boorman",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "people",
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "wolfgang-reitherman",
+   "type": "person",
+   "label": "Wolfgang Reitherman",
+   "labelEn": "Wolfgang Reitherman",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "people",
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "terry-gilliam",
+   "type": "person",
+   "label": "Terry Gilliam",
+   "labelEn": "Terry Gilliam",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "people",
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "terry-jones",
+   "type": "person",
+   "label": "Terry Jones",
+   "labelEn": "Terry Jones",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "people",
+    "folklore"
+   ],
+   "gender": "m"
+  }
+ ],
+ "facts": [
+  {
+   "s": "uther-pendragon",
+   "p": "parent_of",
+   "t": "king-arthur"
+  },
+  {
+   "s": "igraine",
+   "p": "parent_of",
+   "t": "king-arthur"
+  },
+  {
+   "s": "morgan-le-fay",
+   "p": "sibling_of",
+   "t": "king-arthur",
+   "role": "demi-sœur"
+  },
+  {
+   "s": "morgause",
+   "p": "sibling_of",
+   "t": "king-arthur",
+   "role": "demi-sœur"
+  },
+  {
+   "s": "morgause",
+   "p": "parent_of",
+   "t": "mordred",
+   "role": "mère de Mordred selon la tradition (Vulgate, Malory)"
+  },
+  {
+   "s": "morgan-le-fay",
+   "p": "related_to",
+   "t": "mordred",
+   "role": "mère de Mordred dans certaines versions modernes"
+  },
+  {
+   "s": "king-arthur",
+   "p": "parent_of",
+   "t": "mordred",
+   "role": "père de Mordred dans la Vulgate et chez Malory (neveu chez Geoffroy de Monmouth)"
+  },
+  {
+   "s": "lady-of-the-lake",
+   "p": "related_to",
+   "t": "merlin",
+   "role": "l’enferme dans la tradition de la Vulgate (Viviane, ou Nimue)"
+  },
+  {
+   "s": "mordred",
+   "p": "enemy_of",
+   "t": "king-arthur",
+   "role": "traître"
+  },
+  {
+   "s": "morgan-le-fay",
+   "p": "enemy_of",
+   "t": "king-arthur",
+   "role": "adversaire dans la Vulgate et chez Malory"
+  },
+  {
+   "s": "merlin",
+   "p": "mentor_of",
+   "t": "king-arthur"
+  },
+  {
+   "s": "lady-of-the-lake",
+   "p": "mentor_of",
+   "t": "lancelot"
+  },
+  {
+   "s": "lancelot",
+   "p": "member_of",
+   "t": "knights-of-the-round-table"
+  },
+  {
+   "s": "gawain",
+   "p": "member_of",
+   "t": "knights-of-the-round-table"
+  },
+  {
+   "s": "sir-kay",
+   "p": "member_of",
+   "t": "knights-of-the-round-table"
+  },
+  {
+   "s": "bedivere",
+   "p": "member_of",
+   "t": "knights-of-the-round-table"
+  },
+  {
+   "s": "percival",
+   "p": "member_of",
+   "t": "knights-of-the-round-table"
+  },
+  {
+   "s": "galahad",
+   "p": "member_of",
+   "t": "knights-of-the-round-table"
+  },
+  {
+   "s": "mordred",
+   "p": "member_of",
+   "t": "knights-of-the-round-table"
+  },
+  {
+   "s": "round-table",
+   "p": "belongs_to",
+   "t": "king-arthur"
+  },
+  {
+   "s": "round-table",
+   "p": "located_in",
+   "t": "camelot"
+  },
+  {
+   "s": "sword-in-the-stone",
+   "p": "related_to",
+   "t": "king-arthur",
+   "role": "épreuve du roi : seul le roi légitime peut la tirer"
+  },
+  {
+   "s": "excalibur",
+   "p": "related_to",
+   "t": "lady-of-the-lake",
+   "role": "remise par la Dame du Lac"
+  },
+  {
+   "s": "excalibur",
+   "p": "related_to",
+   "t": "bedivere",
+   "role": "rendue au lac par Bédivère"
+  },
+  {
+   "s": "holy-grail",
+   "p": "related_to",
+   "t": "percival",
+   "role": "cherché par Perceval"
+  },
+  {
+   "s": "holy-grail",
+   "p": "related_to",
+   "t": "galahad",
+   "role": "obtenu par Galaad"
+  },
+  {
+   "s": "holy-grail",
+   "p": "located_in",
+   "t": "corbenic-castle",
+   "role": "dans la tradition de la Vulgate et de Malory"
+  },
+  {
+   "s": "corbenic-castle",
+   "p": "seat_of",
+   "t": "fisher-king",
+   "role": "dans la tradition de la Vulgate et de Malory"
+  },
+  {
+   "s": "broceliande",
+   "p": "located_in",
+   "t": "brittany"
+  },
+  {
+   "s": "tintagel",
+   "p": "located_in",
+   "t": "cornwall"
+  },
+  {
+   "s": "cornwall",
+   "p": "located_in",
+   "t": "united-kingdom"
+  },
+  {
+   "s": "glastonbury",
+   "p": "located_in",
+   "t": "united-kingdom"
+  },
+  {
+   "s": "tintagel",
+   "p": "related_to",
+   "t": "king-arthur",
+   "role": "lieu de naissance du roi dans Geoffroy de Monmouth"
+  },
+  {
+   "s": "avalon",
+   "p": "related_to",
+   "t": "king-arthur",
+   "role": "île où le roi est emmené"
+  },
+  {
+   "s": "battle-of-camlann",
+   "p": "related_to",
+   "t": "king-arthur",
+   "role": "dernière bataille du roi"
+  },
+  {
+   "s": "lancelot",
+   "p": "appears_in",
+   "t": "lancelot-the-knight-of-the-cart"
+  },
+  {
+   "s": "guinevere",
+   "p": "appears_in",
+   "t": "lancelot-the-knight-of-the-cart"
+  },
+  {
+   "s": "king-arthur",
+   "p": "appears_in",
+   "t": "le-morte-darthur"
+  },
+  {
+   "s": "galahad",
+   "p": "appears_in",
+   "t": "le-morte-darthur"
+  },
+  {
+   "s": "mordred",
+   "p": "appears_in",
+   "t": "le-morte-darthur"
+  },
+  {
+   "s": "king-arthur",
+   "p": "appears_in",
+   "t": "history-of-the-kings-of-britain"
+  },
+  {
+   "s": "merlin",
+   "p": "appears_in",
+   "t": "history-of-the-kings-of-britain"
+  },
+  {
+   "s": "mordred",
+   "p": "appears_in",
+   "t": "history-of-the-kings-of-britain"
+  },
+  {
+   "s": "history-of-the-kings-of-britain",
+   "p": "created_by",
+   "t": "geoffrey-of-monmouth",
+   "role": "écrivain"
+  },
+  {
+   "s": "le-morte-darthur",
+   "p": "created_by",
+   "t": "thomas-malory",
+   "role": "écrivain"
+  },
+  {
+   "s": "lancelot-the-knight-of-the-cart",
+   "p": "created_by",
+   "t": "chretien-de-troyes",
+   "role": "écrivain"
+  },
+  {
+   "s": "the-sword-in-the-stone-1963-film",
+   "p": "created_by",
+   "t": "wolfgang-reitherman",
+   "role": "réalisateur"
+  },
+  {
+   "s": "monty-python-and-the-holy-grail",
+   "p": "created_by",
+   "t": "terry-gilliam",
+   "role": "réalisateur"
+  },
+  {
+   "s": "monty-python-and-the-holy-grail",
+   "p": "created_by",
+   "t": "terry-jones",
+   "role": "réalisateur"
+  },
+  {
+   "s": "excalibur-1981-film",
+   "p": "created_by",
+   "t": "john-boorman",
+   "role": "réalisateur"
+  },
+  {
+   "s": "merlin",
+   "p": "appears_in",
+   "t": "the-sword-in-the-stone-1963-film"
+  },
+  {
+   "s": "king-arthur",
+   "p": "appears_in",
+   "t": "the-sword-in-the-stone-1963-film"
+  },
+  {
+   "s": "king-arthur",
+   "p": "appears_in",
+   "t": "excalibur-1981-film"
+  },
+  {
+   "s": "merlin",
+   "p": "appears_in",
+   "t": "excalibur-1981-film"
+  },
+  {
+   "s": "king-arthur",
+   "p": "appears_in",
+   "t": "monty-python-and-the-holy-grail"
+  },
+  {
+   "s": "lancelot",
+   "p": "appears_in",
+   "t": "monty-python-and-the-holy-grail"
+  },
+  {
+   "s": "king-arthur",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "guinevere",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "lancelot",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "merlin",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "percival",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "galahad",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "camelot",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "excalibur",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "holy-grail",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "round-table",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "broceliande",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "uther-pendragon",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "igraine",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "mordred",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "morgan-le-fay",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "lady-of-the-lake",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "gawain",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "sir-kay",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "bedivere",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "fisher-king",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "morgause",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "avalon",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "logres",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "corbenic-castle",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "tintagel",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "glastonbury",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "battle-of-camlann",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "sword-in-the-stone",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "knights-of-the-round-table",
+   "p": "part_of_franchise",
+   "t": "arthurian-legend"
+  },
+  {
+   "s": "history-of-the-kings-of-britain",
+   "p": "publication",
+   "year": 1136,
+   "approximate": true
+  },
+  {
+   "s": "le-morte-darthur",
+   "p": "publication",
+   "year": 1485
+  },
+  {
+   "s": "the-sword-in-the-stone-1963-film",
+   "p": "event.date",
+   "year": 1963
+  },
+  {
+   "s": "monty-python-and-the-holy-grail",
+   "p": "event.date",
+   "year": 1975
+  },
+  {
+   "s": "excalibur-1981-film",
+   "p": "event.date",
+   "year": 1981
+  },
+  {
+   "s": "battle-of-camlann",
+   "p": "event.date",
+   "year": 537,
+   "approximate": true
+  }
+ ],
+ "riddles": [
+  {
+   "id": "merlin",
+   "hard": [
+    "Dans une version de mon histoire, ma mère aurait été séduite par un démon.",
+    "Une femme que j’avais instruite m’a enfermé dans la forêt de Brocéliande."
+   ],
+   "medium": [
+    "Je conseille un roi légendaire.",
+    "J’ai fait en sorte que ce roi vienne au monde."
+   ],
+   "easy": [
+    "Je suis le magicien le plus célèbre de la légende arthurienne."
+   ]
+  },
+  {
+   "id": "excalibur",
+   "hard": [
+    "Dans certaines versions, on me reçoit d’une main sortie d’un lac ; dans d’autres, on me tire d’une pierre.",
+    "À la fin, on me jette à l’eau."
+   ],
+   "medium": [
+    "Je suis la lame d’un roi légendaire."
+   ],
+   "easy": [
+    "Je suis l’épée du roi Arthur."
+   ]
+  },
+  {
+   "id": "lancelot",
+   "hard": [
+    "J’ai été élevé au fond d’un lac.",
+    "Mon fils réussit là où j’ai échoué dans une quête célèbre."
+   ],
+   "medium": [
+    "Je suis monté dans une charrette, au mépris de mon honneur, pour sauver une reine."
+   ],
+   "easy": [
+    "Je suis le plus brillant chevalier de la Table ronde."
+   ]
+  },
+  {
+   "id": "guinevere",
+   "hard": [
+    "Un chevalier est monté dans une charrette pour me sauver."
+   ],
+   "medium": [
+    "Mon mari règne depuis Camelot.",
+    "Mon amour pour un chevalier a fait trembler la Table ronde."
+   ],
+   "easy": [
+    "Je suis la reine du roi Arthur."
+   ]
+  },
+  {
+   "id": "king-arthur",
+   "hard": [
+    "Blessé par un traître à Camlann, j’ai été emmené sur une île.",
+    "On dit que je reviendrai un jour."
+   ],
+   "medium": [
+    "J’ai tiré une épée d’une pierre pour prouver mon droit au trône.",
+    "Mes chevaliers s’assoient autour d’une table sans tête."
+   ],
+   "easy": [
+    "Je règne depuis Camelot."
+   ]
+  },
+  {
+   "id": "mordred",
+   "hard": [
+    "On ne sait pas si je suis le neveu ou le fils du roi que je trahis."
+   ],
+   "medium": [
+    "Je prends le trône pendant l’absence du roi."
+   ],
+   "easy": [
+    "Je suis le traître de la légende arthurienne."
+   ]
+  },
+  {
+   "id": "morgan-le-fay",
+   "hard": [
+    "Selon certaines versions, je recueille un roi mourant sur une île."
+   ],
+   "medium": [
+    "Je suis une magicienne, demi-sœur d’un roi."
+   ],
+   "easy": [
+    "Je suis la fée ennemie du roi Arthur."
+   ]
+  },
+  {
+   "id": "lady-of-the-lake",
+   "hard": [
+    "Je donne son surnom à un chevalier que j’ai élevé."
+   ],
+   "medium": [
+    "Je remets une épée légendaire à un roi.",
+    "J’ai enfermé un enchanteur que j’avais instruit dans la forêt de Brocéliande."
+   ],
+   "easy": [
+    "Je vis au fond d’un lac enchanté."
+   ]
+  }
+ ],
+ "circles": [
+  {
+   "id": "table-ronde",
+   "members": [
+    "gawain",
+    "sir-kay",
+    "bedivere",
+    "mordred"
+   ],
+   "extend": true
+  }
+ ]
+}

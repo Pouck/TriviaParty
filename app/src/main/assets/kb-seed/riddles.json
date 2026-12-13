@@ -6750,5 +6750,210 @@
   ],
   "group": "mythe",
   "exclude": []
+ },
+ {
+  "id": "merlin",
+  "hard": [
+   "Dans une version de mon histoire, ma mère aurait été séduite par un démon.",
+   "Une femme que j’avais instruite m’a enfermé dans la forêt de Brocéliande."
+  ],
+  "medium": [
+   "Je conseille un roi légendaire.",
+   "J’ai fait en sorte que ce roi vienne au monde."
+  ],
+  "easy": [
+   "Je suis le magicien le plus célèbre de la légende arthurienne."
+  ],
+  "exclude": [],
+  "fw": "arthurian"
+ },
+ {
+  "id": "excalibur",
+  "hard": [
+   "Dans certaines versions, on me reçoit d’une main sortie d’un lac ; dans d’autres, on me tire d’une pierre.",
+   "À la fin, on me jette à l’eau."
+  ],
+  "medium": [
+   "Je suis la lame d’un roi légendaire."
+  ],
+  "easy": [
+   "Je suis l’épée du roi Arthur."
+  ],
+  "exclude": [],
+  "fw": "arthurian"
+ },
+ {
+  "id": "lancelot",
+  "hard": [
+   "J’ai été élevé au fond d’un lac.",
+   "Mon fils réussit là où j’ai échoué dans une quête célèbre."
+  ],
+  "medium": [
+   "Je suis monté dans une charrette, au mépris de mon honneur, pour sauver une reine."
+  ],
+  "easy": [
+   "Je suis le plus brillant chevalier de la Table ronde."
+  ],
+  "exclude": [],
+  "fw": "arthurian"
+ },
+ {
+  "id": "guinevere",
+  "hard": [
+   "Un chevalier est monté dans une charrette pour me sauver."
+  ],
+  "medium": [
+   "Mon mari règne depuis Camelot.",
+   "Mon amour pour un chevalier a fait trembler la Table ronde."
+  ],
+  "easy": [
+   "Je suis la reine du roi Arthur."
+  ],
+  "exclude": [],
+  "fw": "arthurian"
+ },
+ {
+  "id": "king-arthur",
+  "hard": [
+   "Blessé par un traître à Camlann, j’ai été emmené sur une île.",
+   "On dit que je reviendrai un jour."
+  ],
+  "medium": [
+   "J’ai tiré une épée d’une pierre pour prouver mon droit au trône.",
+   "Mes chevaliers s’assoient autour d’une table sans tête."
+  ],
+  "easy": [
+   "Je règne depuis Camelot."
+  ],
+  "exclude": [],
+  "fw": "arthurian"
+ },
+ {
+  "id": "mordred",
+  "hard": [
+   "On ne sait pas si je suis le neveu ou le fils du roi que je trahis."
+  ],
+  "medium": [
+   "Je prends le trône pendant l’absence du roi."
+  ],
+  "easy": [
+   "Je suis le traître de la légende arthurienne."
+  ],
+  "exclude": [],
+  "fw": "arthurian"
+ },
+ {
+  "id": "morgan-le-fay",
+  "hard": [
+   "Selon certaines versions, je recueille un roi mourant sur une île."
+  ],
+  "medium": [
+   "Je suis une magicienne, demi-sœur d’un roi."
+  ],
+  "easy": [
+   "Je suis la fée ennemie du roi Arthur."
+  ],
+  "exclude": [],
+  "fw": "arthurian"
+ },
+ {
+  "id": "lady-of-the-lake",
+  "hard": [
+   "Je donne son surnom à un chevalier que j’ai élevé."
+  ],
+  "medium": [
+   "Je remets une épée légendaire à un roi.",
+   "J’ai enfermé un enchanteur que j’avais instruit dans la forêt de Brocéliande."
+  ],
+  "easy": [
+   "Je vis au fond d’un lac enchanté."
+  ],
+  "exclude": [],
+  "fw": "arthurian"
+ },
+ {
+  "id": "robin-hood",
+  "hard": [
+   "Dans « Ivanhoé », on m’appelle Locksley."
+  ],
+  "medium": [
+   "Je vis dans une forêt avec une bande de hors-la-loi.",
+   "Mon adversaire principal est un shérif."
+  ],
+  "easy": [
+   "Je suis célèbre pour mon arc et ma générosité envers les pauvres."
+  ],
+  "exclude": [],
+  "fw": "robin-hood"
+ },
+ {
+  "id": "friar-tuck",
+  "hard": [
+   "Je suis un homme d’Église qui sait se battre."
+  ],
+  "medium": [
+   "Je partage la table de hors-la-loi."
+  ],
+  "easy": [
+   "Je suis le moine joyeux de la forêt de Sherwood."
+  ],
+  "exclude": [],
+  "fw": "robin-hood"
+ },
+ {
+  "id": "maid-marian",
+  "hard": [
+   "Mon nom est aussi celui d’un symbole de la France."
+  ],
+  "medium": [
+   "J’aime un hors-la-loi qui vit dans une forêt."
+  ],
+  "easy": [
+   "Je suis la bien-aimée de Robin des Bois."
+  ],
+  "exclude": [],
+  "fw": "robin-hood"
+ },
+ {
+  "id": "sheriff-of-nottingham",
+  "hard": [
+   "Je lève des impôts pour un prince qui a volé le trône."
+  ],
+  "medium": [
+   "Je poursuis un archer hors-la-loi depuis mon château."
+  ],
+  "easy": [
+   "Je suis l’ennemi juré de Robin des Bois."
+  ],
+  "exclude": [],
+  "fw": "robin-hood"
+ },
+ {
+  "id": "prince-john",
+  "hard": [
+   "Je signe plus tard la Grande Charte."
+  ],
+  "medium": [
+   "Je prends le trône pendant que mon frère part en croisade."
+  ],
+  "easy": [
+   "Je suis le méchant prince des histoires de Robin des Bois."
+  ],
+  "exclude": [],
+  "fw": "robin-hood"
+ },
+ {
+  "id": "richard-the-lionheart",
+  "hard": [
+   "Je suis un roi qui a passé très peu de temps dans son royaume."
+  ],
+  "medium": [
+   "Je pars en croisade."
+  ],
+  "easy": [
+   "Je suis le roi absent des légendes de Robin des Bois."
+  ],
+  "exclude": [],
+  "fw": "robin-hood"
  }
 ]

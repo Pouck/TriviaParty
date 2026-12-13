@@ -7795,5 +7795,1060 @@
   "year": 113,
   "approximate": true,
   "basis": "knowledge"
+ },
+ {
+  "subjectId": "uther-pendragon",
+  "predicate": "parent_of",
+  "targetId": "king-arthur",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "igraine",
+  "predicate": "parent_of",
+  "targetId": "king-arthur",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "morgan-le-fay",
+  "predicate": "sibling_of",
+  "targetId": "king-arthur",
+  "role": "demi-sœur",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "morgause",
+  "predicate": "sibling_of",
+  "targetId": "king-arthur",
+  "role": "demi-sœur",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "morgause",
+  "predicate": "parent_of",
+  "targetId": "mordred",
+  "role": "mère de Mordred selon la tradition (Vulgate, Malory)",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "morgan-le-fay",
+  "predicate": "related_to",
+  "targetId": "mordred",
+  "role": "mère de Mordred dans certaines versions modernes",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "king-arthur",
+  "predicate": "parent_of",
+  "targetId": "mordred",
+  "role": "père de Mordred dans la Vulgate et chez Malory (neveu chez Geoffroy de Monmouth)",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "lady-of-the-lake",
+  "predicate": "related_to",
+  "targetId": "merlin",
+  "role": "l’enferme dans la tradition de la Vulgate (Viviane, ou Nimue)",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "mordred",
+  "predicate": "enemy_of",
+  "targetId": "king-arthur",
+  "role": "traître",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "morgan-le-fay",
+  "predicate": "enemy_of",
+  "targetId": "king-arthur",
+  "role": "adversaire dans la Vulgate et chez Malory",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "merlin",
+  "predicate": "mentor_of",
+  "targetId": "king-arthur",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "lady-of-the-lake",
+  "predicate": "mentor_of",
+  "targetId": "lancelot",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "lancelot",
+  "predicate": "member_of",
+  "targetId": "knights-of-the-round-table",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "gawain",
+  "predicate": "member_of",
+  "targetId": "knights-of-the-round-table",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "sir-kay",
+  "predicate": "member_of",
+  "targetId": "knights-of-the-round-table",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "bedivere",
+  "predicate": "member_of",
+  "targetId": "knights-of-the-round-table",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "percival",
+  "predicate": "member_of",
+  "targetId": "knights-of-the-round-table",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "galahad",
+  "predicate": "member_of",
+  "targetId": "knights-of-the-round-table",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "mordred",
+  "predicate": "member_of",
+  "targetId": "knights-of-the-round-table",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "round-table",
+  "predicate": "belongs_to",
+  "targetId": "king-arthur",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "round-table",
+  "predicate": "located_in",
+  "targetId": "camelot",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "sword-in-the-stone",
+  "predicate": "related_to",
+  "targetId": "king-arthur",
+  "role": "épreuve du roi : seul le roi légitime peut la tirer",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "excalibur",
+  "predicate": "related_to",
+  "targetId": "lady-of-the-lake",
+  "role": "remise par la Dame du Lac",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "excalibur",
+  "predicate": "related_to",
+  "targetId": "bedivere",
+  "role": "rendue au lac par Bédivère",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "holy-grail",
+  "predicate": "related_to",
+  "targetId": "percival",
+  "role": "cherché par Perceval",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "holy-grail",
+  "predicate": "related_to",
+  "targetId": "galahad",
+  "role": "obtenu par Galaad",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "holy-grail",
+  "predicate": "located_in",
+  "targetId": "corbenic-castle",
+  "role": "dans la tradition de la Vulgate et de Malory",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "corbenic-castle",
+  "predicate": "seat_of",
+  "targetId": "fisher-king",
+  "role": "dans la tradition de la Vulgate et de Malory",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "broceliande",
+  "predicate": "located_in",
+  "targetId": "brittany",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "tintagel",
+  "predicate": "located_in",
+  "targetId": "cornwall",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "cornwall",
+  "predicate": "located_in",
+  "targetId": "united-kingdom",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "glastonbury",
+  "predicate": "located_in",
+  "targetId": "united-kingdom",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "tintagel",
+  "predicate": "related_to",
+  "targetId": "king-arthur",
+  "role": "lieu de naissance du roi dans Geoffroy de Monmouth",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "avalon",
+  "predicate": "related_to",
+  "targetId": "king-arthur",
+  "role": "île où le roi est emmené",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "battle-of-camlann",
+  "predicate": "related_to",
+  "targetId": "king-arthur",
+  "role": "dernière bataille du roi",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "lancelot",
+  "predicate": "appears_in",
+  "targetId": "lancelot-the-knight-of-the-cart",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "guinevere",
+  "predicate": "appears_in",
+  "targetId": "lancelot-the-knight-of-the-cart",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "king-arthur",
+  "predicate": "appears_in",
+  "targetId": "le-morte-darthur",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "galahad",
+  "predicate": "appears_in",
+  "targetId": "le-morte-darthur",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "mordred",
+  "predicate": "appears_in",
+  "targetId": "le-morte-darthur",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "king-arthur",
+  "predicate": "appears_in",
+  "targetId": "history-of-the-kings-of-britain",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "merlin",
+  "predicate": "appears_in",
+  "targetId": "history-of-the-kings-of-britain",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "mordred",
+  "predicate": "appears_in",
+  "targetId": "history-of-the-kings-of-britain",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "history-of-the-kings-of-britain",
+  "predicate": "created_by",
+  "targetId": "geoffrey-of-monmouth",
+  "role": "écrivain",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "le-morte-darthur",
+  "predicate": "created_by",
+  "targetId": "thomas-malory",
+  "role": "écrivain",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "lancelot-the-knight-of-the-cart",
+  "predicate": "created_by",
+  "targetId": "chretien-de-troyes",
+  "role": "écrivain",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "the-sword-in-the-stone-1963-film",
+  "predicate": "created_by",
+  "targetId": "wolfgang-reitherman",
+  "role": "réalisateur",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "monty-python-and-the-holy-grail",
+  "predicate": "created_by",
+  "targetId": "terry-gilliam",
+  "role": "réalisateur",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "monty-python-and-the-holy-grail",
+  "predicate": "created_by",
+  "targetId": "terry-jones",
+  "role": "réalisateur",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "excalibur-1981-film",
+  "predicate": "created_by",
+  "targetId": "john-boorman",
+  "role": "réalisateur",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "merlin",
+  "predicate": "appears_in",
+  "targetId": "the-sword-in-the-stone-1963-film",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "king-arthur",
+  "predicate": "appears_in",
+  "targetId": "the-sword-in-the-stone-1963-film",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "king-arthur",
+  "predicate": "appears_in",
+  "targetId": "excalibur-1981-film",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "merlin",
+  "predicate": "appears_in",
+  "targetId": "excalibur-1981-film",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "king-arthur",
+  "predicate": "appears_in",
+  "targetId": "monty-python-and-the-holy-grail",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "lancelot",
+  "predicate": "appears_in",
+  "targetId": "monty-python-and-the-holy-grail",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "king-arthur",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "guinevere",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "lancelot",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "merlin",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "percival",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "galahad",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "camelot",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "excalibur",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "holy-grail",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "round-table",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "broceliande",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "uther-pendragon",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "igraine",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "mordred",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "morgan-le-fay",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "lady-of-the-lake",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "gawain",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "sir-kay",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "bedivere",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "fisher-king",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "morgause",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "avalon",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "logres",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "corbenic-castle",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "tintagel",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "glastonbury",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "battle-of-camlann",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "sword-in-the-stone",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "knights-of-the-round-table",
+  "predicate": "part_of_franchise",
+  "targetId": "arthurian-legend",
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "history-of-the-kings-of-britain",
+  "predicate": "publication",
+  "year": 1136,
+  "approximate": true,
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "le-morte-darthur",
+  "predicate": "publication",
+  "year": 1485,
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "the-sword-in-the-stone-1963-film",
+  "predicate": "event.date",
+  "year": 1963,
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "monty-python-and-the-holy-grail",
+  "predicate": "event.date",
+  "year": 1975,
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "excalibur-1981-film",
+  "predicate": "event.date",
+  "year": 1981,
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "battle-of-camlann",
+  "predicate": "event.date",
+  "year": 537,
+  "approximate": true,
+  "basis": "knowledge",
+  "fw": "arthurian"
+ },
+ {
+  "subjectId": "much-the-millers-son",
+  "predicate": "companion_of",
+  "targetId": "robin-hood",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "alan-a-dale",
+  "predicate": "companion_of",
+  "targetId": "robin-hood",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "maid-marian",
+  "predicate": "partner_of",
+  "targetId": "robin-hood",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "sheriff-of-nottingham",
+  "predicate": "enemy_of",
+  "targetId": "robin-hood",
+  "role": "principal adversaire",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "guy-of-gisborne",
+  "predicate": "enemy_of",
+  "targetId": "robin-hood",
+  "role": "adversaire",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "prince-john",
+  "predicate": "enemy_of",
+  "targetId": "robin-hood",
+  "role": "usurpateur du trône (versions tardives)",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "sheriff-of-nottingham",
+  "predicate": "related_to",
+  "targetId": "prince-john",
+  "role": "au service du prince Jean",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood",
+  "predicate": "related_to",
+  "targetId": "richard-the-lionheart",
+  "role": "fidèle au roi absent",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "sherwood-forest",
+  "predicate": "located_in",
+  "targetId": "nottinghamshire",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "nottinghamshire",
+  "predicate": "located_in",
+  "targetId": "united-kingdom",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "nottingham",
+  "predicate": "located_in",
+  "targetId": "nottinghamshire",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "nottingham-castle",
+  "predicate": "located_in",
+  "targetId": "nottingham",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "major-oak",
+  "predicate": "located_in",
+  "targetId": "sherwood-forest",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "sherwood-forest",
+  "predicate": "related_to",
+  "targetId": "robin-hood",
+  "role": "repaire du hors-la-loi",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood",
+  "predicate": "appears_in",
+  "targetId": "ivanhoe",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood",
+  "predicate": "appears_in",
+  "targetId": "the-merry-adventures-of-robin-hood",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "ivanhoe",
+  "predicate": "created_by",
+  "targetId": "walter-scott",
+  "role": "écrivain",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "the-merry-adventures-of-robin-hood",
+  "predicate": "created_by",
+  "targetId": "howard-pyle",
+  "role": "écrivain",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "the-adventures-of-robin-hood-1938-film",
+  "predicate": "created_by",
+  "targetId": "michael-curtiz",
+  "role": "réalisateur",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood-1973-disney-film",
+  "predicate": "created_by",
+  "targetId": "wolfgang-reitherman",
+  "role": "réalisateur",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood-prince-of-thieves",
+  "predicate": "created_by",
+  "targetId": "kevin-reynolds",
+  "role": "réalisateur",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood-men-in-tights",
+  "predicate": "created_by",
+  "targetId": "mel-brooks",
+  "role": "réalisateur",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood-2010-film",
+  "predicate": "created_by",
+  "targetId": "ridley-scott",
+  "role": "réalisateur",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood",
+  "predicate": "appears_in",
+  "targetId": "the-adventures-of-robin-hood-1938-film",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood",
+  "predicate": "appears_in",
+  "targetId": "robin-hood-1973-disney-film",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood",
+  "predicate": "appears_in",
+  "targetId": "robin-hood-prince-of-thieves",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood",
+  "predicate": "appears_in",
+  "targetId": "robin-hood-men-in-tights",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood",
+  "predicate": "appears_in",
+  "targetId": "robin-hood-2010-film",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "sheriff-of-nottingham",
+  "predicate": "appears_in",
+  "targetId": "the-adventures-of-robin-hood-1938-film",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "sheriff-of-nottingham",
+  "predicate": "appears_in",
+  "targetId": "robin-hood-prince-of-thieves",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "prince-john",
+  "predicate": "appears_in",
+  "targetId": "the-adventures-of-robin-hood-1938-film",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "prince-john",
+  "predicate": "appears_in",
+  "targetId": "robin-hood-1973-disney-film",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood",
+  "predicate": "part_of_franchise",
+  "targetId": "robin-hood-legend",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "little-john",
+  "predicate": "part_of_franchise",
+  "targetId": "robin-hood-legend",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "friar-tuck",
+  "predicate": "part_of_franchise",
+  "targetId": "robin-hood-legend",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "will-scarlet",
+  "predicate": "part_of_franchise",
+  "targetId": "robin-hood-legend",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "much-the-millers-son",
+  "predicate": "part_of_franchise",
+  "targetId": "robin-hood-legend",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "alan-a-dale",
+  "predicate": "part_of_franchise",
+  "targetId": "robin-hood-legend",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "maid-marian",
+  "predicate": "part_of_franchise",
+  "targetId": "robin-hood-legend",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "sheriff-of-nottingham",
+  "predicate": "part_of_franchise",
+  "targetId": "robin-hood-legend",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "guy-of-gisborne",
+  "predicate": "part_of_franchise",
+  "targetId": "robin-hood-legend",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "prince-john",
+  "predicate": "part_of_franchise",
+  "targetId": "robin-hood-legend",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "richard-the-lionheart",
+  "predicate": "part_of_franchise",
+  "targetId": "robin-hood-legend",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "sherwood-forest",
+  "predicate": "part_of_franchise",
+  "targetId": "robin-hood-legend",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "nottingham",
+  "predicate": "part_of_franchise",
+  "targetId": "robin-hood-legend",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "nottingham-castle",
+  "predicate": "part_of_franchise",
+  "targetId": "robin-hood-legend",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "major-oak",
+  "predicate": "part_of_franchise",
+  "targetId": "robin-hood-legend",
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "ivanhoe",
+  "predicate": "publication",
+  "year": 1819,
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "the-merry-adventures-of-robin-hood",
+  "predicate": "publication",
+  "year": 1883,
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "the-adventures-of-robin-hood-1938-film",
+  "predicate": "event.date",
+  "year": 1938,
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood-1973-disney-film",
+  "predicate": "event.date",
+  "year": 1973,
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood-prince-of-thieves",
+  "predicate": "event.date",
+  "year": 1991,
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood-men-in-tights",
+  "predicate": "event.date",
+  "year": 1993,
+  "basis": "knowledge",
+  "fw": "robin-hood"
+ },
+ {
+  "subjectId": "robin-hood-2010-film",
+  "predicate": "event.date",
+  "year": 2010,
+  "basis": "knowledge",
+  "fw": "robin-hood"
  }
 ]

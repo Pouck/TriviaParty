@@ -956,8 +956,20 @@
    "guinevere",
    "lancelot",
    "merlin",
-   "percival"
-  ]
+   "percival",
+   "gawain",
+   "sir-kay",
+   "bedivere",
+   "mordred"
+  ],
+  "fwAdded": {
+   "arthurian": [
+    "gawain",
+    "sir-kay",
+    "bedivere",
+    "mordred"
+   ]
+  }
  },
  {
   "id": "dirigeants-france",
@@ -1003,5 +1015,16 @@
    "battle-of-verdun",
    "battle-of-waterloo"
   ]
+ },
+ {
+  "id": "compagnons-de-robin",
+  "members": [
+   "little-john",
+   "friar-tuck",
+   "will-scarlet",
+   "much-the-millers-son",
+   "alan-a-dale"
+  ],
+  "fw": "robin-hood"
  }
 ]
