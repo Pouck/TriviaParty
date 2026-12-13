@@ -519,8 +519,11 @@
       scene.append(input);
       const submit=button('ENVOYER',()=>{if(send(event('LockAnswer',{teamId,questionId,answer:answer('TextSelection',{text:writtenDraft.trim()})}))) {pendingLock=true;lastView='';render();}},'',locked||!writtenDraft.trim()||!online()||!joined);
       input.onkeydown=e=>{if(e.key==='Enter'&&!submit.disabled){e.preventDefault();submit.click();}};
-      if(!locked) scene.append(submit);else scene.append(node('p',own?.isCorrect!=null?'En attente des autres validations…':submitted?(state.hostless?'Correction en cours…':'Validation par l’hôte…'):'Aucune réponse envoyée.'));
-      if(!locked&&state.hostless&&!state.questionReading) scene.append(button('PASSER',declineAnswer,'secondary'));
+      // Same controls before and after sending, so nothing moves when the answer is validated.
+      if(locked) submit.textContent=submitted?'ENVOYÉ ✓':'TEMPS ÉCOULÉ';
+      scene.append(submit);
+      scene.append(node('p',locked?(own?.isCorrect!=null?'En attente des autres validations…':submitted?(state.hostless?'Correction en cours…':'Validation par l’hôte…'):'Aucune réponse envoyée.'):'','status-slot'));
+      if(state.hostless&&!state.questionReading){const pass=button('PASSER',declineAnswer,'secondary',locked);if(locked)pass.style.visibility='hidden';scene.append(pass);}
       return;
     }
     if (state.state === 'SUBJECT_VOTING' && state.subjectVoting) {

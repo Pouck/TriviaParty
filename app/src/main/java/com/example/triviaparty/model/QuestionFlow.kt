@@ -37,6 +37,7 @@ fun GameSession.rejectOralAnswer(teamId: String): GameSession {
         teams = teams.map { if (it.id == teamId) it.copy(score=it.score-penalty) else it },
         submissions = submissions + (teamId to submission.copy(isCorrect=false)),
         textBuzzedTeamIds = (textBuzzedTeamIds + teamId).distinct(),
+        wagerForfeitTeamIds = (wagerForfeitTeamIds + teamId).distinct(),
         answerTimerTeamId=null,answerTimerRemainingSeconds=null,answerTimerRunning=false)
 }
 

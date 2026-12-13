@@ -161,8 +161,8 @@ fun HostScreen(
                         }
                     }
                 }
-            } else if (game.hostless?.testMode == true) {
-                // Solo test: the phone plays its own team in the page the other players would use.
+            } else if (game.hostless != null) {
+                // Nobody hosts a hostless game, so this phone can join as a team in the page the other players use.
                 val playUrl = "http://127.0.0.1:${server.port}/play?room=${game.roomId}"
                 androidx.compose.ui.viewinterop.AndroidView(
                     modifier = Modifier.fillMaxSize().padding(top = 52.dp),

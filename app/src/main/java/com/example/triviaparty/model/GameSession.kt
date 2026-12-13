@@ -103,6 +103,8 @@ data class GameSession(
     val categoryWagerProposals: Map<String, CategoryWagerProposal> = emptyMap(),
     val categoryWagerResults: List<CategoryWagerResult> = emptyList(),
     val categoryWagerSettled: Boolean = false,
+    /** Teams refused once on this question: their stake is lost even if a later clue lets them answer correctly. */
+    val wagerForfeitTeamIds: List<String> = emptyList(),
     val categoryWagerResultsShown: Boolean = false,
     val playedQuestionIds: List<String> = emptyList(),
     val hostIpAddress: String = "127.0.0.1",

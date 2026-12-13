@@ -41,7 +41,7 @@ fun GameSession.settleCategoryWagers(): GameSession {
     val results = teams.filter { it.id in categoryWagerLimits }.map { team ->
         val amount = (categoryWagers[team.id] ?: 0).coerceIn(0, categoryWagerLimits.getValue(team.id))
         val sub = submissions[team.id]
-        val correct = sub?.questionId == categoryWagerQuestionId && sub.isLocked && sub.isCorrect == true
+        val correct = sub?.questionId == categoryWagerQuestionId && sub.isLocked && sub.isCorrect == true && team.id !in wagerForfeitTeamIds
         CategoryWagerResult(team.id, team.name, amount, correct, if (correct) amount else -amount)
     }
     val deltas = results.associate { it.teamId to it.delta }

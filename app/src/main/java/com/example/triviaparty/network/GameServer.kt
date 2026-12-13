@@ -707,7 +707,7 @@ class GameServer(
             categoryWagerResultsShown = false,
             pot = 0, potClaim = null, lastJudgement = null,
             hostless = event.hostless?.normalized(),
-            contests = emptyList(), contestQuotaUsed = emptyMap(), contestWindowEndsMs = null, voteBanners = emptyMap(),
+            contests = emptyList(), contestQuotaUsed = emptyMap(), contestWindowEndsMs = null, voteBanners = emptyMap(), wagerForfeitTeamIds = emptyList(),
             phaseId = null, phaseDeadlineMs = null,
             quitTeamIds = emptyList(), awaySince = emptyMap(), pausedByTeamId = null, pausedAtMs = null, resumeVotes = emptyList(),
             lobbyDeadlineMs = event.hostless?.let { clock() + HostlessTiming.LOBBY_TIMEOUT_MS },
@@ -756,6 +756,20 @@ class GameServer(
         }
     }
 
+    /**
+     * A new wait gives itself its deadline and clears the ready taps of the one before. This also runs
+     * when a tap arrives first, so a quick tap on a new screen is never wiped by the next tick.
+     */
+    @Synchronized private fun beginPhaseIfNew(): Boolean {
+        val current = _gameSession.value
+        val key = current.phaseKey()
+        if (current.phaseId == key) return false
+        val next = current.copy(phaseId = key, phaseDeadlineMs = current.phaseTimeoutMs()?.let { clock() + it },
+            readyTeamIds = if (current.state in READY_GATE_STATES) emptyList() else current.readyTeamIds)
+        _gameSession.value = if (current.state == GameState.REVEAL_ANSWER) openReview(next) else next
+        return true
+    }
+
     /** One step of a hostless game; false once the game is over and there is nothing left to watch. */
     @Synchronized private fun hostlessTick(): Boolean {
         val current = _gameSession.value
@@ -765,15 +779,7 @@ class GameServer(
         // Teams that are back are no longer away.
         val stillAway = current.awaySince.filterKeys { id -> current.teams.any { it.id == id && !it.isConnected } }
         if (stillAway.size != current.awaySince.size) { _gameSession.value = current.copy(awaySince = stillAway); return true }
-        val key = current.phaseKey()
-        if (current.phaseId != key) {
-            // A new wait begins: give it its deadline and clear the ready taps of the one before.
-            val next = current.copy(phaseId = key, phaseDeadlineMs = current.phaseTimeoutMs()?.let { clock() + it },
-                readyTeamIds = if (current.state in READY_GATE_STATES) emptyList() else current.readyTeamIds)
-            _gameSession.value = if (current.state == GameState.REVEAL_ANSWER) openReview(next) else next
-            broadcastState()
-            return true
-        }
+        if (beginPhaseIfNew()) { broadcastState(); return true }
         when (current.driverStep(clock())) {
             DriverStep.WAIT -> {}
             DriverStep.CLOSE_VOTE -> closeSubjectVote()
@@ -975,9 +981,11 @@ class GameServer(
     }
 
     @Synchronized private fun handleSetLobbyReady(event: GameEvent.SetLobbyReady) {
+        val first = _gameSession.value
+        if (first.hostless == null || first.state != GameState.LOBBY && first.state !in READY_GATE_STATES ||
+            first.teams.none { it.id == event.teamId }) return
+        if (first.state in READY_GATE_STATES) beginPhaseIfNew()
         val current = _gameSession.value
-        if (current.hostless == null || current.state != GameState.LOBBY && current.state !in READY_GATE_STATES ||
-            current.teams.none { it.id == event.teamId }) return
         val ready = if (event.ready) (current.readyTeamIds + event.teamId).distinct() else current.readyTeamIds - event.teamId
         _gameSession.value = current.copy(readyTeamIds = ready)
         broadcastState()
@@ -1198,7 +1206,7 @@ class GameServer(
             categoryWagerSettled = false,
             categoryWagerResultsShown = false,
             potClaim = null,
-            contests = emptyList(), contestWindowEndsMs = null, voteBanners = emptyMap(),
+            contests = emptyList(), contestWindowEndsMs = null, voteBanners = emptyMap(), wagerForfeitTeamIds = emptyList(),
             currentFlipNumber = 0,
             elapsedSecondsInFlip = 0,
             submissions = emptyMap(),
@@ -1513,7 +1521,7 @@ class GameServer(
         val questionCount = remainingInCategory.coerceAtMost(remainingInGame)
         _gameSession.value = currentSession.copy(
             state = GameState.CATEGORY_INTRO,
-            contests = emptyList(), contestWindowEndsMs = null, voteBanners = emptyMap(),
+            contests = emptyList(), contestWindowEndsMs = null, voteBanners = emptyMap(), wagerForfeitTeamIds = emptyList(),
             categoryBuzzerSound = CategoryBuzzerSounds.choose(currentSession.categoryBuzzerSound),
             categoryWagerQuestionId = null,
             categoryWagerLimits = emptyMap(),
