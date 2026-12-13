@@ -1017,6 +1017,18 @@
   ]
  },
  {
+  "id": "conteurs-classiques",
+  "members": [
+   "charles-perrault",
+   "jacob-grimm",
+   "wilhelm-grimm",
+   "hans-christian-andersen",
+   "carlo-collodi",
+   "jeanne-marie-leprince-de-beaumont"
+  ],
+  "fw": "fairy-tales"
+ },
+ {
   "id": "compagnons-de-robin",
   "members": [
    "little-john",

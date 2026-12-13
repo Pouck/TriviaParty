@@ -9,7 +9,9 @@ A framework file is:
    "entities": [{"id","type","label","labelEn","article"?,"aliases"?,"categoryIds","gender"?}],
    "facts":    [{"s","p","t","role"?}  or  {"s","p","year","approximate"?}],
    "riddles":  [{"id","hard":[],"medium":[],"easy":[]}],
-   "circles":  [{"id","members":[...],"extend"?: true}]}
+   "circles":  [{"id","members":[...],"extend"?: true}],
+   "retype":   {"entity-id": "new-type"}   (a placeholder-typed entity that is really a deity, hero, work...; the old
+                                            type is kept in "fwOldType" and restored on the next run)}
 Ids are the slug of the English name; the loader fails otherwise.
 usage: python build_frameworks.py
 """
@@ -45,6 +47,7 @@ def save(name, data, crlf, nl):
 def main():
     files = sorted(FW.glob("*.json"))
     fws = [json.load(open(f, encoding="utf-8")) for f in files]
+    base, bc, bn = load("entities.json")
     ents, ec, en = load("entities_extra.json")
     facts, fc, fn = load("facts_extra.json")
     traits, tc, tn = load("traits.json")
@@ -52,6 +55,10 @@ def main():
     circles, cc, cn = load("circles.json")
     ph, pc, pn = load("phrasing.json")
 
+    # 0. undo earlier retyping
+    for row in base + ents:
+        if "fwOldType" in row:
+            row["type"] = row.pop("fwOldType")
     # 1. remove what an earlier run added
     ents = [e for e in ents if "fw" not in e]
     facts = [f for f in facts if "fw" not in f]
@@ -82,6 +89,12 @@ def main():
             ents.append(row); present.add(e["id"]); added["entities"] += 1
             if e.get("gender"):
                 traits.append({"id": e["id"], "gender": e["gender"], "fw": name})
+        for eid, ntype in fw.get("retype", {}).items():
+            row = next((r for r in base + ents if r["id"] == eid), None)
+            if row is None:
+                sys.exit(f"{name}: retype of unknown entity {eid}")
+            if row["type"] != ntype:
+                row["fwOldType"] = row["type"]; row["type"] = ntype
         for f in fw.get("facts", []):
             for k in ("s", "t"):
                 if k in f and f[k] not in present:
@@ -115,7 +128,7 @@ def main():
                 old.setdefault("fwAdded", {}).setdefault(name, []).extend(new)
     if any(e.get("type") == "legend" for e in ents):
         rules.insert(0, LEGEND_RULE)
-    save("entities_extra.json", ents, ec, en); save("facts_extra.json", facts, fc, fn)
+    save("entities.json", base, bc, bn); save("entities_extra.json", ents, ec, en); save("facts_extra.json", facts, fc, fn)
     save("traits.json", traits, tc, tn); save("riddles.json", riddles, rc, rn)
     save("circles.json", circles, cc, cn); save("phrasing.json", ph, pc, pn)
     print(f"{len(fws)} frameworks:", added)

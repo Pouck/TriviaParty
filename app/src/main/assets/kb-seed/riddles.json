@@ -6872,6 +6872,474 @@
   "fw": "arthurian"
  },
  {
+  "id": "rapunzel",
+  "hard": [
+   "Je suis enfermée dans une tour sans porte.",
+   "Une sorcière me garde depuis mon enfance."
+  ],
+  "medium": [
+   "Mes cheveux sont très longs.",
+   "Un prince monte jusqu’à moi grâce à mes cheveux."
+  ],
+  "easy": [
+   "Je suis l’héroïne qui laisse tomber sa chevelure par la fenêtre."
+  ],
+  "exclude": [],
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "hansel-and-gretel",
+  "hard": [
+   "Une maison est construite avec des friandises.",
+   "Des miettes de pain ne m’ont pas aidé à retrouver mon chemin."
+  ],
+  "medium": [
+   "Nous sommes un frère et une sœur abandonnés dans la forêt.",
+   "Une sorcière veut nous manger."
+  ],
+  "easy": [
+   "Nous sommes les enfants de la maison en pain d’épice."
+  ],
+  "exclude": [],
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "the-ugly-duckling",
+  "hard": [
+   "Je suis né dans la basse-cour parmi des canetons."
+  ],
+  "medium": [
+   "Tout le monde se moque de moi à cause de mon apparence.",
+   "Au printemps, je me regarde dans l’eau."
+  ],
+  "easy": [
+   "Je deviens un cygne magnifique."
+  ],
+  "exclude": [],
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "rumpelstiltskin",
+  "hard": [
+   "On doit deviner mon nom pour garder son enfant."
+  ],
+  "medium": [
+   "Je suis un petit homme qui exige un premier-né.",
+   "Je pique une colère terrible quand on trouve mon nom."
+  ],
+  "easy": [
+   "Je file la paille en or pour une fille de meunier."
+  ],
+  "exclude": [],
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "hector",
+  "hard": [
+   "Mon père est le roi Priam."
+  ],
+  "medium": [
+   "J’étais le meilleur guerrier de ma cité.",
+   "Mon épouse s’appelle Andromaque.",
+   "Mon corps a été traîné autour des murs de ma ville par mon vainqueur."
+  ],
+  "easy": [
+   "Je suis le fils de Priam et l’époux d’Andromaque."
+  ],
+  "exclude": [],
+  "fw": "greek-myth"
+ },
+ {
+  "id": "helen-of-troy",
+  "hard": [
+   "Mon mari était roi de Sparte.",
+   "Ma disparition a déclenché un siège de dix ans."
+  ],
+  "medium": [
+   "On dit que j’étais la plus belle femme du monde.",
+   "Un prince troyen m’a emmenée avec lui."
+  ],
+  "easy": [
+   "Mon visage aurait lancé mille vaisseaux."
+  ],
+  "exclude": [],
+  "fw": "greek-myth"
+ },
+ {
+  "id": "heracles",
+  "hard": [
+   "J’ai étranglé deux serpents dans mon berceau.",
+   "La reine des dieux m’a poursuivi de sa haine toute ma vie."
+  ],
+  "medium": [
+   "J’ai dû accomplir douze épreuves pour racheter une faute.",
+   "J’ai tué l’Hydre de Lerne et le lion de Némée."
+  ],
+  "easy": [
+   "Mon nom latin est Hercule."
+  ],
+  "exclude": [],
+  "fw": "greek-myth"
+ },
+ {
+  "id": "prometheus",
+  "hard": [
+   "Mon frère s’appelle Épiméthée.",
+   "J’étais un Titan."
+  ],
+  "medium": [
+   "Un aigle me dévorait le foie chaque jour.",
+   "Zeus m’a puni en m’enchaînant à un rocher."
+  ],
+  "easy": [
+   "J’ai apporté le feu aux humains."
+  ],
+  "exclude": [],
+  "fw": "greek-myth"
+ },
+ {
+  "id": "orpheus",
+  "hard": [
+   "J’ai fait partie de l’expédition des Argonautes.",
+   "Des femmes en furie m’ont mis en pièces."
+  ],
+  "medium": [
+   "Ma musique charmait les animaux et même les pierres.",
+   "Je suis descendu aux Enfers chercher mon épouse."
+  ],
+  "easy": [
+   "Je suis le musicien qui s’est retourné pour regarder Eurydice."
+  ],
+  "exclude": [],
+  "fw": "greek-myth"
+ },
+ {
+  "id": "theseus",
+  "hard": [
+   "Un fil m’a aidé à retrouver mon chemin.",
+   "Mon père s’est jeté dans la mer en croyant que j’étais mort."
+  ],
+  "medium": [
+   "Je suis venu d’Athènes pour affronter une créature en Crète.",
+   "Une princesse m’a donné une pelote de fil."
+  ],
+  "easy": [
+   "J’ai tué le Minotaure dans son labyrinthe."
+  ],
+  "exclude": [],
+  "fw": "greek-myth"
+ },
+ {
+  "id": "medea",
+  "hard": [
+   "Je suis la petite-fille du dieu Hélios.",
+   "J’ai aidé un héros à voler le trésor de mon père."
+  ],
+  "medium": [
+   "J’ai trahi ma famille par amour.",
+   "Je suis une magicienne de Colchide."
+  ],
+  "easy": [
+   "Je suis la magicienne, épouse de Jason."
+  ],
+  "exclude": [],
+  "fw": "greek-myth"
+ },
+ {
+  "id": "oedipus",
+  "hard": [
+   "Un oracle m’a prédit mon destin avant même que je naisse.",
+   "J’ai résolu une énigme posée par un monstre."
+  ],
+  "medium": [
+   "Sans le savoir, j’ai tué mon père.",
+   "Mon épouse était ma propre mère."
+  ],
+  "easy": [
+   "Je suis le roi de Thèbes, héros d’une tragédie de Sophocle."
+  ],
+  "exclude": [],
+  "fw": "greek-myth"
+ },
+ {
+  "id": "samuel-de-champlain",
+  "hard": [
+   "Je suis né à Brouage, en Saintonge."
+  ],
+  "medium": [
+   "J’ai fondé Québec en 1608."
+  ],
+  "easy": [
+   "On m’appelle le père de la Nouvelle-France."
+  ],
+  "exclude": [],
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "jacques-cartier",
+  "hard": [
+   "Je suis originaire de Saint-Malo."
+  ],
+  "medium": [
+   "J’ai pris possession de la Gaspésie au nom du roi de France en 1534."
+  ],
+  "easy": [
+   "J’ai exploré le golfe et le fleuve Saint-Laurent dans les années 1530."
+  ],
+  "exclude": [],
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "paul-de-chomedey-de-maisonneuve",
+  "hard": [
+   "Un monument à ma mémoire se dresse place d’Armes, à Montréal."
+  ],
+  "medium": [
+   "Je suis le premier gouverneur de Montréal."
+  ],
+  "easy": [
+   "J’ai fondé Ville-Marie en 1642."
+  ],
+  "exclude": [],
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "jeanne-mance",
+  "hard": [
+   "J’ai ouvert le premier hôpital de Montréal en 1645."
+  ],
+  "medium": [
+   "J’ai accompagné Maisonneuve en 1642."
+  ],
+  "easy": [
+   "Je suis la cofondatrice de Montréal."
+  ],
+  "exclude": [],
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "james-wolfe",
+  "hard": [
+   "J’avais 32 ans quand je suis mort."
+  ],
+  "medium": [
+   "J’ai commandé l’armée britannique devant Québec en 1759."
+  ],
+  "easy": [
+   "J’ai perdu la vie en gagnant la bataille des plaines d’Abraham."
+  ],
+  "exclude": [],
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "louis-joseph-de-montcalm",
+  "hard": [
+   "Je suis marquis et j’avais 47 ans à ma mort."
+  ],
+  "medium": [
+   "J’ai commandé les troupes françaises à Québec."
+  ],
+  "easy": [
+   "J’ai perdu la bataille des plaines d’Abraham en 1759."
+  ],
+  "exclude": [],
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "jean-talon",
+  "hard": [
+   "On me doit le premier recensement de la colonie, en 1666."
+  ],
+  "medium": [
+   "J’ai été le premier intendant de la Nouvelle-France."
+  ],
+  "easy": [
+   "Un marché de Montréal porte mon nom."
+  ],
+  "exclude": [],
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "louis-hebert",
+  "hard": [
+   "Mon épouse s’appelait Marie Rollet."
+  ],
+  "medium": [
+   "Je suis arrivé en Nouvelle-France en 1617 avec ma famille."
+  ],
+  "easy": [
+   "Je suis considéré comme le premier colon agriculteur de la Nouvelle-France."
+  ],
+  "exclude": [],
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "madeleine-de-vercheres",
+  "hard": [
+   "Mon père était seigneur, et j’avais 14 ans en 1692."
+  ],
+  "medium": [
+   "J’ai défendu un fort pendant plusieurs jours."
+  ],
+  "easy": [
+   "J’ai tenu tête aux Iroquois, adolescente."
+  ],
+  "exclude": [],
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "la-chasse-galerie",
+  "hard": [
+   "Il ne faut surtout pas nommer Dieu pendant le voyage."
+  ],
+  "medium": [
+   "Un pacte avec le diable permet de traverser le ciel en une nuit."
+  ],
+  "easy": [
+   "Des bûcherons volent en canot la nuit du Jour de l’An."
+  ],
+  "exclude": [],
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "bonhomme-sept-heures",
+  "hard": [
+   "Mon nom est lié à une heure précise du soir."
+  ],
+  "medium": [
+   "Je viens chercher les enfants qui sont dehors le soir."
+  ],
+  "easy": [
+   "On parle de moi pour faire rentrer les enfants à sept heures."
+  ],
+  "exclude": [],
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "rose-latulipe",
+  "hard": [
+   "Mon histoire se passe la veille du mercredi des Cendres."
+  ],
+  "medium": [
+   "Mon cavalier est le diable."
+  ],
+  "easy": [
+   "Je danse avec un bel inconnu à un bal de mardi gras."
+  ],
+  "exclude": [],
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "jos-montferrand",
+  "hard": [
+   "Mon nom anglais est Mufferaw Joe."
+  ],
+  "medium": [
+   "Je me suis battu contre les shiners dans l’Outaouais."
+  ],
+  "easy": [
+   "Je suis l’homme fort des chantiers forestiers canadiens-français."
+  ],
+  "exclude": [],
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "odin",
+  "hard": [
+   "On m’a donné en sacrifice à moi-même, pendu neuf nuits à un arbre.",
+   "Mes deux corbeaux s’appellent Huginn et Muninn."
+  ],
+  "medium": [
+   "J’ai donné un œil pour boire à la source de la sagesse.",
+   "Ma lance ne manque jamais sa cible."
+  ],
+  "easy": [
+   "Je suis le dieu borgne, roi des dieux nordiques."
+  ],
+  "exclude": [],
+  "fw": "norse-myth"
+ },
+ {
+  "id": "thor-deity",
+  "hard": [
+   "Mon char est tiré par deux boucs.",
+   "Mon pire ennemi est un serpent aussi long que le monde."
+  ],
+  "medium": [
+   "Je suis le dieu du tonnerre.",
+   "Je suis le fils d’Odin."
+  ],
+  "easy": [
+   "Je suis le dieu nordique au marteau Mjöllnir, bien avant le cinéma."
+  ],
+  "exclude": [],
+  "fw": "norse-myth"
+ },
+ {
+  "id": "loki-deity",
+  "hard": [
+   "Je suis la mère de Sleipnir, le cheval à huit pattes.",
+   "Mes enfants sont un loup, un serpent et une reine des morts."
+  ],
+  "medium": [
+   "Les dieux m’ont enchaîné avec les entrailles de mon fils.",
+   "Je peux changer de forme."
+  ],
+  "easy": [
+   "Je suis le dieu nordique de la ruse et de la discorde."
+  ],
+  "exclude": [],
+  "fw": "norse-myth"
+ },
+ {
+  "id": "freyja",
+  "hard": [
+   "Mon collier s’appelle Brísingamen.",
+   "Mon char est tiré par des chats."
+  ],
+  "medium": [
+   "J’appartiens aux Vanes plutôt qu’aux Ases.",
+   "La moitié des guerriers morts au combat viennent chez moi."
+  ],
+  "easy": [
+   "Je suis la déesse nordique de l’amour et de la beauté."
+  ],
+  "exclude": [],
+  "fw": "norse-myth"
+ },
+ {
+  "id": "fenrir",
+  "hard": [
+   "Les dieux m’ont lié avec un ruban fait de choses qui n’existent pas.",
+   "Un dieu a laissé sa main dans ma gueule pour me piéger."
+  ],
+  "medium": [
+   "Je suis le fils de Loki.",
+   "Je dois dévorer Odin à la fin du monde."
+  ],
+  "easy": [
+   "Je suis le loup géant de la mythologie nordique."
+  ],
+  "exclude": [],
+  "fw": "norse-myth"
+ },
+ {
+  "id": "tyr",
+  "hard": [
+   "J’ai perdu ma main droite pour tromper un loup.",
+   "Un jour de la semaine anglais porte mon nom."
+  ],
+  "medium": [
+   "Je suis un dieu de la guerre et de la justice.",
+   "J’ai servi de garant lors de la capture de Fenrir."
+  ],
+  "easy": [
+   "Je suis le dieu nordique manchot."
+  ],
+  "exclude": [],
+  "fw": "norse-myth"
+ },
+ {
   "id": "robin-hood",
   "hard": [
    "Dans « Ivanhoé », on m’appelle Locksley."

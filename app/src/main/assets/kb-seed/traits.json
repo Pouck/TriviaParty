@@ -3598,6 +3598,436 @@
   "fw": "arthurian"
  },
  {
+  "id": "jacob-grimm",
+  "gender": "m",
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "wilhelm-grimm",
+  "gender": "m",
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "hans-christian-andersen",
+  "gender": "m",
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "jeanne-marie-leprince-de-beaumont",
+  "gender": "f",
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "apollo",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "demeter",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "persephone",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "eros",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "pan",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "cronus",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "rhea",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "prometheus",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "hector",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "paris-of-troy",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "helen-of-troy",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "menelaus",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "agamemnon",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "priam",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "cassandra",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "patroclus",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "ajax-the-great",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "andromache",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "clytemnestra",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "calypso",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "scylla",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "charybdis",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "tiresias",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "polyphemus",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "orpheus",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "eurydice",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "pelias",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "aeetes",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "ariadne",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "minos",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "pasiphae",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "icarus",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "oedipus",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "jocasta",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "laius",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "antigone",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "creon",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "sphinx",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "hippolyta",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "andromeda",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "deianira",
+  "gender": "f",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "charon",
+  "gender": "m",
+  "fw": "greek-myth"
+ },
+ {
+  "id": "paul-de-chomedey-de-maisonneuve",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "jeanne-mance",
+  "gender": "f",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "francois-de-laval",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "marie-of-the-incarnation",
+  "gender": "f",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "jean-talon",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "louis-de-buade-de-frontenac",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "louis-jolliet",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "jacques-marquette",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "robert-cavelier-de-la-salle",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "pierre-esprit-radisson",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "medard-chouart-des-groseilliers",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "james-wolfe",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "louis-joseph-de-montcalm",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "donnacona",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "kondiaronk",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "louis-hector-de-calliere",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "louis-hebert",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "madeleine-de-vercheres",
+  "gender": "f",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "marguerite-bourgeoys",
+  "gender": "f",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "jean-de-brebeuf",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "rose-latulipe",
+  "gender": "f",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "bonhomme-sept-heures",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "ti-jean",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "jos-montferrand",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "honore-beaugrand",
+  "gender": "m",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "odin",
+  "gender": "m",
+  "fw": "norse-myth"
+ },
+ {
+  "id": "thor-deity",
+  "gender": "m",
+  "fw": "norse-myth"
+ },
+ {
+  "id": "loki-deity",
+  "gender": "m",
+  "fw": "norse-myth"
+ },
+ {
+  "id": "freyja",
+  "gender": "f",
+  "fw": "norse-myth"
+ },
+ {
+  "id": "frigg",
+  "gender": "f",
+  "fw": "norse-myth"
+ },
+ {
+  "id": "baldr",
+  "gender": "m",
+  "fw": "norse-myth"
+ },
+ {
+  "id": "tyr",
+  "gender": "m",
+  "fw": "norse-myth"
+ },
+ {
+  "id": "heimdall",
+  "gender": "m",
+  "fw": "norse-myth"
+ },
+ {
+  "id": "freyr",
+  "gender": "m",
+  "fw": "norse-myth"
+ },
+ {
+  "id": "njord",
+  "gender": "m",
+  "fw": "norse-myth"
+ },
+ {
+  "id": "sif",
+  "gender": "f",
+  "fw": "norse-myth"
+ },
+ {
+  "id": "hel",
+  "gender": "f",
+  "fw": "norse-myth"
+ },
+ {
+  "id": "fenrir",
+  "gender": "m",
+  "fw": "norse-myth"
+ },
+ {
+  "id": "jormungandr",
+  "gender": "m",
+  "fw": "norse-myth"
+ },
+ {
+  "id": "sleipnir",
+  "gender": "m",
+  "fw": "norse-myth"
+ },
+ {
   "id": "maid-marian",
   "gender": "f",
   "fw": "robin-hood"

@@ -1,0 +1,1836 @@
+{
+ "name": "greek-myth",
+ "entities": [
+  {
+   "id": "trojan-war",
+   "type": "legend",
+   "label": "La guerre de Troie",
+   "labelEn": "Trojan War",
+   "article": "la",
+   "aliases": [
+    "Guerre de Troie"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "twelve-labours-of-heracles",
+   "type": "legend",
+   "label": "Les douze travaux d’Héraclès",
+   "labelEn": "Twelve Labours of Heracles",
+   "article": "les",
+   "aliases": [
+    "Travaux d’Hercule",
+    "Douze travaux d’Hercule"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "voyage-of-odysseus",
+   "type": "legend",
+   "label": "Le retour d’Ulysse",
+   "labelEn": "Voyage of Odysseus",
+   "article": "le",
+   "aliases": [
+    "Odyssée d’Ulysse",
+    "Errances d’Ulysse"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "quest-for-the-golden-fleece",
+   "type": "legend",
+   "label": "La quête de la Toison d’or",
+   "labelEn": "Quest for the Golden Fleece",
+   "article": "la",
+   "aliases": [
+    "Expédition des Argonautes"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "theseus-and-the-minotaur",
+   "type": "legend",
+   "label": "Thésée et le Minotaure",
+   "labelEn": "Theseus and the Minotaur",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "theban-cycle",
+   "type": "legend",
+   "label": "Le cycle de Thèbes",
+   "labelEn": "Theban cycle",
+   "article": "le",
+   "aliases": [
+    "Légende d’Œdipe"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "apollo",
+   "type": "deity",
+   "label": "Apollon",
+   "labelEn": "Apollo",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "demeter",
+   "type": "deity",
+   "label": "Déméter",
+   "labelEn": "Demeter",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "persephone",
+   "type": "deity",
+   "label": "Perséphone",
+   "labelEn": "Persephone",
+   "article": "",
+   "aliases": [
+    "Coré"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "eros",
+   "type": "deity",
+   "label": "Éros",
+   "labelEn": "Eros",
+   "article": "",
+   "aliases": [
+    "Cupidon"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "pan",
+   "type": "deity",
+   "label": "Pan",
+   "labelEn": "Pan",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "cronus",
+   "type": "mythological-figure",
+   "label": "Cronos",
+   "labelEn": "Cronus",
+   "article": "",
+   "aliases": [
+    "Kronos",
+    "Saturne"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "rhea",
+   "type": "mythological-figure",
+   "label": "Rhéa",
+   "labelEn": "Rhea",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "prometheus",
+   "type": "mythological-figure",
+   "label": "Prométhée",
+   "labelEn": "Prometheus",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "hector",
+   "type": "mythological-figure",
+   "label": "Hector",
+   "labelEn": "Hector",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "paris-of-troy",
+   "type": "mythological-figure",
+   "label": "Pâris",
+   "labelEn": "Paris of Troy",
+   "article": "",
+   "aliases": [
+    "Alexandre"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "helen-of-troy",
+   "type": "mythological-figure",
+   "label": "Hélène de Troie",
+   "labelEn": "Helen of Troy",
+   "article": "",
+   "aliases": [
+    "Hélène"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "menelaus",
+   "type": "mythological-figure",
+   "label": "Ménélas",
+   "labelEn": "Menelaus",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "agamemnon",
+   "type": "mythological-figure",
+   "label": "Agamemnon",
+   "labelEn": "Agamemnon",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "priam",
+   "type": "mythological-figure",
+   "label": "Priam",
+   "labelEn": "Priam",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "cassandra",
+   "type": "mythological-figure",
+   "label": "Cassandre",
+   "labelEn": "Cassandra",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "patroclus",
+   "type": "mythological-figure",
+   "label": "Patrocle",
+   "labelEn": "Patroclus",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "ajax-the-great",
+   "type": "mythological-figure",
+   "label": "Ajax",
+   "labelEn": "Ajax the Great",
+   "article": "",
+   "aliases": [
+    "Ajax le Grand"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "andromache",
+   "type": "mythological-figure",
+   "label": "Andromaque",
+   "labelEn": "Andromache",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "clytemnestra",
+   "type": "mythological-figure",
+   "label": "Clytemnestre",
+   "labelEn": "Clytemnestra",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "trojan-horse",
+   "type": "object",
+   "label": "Le cheval de Troie",
+   "labelEn": "Trojan Horse",
+   "article": "le",
+   "aliases": [
+    "Cheval de Troie"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "calypso",
+   "type": "mythological-figure",
+   "label": "Calypso",
+   "labelEn": "Calypso",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "scylla",
+   "type": "mythological-figure",
+   "label": "Scylla",
+   "labelEn": "Scylla",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "charybdis",
+   "type": "mythological-figure",
+   "label": "Charybde",
+   "labelEn": "Charybdis",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "tiresias",
+   "type": "mythological-figure",
+   "label": "Tirésias",
+   "labelEn": "Tiresias",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "polyphemus",
+   "type": "mythological-figure",
+   "label": "Polyphème",
+   "labelEn": "Polyphemus",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "orpheus",
+   "type": "mythological-figure",
+   "label": "Orphée",
+   "labelEn": "Orpheus",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "eurydice",
+   "type": "mythological-figure",
+   "label": "Eurydice",
+   "labelEn": "Eurydice",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "pelias",
+   "type": "mythological-figure",
+   "label": "Pélias",
+   "labelEn": "Pelias",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "aeetes",
+   "type": "mythological-figure",
+   "label": "Éétès",
+   "labelEn": "Aeetes",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "golden-fleece",
+   "type": "object",
+   "label": "La Toison d’or",
+   "labelEn": "Golden Fleece",
+   "article": "la",
+   "aliases": [
+    "Toison d’or"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "argo",
+   "type": "object",
+   "label": "L’Argo",
+   "labelEn": "Argo",
+   "article": "l’",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "ariadne",
+   "type": "mythological-figure",
+   "label": "Ariane",
+   "labelEn": "Ariadne",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "minos",
+   "type": "mythological-figure",
+   "label": "Minos",
+   "labelEn": "Minos",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "pasiphae",
+   "type": "mythological-figure",
+   "label": "Pasiphaé",
+   "labelEn": "Pasiphae",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "icarus",
+   "type": "mythological-figure",
+   "label": "Icare",
+   "labelEn": "Icarus",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "labyrinth",
+   "type": "building-or-site",
+   "label": "Le Labyrinthe",
+   "labelEn": "Labyrinth",
+   "article": "le",
+   "aliases": [
+    "Labyrinthe de Crète"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "oedipus",
+   "type": "mythological-figure",
+   "label": "Œdipe",
+   "labelEn": "Oedipus",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "jocasta",
+   "type": "mythological-figure",
+   "label": "Jocaste",
+   "labelEn": "Jocasta",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "laius",
+   "type": "mythological-figure",
+   "label": "Laïos",
+   "labelEn": "Laius",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "antigone",
+   "type": "mythological-figure",
+   "label": "Antigone",
+   "labelEn": "Antigone",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "creon",
+   "type": "mythological-figure",
+   "label": "Créon",
+   "labelEn": "Creon",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "sphinx",
+   "type": "mythological-figure",
+   "label": "Le Sphinx",
+   "labelEn": "Sphinx",
+   "article": "le",
+   "aliases": [
+    "Sphinx de Thèbes"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "lernaean-hydra",
+   "type": "mythological-figure",
+   "label": "L’Hydre de Lerne",
+   "labelEn": "Lernaean Hydra",
+   "article": "l’",
+   "aliases": [
+    "Hydre de Lerne",
+    "Hydre"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "nemean-lion",
+   "type": "mythological-figure",
+   "label": "Le lion de Némée",
+   "labelEn": "Nemean Lion",
+   "article": "le",
+   "aliases": [
+    "Lion de Némée"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "ceryneian-hind",
+   "type": "mythological-figure",
+   "label": "La biche de Cérynie",
+   "labelEn": "Ceryneian Hind",
+   "article": "la",
+   "aliases": [
+    "Biche de Cérynie"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "erymanthian-boar",
+   "type": "mythological-figure",
+   "label": "Le sanglier d’Érymanthe",
+   "labelEn": "Erymanthian Boar",
+   "article": "le",
+   "aliases": [
+    "Sanglier d’Érymanthe"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "augean-stables",
+   "type": "place",
+   "label": "Les écuries d’Augias",
+   "labelEn": "Augean Stables",
+   "article": "les",
+   "aliases": [
+    "Écuries d’Augias"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "stymphalian-birds",
+   "type": "mythological-figure",
+   "label": "Les oiseaux du lac Stymphale",
+   "labelEn": "Stymphalian Birds",
+   "article": "les",
+   "aliases": [
+    "Oiseaux du Stymphale"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "cretan-bull",
+   "type": "mythological-figure",
+   "label": "Le taureau de Crète",
+   "labelEn": "Cretan Bull",
+   "article": "le",
+   "aliases": [
+    "Taureau de Crète"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "mares-of-diomedes",
+   "type": "mythological-figure",
+   "label": "Les juments de Diomède",
+   "labelEn": "Mares of Diomedes",
+   "article": "les",
+   "aliases": [
+    "Juments de Diomède"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "hippolyta",
+   "type": "mythological-figure",
+   "label": "Hippolyte",
+   "labelEn": "Hippolyta",
+   "article": "",
+   "aliases": [
+    "Reine des Amazones"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "girdle-of-hippolyta",
+   "type": "object",
+   "label": "La ceinture d’Hippolyte",
+   "labelEn": "Girdle of Hippolyta",
+   "article": "la",
+   "aliases": [
+    "Ceinture d’Hippolyte"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "cattle-of-geryon",
+   "type": "mythological-figure",
+   "label": "Les bœufs de Géryon",
+   "labelEn": "Cattle of Geryon",
+   "article": "les",
+   "aliases": [
+    "Bœufs de Géryon"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "apples-of-the-hesperides",
+   "type": "object",
+   "label": "Les pommes d’or des Hespérides",
+   "labelEn": "Apples of the Hesperides",
+   "article": "les",
+   "aliases": [
+    "Pommes d’or des Hespérides",
+    "Pommes d’or"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "chimera",
+   "type": "mythological-figure",
+   "label": "La Chimère",
+   "labelEn": "Chimera",
+   "article": "la",
+   "aliases": [
+    "Chimère"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "andromeda",
+   "type": "mythological-figure",
+   "label": "Andromède",
+   "labelEn": "Andromeda",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "deianira",
+   "type": "mythological-figure",
+   "label": "Déjanire",
+   "labelEn": "Deianira",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "charon",
+   "type": "mythological-figure",
+   "label": "Charon",
+   "labelEn": "Charon",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "titans",
+   "type": "fictional-group",
+   "label": "Les Titans",
+   "labelEn": "Titans",
+   "article": "les",
+   "aliases": [
+    "Titans"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "s": "cronus",
+   "p": "parent_of",
+   "t": "zeus"
+  },
+  {
+   "s": "cronus",
+   "p": "parent_of",
+   "t": "hera"
+  },
+  {
+   "s": "cronus",
+   "p": "parent_of",
+   "t": "poseidon"
+  },
+  {
+   "s": "cronus",
+   "p": "parent_of",
+   "t": "hades"
+  },
+  {
+   "s": "cronus",
+   "p": "parent_of",
+   "t": "demeter"
+  },
+  {
+   "s": "cronus",
+   "p": "parent_of",
+   "t": "hestia"
+  },
+  {
+   "s": "rhea",
+   "p": "parent_of",
+   "t": "zeus"
+  },
+  {
+   "s": "rhea",
+   "p": "parent_of",
+   "t": "hera"
+  },
+  {
+   "s": "rhea",
+   "p": "parent_of",
+   "t": "poseidon"
+  },
+  {
+   "s": "rhea",
+   "p": "parent_of",
+   "t": "hades"
+  },
+  {
+   "s": "rhea",
+   "p": "parent_of",
+   "t": "demeter"
+  },
+  {
+   "s": "rhea",
+   "p": "parent_of",
+   "t": "hestia"
+  },
+  {
+   "s": "rhea",
+   "p": "spouse_of",
+   "t": "cronus"
+  },
+  {
+   "s": "cronus",
+   "p": "enemy_of",
+   "t": "zeus"
+  },
+  {
+   "s": "zeus",
+   "p": "parent_of",
+   "t": "athena"
+  },
+  {
+   "s": "zeus",
+   "p": "parent_of",
+   "t": "apollo"
+  },
+  {
+   "s": "zeus",
+   "p": "parent_of",
+   "t": "artemis"
+  },
+  {
+   "s": "zeus",
+   "p": "parent_of",
+   "t": "hermes"
+  },
+  {
+   "s": "zeus",
+   "p": "parent_of",
+   "t": "dionysus"
+  },
+  {
+   "s": "zeus",
+   "p": "parent_of",
+   "t": "heracles"
+  },
+  {
+   "s": "zeus",
+   "p": "parent_of",
+   "t": "perseus"
+  },
+  {
+   "s": "hera",
+   "p": "parent_of",
+   "t": "hephaestus"
+  },
+  {
+   "s": "hera",
+   "p": "parent_of",
+   "t": "ares"
+  },
+  {
+   "s": "zeus",
+   "p": "parent_of",
+   "t": "ares"
+  },
+  {
+   "s": "zeus",
+   "p": "spouse_of",
+   "t": "hera"
+  },
+  {
+   "s": "hades",
+   "p": "spouse_of",
+   "t": "persephone"
+  },
+  {
+   "s": "zeus",
+   "p": "parent_of",
+   "t": "persephone"
+  },
+  {
+   "s": "demeter",
+   "p": "parent_of",
+   "t": "persephone"
+  },
+  {
+   "s": "apollo",
+   "p": "sibling_of",
+   "t": "artemis"
+  },
+  {
+   "s": "zeus",
+   "p": "sibling_of",
+   "t": "poseidon"
+  },
+  {
+   "s": "zeus",
+   "p": "sibling_of",
+   "t": "hades"
+  },
+  {
+   "s": "poseidon",
+   "p": "sibling_of",
+   "t": "hades"
+  },
+  {
+   "s": "aphrodite",
+   "p": "spouse_of",
+   "t": "hephaestus"
+  },
+  {
+   "s": "aphrodite",
+   "p": "parent_of",
+   "t": "eros"
+  },
+  {
+   "s": "aphrodite",
+   "p": "partner_of",
+   "t": "ares"
+  },
+  {
+   "s": "zeus",
+   "p": "enemy_of",
+   "t": "prometheus"
+  },
+  {
+   "s": "prometheus",
+   "p": "member_of",
+   "t": "titans"
+  },
+  {
+   "s": "cronus",
+   "p": "member_of",
+   "t": "titans"
+  },
+  {
+   "s": "rhea",
+   "p": "member_of",
+   "t": "titans"
+  },
+  {
+   "s": "achilles",
+   "p": "part_of_franchise",
+   "t": "trojan-war"
+  },
+  {
+   "s": "hector",
+   "p": "part_of_franchise",
+   "t": "trojan-war"
+  },
+  {
+   "s": "paris-of-troy",
+   "p": "part_of_franchise",
+   "t": "trojan-war"
+  },
+  {
+   "s": "helen-of-troy",
+   "p": "part_of_franchise",
+   "t": "trojan-war"
+  },
+  {
+   "s": "menelaus",
+   "p": "part_of_franchise",
+   "t": "trojan-war"
+  },
+  {
+   "s": "agamemnon",
+   "p": "part_of_franchise",
+   "t": "trojan-war"
+  },
+  {
+   "s": "priam",
+   "p": "part_of_franchise",
+   "t": "trojan-war"
+  },
+  {
+   "s": "cassandra",
+   "p": "part_of_franchise",
+   "t": "trojan-war"
+  },
+  {
+   "s": "patroclus",
+   "p": "part_of_franchise",
+   "t": "trojan-war"
+  },
+  {
+   "s": "ajax-the-great",
+   "p": "part_of_franchise",
+   "t": "trojan-war"
+  },
+  {
+   "s": "andromache",
+   "p": "part_of_franchise",
+   "t": "trojan-war"
+  },
+  {
+   "s": "trojan-horse",
+   "p": "part_of_franchise",
+   "t": "trojan-war"
+  },
+  {
+   "s": "achilles",
+   "p": "appears_in",
+   "t": "the-iliad"
+  },
+  {
+   "s": "hector",
+   "p": "appears_in",
+   "t": "the-iliad"
+  },
+  {
+   "s": "paris-of-troy",
+   "p": "appears_in",
+   "t": "the-iliad"
+  },
+  {
+   "s": "helen-of-troy",
+   "p": "appears_in",
+   "t": "the-iliad"
+  },
+  {
+   "s": "menelaus",
+   "p": "appears_in",
+   "t": "the-iliad"
+  },
+  {
+   "s": "agamemnon",
+   "p": "appears_in",
+   "t": "the-iliad"
+  },
+  {
+   "s": "priam",
+   "p": "appears_in",
+   "t": "the-iliad"
+  },
+  {
+   "s": "patroclus",
+   "p": "appears_in",
+   "t": "the-iliad"
+  },
+  {
+   "s": "ajax-the-great",
+   "p": "appears_in",
+   "t": "the-iliad"
+  },
+  {
+   "s": "odysseus",
+   "p": "appears_in",
+   "t": "the-iliad"
+  },
+  {
+   "s": "priam",
+   "p": "parent_of",
+   "t": "hector"
+  },
+  {
+   "s": "priam",
+   "p": "parent_of",
+   "t": "paris-of-troy"
+  },
+  {
+   "s": "priam",
+   "p": "parent_of",
+   "t": "cassandra"
+  },
+  {
+   "s": "hector",
+   "p": "spouse_of",
+   "t": "andromache"
+  },
+  {
+   "s": "menelaus",
+   "p": "spouse_of",
+   "t": "helen-of-troy"
+  },
+  {
+   "s": "agamemnon",
+   "p": "spouse_of",
+   "t": "clytemnestra"
+  },
+  {
+   "s": "agamemnon",
+   "p": "sibling_of",
+   "t": "menelaus"
+  },
+  {
+   "s": "agamemnon",
+   "p": "leader_of",
+   "t": "trojan-war",
+   "role": "chef des Grecs"
+  },
+  {
+   "s": "achilles",
+   "p": "killed",
+   "t": "hector"
+  },
+  {
+   "s": "paris-of-troy",
+   "p": "killed",
+   "t": "achilles"
+  },
+  {
+   "s": "paris-of-troy",
+   "p": "enemy_of",
+   "t": "menelaus"
+  },
+  {
+   "s": "patroclus",
+   "p": "companion_of",
+   "t": "achilles"
+  },
+  {
+   "s": "hector",
+   "p": "enemy_of",
+   "t": "achilles"
+  },
+  {
+   "s": "paris-of-troy",
+   "p": "partner_of",
+   "t": "helen-of-troy"
+  },
+  {
+   "s": "agamemnon",
+   "p": "enemy_of",
+   "t": "hector"
+  },
+  {
+   "s": "heracles",
+   "p": "part_of_franchise",
+   "t": "twelve-labours-of-heracles"
+  },
+  {
+   "s": "nemean-lion",
+   "p": "part_of_franchise",
+   "t": "twelve-labours-of-heracles"
+  },
+  {
+   "s": "lernaean-hydra",
+   "p": "part_of_franchise",
+   "t": "twelve-labours-of-heracles"
+  },
+  {
+   "s": "ceryneian-hind",
+   "p": "part_of_franchise",
+   "t": "twelve-labours-of-heracles"
+  },
+  {
+   "s": "erymanthian-boar",
+   "p": "part_of_franchise",
+   "t": "twelve-labours-of-heracles"
+  },
+  {
+   "s": "augean-stables",
+   "p": "part_of_franchise",
+   "t": "twelve-labours-of-heracles"
+  },
+  {
+   "s": "stymphalian-birds",
+   "p": "part_of_franchise",
+   "t": "twelve-labours-of-heracles"
+  },
+  {
+   "s": "cretan-bull",
+   "p": "part_of_franchise",
+   "t": "twelve-labours-of-heracles"
+  },
+  {
+   "s": "mares-of-diomedes",
+   "p": "part_of_franchise",
+   "t": "twelve-labours-of-heracles"
+  },
+  {
+   "s": "girdle-of-hippolyta",
+   "p": "part_of_franchise",
+   "t": "twelve-labours-of-heracles"
+  },
+  {
+   "s": "cattle-of-geryon",
+   "p": "part_of_franchise",
+   "t": "twelve-labours-of-heracles"
+  },
+  {
+   "s": "apples-of-the-hesperides",
+   "p": "part_of_franchise",
+   "t": "twelve-labours-of-heracles"
+  },
+  {
+   "s": "cerberus",
+   "p": "part_of_franchise",
+   "t": "twelve-labours-of-heracles"
+  },
+  {
+   "s": "heracles",
+   "p": "killed",
+   "t": "nemean-lion"
+  },
+  {
+   "s": "heracles",
+   "p": "killed",
+   "t": "lernaean-hydra"
+  },
+  {
+   "s": "heracles",
+   "p": "enemy_of",
+   "t": "hera"
+  },
+  {
+   "s": "heracles",
+   "p": "spouse_of",
+   "t": "deianira"
+  },
+  {
+   "s": "girdle-of-hippolyta",
+   "p": "belongs_to",
+   "t": "hippolyta"
+  },
+  {
+   "s": "odysseus",
+   "p": "part_of_franchise",
+   "t": "voyage-of-odysseus"
+  },
+  {
+   "s": "penelope",
+   "p": "part_of_franchise",
+   "t": "voyage-of-odysseus"
+  },
+  {
+   "s": "telemachus",
+   "p": "part_of_franchise",
+   "t": "voyage-of-odysseus"
+  },
+  {
+   "s": "circe",
+   "p": "part_of_franchise",
+   "t": "voyage-of-odysseus"
+  },
+  {
+   "s": "calypso",
+   "p": "part_of_franchise",
+   "t": "voyage-of-odysseus"
+  },
+  {
+   "s": "cyclops",
+   "p": "part_of_franchise",
+   "t": "voyage-of-odysseus"
+  },
+  {
+   "s": "sirens",
+   "p": "part_of_franchise",
+   "t": "voyage-of-odysseus"
+  },
+  {
+   "s": "scylla",
+   "p": "part_of_franchise",
+   "t": "voyage-of-odysseus"
+  },
+  {
+   "s": "charybdis",
+   "p": "part_of_franchise",
+   "t": "voyage-of-odysseus"
+  },
+  {
+   "s": "tiresias",
+   "p": "part_of_franchise",
+   "t": "voyage-of-odysseus"
+  },
+  {
+   "s": "polyphemus",
+   "p": "part_of_franchise",
+   "t": "voyage-of-odysseus"
+  },
+  {
+   "s": "ithaca",
+   "p": "part_of_franchise",
+   "t": "voyage-of-odysseus"
+  },
+  {
+   "s": "odysseus",
+   "p": "appears_in",
+   "t": "the-odyssey"
+  },
+  {
+   "s": "penelope",
+   "p": "appears_in",
+   "t": "the-odyssey"
+  },
+  {
+   "s": "telemachus",
+   "p": "appears_in",
+   "t": "the-odyssey"
+  },
+  {
+   "s": "circe",
+   "p": "appears_in",
+   "t": "the-odyssey"
+  },
+  {
+   "s": "calypso",
+   "p": "appears_in",
+   "t": "the-odyssey"
+  },
+  {
+   "s": "polyphemus",
+   "p": "appears_in",
+   "t": "the-odyssey"
+  },
+  {
+   "s": "scylla",
+   "p": "appears_in",
+   "t": "the-odyssey"
+  },
+  {
+   "s": "charybdis",
+   "p": "appears_in",
+   "t": "the-odyssey"
+  },
+  {
+   "s": "tiresias",
+   "p": "appears_in",
+   "t": "the-odyssey"
+  },
+  {
+   "s": "sirens",
+   "p": "appears_in",
+   "t": "the-odyssey"
+  },
+  {
+   "s": "poseidon",
+   "p": "enemy_of",
+   "t": "odysseus"
+  },
+  {
+   "s": "polyphemus",
+   "p": "enemy_of",
+   "t": "odysseus"
+  },
+  {
+   "s": "poseidon",
+   "p": "parent_of",
+   "t": "polyphemus"
+  },
+  {
+   "s": "athena",
+   "p": "mentor_of",
+   "t": "telemachus"
+  },
+  {
+   "s": "calypso",
+   "p": "companion_of",
+   "t": "odysseus"
+  },
+  {
+   "s": "jason",
+   "p": "part_of_franchise",
+   "t": "quest-for-the-golden-fleece"
+  },
+  {
+   "s": "medea",
+   "p": "part_of_franchise",
+   "t": "quest-for-the-golden-fleece"
+  },
+  {
+   "s": "argonauts",
+   "p": "part_of_franchise",
+   "t": "quest-for-the-golden-fleece"
+  },
+  {
+   "s": "golden-fleece",
+   "p": "part_of_franchise",
+   "t": "quest-for-the-golden-fleece"
+  },
+  {
+   "s": "argo",
+   "p": "part_of_franchise",
+   "t": "quest-for-the-golden-fleece"
+  },
+  {
+   "s": "orpheus",
+   "p": "part_of_franchise",
+   "t": "quest-for-the-golden-fleece"
+  },
+  {
+   "s": "pelias",
+   "p": "part_of_franchise",
+   "t": "quest-for-the-golden-fleece"
+  },
+  {
+   "s": "aeetes",
+   "p": "part_of_franchise",
+   "t": "quest-for-the-golden-fleece"
+  },
+  {
+   "s": "jason",
+   "p": "spouse_of",
+   "t": "medea"
+  },
+  {
+   "s": "orpheus",
+   "p": "member_of",
+   "t": "argonauts"
+  },
+  {
+   "s": "heracles",
+   "p": "member_of",
+   "t": "argonauts"
+  },
+  {
+   "s": "pelias",
+   "p": "enemy_of",
+   "t": "jason"
+  },
+  {
+   "s": "aeetes",
+   "p": "parent_of",
+   "t": "medea"
+  },
+  {
+   "s": "golden-fleece",
+   "p": "belongs_to",
+   "t": "aeetes"
+  },
+  {
+   "s": "argo",
+   "p": "belongs_to",
+   "t": "argonauts"
+  },
+  {
+   "s": "orpheus",
+   "p": "spouse_of",
+   "t": "eurydice"
+  },
+  {
+   "s": "theseus",
+   "p": "part_of_franchise",
+   "t": "theseus-and-the-minotaur"
+  },
+  {
+   "s": "minotaur",
+   "p": "part_of_franchise",
+   "t": "theseus-and-the-minotaur"
+  },
+  {
+   "s": "ariadne",
+   "p": "part_of_franchise",
+   "t": "theseus-and-the-minotaur"
+  },
+  {
+   "s": "minos",
+   "p": "part_of_franchise",
+   "t": "theseus-and-the-minotaur"
+  },
+  {
+   "s": "pasiphae",
+   "p": "part_of_franchise",
+   "t": "theseus-and-the-minotaur"
+  },
+  {
+   "s": "daedalus",
+   "p": "part_of_franchise",
+   "t": "theseus-and-the-minotaur"
+  },
+  {
+   "s": "labyrinth",
+   "p": "part_of_franchise",
+   "t": "theseus-and-the-minotaur"
+  },
+  {
+   "s": "minos",
+   "p": "spouse_of",
+   "t": "pasiphae"
+  },
+  {
+   "s": "pasiphae",
+   "p": "parent_of",
+   "t": "minotaur"
+  },
+  {
+   "s": "minos",
+   "p": "parent_of",
+   "t": "ariadne"
+  },
+  {
+   "s": "daedalus",
+   "p": "parent_of",
+   "t": "icarus"
+  },
+  {
+   "s": "labyrinth",
+   "p": "created_by",
+   "t": "daedalus"
+  },
+  {
+   "s": "ariadne",
+   "p": "companion_of",
+   "t": "theseus"
+  },
+  {
+   "s": "minos",
+   "p": "enemy_of",
+   "t": "theseus"
+  },
+  {
+   "s": "labyrinth",
+   "p": "belongs_to",
+   "t": "minos"
+  },
+  {
+   "s": "labyrinth",
+   "p": "located_in",
+   "t": "crete"
+  },
+  {
+   "s": "oedipus",
+   "p": "part_of_franchise",
+   "t": "theban-cycle"
+  },
+  {
+   "s": "jocasta",
+   "p": "part_of_franchise",
+   "t": "theban-cycle"
+  },
+  {
+   "s": "laius",
+   "p": "part_of_franchise",
+   "t": "theban-cycle"
+  },
+  {
+   "s": "antigone",
+   "p": "part_of_franchise",
+   "t": "theban-cycle"
+  },
+  {
+   "s": "creon",
+   "p": "part_of_franchise",
+   "t": "theban-cycle"
+  },
+  {
+   "s": "sphinx",
+   "p": "part_of_franchise",
+   "t": "theban-cycle"
+  },
+  {
+   "s": "laius",
+   "p": "parent_of",
+   "t": "oedipus"
+  },
+  {
+   "s": "jocasta",
+   "p": "parent_of",
+   "t": "oedipus"
+  },
+  {
+   "s": "laius",
+   "p": "spouse_of",
+   "t": "jocasta"
+  },
+  {
+   "s": "oedipus",
+   "p": "parent_of",
+   "t": "antigone"
+  },
+  {
+   "s": "oedipus",
+   "p": "spouse_of",
+   "t": "jocasta"
+  },
+  {
+   "s": "oedipus",
+   "p": "killed",
+   "t": "laius"
+  },
+  {
+   "s": "oedipus",
+   "p": "enemy_of",
+   "t": "sphinx"
+  },
+  {
+   "s": "creon",
+   "p": "enemy_of",
+   "t": "antigone"
+  },
+  {
+   "s": "creon",
+   "p": "sibling_of",
+   "t": "jocasta"
+  },
+  {
+   "s": "perseus",
+   "p": "killed",
+   "t": "medusa-fictional-character"
+  },
+  {
+   "s": "perseus",
+   "p": "spouse_of",
+   "t": "andromeda"
+  },
+  {
+   "s": "bellerophon",
+   "p": "killed",
+   "t": "chimera"
+  }
+ ],
+ "riddles": [
+  {
+   "id": "hector",
+   "hard": [
+    "Mon père est le roi Priam."
+   ],
+   "medium": [
+    "J’étais le meilleur guerrier de ma cité.",
+    "Mon épouse s’appelle Andromaque.",
+    "Mon corps a été traîné autour des murs de ma ville par mon vainqueur."
+   ],
+   "easy": [
+    "Je suis le fils de Priam et l’époux d’Andromaque."
+   ]
+  },
+  {
+   "id": "helen-of-troy",
+   "hard": [
+    "Mon mari était roi de Sparte.",
+    "Ma disparition a déclenché un siège de dix ans."
+   ],
+   "medium": [
+    "On dit que j’étais la plus belle femme du monde.",
+    "Un prince troyen m’a emmenée avec lui."
+   ],
+   "easy": [
+    "Mon visage aurait lancé mille vaisseaux."
+   ]
+  },
+  {
+   "id": "heracles",
+   "hard": [
+    "J’ai étranglé deux serpents dans mon berceau.",
+    "La reine des dieux m’a poursuivi de sa haine toute ma vie."
+   ],
+   "medium": [
+    "J’ai dû accomplir douze épreuves pour racheter une faute.",
+    "J’ai tué l’Hydre de Lerne et le lion de Némée."
+   ],
+   "easy": [
+    "Mon nom latin est Hercule."
+   ]
+  },
+  {
+   "id": "prometheus",
+   "hard": [
+    "Mon frère s’appelle Épiméthée.",
+    "J’étais un Titan."
+   ],
+   "medium": [
+    "Un aigle me dévorait le foie chaque jour.",
+    "Zeus m’a puni en m’enchaînant à un rocher."
+   ],
+   "easy": [
+    "J’ai apporté le feu aux humains."
+   ]
+  },
+  {
+   "id": "orpheus",
+   "hard": [
+    "J’ai fait partie de l’expédition des Argonautes.",
+    "Des femmes en furie m’ont mis en pièces."
+   ],
+   "medium": [
+    "Ma musique charmait les animaux et même les pierres.",
+    "Je suis descendu aux Enfers chercher mon épouse."
+   ],
+   "easy": [
+    "Je suis le musicien qui s’est retourné pour regarder Eurydice."
+   ]
+  },
+  {
+   "id": "theseus",
+   "hard": [
+    "Un fil m’a aidé à retrouver mon chemin.",
+    "Mon père s’est jeté dans la mer en croyant que j’étais mort."
+   ],
+   "medium": [
+    "Je suis venu d’Athènes pour affronter une créature en Crète.",
+    "Une princesse m’a donné une pelote de fil."
+   ],
+   "easy": [
+    "J’ai tué le Minotaure dans son labyrinthe."
+   ]
+  },
+  {
+   "id": "medea",
+   "hard": [
+    "Je suis la petite-fille du dieu Hélios.",
+    "J’ai aidé un héros à voler le trésor de mon père."
+   ],
+   "medium": [
+    "J’ai trahi ma famille par amour.",
+    "Je suis une magicienne de Colchide."
+   ],
+   "easy": [
+    "Je suis la magicienne, épouse de Jason."
+   ]
+  },
+  {
+   "id": "oedipus",
+   "hard": [
+    "Un oracle m’a prédit mon destin avant même que je naisse.",
+    "J’ai résolu une énigme posée par un monstre."
+   ],
+   "medium": [
+    "Sans le savoir, j’ai tué mon père.",
+    "Mon épouse était ma propre mère."
+   ],
+   "easy": [
+    "Je suis le roi de Thèbes, héros d’une tragédie de Sophocle."
+   ]
+  }
+ ],
+ "circles": [],
+ "retype": {
+  "zeus": "deity",
+  "athena": "deity",
+  "artemis": "deity",
+  "hermes": "deity",
+  "dionysus": "deity",
+  "jupiter": "deity",
+  "venus": "deity",
+  "minerva": "deity",
+  "bacchus": "deity",
+  "neptune": "deity",
+  "vulcan": "deity",
+  "juno": "deity",
+  "diana": "deity",
+  "vesta": "deity",
+  "janus": "deity",
+  "heracles": "mythological-figure",
+  "perseus": "mythological-figure",
+  "theseus": "mythological-figure",
+  "jason": "mythological-figure",
+  "achilles": "mythological-figure",
+  "odysseus": "mythological-figure",
+  "penelope": "mythological-figure",
+  "circe": "mythological-figure",
+  "cyclops": "mythological-figure",
+  "sirens": "mythological-figure",
+  "cerberus": "mythological-figure",
+  "pegasus": "mythological-figure",
+  "daedalus": "mythological-figure",
+  "aeneas": "mythological-figure",
+  "telemachus": "mythological-figure",
+  "romulus": "mythological-figure",
+  "medusa-fictional-character": "mythological-figure",
+  "homer": "person",
+  "the-odyssey": "book",
+  "ithaca": "island",
+  "athens": "city"
+ }
+}

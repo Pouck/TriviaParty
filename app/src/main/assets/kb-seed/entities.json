@@ -1763,14 +1763,15 @@
  },
  {
   "id": "jupiter",
-  "type": "question-anchor",
+  "type": "deity",
   "label": "Jupiter",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Jupiter"
+  "labelEn": "Jupiter",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "twenty-thousand-leagues-under-the-seas",
@@ -1785,14 +1786,15 @@
  },
  {
   "id": "penelope",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Pénélope",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Penelope"
+  "labelEn": "Penelope",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "one-of-the-beds",
@@ -2046,25 +2048,27 @@
  },
  {
   "id": "minerva",
-  "type": "question-anchor",
+  "type": "deity",
   "label": "Minerve",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Minerva"
+  "labelEn": "Minerva",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "charles-perrault",
-  "type": "question-anchor",
+  "type": "person",
   "label": "Charles Perrault",
   "aliases": [],
   "categoryIds": [
    "folklore"
   ],
   "verified": false,
-  "labelEn": "Charles Perrault"
+  "labelEn": "Charles Perrault",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "governor-general",
@@ -2126,14 +2130,15 @@
  },
  {
   "id": "venus",
-  "type": "question-anchor",
+  "type": "deity",
   "label": "Vénus",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Venus"
+  "labelEn": "Venus",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "peasants-artisans-and-non-noble-bourgeois",
@@ -2210,14 +2215,15 @@
  },
  {
   "id": "donkeyskin",
-  "type": "question-anchor",
+  "type": "book",
   "label": "Peau d’âne",
   "aliases": [],
   "categoryIds": [
    "folklore"
   ],
   "verified": false,
-  "labelEn": "Donkeyskin"
+  "labelEn": "Donkeyskin",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "amelie",
@@ -2274,14 +2280,15 @@
  },
  {
   "id": "cerberus",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Cerbère",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Cerberus"
+  "labelEn": "Cerberus",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "jean-valjean",
@@ -2556,7 +2563,7 @@
  },
  {
   "id": "cyclops",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Cyclope",
   "aliases": [
    "Le Cyclope",
@@ -2567,7 +2574,8 @@
    "puzzles"
   ],
   "verified": false,
-  "labelEn": "Cyclops"
+  "labelEn": "Cyclops",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "guardians-of-the-galaxy",
@@ -2754,14 +2762,15 @@
  },
  {
   "id": "bacchus",
-  "type": "question-anchor",
+  "type": "deity",
   "label": "Bacchus",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Bacchus"
+  "labelEn": "Bacchus",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "tithe",
@@ -3020,14 +3029,15 @@
  },
  {
   "id": "heracles",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Héraclès",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Heracles"
+  "labelEn": "Heracles",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "totoro",
@@ -3259,14 +3269,15 @@
  },
  {
   "id": "circe",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Circé",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Circe"
+  "labelEn": "Circe",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "to-frolic",
@@ -3293,14 +3304,15 @@
  },
  {
   "id": "pegasus",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Pégase",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Pegasus"
+  "labelEn": "Pegasus",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "to-interrupt",
@@ -3692,7 +3704,7 @@
  },
  {
   "id": "hop-o-my-thumb",
-  "type": "question-anchor",
+  "type": "book",
   "label": "Le Petit Poucet",
   "aliases": [],
   "categoryIds": [
@@ -3700,11 +3712,12 @@
   ],
   "verified": false,
   "article": "le",
-  "labelEn": "Hop-o'-My-Thumb"
+  "labelEn": "Hop-o'-My-Thumb",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "puss-in-boots",
-  "type": "question-anchor",
+  "type": "book",
   "label": "Le Chat botté",
   "aliases": [],
   "categoryIds": [
@@ -3712,7 +3725,8 @@
   ],
   "verified": false,
   "article": "le",
-  "labelEn": "Puss in Boots"
+  "labelEn": "Puss in Boots",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "john-diefenbaker",
@@ -3821,7 +3835,7 @@
  },
  {
   "id": "sleeping-beauty",
-  "type": "question-anchor",
+  "type": "book",
   "label": "La Belle au bois dormant",
   "aliases": [],
   "categoryIds": [
@@ -3829,7 +3843,8 @@
   ],
   "verified": false,
   "article": "la",
-  "labelEn": "Sleeping Beauty"
+  "labelEn": "Sleeping Beauty",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "the-one-labelled-mix",
@@ -4153,7 +4168,7 @@
  },
  {
   "id": "quebec-act",
-  "type": "question-anchor",
+  "type": "event",
   "label": "L’Acte de Québec",
   "aliases": [],
   "categoryIds": [
@@ -4161,7 +4176,8 @@
   ],
   "verified": false,
   "article": "l’",
-  "labelEn": "Quebec Act"
+  "labelEn": "Quebec Act",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "frank-herbert",
@@ -4515,14 +4531,15 @@
  },
  {
   "id": "homer",
-  "type": "question-anchor",
+  "type": "person",
   "label": "Homère",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Homer"
+  "labelEn": "Homer",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "saffron",
@@ -4664,7 +4681,7 @@
  },
  {
   "id": "samuel-de-champlain",
-  "type": "question-anchor",
+  "type": "person",
   "label": "Samuel de Champlain",
   "aliases": [
    "Champlain"
@@ -4673,7 +4690,8 @@
    "history"
   ],
   "verified": false,
-  "labelEn": "Samuel de Champlain"
+  "labelEn": "Samuel de Champlain",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "d-question-anchor-1",
@@ -4732,14 +4750,15 @@
  },
  {
   "id": "perseus",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Persée",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Perseus"
+  "labelEn": "Perseus",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "link",
@@ -5091,14 +5110,15 @@
  },
  {
   "id": "lord-durham",
-  "type": "question-anchor",
+  "type": "political-figure",
   "label": "Lord Durham",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
   "verified": false,
-  "labelEn": "Lord Durham"
+  "labelEn": "Lord Durham",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "sicily",
@@ -5199,7 +5219,7 @@
  },
  {
   "id": "sirens",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Les Sirènes",
   "aliases": [],
   "categoryIds": [
@@ -5207,7 +5227,8 @@
   ],
   "verified": false,
   "article": "les",
-  "labelEn": "Sirens"
+  "labelEn": "Sirens",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "john-williams",
@@ -5377,7 +5398,7 @@
  },
  {
   "id": "mjolnir",
-  "type": "question-anchor",
+  "type": "object",
   "label": "Mjolnir",
   "aliases": [
    "Mjølnir"
@@ -5386,7 +5407,8 @@
    "cinema"
   ],
   "verified": false,
-  "labelEn": "Mjolnir"
+  "labelEn": "Mjolnir",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "la-reine-margot",
@@ -5425,7 +5447,7 @@
  },
  {
   "id": "fortress-of-louisbourg",
-  "type": "question-anchor",
+  "type": "building-or-site",
   "label": "La forteresse de Louisbourg",
   "aliases": [],
   "categoryIds": [
@@ -5433,7 +5455,8 @@
   ],
   "verified": false,
   "article": "la",
-  "labelEn": "Fortress of Louisbourg"
+  "labelEn": "Fortress of Louisbourg",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "to-mind-your-own-business",
@@ -5736,14 +5759,15 @@
  },
  {
   "id": "zeus",
-  "type": "question-anchor",
+  "type": "deity",
   "label": "Zeus",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Zeus"
+  "labelEn": "Zeus",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "statue-of-liberty",
@@ -6102,14 +6126,15 @@
  },
  {
   "id": "bluebeard",
-  "type": "question-anchor",
+  "type": "book",
   "label": "Barbe bleue",
   "aliases": [],
   "categoryIds": [
    "folklore"
   ],
   "verified": false,
-  "labelEn": "Bluebeard"
+  "labelEn": "Bluebeard",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "chocolate",
@@ -6355,14 +6380,15 @@
  },
  {
   "id": "dionysus",
-  "type": "question-anchor",
+  "type": "deity",
   "label": "Dionysos",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Dionysus"
+  "labelEn": "Dionysus",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "a-wolfs-hunger",
@@ -6378,14 +6404,15 @@
  },
  {
   "id": "jason",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Jason",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Jason"
+  "labelEn": "Jason",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "microscope",
@@ -6565,14 +6592,15 @@
  },
  {
   "id": "achilles",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Achille",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Achilles"
+  "labelEn": "Achilles",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "ten",
@@ -6669,14 +6697,15 @@
  },
  {
   "id": "aeneas",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Énée",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Aeneas"
+  "labelEn": "Aeneas",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "a-book",
@@ -6838,14 +6867,15 @@
  },
  {
   "id": "vesta",
-  "type": "question-anchor",
+  "type": "deity",
   "label": "Vesta",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Vesta"
+  "labelEn": "Vesta",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "c-question-anchor-4",
@@ -6859,14 +6889,15 @@
  },
  {
   "id": "janus",
-  "type": "question-anchor",
+  "type": "deity",
   "label": "Janus",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Janus"
+  "labelEn": "Janus",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "penguin",
@@ -7041,14 +7072,15 @@
  },
  {
   "id": "daedalus",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Dédale",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Daedalus"
+  "labelEn": "Daedalus",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "edward-rochester",
@@ -7126,18 +7158,19 @@
  },
  {
   "id": "romulus",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Romulus",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Romulus"
+  "labelEn": "Romulus",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "odysseus",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Ulysse",
   "aliases": [
    "Odysseus"
@@ -7146,18 +7179,20 @@
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Odysseus"
+  "labelEn": "Odysseus",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "ithaca",
-  "type": "question-anchor",
+  "type": "island",
   "label": "Ithaque",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Ithaca"
+  "labelEn": "Ithaca",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "poutine",
@@ -7594,7 +7629,7 @@
  },
  {
   "id": "athens",
-  "type": "question-anchor",
+  "type": "city",
   "label": "Athènes",
   "aliases": [
    "Athenes"
@@ -7604,7 +7639,8 @@
    "arts.architecture"
   ],
   "verified": false,
-  "labelEn": "Athens"
+  "labelEn": "Athens",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "los-angeles",
@@ -7724,14 +7760,15 @@
  },
  {
   "id": "neptune",
-  "type": "question-anchor",
+  "type": "deity",
   "label": "Neptune",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Neptune"
+  "labelEn": "Neptune",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "dumb-as-his-feet",
@@ -7888,14 +7925,15 @@
  },
  {
   "id": "artemis",
-  "type": "question-anchor",
+  "type": "deity",
   "label": "Artémis",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Artemis"
+  "labelEn": "Artemis",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "pyrenees",
@@ -7985,14 +8023,15 @@
  },
  {
   "id": "diana",
-  "type": "question-anchor",
+  "type": "deity",
   "label": "Diane",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Diana"
+  "labelEn": "Diana",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "dozing",
@@ -8168,7 +8207,7 @@
  },
  {
   "id": "jacques-cartier",
-  "type": "question-anchor",
+  "type": "person",
   "label": "Jacques Cartier",
   "aliases": [
    "Cartier"
@@ -8177,7 +8216,8 @@
    "history"
   ],
   "verified": false,
-  "labelEn": "Jacques Cartier"
+  "labelEn": "Jacques Cartier",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "fahrenheit-451",
@@ -8289,14 +8329,15 @@
  },
  {
   "id": "medusa-fictional-character",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Méduse",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Medusa"
+  "labelEn": "Medusa",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "choral-singing",
@@ -8859,14 +8900,15 @@
  },
  {
   "id": "vulcan",
-  "type": "question-anchor",
+  "type": "deity",
   "label": "Vulcain",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Vulcan"
+  "labelEn": "Vulcan",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "a-harp",
@@ -8921,7 +8963,7 @@
  },
  {
   "id": "little-red-riding-hood",
-  "type": "question-anchor",
+  "type": "book",
   "label": "Le Petit Chaperon rouge",
   "aliases": [],
   "categoryIds": [
@@ -8929,7 +8971,8 @@
   ],
   "verified": false,
   "article": "le",
-  "labelEn": "Little Red Riding Hood"
+  "labelEn": "Little Red Riding Hood",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "d-question-anchor-4",
@@ -9113,14 +9156,15 @@
  },
  {
   "id": "hermes",
-  "type": "question-anchor",
+  "type": "deity",
   "label": "Hermès",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Hermes"
+  "labelEn": "Hermes",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "vasco-da-gama",
@@ -9524,14 +9568,15 @@
  },
  {
   "id": "telemachus",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Télémaque",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Telemachus"
+  "labelEn": "Telemachus",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "phoenix-mythological-figure",
@@ -9791,14 +9836,15 @@
  },
  {
   "id": "juno",
-  "type": "question-anchor",
+  "type": "deity",
   "label": "Junon",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Juno"
+  "labelEn": "Juno",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "the-old-man-and-the-sea",
@@ -10096,7 +10142,7 @@
  },
  {
   "id": "louis-xiv",
-  "type": "question-anchor",
+  "type": "person",
   "label": "Louis XIV",
   "aliases": [
    "Louis 14"
@@ -10107,7 +10153,8 @@
    "history"
   ],
   "verified": false,
-  "labelEn": "Louis XIV"
+  "labelEn": "Louis XIV",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "crassus",
@@ -10532,7 +10579,7 @@
  },
  {
   "id": "athena",
-  "type": "question-anchor",
+  "type": "deity",
   "label": "Athéna",
   "aliases": [
    "Athena"
@@ -10541,18 +10588,20 @@
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Athena"
+  "labelEn": "Athena",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "port-royal",
-  "type": "question-anchor",
+  "type": "place",
   "label": "Port-Royal",
   "aliases": [],
   "categoryIds": [
    "history"
   ],
   "verified": false,
-  "labelEn": "Port-Royal"
+  "labelEn": "Port-Royal",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "arthur-conan-doyle",
@@ -10660,7 +10709,7 @@
  },
  {
   "id": "the-odyssey",
-  "type": "question-anchor",
+  "type": "book",
   "label": "L’Odyssée",
   "aliases": [],
   "categoryIds": [
@@ -10668,7 +10717,8 @@
   ],
   "verified": false,
   "article": "l’",
-  "labelEn": "The Odyssey"
+  "labelEn": "The Odyssey",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "tagus",
@@ -10830,14 +10880,15 @@
  },
  {
   "id": "theseus",
-  "type": "question-anchor",
+  "type": "mythological-figure",
   "label": "Thésée",
   "aliases": [],
   "categoryIds": [
    "mythology"
   ],
   "verified": false,
-  "labelEn": "Theseus"
+  "labelEn": "Theseus",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "easter-island",

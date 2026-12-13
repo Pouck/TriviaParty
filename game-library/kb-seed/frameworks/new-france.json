@@ -1,0 +1,885 @@
+{
+ "name": "new-france-quebec-folklore",
+ "entities": [
+  {
+   "id": "new-france",
+   "type": "region",
+   "label": "La Nouvelle-France",
+   "labelEn": "New France",
+   "article": "la",
+   "aliases": [
+    "Nouvelle-France"
+   ],
+   "categoryIds": [
+    "history"
+   ]
+  },
+  {
+   "id": "paul-de-chomedey-de-maisonneuve",
+   "type": "person",
+   "label": "Paul de Chomedey de Maisonneuve",
+   "labelEn": "Paul de Chomedey de Maisonneuve",
+   "article": "",
+   "aliases": [
+    "Maisonneuve"
+   ],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "jeanne-mance",
+   "type": "person",
+   "label": "Jeanne Mance",
+   "labelEn": "Jeanne Mance",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "francois-de-laval",
+   "type": "person",
+   "label": "François de Laval",
+   "labelEn": "François de Laval",
+   "article": "",
+   "aliases": [
+    "Monseigneur de Laval"
+   ],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "marie-of-the-incarnation",
+   "type": "person",
+   "label": "Marie de l’Incarnation",
+   "labelEn": "Marie of the Incarnation",
+   "article": "",
+   "aliases": [
+    "Marie Guyart"
+   ],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "jean-talon",
+   "type": "person",
+   "label": "Jean Talon",
+   "labelEn": "Jean Talon",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "louis-de-buade-de-frontenac",
+   "type": "person",
+   "label": "Louis de Buade de Frontenac",
+   "labelEn": "Louis de Buade de Frontenac",
+   "article": "",
+   "aliases": [
+    "Frontenac",
+    "Comte de Frontenac"
+   ],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "louis-jolliet",
+   "type": "person",
+   "label": "Louis Jolliet",
+   "labelEn": "Louis Jolliet",
+   "article": "",
+   "aliases": [
+    "Joliet"
+   ],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "jacques-marquette",
+   "type": "person",
+   "label": "Jacques Marquette",
+   "labelEn": "Jacques Marquette",
+   "article": "",
+   "aliases": [
+    "Père Marquette"
+   ],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "robert-cavelier-de-la-salle",
+   "type": "person",
+   "label": "Robert Cavelier de La Salle",
+   "labelEn": "Robert Cavelier de La Salle",
+   "article": "",
+   "aliases": [
+    "La Salle"
+   ],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "pierre-esprit-radisson",
+   "type": "person",
+   "label": "Pierre-Esprit Radisson",
+   "labelEn": "Pierre-Esprit Radisson",
+   "article": "",
+   "aliases": [
+    "Radisson"
+   ],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "medard-chouart-des-groseilliers",
+   "type": "person",
+   "label": "Médard Chouart des Groseilliers",
+   "labelEn": "Médard Chouart des Groseilliers",
+   "article": "",
+   "aliases": [
+    "Des Groseilliers"
+   ],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "james-wolfe",
+   "type": "person",
+   "label": "James Wolfe",
+   "labelEn": "James Wolfe",
+   "article": "",
+   "aliases": [
+    "Général Wolfe"
+   ],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "louis-joseph-de-montcalm",
+   "type": "person",
+   "label": "Louis-Joseph de Montcalm",
+   "labelEn": "Louis-Joseph de Montcalm",
+   "article": "",
+   "aliases": [
+    "Marquis de Montcalm",
+    "Montcalm"
+   ],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "donnacona",
+   "type": "person",
+   "label": "Donnacona",
+   "labelEn": "Donnacona",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "kondiaronk",
+   "type": "person",
+   "label": "Kondiaronk",
+   "labelEn": "Kondiaronk",
+   "article": "",
+   "aliases": [
+    "Le Rat"
+   ],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "louis-hector-de-calliere",
+   "type": "person",
+   "label": "Louis-Hector de Callière",
+   "labelEn": "Louis-Hector de Callière",
+   "article": "",
+   "aliases": [
+    "Callière"
+   ],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "louis-hebert",
+   "type": "person",
+   "label": "Louis Hébert",
+   "labelEn": "Louis Hébert",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "madeleine-de-vercheres",
+   "type": "person",
+   "label": "Madeleine de Verchères",
+   "labelEn": "Madeleine de Verchères",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "marguerite-bourgeoys",
+   "type": "person",
+   "label": "Marguerite Bourgeoys",
+   "labelEn": "Marguerite Bourgeoys",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "jean-de-brebeuf",
+   "type": "person",
+   "label": "Jean de Brébeuf",
+   "labelEn": "Jean de Brébeuf",
+   "article": "",
+   "aliases": [
+    "Père de Brébeuf"
+   ],
+   "categoryIds": [
+    "history"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "battle-of-the-plains-of-abraham",
+   "type": "event",
+   "label": "La bataille des plaines d’Abraham",
+   "labelEn": "Battle of the Plains of Abraham",
+   "article": "la",
+   "aliases": [
+    "Bataille des plaines d’Abraham",
+    "Bataille de Québec"
+   ],
+   "categoryIds": [
+    "history"
+   ]
+  },
+  {
+   "id": "treaty-of-paris-1763",
+   "type": "event",
+   "label": "Le traité de Paris de 1763",
+   "labelEn": "Treaty of Paris 1763",
+   "article": "le",
+   "aliases": [
+    "Traité de Paris"
+   ],
+   "categoryIds": [
+    "history"
+   ]
+  },
+  {
+   "id": "great-peace-of-montreal",
+   "type": "event",
+   "label": "La Grande Paix de Montréal",
+   "labelEn": "Great Peace of Montreal",
+   "article": "la",
+   "aliases": [
+    "Grande Paix de 1701"
+   ],
+   "categoryIds": [
+    "history"
+   ]
+  },
+  {
+   "id": "seven-years-war",
+   "type": "event",
+   "label": "La guerre de Sept Ans",
+   "labelEn": "Seven Years' War",
+   "article": "la",
+   "aliases": [
+    "Guerre de Sept Ans"
+   ],
+   "categoryIds": [
+    "history"
+   ]
+  },
+  {
+   "id": "hochelaga",
+   "type": "place",
+   "label": "Hochelaga",
+   "labelEn": "Hochelaga",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "history"
+   ]
+  },
+  {
+   "id": "stadacona",
+   "type": "place",
+   "label": "Stadaconé",
+   "labelEn": "Stadacona",
+   "article": "",
+   "aliases": [
+    "Stadacona"
+   ],
+   "categoryIds": [
+    "history"
+   ]
+  },
+  {
+   "id": "quebec-folklore",
+   "type": "legend",
+   "label": "Le folklore québécois",
+   "labelEn": "Quebec folklore",
+   "article": "le",
+   "aliases": [
+    "Contes et légendes du Québec"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "la-chasse-galerie",
+   "type": "legend",
+   "label": "La Chasse-galerie",
+   "labelEn": "La Chasse-galerie",
+   "article": "la",
+   "aliases": [
+    "Chasse-galerie",
+    "Canot volant"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "rose-latulipe",
+   "type": "mythological-figure",
+   "label": "Rose Latulipe",
+   "labelEn": "Rose Latulipe",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "bonhomme-sept-heures",
+   "type": "mythological-figure",
+   "label": "Le Bonhomme Sept-Heures",
+   "labelEn": "Bonhomme Sept-Heures",
+   "article": "le",
+   "aliases": [
+    "Bonhomme Sept Heures"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "werewolf",
+   "type": "mythological-figure",
+   "label": "Le loup-garou",
+   "labelEn": "Werewolf",
+   "article": "le",
+   "aliases": [
+    "Loup-garou"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "ti-jean",
+   "type": "fictional-character",
+   "label": "Ti-Jean",
+   "labelEn": "Ti-Jean",
+   "article": "",
+   "aliases": [
+    "Petit Jean"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "jos-montferrand",
+   "type": "person",
+   "label": "Jos Montferrand",
+   "labelEn": "Jos Montferrand",
+   "article": "",
+   "aliases": [
+    "Joseph Montferrand",
+    "Mufferaw Joe"
+   ],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "honore-beaugrand",
+   "type": "person",
+   "label": "Honoré Beaugrand",
+   "labelEn": "Honoré Beaugrand",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "folklore"
+   ],
+   "gender": "m"
+  }
+ ],
+ "facts": [
+  {
+   "s": "quebec-city",
+   "p": "founded_by",
+   "t": "samuel-de-champlain"
+  },
+  {
+   "s": "quebec-city",
+   "p": "founded",
+   "year": 1608
+  },
+  {
+   "s": "quebec-city",
+   "p": "capital_of",
+   "t": "new-france"
+  },
+  {
+   "s": "montreal",
+   "p": "founded_by",
+   "t": "paul-de-chomedey-de-maisonneuve"
+  },
+  {
+   "s": "montreal",
+   "p": "founded",
+   "year": 1642
+  },
+  {
+   "s": "jeanne-mance",
+   "p": "companion_of",
+   "t": "paul-de-chomedey-de-maisonneuve",
+   "role": "cofondatrice de Montréal"
+  },
+  {
+   "s": "samuel-de-champlain",
+   "p": "companion_of",
+   "t": "pierre-dugua-sieur-de-mons",
+   "role": "lieutenant de Monts"
+  },
+  {
+   "s": "donnacona",
+   "p": "leader_of",
+   "t": "stadacona"
+  },
+  {
+   "s": "jacques-cartier",
+   "p": "related_to",
+   "t": "donnacona",
+   "role": "l’a emmené en France en 1536"
+  },
+  {
+   "s": "jacques-cartier",
+   "p": "related_to",
+   "t": "hochelaga",
+   "role": "visité en 1535"
+  },
+  {
+   "s": "stadacona",
+   "p": "near",
+   "t": "quebec-city"
+  },
+  {
+   "s": "hochelaga",
+   "p": "near",
+   "t": "montreal"
+  },
+  {
+   "s": "jean-talon",
+   "p": "leader_of",
+   "t": "new-france",
+   "role": "premier intendant"
+  },
+  {
+   "s": "louis-de-buade-de-frontenac",
+   "p": "leader_of",
+   "t": "new-france",
+   "role": "gouverneur"
+  },
+  {
+   "s": "francois-de-laval",
+   "p": "related_to",
+   "t": "quebec-city",
+   "role": "premier évêque de Québec"
+  },
+  {
+   "s": "marie-of-the-incarnation",
+   "p": "related_to",
+   "t": "quebec-city",
+   "role": "fondatrice des Ursulines de Québec (1639)"
+  },
+  {
+   "s": "louis-jolliet",
+   "p": "companion_of",
+   "t": "jacques-marquette",
+   "role": "exploration du Mississippi en 1673"
+  },
+  {
+   "s": "jacques-marquette",
+   "p": "companion_of",
+   "t": "louis-jolliet",
+   "role": "exploration du Mississippi en 1673"
+  },
+  {
+   "s": "robert-cavelier-de-la-salle",
+   "p": "related_to",
+   "t": "louisiana",
+   "role": "l’a revendiquée pour la France en 1682"
+  },
+  {
+   "s": "louisiana",
+   "p": "named_after",
+   "t": "louis-xiv"
+  },
+  {
+   "s": "pierre-esprit-radisson",
+   "p": "companion_of",
+   "t": "medard-chouart-des-groseilliers"
+  },
+  {
+   "s": "pierre-esprit-radisson",
+   "p": "related_to",
+   "t": "hudsons-bay-company",
+   "role": "ses voyages ont inspiré sa création"
+  },
+  {
+   "s": "medard-chouart-des-groseilliers",
+   "p": "related_to",
+   "t": "hudsons-bay-company",
+   "role": "ses voyages ont inspiré sa création"
+  },
+  {
+   "s": "james-wolfe",
+   "p": "enemy_of",
+   "t": "louis-joseph-de-montcalm"
+  },
+  {
+   "s": "james-wolfe",
+   "p": "related_to",
+   "t": "battle-of-the-plains-of-abraham",
+   "role": "général britannique, mort durant la bataille"
+  },
+  {
+   "s": "louis-joseph-de-montcalm",
+   "p": "related_to",
+   "t": "battle-of-the-plains-of-abraham",
+   "role": "général français, mort des suites de ses blessures"
+  },
+  {
+   "s": "battle-of-the-plains-of-abraham",
+   "p": "event.date",
+   "year": 1759
+  },
+  {
+   "s": "treaty-of-paris-1763",
+   "p": "event.date",
+   "year": 1763
+  },
+  {
+   "s": "great-peace-of-montreal",
+   "p": "event.date",
+   "year": 1701
+  },
+  {
+   "s": "seven-years-war",
+   "p": "event.date",
+   "year": 1756
+  },
+  {
+   "s": "kondiaronk",
+   "p": "related_to",
+   "t": "great-peace-of-montreal",
+   "role": "chef wendat, orateur principal"
+  },
+  {
+   "s": "louis-hector-de-calliere",
+   "p": "related_to",
+   "t": "great-peace-of-montreal",
+   "role": "gouverneur qui a conclu la paix"
+  },
+  {
+   "s": "louis-hebert",
+   "p": "related_to",
+   "t": "new-france",
+   "role": "premier colon agriculteur"
+  },
+  {
+   "s": "marguerite-bourgeoys",
+   "p": "related_to",
+   "t": "montreal",
+   "role": "fondatrice de la Congrégation de Notre-Dame (1658)"
+  },
+  {
+   "s": "jean-de-brebeuf",
+   "p": "related_to",
+   "t": "new-france",
+   "role": "missionnaire jésuite chez les Wendats, mort en 1649"
+  },
+  {
+   "s": "filles-du-roi",
+   "p": "related_to",
+   "t": "new-france",
+   "role": "envoyées dans la colonie entre 1663 et 1673"
+  },
+  {
+   "s": "la-chasse-galerie",
+   "p": "part_of_franchise",
+   "t": "quebec-folklore"
+  },
+  {
+   "s": "rose-latulipe",
+   "p": "part_of_franchise",
+   "t": "quebec-folklore"
+  },
+  {
+   "s": "bonhomme-sept-heures",
+   "p": "part_of_franchise",
+   "t": "quebec-folklore"
+  },
+  {
+   "s": "werewolf",
+   "p": "part_of_franchise",
+   "t": "quebec-folklore"
+  },
+  {
+   "s": "ti-jean",
+   "p": "part_of_franchise",
+   "t": "quebec-folklore"
+  },
+  {
+   "s": "jos-montferrand",
+   "p": "part_of_franchise",
+   "t": "quebec-folklore"
+  },
+  {
+   "s": "la-chasse-galerie",
+   "p": "created_by",
+   "t": "honore-beaugrand",
+   "role": "adaptateur"
+  },
+  {
+   "s": "la-chasse-galerie",
+   "p": "publication",
+   "year": 1891
+  }
+ ],
+ "riddles": [
+  {
+   "id": "samuel-de-champlain",
+   "hard": [
+    "Je suis né à Brouage, en Saintonge."
+   ],
+   "medium": [
+    "J’ai fondé Québec en 1608."
+   ],
+   "easy": [
+    "On m’appelle le père de la Nouvelle-France."
+   ]
+  },
+  {
+   "id": "jacques-cartier",
+   "hard": [
+    "Je suis originaire de Saint-Malo."
+   ],
+   "medium": [
+    "J’ai pris possession de la Gaspésie au nom du roi de France en 1534."
+   ],
+   "easy": [
+    "J’ai exploré le golfe et le fleuve Saint-Laurent dans les années 1530."
+   ]
+  },
+  {
+   "id": "paul-de-chomedey-de-maisonneuve",
+   "hard": [
+    "Un monument à ma mémoire se dresse place d’Armes, à Montréal."
+   ],
+   "medium": [
+    "Je suis le premier gouverneur de Montréal."
+   ],
+   "easy": [
+    "J’ai fondé Ville-Marie en 1642."
+   ]
+  },
+  {
+   "id": "jeanne-mance",
+   "hard": [
+    "J’ai ouvert le premier hôpital de Montréal en 1645."
+   ],
+   "medium": [
+    "J’ai accompagné Maisonneuve en 1642."
+   ],
+   "easy": [
+    "Je suis la cofondatrice de Montréal."
+   ]
+  },
+  {
+   "id": "james-wolfe",
+   "hard": [
+    "J’avais 32 ans quand je suis mort."
+   ],
+   "medium": [
+    "J’ai commandé l’armée britannique devant Québec en 1759."
+   ],
+   "easy": [
+    "J’ai perdu la vie en gagnant la bataille des plaines d’Abraham."
+   ]
+  },
+  {
+   "id": "louis-joseph-de-montcalm",
+   "hard": [
+    "Je suis marquis et j’avais 47 ans à ma mort."
+   ],
+   "medium": [
+    "J’ai commandé les troupes françaises à Québec."
+   ],
+   "easy": [
+    "J’ai perdu la bataille des plaines d’Abraham en 1759."
+   ]
+  },
+  {
+   "id": "jean-talon",
+   "hard": [
+    "On me doit le premier recensement de la colonie, en 1666."
+   ],
+   "medium": [
+    "J’ai été le premier intendant de la Nouvelle-France."
+   ],
+   "easy": [
+    "Un marché de Montréal porte mon nom."
+   ]
+  },
+  {
+   "id": "louis-hebert",
+   "hard": [
+    "Mon épouse s’appelait Marie Rollet."
+   ],
+   "medium": [
+    "Je suis arrivé en Nouvelle-France en 1617 avec ma famille."
+   ],
+   "easy": [
+    "Je suis considéré comme le premier colon agriculteur de la Nouvelle-France."
+   ]
+  },
+  {
+   "id": "madeleine-de-vercheres",
+   "hard": [
+    "Mon père était seigneur, et j’avais 14 ans en 1692."
+   ],
+   "medium": [
+    "J’ai défendu un fort pendant plusieurs jours."
+   ],
+   "easy": [
+    "J’ai tenu tête aux Iroquois, adolescente."
+   ]
+  },
+  {
+   "id": "la-chasse-galerie",
+   "hard": [
+    "Il ne faut surtout pas nommer Dieu pendant le voyage."
+   ],
+   "medium": [
+    "Un pacte avec le diable permet de traverser le ciel en une nuit."
+   ],
+   "easy": [
+    "Des bûcherons volent en canot la nuit du Jour de l’An."
+   ]
+  },
+  {
+   "id": "bonhomme-sept-heures",
+   "hard": [
+    "Mon nom est lié à une heure précise du soir."
+   ],
+   "medium": [
+    "Je viens chercher les enfants qui sont dehors le soir."
+   ],
+   "easy": [
+    "On parle de moi pour faire rentrer les enfants à sept heures."
+   ]
+  },
+  {
+   "id": "rose-latulipe",
+   "hard": [
+    "Mon histoire se passe la veille du mercredi des Cendres."
+   ],
+   "medium": [
+    "Mon cavalier est le diable."
+   ],
+   "easy": [
+    "Je danse avec un bel inconnu à un bal de mardi gras."
+   ]
+  },
+  {
+   "id": "jos-montferrand",
+   "hard": [
+    "Mon nom anglais est Mufferaw Joe."
+   ],
+   "medium": [
+    "Je me suis battu contre les shiners dans l’Outaouais."
+   ],
+   "easy": [
+    "Je suis l’homme fort des chantiers forestiers canadiens-français."
+   ]
+  }
+ ],
+ "circles": [],
+ "retype": {
+  "samuel-de-champlain": "person",
+  "jacques-cartier": "person",
+  "lord-durham": "political-figure",
+  "quebec-act": "event",
+  "fortress-of-louisbourg": "building-or-site",
+  "port-royal": "place",
+  "wendigo": "mythological-figure",
+  "louis-xiv": "person"
+ }
+}

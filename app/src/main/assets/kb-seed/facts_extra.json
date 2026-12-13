@@ -8461,6 +8461,2289 @@
   "fw": "arthurian"
  },
  {
+  "subjectId": "jacob-grimm",
+  "predicate": "sibling_of",
+  "targetId": "wilhelm-grimm",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "hansel-and-gretel",
+  "predicate": "created_by",
+  "targetId": "jacob-grimm",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "hansel-and-gretel",
+  "predicate": "created_by",
+  "targetId": "wilhelm-grimm",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "rapunzel",
+  "predicate": "created_by",
+  "targetId": "jacob-grimm",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "rapunzel",
+  "predicate": "created_by",
+  "targetId": "wilhelm-grimm",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-frog-prince",
+  "predicate": "created_by",
+  "targetId": "jacob-grimm",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-frog-prince",
+  "predicate": "created_by",
+  "targetId": "wilhelm-grimm",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "rumpelstiltskin",
+  "predicate": "created_by",
+  "targetId": "jacob-grimm",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "rumpelstiltskin",
+  "predicate": "created_by",
+  "targetId": "wilhelm-grimm",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-town-musicians-of-bremen",
+  "predicate": "created_by",
+  "targetId": "jacob-grimm",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-town-musicians-of-bremen",
+  "predicate": "created_by",
+  "targetId": "wilhelm-grimm",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-little-mermaid-book",
+  "predicate": "created_by",
+  "targetId": "hans-christian-andersen",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-emperors-new-clothes",
+  "predicate": "created_by",
+  "targetId": "hans-christian-andersen",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-princess-and-the-pea",
+  "predicate": "created_by",
+  "targetId": "hans-christian-andersen",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "thumbelina",
+  "predicate": "created_by",
+  "targetId": "hans-christian-andersen",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-ugly-duckling",
+  "predicate": "created_by",
+  "targetId": "hans-christian-andersen",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-snow-queen-book",
+  "predicate": "created_by",
+  "targetId": "hans-christian-andersen",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-little-match-girl",
+  "predicate": "created_by",
+  "targetId": "hans-christian-andersen",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-steadfast-tin-soldier",
+  "predicate": "created_by",
+  "targetId": "hans-christian-andersen",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "beauty-and-the-beast-book",
+  "predicate": "created_by",
+  "targetId": "jeanne-marie-leprince-de-beaumont",
+  "role": "conteur",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "hansel-and-gretel",
+  "predicate": "publication",
+  "year": 1812,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "rapunzel",
+  "predicate": "publication",
+  "year": 1812,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-frog-prince",
+  "predicate": "publication",
+  "year": 1812,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "rumpelstiltskin",
+  "predicate": "publication",
+  "year": 1812,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-town-musicians-of-bremen",
+  "predicate": "publication",
+  "year": 1819,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-little-mermaid-book",
+  "predicate": "publication",
+  "year": 1837,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-emperors-new-clothes",
+  "predicate": "publication",
+  "year": 1837,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-princess-and-the-pea",
+  "predicate": "publication",
+  "year": 1835,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "thumbelina",
+  "predicate": "publication",
+  "year": 1835,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-ugly-duckling",
+  "predicate": "publication",
+  "year": 1843,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-snow-queen-book",
+  "predicate": "publication",
+  "year": 1844,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-little-match-girl",
+  "predicate": "publication",
+  "year": 1845,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "the-steadfast-tin-soldier",
+  "predicate": "publication",
+  "year": 1838,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "beauty-and-the-beast-book",
+  "predicate": "publication",
+  "year": 1756,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "cinderella-book",
+  "predicate": "publication",
+  "year": 1697,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "puss-in-boots",
+  "predicate": "publication",
+  "year": 1697,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "bluebeard",
+  "predicate": "publication",
+  "year": 1697,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "sleeping-beauty",
+  "predicate": "publication",
+  "year": 1697,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "little-red-riding-hood",
+  "predicate": "publication",
+  "year": 1697,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "hop-o-my-thumb",
+  "predicate": "publication",
+  "year": 1697,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "donkeyskin",
+  "predicate": "publication",
+  "year": 1694,
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "ariel",
+  "predicate": "adaptation_of",
+  "targetId": "the-little-mermaid-book",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "cinderella-fictional-character",
+  "predicate": "adaptation_of",
+  "targetId": "cinderella-book",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "belle",
+  "predicate": "adaptation_of",
+  "targetId": "beauty-and-the-beast-book",
+  "basis": "knowledge",
+  "fw": "fairy-tales"
+ },
+ {
+  "subjectId": "cronus",
+  "predicate": "parent_of",
+  "targetId": "zeus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "cronus",
+  "predicate": "parent_of",
+  "targetId": "hera",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "cronus",
+  "predicate": "parent_of",
+  "targetId": "poseidon",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "cronus",
+  "predicate": "parent_of",
+  "targetId": "hades",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "cronus",
+  "predicate": "parent_of",
+  "targetId": "demeter",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "cronus",
+  "predicate": "parent_of",
+  "targetId": "hestia",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "rhea",
+  "predicate": "parent_of",
+  "targetId": "zeus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "rhea",
+  "predicate": "parent_of",
+  "targetId": "hera",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "rhea",
+  "predicate": "parent_of",
+  "targetId": "poseidon",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "rhea",
+  "predicate": "parent_of",
+  "targetId": "hades",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "rhea",
+  "predicate": "parent_of",
+  "targetId": "demeter",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "rhea",
+  "predicate": "parent_of",
+  "targetId": "hestia",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "rhea",
+  "predicate": "spouse_of",
+  "targetId": "cronus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "cronus",
+  "predicate": "enemy_of",
+  "targetId": "zeus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "zeus",
+  "predicate": "parent_of",
+  "targetId": "athena",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "zeus",
+  "predicate": "parent_of",
+  "targetId": "apollo",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "zeus",
+  "predicate": "parent_of",
+  "targetId": "artemis",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "zeus",
+  "predicate": "parent_of",
+  "targetId": "hermes",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "zeus",
+  "predicate": "parent_of",
+  "targetId": "dionysus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "zeus",
+  "predicate": "parent_of",
+  "targetId": "heracles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "zeus",
+  "predicate": "parent_of",
+  "targetId": "perseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "hera",
+  "predicate": "parent_of",
+  "targetId": "hephaestus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "hera",
+  "predicate": "parent_of",
+  "targetId": "ares",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "zeus",
+  "predicate": "parent_of",
+  "targetId": "ares",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "zeus",
+  "predicate": "spouse_of",
+  "targetId": "hera",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "hades",
+  "predicate": "spouse_of",
+  "targetId": "persephone",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "zeus",
+  "predicate": "parent_of",
+  "targetId": "persephone",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "demeter",
+  "predicate": "parent_of",
+  "targetId": "persephone",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "apollo",
+  "predicate": "sibling_of",
+  "targetId": "artemis",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "zeus",
+  "predicate": "sibling_of",
+  "targetId": "poseidon",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "zeus",
+  "predicate": "sibling_of",
+  "targetId": "hades",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "poseidon",
+  "predicate": "sibling_of",
+  "targetId": "hades",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "aphrodite",
+  "predicate": "spouse_of",
+  "targetId": "hephaestus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "aphrodite",
+  "predicate": "parent_of",
+  "targetId": "eros",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "aphrodite",
+  "predicate": "partner_of",
+  "targetId": "ares",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "zeus",
+  "predicate": "enemy_of",
+  "targetId": "prometheus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "prometheus",
+  "predicate": "member_of",
+  "targetId": "titans",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "cronus",
+  "predicate": "member_of",
+  "targetId": "titans",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "rhea",
+  "predicate": "member_of",
+  "targetId": "titans",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "achilles",
+  "predicate": "part_of_franchise",
+  "targetId": "trojan-war",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "hector",
+  "predicate": "part_of_franchise",
+  "targetId": "trojan-war",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "paris-of-troy",
+  "predicate": "part_of_franchise",
+  "targetId": "trojan-war",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "helen-of-troy",
+  "predicate": "part_of_franchise",
+  "targetId": "trojan-war",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "menelaus",
+  "predicate": "part_of_franchise",
+  "targetId": "trojan-war",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "agamemnon",
+  "predicate": "part_of_franchise",
+  "targetId": "trojan-war",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "priam",
+  "predicate": "part_of_franchise",
+  "targetId": "trojan-war",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "cassandra",
+  "predicate": "part_of_franchise",
+  "targetId": "trojan-war",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "patroclus",
+  "predicate": "part_of_franchise",
+  "targetId": "trojan-war",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "ajax-the-great",
+  "predicate": "part_of_franchise",
+  "targetId": "trojan-war",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "andromache",
+  "predicate": "part_of_franchise",
+  "targetId": "trojan-war",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "trojan-horse",
+  "predicate": "part_of_franchise",
+  "targetId": "trojan-war",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "achilles",
+  "predicate": "appears_in",
+  "targetId": "the-iliad",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "hector",
+  "predicate": "appears_in",
+  "targetId": "the-iliad",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "paris-of-troy",
+  "predicate": "appears_in",
+  "targetId": "the-iliad",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "helen-of-troy",
+  "predicate": "appears_in",
+  "targetId": "the-iliad",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "menelaus",
+  "predicate": "appears_in",
+  "targetId": "the-iliad",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "agamemnon",
+  "predicate": "appears_in",
+  "targetId": "the-iliad",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "priam",
+  "predicate": "appears_in",
+  "targetId": "the-iliad",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "patroclus",
+  "predicate": "appears_in",
+  "targetId": "the-iliad",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "ajax-the-great",
+  "predicate": "appears_in",
+  "targetId": "the-iliad",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "odysseus",
+  "predicate": "appears_in",
+  "targetId": "the-iliad",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "priam",
+  "predicate": "parent_of",
+  "targetId": "hector",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "priam",
+  "predicate": "parent_of",
+  "targetId": "paris-of-troy",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "priam",
+  "predicate": "parent_of",
+  "targetId": "cassandra",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "hector",
+  "predicate": "spouse_of",
+  "targetId": "andromache",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "menelaus",
+  "predicate": "spouse_of",
+  "targetId": "helen-of-troy",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "agamemnon",
+  "predicate": "spouse_of",
+  "targetId": "clytemnestra",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "agamemnon",
+  "predicate": "sibling_of",
+  "targetId": "menelaus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "agamemnon",
+  "predicate": "leader_of",
+  "targetId": "trojan-war",
+  "role": "chef des Grecs",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "achilles",
+  "predicate": "killed",
+  "targetId": "hector",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "paris-of-troy",
+  "predicate": "killed",
+  "targetId": "achilles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "paris-of-troy",
+  "predicate": "enemy_of",
+  "targetId": "menelaus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "patroclus",
+  "predicate": "companion_of",
+  "targetId": "achilles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "hector",
+  "predicate": "enemy_of",
+  "targetId": "achilles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "paris-of-troy",
+  "predicate": "partner_of",
+  "targetId": "helen-of-troy",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "agamemnon",
+  "predicate": "enemy_of",
+  "targetId": "hector",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "heracles",
+  "predicate": "part_of_franchise",
+  "targetId": "twelve-labours-of-heracles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "nemean-lion",
+  "predicate": "part_of_franchise",
+  "targetId": "twelve-labours-of-heracles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "lernaean-hydra",
+  "predicate": "part_of_franchise",
+  "targetId": "twelve-labours-of-heracles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "ceryneian-hind",
+  "predicate": "part_of_franchise",
+  "targetId": "twelve-labours-of-heracles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "erymanthian-boar",
+  "predicate": "part_of_franchise",
+  "targetId": "twelve-labours-of-heracles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "augean-stables",
+  "predicate": "part_of_franchise",
+  "targetId": "twelve-labours-of-heracles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "stymphalian-birds",
+  "predicate": "part_of_franchise",
+  "targetId": "twelve-labours-of-heracles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "cretan-bull",
+  "predicate": "part_of_franchise",
+  "targetId": "twelve-labours-of-heracles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "mares-of-diomedes",
+  "predicate": "part_of_franchise",
+  "targetId": "twelve-labours-of-heracles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "girdle-of-hippolyta",
+  "predicate": "part_of_franchise",
+  "targetId": "twelve-labours-of-heracles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "cattle-of-geryon",
+  "predicate": "part_of_franchise",
+  "targetId": "twelve-labours-of-heracles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "apples-of-the-hesperides",
+  "predicate": "part_of_franchise",
+  "targetId": "twelve-labours-of-heracles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "cerberus",
+  "predicate": "part_of_franchise",
+  "targetId": "twelve-labours-of-heracles",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "heracles",
+  "predicate": "killed",
+  "targetId": "nemean-lion",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "heracles",
+  "predicate": "killed",
+  "targetId": "lernaean-hydra",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "heracles",
+  "predicate": "enemy_of",
+  "targetId": "hera",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "heracles",
+  "predicate": "spouse_of",
+  "targetId": "deianira",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "girdle-of-hippolyta",
+  "predicate": "belongs_to",
+  "targetId": "hippolyta",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "odysseus",
+  "predicate": "part_of_franchise",
+  "targetId": "voyage-of-odysseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "penelope",
+  "predicate": "part_of_franchise",
+  "targetId": "voyage-of-odysseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "telemachus",
+  "predicate": "part_of_franchise",
+  "targetId": "voyage-of-odysseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "circe",
+  "predicate": "part_of_franchise",
+  "targetId": "voyage-of-odysseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "calypso",
+  "predicate": "part_of_franchise",
+  "targetId": "voyage-of-odysseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "cyclops",
+  "predicate": "part_of_franchise",
+  "targetId": "voyage-of-odysseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "sirens",
+  "predicate": "part_of_franchise",
+  "targetId": "voyage-of-odysseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "scylla",
+  "predicate": "part_of_franchise",
+  "targetId": "voyage-of-odysseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "charybdis",
+  "predicate": "part_of_franchise",
+  "targetId": "voyage-of-odysseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "tiresias",
+  "predicate": "part_of_franchise",
+  "targetId": "voyage-of-odysseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "polyphemus",
+  "predicate": "part_of_franchise",
+  "targetId": "voyage-of-odysseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "ithaca",
+  "predicate": "part_of_franchise",
+  "targetId": "voyage-of-odysseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "odysseus",
+  "predicate": "appears_in",
+  "targetId": "the-odyssey",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "penelope",
+  "predicate": "appears_in",
+  "targetId": "the-odyssey",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "telemachus",
+  "predicate": "appears_in",
+  "targetId": "the-odyssey",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "circe",
+  "predicate": "appears_in",
+  "targetId": "the-odyssey",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "calypso",
+  "predicate": "appears_in",
+  "targetId": "the-odyssey",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "polyphemus",
+  "predicate": "appears_in",
+  "targetId": "the-odyssey",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "scylla",
+  "predicate": "appears_in",
+  "targetId": "the-odyssey",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "charybdis",
+  "predicate": "appears_in",
+  "targetId": "the-odyssey",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "tiresias",
+  "predicate": "appears_in",
+  "targetId": "the-odyssey",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "sirens",
+  "predicate": "appears_in",
+  "targetId": "the-odyssey",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "poseidon",
+  "predicate": "enemy_of",
+  "targetId": "odysseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "polyphemus",
+  "predicate": "enemy_of",
+  "targetId": "odysseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "poseidon",
+  "predicate": "parent_of",
+  "targetId": "polyphemus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "athena",
+  "predicate": "mentor_of",
+  "targetId": "telemachus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "calypso",
+  "predicate": "companion_of",
+  "targetId": "odysseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "jason",
+  "predicate": "part_of_franchise",
+  "targetId": "quest-for-the-golden-fleece",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "medea",
+  "predicate": "part_of_franchise",
+  "targetId": "quest-for-the-golden-fleece",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "argonauts",
+  "predicate": "part_of_franchise",
+  "targetId": "quest-for-the-golden-fleece",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "golden-fleece",
+  "predicate": "part_of_franchise",
+  "targetId": "quest-for-the-golden-fleece",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "argo",
+  "predicate": "part_of_franchise",
+  "targetId": "quest-for-the-golden-fleece",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "orpheus",
+  "predicate": "part_of_franchise",
+  "targetId": "quest-for-the-golden-fleece",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "pelias",
+  "predicate": "part_of_franchise",
+  "targetId": "quest-for-the-golden-fleece",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "aeetes",
+  "predicate": "part_of_franchise",
+  "targetId": "quest-for-the-golden-fleece",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "jason",
+  "predicate": "spouse_of",
+  "targetId": "medea",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "orpheus",
+  "predicate": "member_of",
+  "targetId": "argonauts",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "heracles",
+  "predicate": "member_of",
+  "targetId": "argonauts",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "pelias",
+  "predicate": "enemy_of",
+  "targetId": "jason",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "aeetes",
+  "predicate": "parent_of",
+  "targetId": "medea",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "golden-fleece",
+  "predicate": "belongs_to",
+  "targetId": "aeetes",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "argo",
+  "predicate": "belongs_to",
+  "targetId": "argonauts",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "orpheus",
+  "predicate": "spouse_of",
+  "targetId": "eurydice",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "theseus",
+  "predicate": "part_of_franchise",
+  "targetId": "theseus-and-the-minotaur",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "minotaur",
+  "predicate": "part_of_franchise",
+  "targetId": "theseus-and-the-minotaur",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "ariadne",
+  "predicate": "part_of_franchise",
+  "targetId": "theseus-and-the-minotaur",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "minos",
+  "predicate": "part_of_franchise",
+  "targetId": "theseus-and-the-minotaur",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "pasiphae",
+  "predicate": "part_of_franchise",
+  "targetId": "theseus-and-the-minotaur",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "daedalus",
+  "predicate": "part_of_franchise",
+  "targetId": "theseus-and-the-minotaur",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "labyrinth",
+  "predicate": "part_of_franchise",
+  "targetId": "theseus-and-the-minotaur",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "minos",
+  "predicate": "spouse_of",
+  "targetId": "pasiphae",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "pasiphae",
+  "predicate": "parent_of",
+  "targetId": "minotaur",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "minos",
+  "predicate": "parent_of",
+  "targetId": "ariadne",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "daedalus",
+  "predicate": "parent_of",
+  "targetId": "icarus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "labyrinth",
+  "predicate": "created_by",
+  "targetId": "daedalus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "ariadne",
+  "predicate": "companion_of",
+  "targetId": "theseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "minos",
+  "predicate": "enemy_of",
+  "targetId": "theseus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "labyrinth",
+  "predicate": "belongs_to",
+  "targetId": "minos",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "labyrinth",
+  "predicate": "located_in",
+  "targetId": "crete",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "oedipus",
+  "predicate": "part_of_franchise",
+  "targetId": "theban-cycle",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "jocasta",
+  "predicate": "part_of_franchise",
+  "targetId": "theban-cycle",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "laius",
+  "predicate": "part_of_franchise",
+  "targetId": "theban-cycle",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "antigone",
+  "predicate": "part_of_franchise",
+  "targetId": "theban-cycle",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "creon",
+  "predicate": "part_of_franchise",
+  "targetId": "theban-cycle",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "sphinx",
+  "predicate": "part_of_franchise",
+  "targetId": "theban-cycle",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "laius",
+  "predicate": "parent_of",
+  "targetId": "oedipus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "jocasta",
+  "predicate": "parent_of",
+  "targetId": "oedipus",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "laius",
+  "predicate": "spouse_of",
+  "targetId": "jocasta",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "oedipus",
+  "predicate": "parent_of",
+  "targetId": "antigone",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "oedipus",
+  "predicate": "spouse_of",
+  "targetId": "jocasta",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "oedipus",
+  "predicate": "killed",
+  "targetId": "laius",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "oedipus",
+  "predicate": "enemy_of",
+  "targetId": "sphinx",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "creon",
+  "predicate": "enemy_of",
+  "targetId": "antigone",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "creon",
+  "predicate": "sibling_of",
+  "targetId": "jocasta",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "perseus",
+  "predicate": "killed",
+  "targetId": "medusa-fictional-character",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "perseus",
+  "predicate": "spouse_of",
+  "targetId": "andromeda",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "bellerophon",
+  "predicate": "killed",
+  "targetId": "chimera",
+  "basis": "knowledge",
+  "fw": "greek-myth"
+ },
+ {
+  "subjectId": "quebec-city",
+  "predicate": "founded_by",
+  "targetId": "samuel-de-champlain",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "quebec-city",
+  "predicate": "founded",
+  "year": 1608,
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "quebec-city",
+  "predicate": "capital_of",
+  "targetId": "new-france",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "montreal",
+  "predicate": "founded_by",
+  "targetId": "paul-de-chomedey-de-maisonneuve",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "montreal",
+  "predicate": "founded",
+  "year": 1642,
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "jeanne-mance",
+  "predicate": "companion_of",
+  "targetId": "paul-de-chomedey-de-maisonneuve",
+  "role": "cofondatrice de Montréal",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "samuel-de-champlain",
+  "predicate": "companion_of",
+  "targetId": "pierre-dugua-sieur-de-mons",
+  "role": "lieutenant de Monts",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "donnacona",
+  "predicate": "leader_of",
+  "targetId": "stadacona",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "jacques-cartier",
+  "predicate": "related_to",
+  "targetId": "donnacona",
+  "role": "l’a emmené en France en 1536",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "jacques-cartier",
+  "predicate": "related_to",
+  "targetId": "hochelaga",
+  "role": "visité en 1535",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "stadacona",
+  "predicate": "near",
+  "targetId": "quebec-city",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "hochelaga",
+  "predicate": "near",
+  "targetId": "montreal",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "jean-talon",
+  "predicate": "leader_of",
+  "targetId": "new-france",
+  "role": "premier intendant",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "louis-de-buade-de-frontenac",
+  "predicate": "leader_of",
+  "targetId": "new-france",
+  "role": "gouverneur",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "francois-de-laval",
+  "predicate": "related_to",
+  "targetId": "quebec-city",
+  "role": "premier évêque de Québec",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "marie-of-the-incarnation",
+  "predicate": "related_to",
+  "targetId": "quebec-city",
+  "role": "fondatrice des Ursulines de Québec (1639)",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "louis-jolliet",
+  "predicate": "companion_of",
+  "targetId": "jacques-marquette",
+  "role": "exploration du Mississippi en 1673",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "jacques-marquette",
+  "predicate": "companion_of",
+  "targetId": "louis-jolliet",
+  "role": "exploration du Mississippi en 1673",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "robert-cavelier-de-la-salle",
+  "predicate": "related_to",
+  "targetId": "louisiana",
+  "role": "l’a revendiquée pour la France en 1682",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "louisiana",
+  "predicate": "named_after",
+  "targetId": "louis-xiv",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "pierre-esprit-radisson",
+  "predicate": "companion_of",
+  "targetId": "medard-chouart-des-groseilliers",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "pierre-esprit-radisson",
+  "predicate": "related_to",
+  "targetId": "hudsons-bay-company",
+  "role": "ses voyages ont inspiré sa création",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "medard-chouart-des-groseilliers",
+  "predicate": "related_to",
+  "targetId": "hudsons-bay-company",
+  "role": "ses voyages ont inspiré sa création",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "james-wolfe",
+  "predicate": "enemy_of",
+  "targetId": "louis-joseph-de-montcalm",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "james-wolfe",
+  "predicate": "related_to",
+  "targetId": "battle-of-the-plains-of-abraham",
+  "role": "général britannique, mort durant la bataille",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "louis-joseph-de-montcalm",
+  "predicate": "related_to",
+  "targetId": "battle-of-the-plains-of-abraham",
+  "role": "général français, mort des suites de ses blessures",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "battle-of-the-plains-of-abraham",
+  "predicate": "event.date",
+  "year": 1759,
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "treaty-of-paris-1763",
+  "predicate": "event.date",
+  "year": 1763,
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "great-peace-of-montreal",
+  "predicate": "event.date",
+  "year": 1701,
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "seven-years-war",
+  "predicate": "event.date",
+  "year": 1756,
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "kondiaronk",
+  "predicate": "related_to",
+  "targetId": "great-peace-of-montreal",
+  "role": "chef wendat, orateur principal",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "louis-hector-de-calliere",
+  "predicate": "related_to",
+  "targetId": "great-peace-of-montreal",
+  "role": "gouverneur qui a conclu la paix",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "louis-hebert",
+  "predicate": "related_to",
+  "targetId": "new-france",
+  "role": "premier colon agriculteur",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "marguerite-bourgeoys",
+  "predicate": "related_to",
+  "targetId": "montreal",
+  "role": "fondatrice de la Congrégation de Notre-Dame (1658)",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "jean-de-brebeuf",
+  "predicate": "related_to",
+  "targetId": "new-france",
+  "role": "missionnaire jésuite chez les Wendats, mort en 1649",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "filles-du-roi",
+  "predicate": "related_to",
+  "targetId": "new-france",
+  "role": "envoyées dans la colonie entre 1663 et 1673",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "la-chasse-galerie",
+  "predicate": "part_of_franchise",
+  "targetId": "quebec-folklore",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "rose-latulipe",
+  "predicate": "part_of_franchise",
+  "targetId": "quebec-folklore",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "bonhomme-sept-heures",
+  "predicate": "part_of_franchise",
+  "targetId": "quebec-folklore",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "werewolf",
+  "predicate": "part_of_franchise",
+  "targetId": "quebec-folklore",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "ti-jean",
+  "predicate": "part_of_franchise",
+  "targetId": "quebec-folklore",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "jos-montferrand",
+  "predicate": "part_of_franchise",
+  "targetId": "quebec-folklore",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "la-chasse-galerie",
+  "predicate": "created_by",
+  "targetId": "honore-beaugrand",
+  "role": "adaptateur",
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "la-chasse-galerie",
+  "predicate": "publication",
+  "year": 1891,
+  "basis": "knowledge",
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "subjectId": "odin",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "thor-deity",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "loki-deity",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "freyja",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "frigg",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "baldr",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "tyr",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "heimdall",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "freyr",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "njord",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "sif",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "hel",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "fenrir",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "jormungandr",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "sleipnir",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "aesir",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "vanir",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "valkyries",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "asgard",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "midgard",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "valhalla",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "yggdrasil",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "gungnir",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "ragnarok",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "mjolnir",
+  "predicate": "part_of_franchise",
+  "targetId": "norse-mythology",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "odin",
+  "predicate": "member_of",
+  "targetId": "aesir",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "thor-deity",
+  "predicate": "member_of",
+  "targetId": "aesir",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "frigg",
+  "predicate": "member_of",
+  "targetId": "aesir",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "baldr",
+  "predicate": "member_of",
+  "targetId": "aesir",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "tyr",
+  "predicate": "member_of",
+  "targetId": "aesir",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "heimdall",
+  "predicate": "member_of",
+  "targetId": "aesir",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "loki-deity",
+  "predicate": "member_of",
+  "targetId": "aesir",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "sif",
+  "predicate": "member_of",
+  "targetId": "aesir",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "freyr",
+  "predicate": "member_of",
+  "targetId": "vanir",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "freyja",
+  "predicate": "member_of",
+  "targetId": "vanir",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "njord",
+  "predicate": "member_of",
+  "targetId": "vanir",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "odin",
+  "predicate": "spouse_of",
+  "targetId": "frigg",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "odin",
+  "predicate": "parent_of",
+  "targetId": "thor-deity",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "odin",
+  "predicate": "parent_of",
+  "targetId": "baldr",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "frigg",
+  "predicate": "parent_of",
+  "targetId": "baldr",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "thor-deity",
+  "predicate": "spouse_of",
+  "targetId": "sif",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "njord",
+  "predicate": "parent_of",
+  "targetId": "freyr",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "njord",
+  "predicate": "parent_of",
+  "targetId": "freyja",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "freyr",
+  "predicate": "sibling_of",
+  "targetId": "freyja",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "loki-deity",
+  "predicate": "parent_of",
+  "targetId": "fenrir",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "loki-deity",
+  "predicate": "parent_of",
+  "targetId": "jormungandr",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "loki-deity",
+  "predicate": "parent_of",
+  "targetId": "hel",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "loki-deity",
+  "predicate": "parent_of",
+  "targetId": "sleipnir",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "sleipnir",
+  "predicate": "belongs_to",
+  "targetId": "odin",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "gungnir",
+  "predicate": "belongs_to",
+  "targetId": "odin",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "valhalla",
+  "predicate": "belongs_to",
+  "targetId": "odin",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "valhalla",
+  "predicate": "located_in",
+  "targetId": "asgard",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "asgard",
+  "predicate": "seat_of",
+  "targetId": "odin",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "thor-deity",
+  "predicate": "enemy_of",
+  "targetId": "jormungandr",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "fenrir",
+  "predicate": "killed",
+  "targetId": "odin",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "loki-deity",
+  "predicate": "enemy_of",
+  "targetId": "heimdall",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "tyr",
+  "predicate": "enemy_of",
+  "targetId": "fenrir",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "thor",
+  "predicate": "named_after",
+  "targetId": "thor-deity",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "loki",
+  "predicate": "named_after",
+  "targetId": "loki-deity",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "mjolnir",
+  "predicate": "belongs_to",
+  "targetId": "thor-deity",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
+  "subjectId": "thor",
+  "predicate": "related_to",
+  "targetId": "mjolnir",
+  "role": "marteau de Thor (version Marvel)",
+  "basis": "knowledge",
+  "fw": "norse-myth"
+ },
+ {
   "subjectId": "much-the-millers-son",
   "predicate": "companion_of",
   "targetId": "robin-hood",

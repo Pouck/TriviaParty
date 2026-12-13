@@ -1,0 +1,736 @@
+{
+ "name": "norse-myth",
+ "entities": [
+  {
+   "id": "norse-mythology",
+   "type": "legend",
+   "label": "La mythologie nordique",
+   "labelEn": "Norse mythology",
+   "article": "la",
+   "aliases": [
+    "Mythologie scandinave",
+    "Mythes nordiques"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "odin",
+   "type": "deity",
+   "label": "Odin",
+   "labelEn": "Odin",
+   "article": "",
+   "aliases": [
+    "Wotan",
+    "Wodan"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "thor-deity",
+   "type": "deity",
+   "label": "Thor",
+   "labelEn": "Thor",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "loki-deity",
+   "type": "deity",
+   "label": "Loki",
+   "labelEn": "Loki",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "freyja",
+   "type": "deity",
+   "label": "Freyja",
+   "labelEn": "Freyja",
+   "article": "",
+   "aliases": [
+    "Freya"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "frigg",
+   "type": "deity",
+   "label": "Frigg",
+   "labelEn": "Frigg",
+   "article": "",
+   "aliases": [
+    "Frigga"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "baldr",
+   "type": "deity",
+   "label": "Baldr",
+   "labelEn": "Baldr",
+   "article": "",
+   "aliases": [
+    "Balder",
+    "Baldur"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "tyr",
+   "type": "deity",
+   "label": "Tyr",
+   "labelEn": "Tyr",
+   "article": "",
+   "aliases": [
+    "Týr"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "heimdall",
+   "type": "deity",
+   "label": "Heimdall",
+   "labelEn": "Heimdall",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "freyr",
+   "type": "deity",
+   "label": "Freyr",
+   "labelEn": "Freyr",
+   "article": "",
+   "aliases": [
+    "Frey"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "njord",
+   "type": "deity",
+   "label": "Njörd",
+   "labelEn": "Njord",
+   "article": "",
+   "aliases": [
+    "Njord"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "sif",
+   "type": "deity",
+   "label": "Sif",
+   "labelEn": "Sif",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "hel",
+   "type": "deity",
+   "label": "Hel",
+   "labelEn": "Hel",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "fenrir",
+   "type": "mythological-figure",
+   "label": "Fenrir",
+   "labelEn": "Fenrir",
+   "article": "",
+   "aliases": [
+    "Le loup Fenrir"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "jormungandr",
+   "type": "mythological-figure",
+   "label": "Jörmungand",
+   "labelEn": "Jormungandr",
+   "article": "",
+   "aliases": [
+    "Le serpent de Midgard",
+    "Jormungand"
+   ],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "sleipnir",
+   "type": "mythological-figure",
+   "label": "Sleipnir",
+   "labelEn": "Sleipnir",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "aesir",
+   "type": "fictional-group",
+   "label": "Les Ases",
+   "labelEn": "Aesir",
+   "article": "les",
+   "aliases": [
+    "Ases"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "vanir",
+   "type": "fictional-group",
+   "label": "Les Vanes",
+   "labelEn": "Vanir",
+   "article": "les",
+   "aliases": [
+    "Vanes"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "valkyries",
+   "type": "fictional-group",
+   "label": "Les Valkyries",
+   "labelEn": "Valkyries",
+   "article": "les",
+   "aliases": [
+    "Valkyries"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "asgard",
+   "type": "fictional-place",
+   "label": "Asgard",
+   "labelEn": "Asgard",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "midgard",
+   "type": "fictional-place",
+   "label": "Midgard",
+   "labelEn": "Midgard",
+   "article": "",
+   "aliases": [
+    "Miðgarðr"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "valhalla",
+   "type": "fictional-place",
+   "label": "Le Valhalla",
+   "labelEn": "Valhalla",
+   "article": "le",
+   "aliases": [
+    "Walhalla",
+    "Valhöll"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "yggdrasil",
+   "type": "object",
+   "label": "Yggdrasil",
+   "labelEn": "Yggdrasil",
+   "article": "",
+   "aliases": [
+    "L’arbre-monde",
+    "Arbre du monde"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "gungnir",
+   "type": "object",
+   "label": "Gungnir",
+   "labelEn": "Gungnir",
+   "article": "",
+   "aliases": [
+    "La lance d’Odin"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "ragnarok",
+   "type": "event",
+   "label": "Le Ragnarök",
+   "labelEn": "Ragnarok",
+   "article": "le",
+   "aliases": [
+    "Ragnarok",
+    "Crépuscule des dieux"
+   ],
+   "categoryIds": [
+    "mythology"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "s": "odin",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "thor-deity",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "loki-deity",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "freyja",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "frigg",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "baldr",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "tyr",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "heimdall",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "freyr",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "njord",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "sif",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "hel",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "fenrir",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "jormungandr",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "sleipnir",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "aesir",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "vanir",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "valkyries",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "asgard",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "midgard",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "valhalla",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "yggdrasil",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "gungnir",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "ragnarok",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "mjolnir",
+   "p": "part_of_franchise",
+   "t": "norse-mythology"
+  },
+  {
+   "s": "odin",
+   "p": "member_of",
+   "t": "aesir"
+  },
+  {
+   "s": "thor-deity",
+   "p": "member_of",
+   "t": "aesir"
+  },
+  {
+   "s": "frigg",
+   "p": "member_of",
+   "t": "aesir"
+  },
+  {
+   "s": "baldr",
+   "p": "member_of",
+   "t": "aesir"
+  },
+  {
+   "s": "tyr",
+   "p": "member_of",
+   "t": "aesir"
+  },
+  {
+   "s": "heimdall",
+   "p": "member_of",
+   "t": "aesir"
+  },
+  {
+   "s": "loki-deity",
+   "p": "member_of",
+   "t": "aesir"
+  },
+  {
+   "s": "sif",
+   "p": "member_of",
+   "t": "aesir"
+  },
+  {
+   "s": "freyr",
+   "p": "member_of",
+   "t": "vanir"
+  },
+  {
+   "s": "freyja",
+   "p": "member_of",
+   "t": "vanir"
+  },
+  {
+   "s": "njord",
+   "p": "member_of",
+   "t": "vanir"
+  },
+  {
+   "s": "odin",
+   "p": "spouse_of",
+   "t": "frigg"
+  },
+  {
+   "s": "odin",
+   "p": "parent_of",
+   "t": "thor-deity"
+  },
+  {
+   "s": "odin",
+   "p": "parent_of",
+   "t": "baldr"
+  },
+  {
+   "s": "frigg",
+   "p": "parent_of",
+   "t": "baldr"
+  },
+  {
+   "s": "thor-deity",
+   "p": "spouse_of",
+   "t": "sif"
+  },
+  {
+   "s": "njord",
+   "p": "parent_of",
+   "t": "freyr"
+  },
+  {
+   "s": "njord",
+   "p": "parent_of",
+   "t": "freyja"
+  },
+  {
+   "s": "freyr",
+   "p": "sibling_of",
+   "t": "freyja"
+  },
+  {
+   "s": "loki-deity",
+   "p": "parent_of",
+   "t": "fenrir"
+  },
+  {
+   "s": "loki-deity",
+   "p": "parent_of",
+   "t": "jormungandr"
+  },
+  {
+   "s": "loki-deity",
+   "p": "parent_of",
+   "t": "hel"
+  },
+  {
+   "s": "loki-deity",
+   "p": "parent_of",
+   "t": "sleipnir"
+  },
+  {
+   "s": "sleipnir",
+   "p": "belongs_to",
+   "t": "odin"
+  },
+  {
+   "s": "gungnir",
+   "p": "belongs_to",
+   "t": "odin"
+  },
+  {
+   "s": "valhalla",
+   "p": "belongs_to",
+   "t": "odin"
+  },
+  {
+   "s": "valhalla",
+   "p": "located_in",
+   "t": "asgard"
+  },
+  {
+   "s": "asgard",
+   "p": "seat_of",
+   "t": "odin"
+  },
+  {
+   "s": "thor-deity",
+   "p": "enemy_of",
+   "t": "jormungandr"
+  },
+  {
+   "s": "fenrir",
+   "p": "killed",
+   "t": "odin"
+  },
+  {
+   "s": "loki-deity",
+   "p": "enemy_of",
+   "t": "heimdall"
+  },
+  {
+   "s": "tyr",
+   "p": "enemy_of",
+   "t": "fenrir"
+  },
+  {
+   "s": "thor",
+   "p": "named_after",
+   "t": "thor-deity"
+  },
+  {
+   "s": "loki",
+   "p": "named_after",
+   "t": "loki-deity"
+  },
+  {
+   "s": "mjolnir",
+   "p": "belongs_to",
+   "t": "thor-deity"
+  },
+  {
+   "s": "thor",
+   "p": "related_to",
+   "t": "mjolnir",
+   "role": "marteau de Thor (version Marvel)"
+  }
+ ],
+ "riddles": [
+  {
+   "id": "odin",
+   "hard": [
+    "On m’a donné en sacrifice à moi-même, pendu neuf nuits à un arbre.",
+    "Mes deux corbeaux s’appellent Huginn et Muninn."
+   ],
+   "medium": [
+    "J’ai donné un œil pour boire à la source de la sagesse.",
+    "Ma lance ne manque jamais sa cible."
+   ],
+   "easy": [
+    "Je suis le dieu borgne, roi des dieux nordiques."
+   ]
+  },
+  {
+   "id": "thor-deity",
+   "hard": [
+    "Mon char est tiré par deux boucs.",
+    "Mon pire ennemi est un serpent aussi long que le monde."
+   ],
+   "medium": [
+    "Je suis le dieu du tonnerre.",
+    "Je suis le fils d’Odin."
+   ],
+   "easy": [
+    "Je suis le dieu nordique au marteau Mjöllnir, bien avant le cinéma."
+   ]
+  },
+  {
+   "id": "loki-deity",
+   "hard": [
+    "Je suis la mère de Sleipnir, le cheval à huit pattes.",
+    "Mes enfants sont un loup, un serpent et une reine des morts."
+   ],
+   "medium": [
+    "Les dieux m’ont enchaîné avec les entrailles de mon fils.",
+    "Je peux changer de forme."
+   ],
+   "easy": [
+    "Je suis le dieu nordique de la ruse et de la discorde."
+   ]
+  },
+  {
+   "id": "freyja",
+   "hard": [
+    "Mon collier s’appelle Brísingamen.",
+    "Mon char est tiré par des chats."
+   ],
+   "medium": [
+    "J’appartiens aux Vanes plutôt qu’aux Ases.",
+    "La moitié des guerriers morts au combat viennent chez moi."
+   ],
+   "easy": [
+    "Je suis la déesse nordique de l’amour et de la beauté."
+   ]
+  },
+  {
+   "id": "fenrir",
+   "hard": [
+    "Les dieux m’ont lié avec un ruban fait de choses qui n’existent pas.",
+    "Un dieu a laissé sa main dans ma gueule pour me piéger."
+   ],
+   "medium": [
+    "Je suis le fils de Loki.",
+    "Je dois dévorer Odin à la fin du monde."
+   ],
+   "easy": [
+    "Je suis le loup géant de la mythologie nordique."
+   ]
+  },
+  {
+   "id": "tyr",
+   "hard": [
+    "J’ai perdu ma main droite pour tromper un loup.",
+    "Un jour de la semaine anglais porte mon nom."
+   ],
+   "medium": [
+    "Je suis un dieu de la guerre et de la justice.",
+    "J’ai servi de garant lors de la capture de Fenrir."
+   ],
+   "easy": [
+    "Je suis le dieu nordique manchot."
+   ]
+  }
+ ],
+ "circles": [],
+ "retype": {
+  "mjolnir": "object"
+ }
+}

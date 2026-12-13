@@ -9082,6 +9082,2059 @@
   "fw": "arthurian"
  },
  {
+  "id": "jacob-grimm",
+  "type": "person",
+  "label": "Jacob Grimm",
+  "labelEn": "Jacob Grimm",
+  "article": "",
+  "aliases": [
+   "Jacob Ludwig Karl Grimm"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "wilhelm-grimm",
+  "type": "person",
+  "label": "Wilhelm Grimm",
+  "labelEn": "Wilhelm Grimm",
+  "article": "",
+  "aliases": [
+   "Wilhelm Carl Grimm"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "hans-christian-andersen",
+  "type": "person",
+  "label": "Hans Christian Andersen",
+  "labelEn": "Hans Christian Andersen",
+  "article": "",
+  "aliases": [
+   "Andersen"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "jeanne-marie-leprince-de-beaumont",
+  "type": "person",
+  "label": "Jeanne-Marie Leprince de Beaumont",
+  "labelEn": "Jeanne-Marie Leprince de Beaumont",
+  "article": "",
+  "aliases": [
+   "Madame Leprince de Beaumont"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "hansel-and-gretel",
+  "type": "book",
+  "label": "Hansel et Gretel",
+  "labelEn": "Hansel and Gretel",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "rapunzel",
+  "type": "book",
+  "label": "Raiponce",
+  "labelEn": "Rapunzel",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "the-frog-prince",
+  "type": "book",
+  "label": "Le Prince grenouille",
+  "labelEn": "The Frog Prince",
+  "article": "le",
+  "aliases": [
+   "Le Roi grenouille"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "rumpelstiltskin",
+  "type": "book",
+  "label": "Rumpelstilzchen",
+  "labelEn": "Rumpelstiltskin",
+  "article": "",
+  "aliases": [
+   "Tracassin",
+   "Nain Tracassin"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "the-town-musicians-of-bremen",
+  "type": "book",
+  "label": "Les Musiciens de Brême",
+  "labelEn": "The Town Musicians of Bremen",
+  "article": "les",
+  "aliases": [
+   "Les Quatre Musiciens de Brême"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "the-little-mermaid-book",
+  "type": "book",
+  "label": "La Petite Sirène",
+  "labelEn": "The Little Mermaid",
+  "article": "la",
+  "aliases": [
+   "Petite Sirène d’Andersen"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "the-emperors-new-clothes",
+  "type": "book",
+  "label": "Les Habits neufs de l’empereur",
+  "labelEn": "The Emperor's New Clothes",
+  "article": "les",
+  "aliases": [
+   "Les Habits neufs de l’Empereur",
+   "Le Roi est nu"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "the-princess-and-the-pea",
+  "type": "book",
+  "label": "La Princesse au petit pois",
+  "labelEn": "The Princess and the Pea",
+  "article": "la",
+  "aliases": [
+   "La Princesse sur un pois"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "thumbelina",
+  "type": "book",
+  "label": "La Petite Poucette",
+  "labelEn": "Thumbelina",
+  "article": "la",
+  "aliases": [
+   "Poucette"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "the-ugly-duckling",
+  "type": "book",
+  "label": "Le Vilain Petit Canard",
+  "labelEn": "The Ugly Duckling",
+  "article": "le",
+  "aliases": [
+   "Vilain Petit Canard"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "the-snow-queen-book",
+  "type": "book",
+  "label": "La Reine des neiges",
+  "labelEn": "The Snow Queen",
+  "article": "la",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "the-little-match-girl",
+  "type": "book",
+  "label": "La Petite Fille aux allumettes",
+  "labelEn": "The Little Match Girl",
+  "article": "la",
+  "aliases": [
+   "La Petite Marchande d’allumettes"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "the-steadfast-tin-soldier",
+  "type": "book",
+  "label": "Le Soldat de plomb",
+  "labelEn": "The Steadfast Tin Soldier",
+  "article": "le",
+  "aliases": [
+   "Le Stoïque Soldat de plomb",
+   "Soldat de plomb"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "beauty-and-the-beast-book",
+  "type": "book",
+  "label": "La Belle et la Bête",
+  "labelEn": "Beauty and the Beast",
+  "article": "la",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
+  "id": "trojan-war",
+  "type": "legend",
+  "label": "La guerre de Troie",
+  "labelEn": "Trojan War",
+  "article": "la",
+  "aliases": [
+   "Guerre de Troie"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "twelve-labours-of-heracles",
+  "type": "legend",
+  "label": "Les douze travaux d’Héraclès",
+  "labelEn": "Twelve Labours of Heracles",
+  "article": "les",
+  "aliases": [
+   "Travaux d’Hercule",
+   "Douze travaux d’Hercule"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "voyage-of-odysseus",
+  "type": "legend",
+  "label": "Le retour d’Ulysse",
+  "labelEn": "Voyage of Odysseus",
+  "article": "le",
+  "aliases": [
+   "Odyssée d’Ulysse",
+   "Errances d’Ulysse"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "quest-for-the-golden-fleece",
+  "type": "legend",
+  "label": "La quête de la Toison d’or",
+  "labelEn": "Quest for the Golden Fleece",
+  "article": "la",
+  "aliases": [
+   "Expédition des Argonautes"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "theseus-and-the-minotaur",
+  "type": "legend",
+  "label": "Thésée et le Minotaure",
+  "labelEn": "Theseus and the Minotaur",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "theban-cycle",
+  "type": "legend",
+  "label": "Le cycle de Thèbes",
+  "labelEn": "Theban cycle",
+  "article": "le",
+  "aliases": [
+   "Légende d’Œdipe"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "apollo",
+  "type": "deity",
+  "label": "Apollon",
+  "labelEn": "Apollo",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "demeter",
+  "type": "deity",
+  "label": "Déméter",
+  "labelEn": "Demeter",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "persephone",
+  "type": "deity",
+  "label": "Perséphone",
+  "labelEn": "Persephone",
+  "article": "",
+  "aliases": [
+   "Coré"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "eros",
+  "type": "deity",
+  "label": "Éros",
+  "labelEn": "Eros",
+  "article": "",
+  "aliases": [
+   "Cupidon"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "pan",
+  "type": "deity",
+  "label": "Pan",
+  "labelEn": "Pan",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "cronus",
+  "type": "mythological-figure",
+  "label": "Cronos",
+  "labelEn": "Cronus",
+  "article": "",
+  "aliases": [
+   "Kronos",
+   "Saturne"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "rhea",
+  "type": "mythological-figure",
+  "label": "Rhéa",
+  "labelEn": "Rhea",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "prometheus",
+  "type": "mythological-figure",
+  "label": "Prométhée",
+  "labelEn": "Prometheus",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "hector",
+  "type": "mythological-figure",
+  "label": "Hector",
+  "labelEn": "Hector",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "paris-of-troy",
+  "type": "mythological-figure",
+  "label": "Pâris",
+  "labelEn": "Paris of Troy",
+  "article": "",
+  "aliases": [
+   "Alexandre"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "helen-of-troy",
+  "type": "mythological-figure",
+  "label": "Hélène de Troie",
+  "labelEn": "Helen of Troy",
+  "article": "",
+  "aliases": [
+   "Hélène"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "menelaus",
+  "type": "mythological-figure",
+  "label": "Ménélas",
+  "labelEn": "Menelaus",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "agamemnon",
+  "type": "mythological-figure",
+  "label": "Agamemnon",
+  "labelEn": "Agamemnon",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "priam",
+  "type": "mythological-figure",
+  "label": "Priam",
+  "labelEn": "Priam",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "cassandra",
+  "type": "mythological-figure",
+  "label": "Cassandre",
+  "labelEn": "Cassandra",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "patroclus",
+  "type": "mythological-figure",
+  "label": "Patrocle",
+  "labelEn": "Patroclus",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "ajax-the-great",
+  "type": "mythological-figure",
+  "label": "Ajax",
+  "labelEn": "Ajax the Great",
+  "article": "",
+  "aliases": [
+   "Ajax le Grand"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "andromache",
+  "type": "mythological-figure",
+  "label": "Andromaque",
+  "labelEn": "Andromache",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "clytemnestra",
+  "type": "mythological-figure",
+  "label": "Clytemnestre",
+  "labelEn": "Clytemnestra",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "trojan-horse",
+  "type": "object",
+  "label": "Le cheval de Troie",
+  "labelEn": "Trojan Horse",
+  "article": "le",
+  "aliases": [
+   "Cheval de Troie"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "calypso",
+  "type": "mythological-figure",
+  "label": "Calypso",
+  "labelEn": "Calypso",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "scylla",
+  "type": "mythological-figure",
+  "label": "Scylla",
+  "labelEn": "Scylla",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "charybdis",
+  "type": "mythological-figure",
+  "label": "Charybde",
+  "labelEn": "Charybdis",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "tiresias",
+  "type": "mythological-figure",
+  "label": "Tirésias",
+  "labelEn": "Tiresias",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "polyphemus",
+  "type": "mythological-figure",
+  "label": "Polyphème",
+  "labelEn": "Polyphemus",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "orpheus",
+  "type": "mythological-figure",
+  "label": "Orphée",
+  "labelEn": "Orpheus",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "eurydice",
+  "type": "mythological-figure",
+  "label": "Eurydice",
+  "labelEn": "Eurydice",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "pelias",
+  "type": "mythological-figure",
+  "label": "Pélias",
+  "labelEn": "Pelias",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "aeetes",
+  "type": "mythological-figure",
+  "label": "Éétès",
+  "labelEn": "Aeetes",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "golden-fleece",
+  "type": "object",
+  "label": "La Toison d’or",
+  "labelEn": "Golden Fleece",
+  "article": "la",
+  "aliases": [
+   "Toison d’or"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "argo",
+  "type": "object",
+  "label": "L’Argo",
+  "labelEn": "Argo",
+  "article": "l’",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "ariadne",
+  "type": "mythological-figure",
+  "label": "Ariane",
+  "labelEn": "Ariadne",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "minos",
+  "type": "mythological-figure",
+  "label": "Minos",
+  "labelEn": "Minos",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "pasiphae",
+  "type": "mythological-figure",
+  "label": "Pasiphaé",
+  "labelEn": "Pasiphae",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "icarus",
+  "type": "mythological-figure",
+  "label": "Icare",
+  "labelEn": "Icarus",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "labyrinth",
+  "type": "building-or-site",
+  "label": "Le Labyrinthe",
+  "labelEn": "Labyrinth",
+  "article": "le",
+  "aliases": [
+   "Labyrinthe de Crète"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "oedipus",
+  "type": "mythological-figure",
+  "label": "Œdipe",
+  "labelEn": "Oedipus",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "jocasta",
+  "type": "mythological-figure",
+  "label": "Jocaste",
+  "labelEn": "Jocasta",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "laius",
+  "type": "mythological-figure",
+  "label": "Laïos",
+  "labelEn": "Laius",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "antigone",
+  "type": "mythological-figure",
+  "label": "Antigone",
+  "labelEn": "Antigone",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "creon",
+  "type": "mythological-figure",
+  "label": "Créon",
+  "labelEn": "Creon",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "sphinx",
+  "type": "mythological-figure",
+  "label": "Le Sphinx",
+  "labelEn": "Sphinx",
+  "article": "le",
+  "aliases": [
+   "Sphinx de Thèbes"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "lernaean-hydra",
+  "type": "mythological-figure",
+  "label": "L’Hydre de Lerne",
+  "labelEn": "Lernaean Hydra",
+  "article": "l’",
+  "aliases": [
+   "Hydre de Lerne",
+   "Hydre"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "nemean-lion",
+  "type": "mythological-figure",
+  "label": "Le lion de Némée",
+  "labelEn": "Nemean Lion",
+  "article": "le",
+  "aliases": [
+   "Lion de Némée"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "ceryneian-hind",
+  "type": "mythological-figure",
+  "label": "La biche de Cérynie",
+  "labelEn": "Ceryneian Hind",
+  "article": "la",
+  "aliases": [
+   "Biche de Cérynie"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "erymanthian-boar",
+  "type": "mythological-figure",
+  "label": "Le sanglier d’Érymanthe",
+  "labelEn": "Erymanthian Boar",
+  "article": "le",
+  "aliases": [
+   "Sanglier d’Érymanthe"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "augean-stables",
+  "type": "place",
+  "label": "Les écuries d’Augias",
+  "labelEn": "Augean Stables",
+  "article": "les",
+  "aliases": [
+   "Écuries d’Augias"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "stymphalian-birds",
+  "type": "mythological-figure",
+  "label": "Les oiseaux du lac Stymphale",
+  "labelEn": "Stymphalian Birds",
+  "article": "les",
+  "aliases": [
+   "Oiseaux du Stymphale"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "cretan-bull",
+  "type": "mythological-figure",
+  "label": "Le taureau de Crète",
+  "labelEn": "Cretan Bull",
+  "article": "le",
+  "aliases": [
+   "Taureau de Crète"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "mares-of-diomedes",
+  "type": "mythological-figure",
+  "label": "Les juments de Diomède",
+  "labelEn": "Mares of Diomedes",
+  "article": "les",
+  "aliases": [
+   "Juments de Diomède"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "hippolyta",
+  "type": "mythological-figure",
+  "label": "Hippolyte",
+  "labelEn": "Hippolyta",
+  "article": "",
+  "aliases": [
+   "Reine des Amazones"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "girdle-of-hippolyta",
+  "type": "object",
+  "label": "La ceinture d’Hippolyte",
+  "labelEn": "Girdle of Hippolyta",
+  "article": "la",
+  "aliases": [
+   "Ceinture d’Hippolyte"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "cattle-of-geryon",
+  "type": "mythological-figure",
+  "label": "Les bœufs de Géryon",
+  "labelEn": "Cattle of Geryon",
+  "article": "les",
+  "aliases": [
+   "Bœufs de Géryon"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "apples-of-the-hesperides",
+  "type": "object",
+  "label": "Les pommes d’or des Hespérides",
+  "labelEn": "Apples of the Hesperides",
+  "article": "les",
+  "aliases": [
+   "Pommes d’or des Hespérides",
+   "Pommes d’or"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "chimera",
+  "type": "mythological-figure",
+  "label": "La Chimère",
+  "labelEn": "Chimera",
+  "article": "la",
+  "aliases": [
+   "Chimère"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "andromeda",
+  "type": "mythological-figure",
+  "label": "Andromède",
+  "labelEn": "Andromeda",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "deianira",
+  "type": "mythological-figure",
+  "label": "Déjanire",
+  "labelEn": "Deianira",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "charon",
+  "type": "mythological-figure",
+  "label": "Charon",
+  "labelEn": "Charon",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "titans",
+  "type": "fictional-group",
+  "label": "Les Titans",
+  "labelEn": "Titans",
+  "article": "les",
+  "aliases": [
+   "Titans"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "greek-myth"
+ },
+ {
+  "id": "new-france",
+  "type": "region",
+  "label": "La Nouvelle-France",
+  "labelEn": "New France",
+  "article": "la",
+  "aliases": [
+   "Nouvelle-France"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "paul-de-chomedey-de-maisonneuve",
+  "type": "person",
+  "label": "Paul de Chomedey de Maisonneuve",
+  "labelEn": "Paul de Chomedey de Maisonneuve",
+  "article": "",
+  "aliases": [
+   "Maisonneuve"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "jeanne-mance",
+  "type": "person",
+  "label": "Jeanne Mance",
+  "labelEn": "Jeanne Mance",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "francois-de-laval",
+  "type": "person",
+  "label": "François de Laval",
+  "labelEn": "François de Laval",
+  "article": "",
+  "aliases": [
+   "Monseigneur de Laval"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "marie-of-the-incarnation",
+  "type": "person",
+  "label": "Marie de l’Incarnation",
+  "labelEn": "Marie of the Incarnation",
+  "article": "",
+  "aliases": [
+   "Marie Guyart"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "jean-talon",
+  "type": "person",
+  "label": "Jean Talon",
+  "labelEn": "Jean Talon",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "louis-de-buade-de-frontenac",
+  "type": "person",
+  "label": "Louis de Buade de Frontenac",
+  "labelEn": "Louis de Buade de Frontenac",
+  "article": "",
+  "aliases": [
+   "Frontenac",
+   "Comte de Frontenac"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "louis-jolliet",
+  "type": "person",
+  "label": "Louis Jolliet",
+  "labelEn": "Louis Jolliet",
+  "article": "",
+  "aliases": [
+   "Joliet"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "jacques-marquette",
+  "type": "person",
+  "label": "Jacques Marquette",
+  "labelEn": "Jacques Marquette",
+  "article": "",
+  "aliases": [
+   "Père Marquette"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "robert-cavelier-de-la-salle",
+  "type": "person",
+  "label": "Robert Cavelier de La Salle",
+  "labelEn": "Robert Cavelier de La Salle",
+  "article": "",
+  "aliases": [
+   "La Salle"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "pierre-esprit-radisson",
+  "type": "person",
+  "label": "Pierre-Esprit Radisson",
+  "labelEn": "Pierre-Esprit Radisson",
+  "article": "",
+  "aliases": [
+   "Radisson"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "medard-chouart-des-groseilliers",
+  "type": "person",
+  "label": "Médard Chouart des Groseilliers",
+  "labelEn": "Médard Chouart des Groseilliers",
+  "article": "",
+  "aliases": [
+   "Des Groseilliers"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "james-wolfe",
+  "type": "person",
+  "label": "James Wolfe",
+  "labelEn": "James Wolfe",
+  "article": "",
+  "aliases": [
+   "Général Wolfe"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "louis-joseph-de-montcalm",
+  "type": "person",
+  "label": "Louis-Joseph de Montcalm",
+  "labelEn": "Louis-Joseph de Montcalm",
+  "article": "",
+  "aliases": [
+   "Marquis de Montcalm",
+   "Montcalm"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "donnacona",
+  "type": "person",
+  "label": "Donnacona",
+  "labelEn": "Donnacona",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "kondiaronk",
+  "type": "person",
+  "label": "Kondiaronk",
+  "labelEn": "Kondiaronk",
+  "article": "",
+  "aliases": [
+   "Le Rat"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "louis-hector-de-calliere",
+  "type": "person",
+  "label": "Louis-Hector de Callière",
+  "labelEn": "Louis-Hector de Callière",
+  "article": "",
+  "aliases": [
+   "Callière"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "louis-hebert",
+  "type": "person",
+  "label": "Louis Hébert",
+  "labelEn": "Louis Hébert",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "madeleine-de-vercheres",
+  "type": "person",
+  "label": "Madeleine de Verchères",
+  "labelEn": "Madeleine de Verchères",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "marguerite-bourgeoys",
+  "type": "person",
+  "label": "Marguerite Bourgeoys",
+  "labelEn": "Marguerite Bourgeoys",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "jean-de-brebeuf",
+  "type": "person",
+  "label": "Jean de Brébeuf",
+  "labelEn": "Jean de Brébeuf",
+  "article": "",
+  "aliases": [
+   "Père de Brébeuf"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "battle-of-the-plains-of-abraham",
+  "type": "event",
+  "label": "La bataille des plaines d’Abraham",
+  "labelEn": "Battle of the Plains of Abraham",
+  "article": "la",
+  "aliases": [
+   "Bataille des plaines d’Abraham",
+   "Bataille de Québec"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "treaty-of-paris-1763",
+  "type": "event",
+  "label": "Le traité de Paris de 1763",
+  "labelEn": "Treaty of Paris 1763",
+  "article": "le",
+  "aliases": [
+   "Traité de Paris"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "great-peace-of-montreal",
+  "type": "event",
+  "label": "La Grande Paix de Montréal",
+  "labelEn": "Great Peace of Montreal",
+  "article": "la",
+  "aliases": [
+   "Grande Paix de 1701"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "seven-years-war",
+  "type": "event",
+  "label": "La guerre de Sept Ans",
+  "labelEn": "Seven Years' War",
+  "article": "la",
+  "aliases": [
+   "Guerre de Sept Ans"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "hochelaga",
+  "type": "place",
+  "label": "Hochelaga",
+  "labelEn": "Hochelaga",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "stadacona",
+  "type": "place",
+  "label": "Stadaconé",
+  "labelEn": "Stadacona",
+  "article": "",
+  "aliases": [
+   "Stadacona"
+  ],
+  "categoryIds": [
+   "history"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "quebec-folklore",
+  "type": "legend",
+  "label": "Le folklore québécois",
+  "labelEn": "Quebec folklore",
+  "article": "le",
+  "aliases": [
+   "Contes et légendes du Québec"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "la-chasse-galerie",
+  "type": "legend",
+  "label": "La Chasse-galerie",
+  "labelEn": "La Chasse-galerie",
+  "article": "la",
+  "aliases": [
+   "Chasse-galerie",
+   "Canot volant"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "rose-latulipe",
+  "type": "mythological-figure",
+  "label": "Rose Latulipe",
+  "labelEn": "Rose Latulipe",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "bonhomme-sept-heures",
+  "type": "mythological-figure",
+  "label": "Le Bonhomme Sept-Heures",
+  "labelEn": "Bonhomme Sept-Heures",
+  "article": "le",
+  "aliases": [
+   "Bonhomme Sept Heures"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "werewolf",
+  "type": "mythological-figure",
+  "label": "Le loup-garou",
+  "labelEn": "Werewolf",
+  "article": "le",
+  "aliases": [
+   "Loup-garou"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "ti-jean",
+  "type": "fictional-character",
+  "label": "Ti-Jean",
+  "labelEn": "Ti-Jean",
+  "article": "",
+  "aliases": [
+   "Petit Jean"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "jos-montferrand",
+  "type": "person",
+  "label": "Jos Montferrand",
+  "labelEn": "Jos Montferrand",
+  "article": "",
+  "aliases": [
+   "Joseph Montferrand",
+   "Mufferaw Joe"
+  ],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "honore-beaugrand",
+  "type": "person",
+  "label": "Honoré Beaugrand",
+  "labelEn": "Honoré Beaugrand",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "new-france-quebec-folklore"
+ },
+ {
+  "id": "norse-mythology",
+  "type": "legend",
+  "label": "La mythologie nordique",
+  "labelEn": "Norse mythology",
+  "article": "la",
+  "aliases": [
+   "Mythologie scandinave",
+   "Mythes nordiques"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "odin",
+  "type": "deity",
+  "label": "Odin",
+  "labelEn": "Odin",
+  "article": "",
+  "aliases": [
+   "Wotan",
+   "Wodan"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "thor-deity",
+  "type": "deity",
+  "label": "Thor",
+  "labelEn": "Thor",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "loki-deity",
+  "type": "deity",
+  "label": "Loki",
+  "labelEn": "Loki",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "freyja",
+  "type": "deity",
+  "label": "Freyja",
+  "labelEn": "Freyja",
+  "article": "",
+  "aliases": [
+   "Freya"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "frigg",
+  "type": "deity",
+  "label": "Frigg",
+  "labelEn": "Frigg",
+  "article": "",
+  "aliases": [
+   "Frigga"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "baldr",
+  "type": "deity",
+  "label": "Baldr",
+  "labelEn": "Baldr",
+  "article": "",
+  "aliases": [
+   "Balder",
+   "Baldur"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "tyr",
+  "type": "deity",
+  "label": "Tyr",
+  "labelEn": "Tyr",
+  "article": "",
+  "aliases": [
+   "Týr"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "heimdall",
+  "type": "deity",
+  "label": "Heimdall",
+  "labelEn": "Heimdall",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "freyr",
+  "type": "deity",
+  "label": "Freyr",
+  "labelEn": "Freyr",
+  "article": "",
+  "aliases": [
+   "Frey"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "njord",
+  "type": "deity",
+  "label": "Njörd",
+  "labelEn": "Njord",
+  "article": "",
+  "aliases": [
+   "Njord"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "sif",
+  "type": "deity",
+  "label": "Sif",
+  "labelEn": "Sif",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "hel",
+  "type": "deity",
+  "label": "Hel",
+  "labelEn": "Hel",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "fenrir",
+  "type": "mythological-figure",
+  "label": "Fenrir",
+  "labelEn": "Fenrir",
+  "article": "",
+  "aliases": [
+   "Le loup Fenrir"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "jormungandr",
+  "type": "mythological-figure",
+  "label": "Jörmungand",
+  "labelEn": "Jormungandr",
+  "article": "",
+  "aliases": [
+   "Le serpent de Midgard",
+   "Jormungand"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "sleipnir",
+  "type": "mythological-figure",
+  "label": "Sleipnir",
+  "labelEn": "Sleipnir",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "aesir",
+  "type": "fictional-group",
+  "label": "Les Ases",
+  "labelEn": "Aesir",
+  "article": "les",
+  "aliases": [
+   "Ases"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "vanir",
+  "type": "fictional-group",
+  "label": "Les Vanes",
+  "labelEn": "Vanir",
+  "article": "les",
+  "aliases": [
+   "Vanes"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "valkyries",
+  "type": "fictional-group",
+  "label": "Les Valkyries",
+  "labelEn": "Valkyries",
+  "article": "les",
+  "aliases": [
+   "Valkyries"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "asgard",
+  "type": "fictional-place",
+  "label": "Asgard",
+  "labelEn": "Asgard",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "midgard",
+  "type": "fictional-place",
+  "label": "Midgard",
+  "labelEn": "Midgard",
+  "article": "",
+  "aliases": [
+   "Miðgarðr"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "valhalla",
+  "type": "fictional-place",
+  "label": "Le Valhalla",
+  "labelEn": "Valhalla",
+  "article": "le",
+  "aliases": [
+   "Walhalla",
+   "Valhöll"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "yggdrasil",
+  "type": "object",
+  "label": "Yggdrasil",
+  "labelEn": "Yggdrasil",
+  "article": "",
+  "aliases": [
+   "L’arbre-monde",
+   "Arbre du monde"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "gungnir",
+  "type": "object",
+  "label": "Gungnir",
+  "labelEn": "Gungnir",
+  "article": "",
+  "aliases": [
+   "La lance d’Odin"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
+  "id": "ragnarok",
+  "type": "event",
+  "label": "Le Ragnarök",
+  "labelEn": "Ragnarok",
+  "article": "le",
+  "aliases": [
+   "Ragnarok",
+   "Crépuscule des dieux"
+  ],
+  "categoryIds": [
+   "mythology"
+  ],
+  "verified": false,
+  "fw": "norse-myth"
+ },
+ {
   "id": "robin-hood-legend",
   "type": "legend",
   "label": "Légende de Robin des Bois",

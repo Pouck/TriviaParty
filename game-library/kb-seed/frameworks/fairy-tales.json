@@ -1,0 +1,558 @@
+{
+ "name": "fairy-tales",
+ "entities": [
+  {
+   "id": "jacob-grimm",
+   "type": "person",
+   "label": "Jacob Grimm",
+   "labelEn": "Jacob Grimm",
+   "article": "",
+   "aliases": [
+    "Jacob Ludwig Karl Grimm"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "wilhelm-grimm",
+   "type": "person",
+   "label": "Wilhelm Grimm",
+   "labelEn": "Wilhelm Grimm",
+   "article": "",
+   "aliases": [
+    "Wilhelm Carl Grimm"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "hans-christian-andersen",
+   "type": "person",
+   "label": "Hans Christian Andersen",
+   "labelEn": "Hans Christian Andersen",
+   "article": "",
+   "aliases": [
+    "Andersen"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "jeanne-marie-leprince-de-beaumont",
+   "type": "person",
+   "label": "Jeanne-Marie Leprince de Beaumont",
+   "labelEn": "Jeanne-Marie Leprince de Beaumont",
+   "article": "",
+   "aliases": [
+    "Madame Leprince de Beaumont"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "hansel-and-gretel",
+   "type": "book",
+   "label": "Hansel et Gretel",
+   "labelEn": "Hansel and Gretel",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "rapunzel",
+   "type": "book",
+   "label": "Raiponce",
+   "labelEn": "Rapunzel",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "the-frog-prince",
+   "type": "book",
+   "label": "Le Prince grenouille",
+   "labelEn": "The Frog Prince",
+   "article": "le",
+   "aliases": [
+    "Le Roi grenouille"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "rumpelstiltskin",
+   "type": "book",
+   "label": "Rumpelstilzchen",
+   "labelEn": "Rumpelstiltskin",
+   "article": "",
+   "aliases": [
+    "Tracassin",
+    "Nain Tracassin"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "the-town-musicians-of-bremen",
+   "type": "book",
+   "label": "Les Musiciens de Brême",
+   "labelEn": "The Town Musicians of Bremen",
+   "article": "les",
+   "aliases": [
+    "Les Quatre Musiciens de Brême"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "the-little-mermaid-book",
+   "type": "book",
+   "label": "La Petite Sirène",
+   "labelEn": "The Little Mermaid",
+   "article": "la",
+   "aliases": [
+    "Petite Sirène d’Andersen"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "the-emperors-new-clothes",
+   "type": "book",
+   "label": "Les Habits neufs de l’empereur",
+   "labelEn": "The Emperor's New Clothes",
+   "article": "les",
+   "aliases": [
+    "Les Habits neufs de l’Empereur",
+    "Le Roi est nu"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "the-princess-and-the-pea",
+   "type": "book",
+   "label": "La Princesse au petit pois",
+   "labelEn": "The Princess and the Pea",
+   "article": "la",
+   "aliases": [
+    "La Princesse sur un pois"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "thumbelina",
+   "type": "book",
+   "label": "La Petite Poucette",
+   "labelEn": "Thumbelina",
+   "article": "la",
+   "aliases": [
+    "Poucette"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "the-ugly-duckling",
+   "type": "book",
+   "label": "Le Vilain Petit Canard",
+   "labelEn": "The Ugly Duckling",
+   "article": "le",
+   "aliases": [
+    "Vilain Petit Canard"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "the-snow-queen-book",
+   "type": "book",
+   "label": "La Reine des neiges",
+   "labelEn": "The Snow Queen",
+   "article": "la",
+   "aliases": [],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "the-little-match-girl",
+   "type": "book",
+   "label": "La Petite Fille aux allumettes",
+   "labelEn": "The Little Match Girl",
+   "article": "la",
+   "aliases": [
+    "La Petite Marchande d’allumettes"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "the-steadfast-tin-soldier",
+   "type": "book",
+   "label": "Le Soldat de plomb",
+   "labelEn": "The Steadfast Tin Soldier",
+   "article": "le",
+   "aliases": [
+    "Le Stoïque Soldat de plomb",
+    "Soldat de plomb"
+   ],
+   "categoryIds": [
+    "folklore"
+   ]
+  },
+  {
+   "id": "beauty-and-the-beast-book",
+   "type": "book",
+   "label": "La Belle et la Bête",
+   "labelEn": "Beauty and the Beast",
+   "article": "la",
+   "aliases": [],
+   "categoryIds": [
+    "folklore"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "s": "jacob-grimm",
+   "p": "sibling_of",
+   "t": "wilhelm-grimm"
+  },
+  {
+   "s": "hansel-and-gretel",
+   "p": "created_by",
+   "t": "jacob-grimm",
+   "role": "conteur"
+  },
+  {
+   "s": "hansel-and-gretel",
+   "p": "created_by",
+   "t": "wilhelm-grimm",
+   "role": "conteur"
+  },
+  {
+   "s": "rapunzel",
+   "p": "created_by",
+   "t": "jacob-grimm",
+   "role": "conteur"
+  },
+  {
+   "s": "rapunzel",
+   "p": "created_by",
+   "t": "wilhelm-grimm",
+   "role": "conteur"
+  },
+  {
+   "s": "the-frog-prince",
+   "p": "created_by",
+   "t": "jacob-grimm",
+   "role": "conteur"
+  },
+  {
+   "s": "the-frog-prince",
+   "p": "created_by",
+   "t": "wilhelm-grimm",
+   "role": "conteur"
+  },
+  {
+   "s": "rumpelstiltskin",
+   "p": "created_by",
+   "t": "jacob-grimm",
+   "role": "conteur"
+  },
+  {
+   "s": "rumpelstiltskin",
+   "p": "created_by",
+   "t": "wilhelm-grimm",
+   "role": "conteur"
+  },
+  {
+   "s": "the-town-musicians-of-bremen",
+   "p": "created_by",
+   "t": "jacob-grimm",
+   "role": "conteur"
+  },
+  {
+   "s": "the-town-musicians-of-bremen",
+   "p": "created_by",
+   "t": "wilhelm-grimm",
+   "role": "conteur"
+  },
+  {
+   "s": "the-little-mermaid-book",
+   "p": "created_by",
+   "t": "hans-christian-andersen",
+   "role": "conteur"
+  },
+  {
+   "s": "the-emperors-new-clothes",
+   "p": "created_by",
+   "t": "hans-christian-andersen",
+   "role": "conteur"
+  },
+  {
+   "s": "the-princess-and-the-pea",
+   "p": "created_by",
+   "t": "hans-christian-andersen",
+   "role": "conteur"
+  },
+  {
+   "s": "thumbelina",
+   "p": "created_by",
+   "t": "hans-christian-andersen",
+   "role": "conteur"
+  },
+  {
+   "s": "the-ugly-duckling",
+   "p": "created_by",
+   "t": "hans-christian-andersen",
+   "role": "conteur"
+  },
+  {
+   "s": "the-snow-queen-book",
+   "p": "created_by",
+   "t": "hans-christian-andersen",
+   "role": "conteur"
+  },
+  {
+   "s": "the-little-match-girl",
+   "p": "created_by",
+   "t": "hans-christian-andersen",
+   "role": "conteur"
+  },
+  {
+   "s": "the-steadfast-tin-soldier",
+   "p": "created_by",
+   "t": "hans-christian-andersen",
+   "role": "conteur"
+  },
+  {
+   "s": "beauty-and-the-beast-book",
+   "p": "created_by",
+   "t": "jeanne-marie-leprince-de-beaumont",
+   "role": "conteur"
+  },
+  {
+   "s": "hansel-and-gretel",
+   "p": "publication",
+   "year": 1812
+  },
+  {
+   "s": "rapunzel",
+   "p": "publication",
+   "year": 1812
+  },
+  {
+   "s": "the-frog-prince",
+   "p": "publication",
+   "year": 1812
+  },
+  {
+   "s": "rumpelstiltskin",
+   "p": "publication",
+   "year": 1812
+  },
+  {
+   "s": "the-town-musicians-of-bremen",
+   "p": "publication",
+   "year": 1819
+  },
+  {
+   "s": "the-little-mermaid-book",
+   "p": "publication",
+   "year": 1837
+  },
+  {
+   "s": "the-emperors-new-clothes",
+   "p": "publication",
+   "year": 1837
+  },
+  {
+   "s": "the-princess-and-the-pea",
+   "p": "publication",
+   "year": 1835
+  },
+  {
+   "s": "thumbelina",
+   "p": "publication",
+   "year": 1835
+  },
+  {
+   "s": "the-ugly-duckling",
+   "p": "publication",
+   "year": 1843
+  },
+  {
+   "s": "the-snow-queen-book",
+   "p": "publication",
+   "year": 1844
+  },
+  {
+   "s": "the-little-match-girl",
+   "p": "publication",
+   "year": 1845
+  },
+  {
+   "s": "the-steadfast-tin-soldier",
+   "p": "publication",
+   "year": 1838
+  },
+  {
+   "s": "beauty-and-the-beast-book",
+   "p": "publication",
+   "year": 1756
+  },
+  {
+   "s": "cinderella-book",
+   "p": "publication",
+   "year": 1697
+  },
+  {
+   "s": "puss-in-boots",
+   "p": "publication",
+   "year": 1697
+  },
+  {
+   "s": "bluebeard",
+   "p": "publication",
+   "year": 1697
+  },
+  {
+   "s": "sleeping-beauty",
+   "p": "publication",
+   "year": 1697
+  },
+  {
+   "s": "little-red-riding-hood",
+   "p": "publication",
+   "year": 1697
+  },
+  {
+   "s": "hop-o-my-thumb",
+   "p": "publication",
+   "year": 1697
+  },
+  {
+   "s": "donkeyskin",
+   "p": "publication",
+   "year": 1694
+  },
+  {
+   "s": "ariel",
+   "p": "adaptation_of",
+   "t": "the-little-mermaid-book"
+  },
+  {
+   "s": "cinderella-fictional-character",
+   "p": "adaptation_of",
+   "t": "cinderella-book"
+  },
+  {
+   "s": "belle",
+   "p": "adaptation_of",
+   "t": "beauty-and-the-beast-book"
+  }
+ ],
+ "riddles": [
+  {
+   "id": "rapunzel",
+   "hard": [
+    "Je suis enfermée dans une tour sans porte.",
+    "Une sorcière me garde depuis mon enfance."
+   ],
+   "medium": [
+    "Mes cheveux sont très longs.",
+    "Un prince monte jusqu’à moi grâce à mes cheveux."
+   ],
+   "easy": [
+    "Je suis l’héroïne qui laisse tomber sa chevelure par la fenêtre."
+   ]
+  },
+  {
+   "id": "hansel-and-gretel",
+   "hard": [
+    "Une maison est construite avec des friandises.",
+    "Des miettes de pain ne m’ont pas aidé à retrouver mon chemin."
+   ],
+   "medium": [
+    "Nous sommes un frère et une sœur abandonnés dans la forêt.",
+    "Une sorcière veut nous manger."
+   ],
+   "easy": [
+    "Nous sommes les enfants de la maison en pain d’épice."
+   ]
+  },
+  {
+   "id": "the-ugly-duckling",
+   "hard": [
+    "Je suis né dans la basse-cour parmi des canetons."
+   ],
+   "medium": [
+    "Tout le monde se moque de moi à cause de mon apparence.",
+    "Au printemps, je me regarde dans l’eau."
+   ],
+   "easy": [
+    "Je deviens un cygne magnifique."
+   ]
+  },
+  {
+   "id": "rumpelstiltskin",
+   "hard": [
+    "On doit deviner mon nom pour garder son enfant."
+   ],
+   "medium": [
+    "Je suis un petit homme qui exige un premier-né.",
+    "Je pique une colère terrible quand on trouve mon nom."
+   ],
+   "easy": [
+    "Je file la paille en or pour une fille de meunier."
+   ]
+  }
+ ],
+ "circles": [
+  {
+   "id": "conteurs-classiques",
+   "members": [
+    "charles-perrault",
+    "jacob-grimm",
+    "wilhelm-grimm",
+    "hans-christian-andersen",
+    "carlo-collodi",
+    "jeanne-marie-leprince-de-beaumont"
+   ]
+  }
+ ],
+ "retype": {
+  "charles-perrault": "person",
+  "carlo-collodi": "person",
+  "donkeyskin": "book",
+  "hop-o-my-thumb": "book",
+  "puss-in-boots": "book",
+  "sleeping-beauty": "book",
+  "bluebeard": "book",
+  "little-red-riding-hood": "book"
+ }
+}

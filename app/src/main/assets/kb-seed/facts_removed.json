@@ -1,1 +1,7 @@
-[]
+[
+ {
+  "subjectId": "mjolnir",
+  "predicate": "belongs_to",
+  "targetId": "thor"
+ }
+]
