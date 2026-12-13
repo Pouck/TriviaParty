@@ -3828,6 +3828,101 @@
   "fw": "greek-myth"
  },
  {
+  "id": "tarzan",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "arsene-lupin",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "hercule-poirot",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "miss-marple",
+  "gender": "f",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "jules-maigret",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "jack-reacher",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "bob-morane",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "joseph-rouletabille",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "jason-bourne",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "jack-ryan",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "george-smiley",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "alex-rider",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "zorro",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "phileas-fogg",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "robinson-crusoe",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "lemuel-gulliver",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "dorothy-gale",
+  "gender": "f",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "john-watson",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "professor-moriarty",
+  "gender": "m",
+  "fw": "heroes-creators"
+ },
+ {
   "id": "paul-de-chomedey-de-maisonneuve",
   "gender": "m",
   "fw": "new-france-quebec-folklore"

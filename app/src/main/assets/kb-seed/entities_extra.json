@@ -10255,6 +10255,575 @@
   "fw": "greek-myth"
  },
  {
+  "id": "edgar-rice-burroughs",
+  "type": "person",
+  "label": "Edgar Rice Burroughs",
+  "labelEn": "Edgar Rice Burroughs",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "maurice-leblanc",
+  "type": "person",
+  "label": "Maurice Leblanc",
+  "labelEn": "Maurice Leblanc",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "agatha-christie",
+  "type": "person",
+  "label": "Agatha Christie",
+  "labelEn": "Agatha Christie",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "georges-simenon",
+  "type": "person",
+  "label": "Georges Simenon",
+  "labelEn": "Georges Simenon",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "lee-child",
+  "type": "person",
+  "label": "Lee Child",
+  "labelEn": "Lee Child",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "henri-vernes",
+  "type": "person",
+  "label": "Henri Vernes",
+  "labelEn": "Henri Vernes",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "robert-ludlum",
+  "type": "person",
+  "label": "Robert Ludlum",
+  "labelEn": "Robert Ludlum",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "tom-clancy",
+  "type": "person",
+  "label": "Tom Clancy",
+  "labelEn": "Tom Clancy",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "john-le-carre",
+  "type": "person",
+  "label": "John le Carré",
+  "labelEn": "John le Carre",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "anthony-horowitz",
+  "type": "person",
+  "label": "Anthony Horowitz",
+  "labelEn": "Anthony Horowitz",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "johnston-mcculley",
+  "type": "person",
+  "label": "Johnston McCulley",
+  "labelEn": "Johnston McCulley",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "daniel-defoe",
+  "type": "person",
+  "label": "Daniel Defoe",
+  "labelEn": "Daniel Defoe",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "jonathan-swift",
+  "type": "person",
+  "label": "Jonathan Swift",
+  "labelEn": "Jonathan Swift",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "l-frank-baum",
+  "type": "person",
+  "label": "L. Frank Baum",
+  "labelEn": "L. Frank Baum",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "j-m-barrie",
+  "type": "person",
+  "label": "J. M. Barrie",
+  "labelEn": "J. M. Barrie",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "ian-fleming",
+  "type": "person",
+  "label": "Ian Fleming",
+  "labelEn": "Ian Fleming",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "tarzan",
+  "type": "fictional-character",
+  "label": "Tarzan",
+  "labelEn": "Tarzan",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "arsene-lupin",
+  "type": "fictional-character",
+  "label": "Arsène Lupin",
+  "labelEn": "Arsène Lupin",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "hercule-poirot",
+  "type": "fictional-character",
+  "label": "Hercule Poirot",
+  "labelEn": "Hercule Poirot",
+  "article": "",
+  "aliases": [
+   "Poirot"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "miss-marple",
+  "type": "fictional-character",
+  "label": "Miss Marple",
+  "labelEn": "Miss Marple",
+  "article": "",
+  "aliases": [
+   "Jane Marple"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "jules-maigret",
+  "type": "fictional-character",
+  "label": "Maigret",
+  "labelEn": "Jules Maigret",
+  "article": "",
+  "aliases": [
+   "Commissaire Maigret"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "jack-reacher",
+  "type": "fictional-character",
+  "label": "Jack Reacher",
+  "labelEn": "Jack Reacher",
+  "article": "",
+  "aliases": [
+   "Reacher"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "bob-morane",
+  "type": "fictional-character",
+  "label": "Bob Morane",
+  "labelEn": "Bob Morane",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "joseph-rouletabille",
+  "type": "fictional-character",
+  "label": "Joseph Rouletabille",
+  "labelEn": "Joseph Rouletabille",
+  "article": "",
+  "aliases": [
+   "Rouletabille"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "jason-bourne",
+  "type": "fictional-character",
+  "label": "Jason Bourne",
+  "labelEn": "Jason Bourne",
+  "article": "",
+  "aliases": [
+   "Bourne"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "jack-ryan",
+  "type": "fictional-character",
+  "label": "Jack Ryan",
+  "labelEn": "Jack Ryan",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "george-smiley",
+  "type": "fictional-character",
+  "label": "George Smiley",
+  "labelEn": "George Smiley",
+  "article": "",
+  "aliases": [
+   "Smiley"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "alex-rider",
+  "type": "fictional-character",
+  "label": "Alex Rider",
+  "labelEn": "Alex Rider",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "zorro",
+  "type": "fictional-character",
+  "label": "Zorro",
+  "labelEn": "Zorro",
+  "article": "",
+  "aliases": [
+   "Don Diego de la Vega"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "phileas-fogg",
+  "type": "fictional-character",
+  "label": "Phileas Fogg",
+  "labelEn": "Phileas Fogg",
+  "article": "",
+  "aliases": [
+   "Fogg"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "robinson-crusoe",
+  "type": "fictional-character",
+  "label": "Robinson Crusoé",
+  "labelEn": "Robinson Crusoe",
+  "article": "",
+  "aliases": [
+   "Robinson Crusoe"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "lemuel-gulliver",
+  "type": "fictional-character",
+  "label": "Lemuel Gulliver",
+  "labelEn": "Lemuel Gulliver",
+  "article": "",
+  "aliases": [
+   "Gulliver"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "dorothy-gale",
+  "type": "fictional-character",
+  "label": "Dorothy Gale",
+  "labelEn": "Dorothy Gale",
+  "article": "",
+  "aliases": [
+   "Dorothée"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "john-watson",
+  "type": "fictional-character",
+  "label": "John Watson",
+  "labelEn": "John Watson",
+  "article": "",
+  "aliases": [
+   "Docteur Watson",
+   "Dr Watson"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "professor-moriarty",
+  "type": "fictional-character",
+  "label": "Professeur Moriarty",
+  "labelEn": "Professor Moriarty",
+  "article": "",
+  "aliases": [
+   "James Moriarty",
+   "Moriarty"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "tarzan-of-the-apes",
+  "type": "book",
+  "label": "Tarzan chez les singes",
+  "labelEn": "Tarzan of the Apes",
+  "article": "",
+  "aliases": [
+   "Tarzan of the Apes"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "a-study-in-scarlet",
+  "type": "book",
+  "label": "Une étude en rouge",
+  "labelEn": "A Study in Scarlet",
+  "article": "",
+  "aliases": [
+   "Étude en rouge"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "casino-royale",
+  "type": "book",
+  "label": "Casino Royale",
+  "labelEn": "Casino Royale",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "the-mysterious-affair-at-styles",
+  "type": "book",
+  "label": "La Mystérieuse Affaire de Styles",
+  "labelEn": "The Mysterious Affair at Styles",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "the-bourne-identity",
+  "type": "book",
+  "label": "La Mémoire dans la peau",
+  "labelEn": "The Bourne Identity",
+  "article": "",
+  "aliases": [
+   "The Bourne Identity"
+  ],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "stormbreaker",
+  "type": "book",
+  "label": "Stormbreaker",
+  "labelEn": "Stormbreaker",
+  "article": "",
+  "aliases": [],
+  "categoryIds": [
+   "literature"
+  ],
+  "verified": false,
+  "fw": "heroes-creators"
+ },
+ {
   "id": "new-france",
   "type": "region",
   "label": "La Nouvelle-France",

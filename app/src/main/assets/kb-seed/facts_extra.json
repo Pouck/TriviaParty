@@ -9986,6 +9986,496 @@
   "fw": "greek-myth"
  },
  {
+  "subjectId": "tarzan",
+  "predicate": "created_by",
+  "targetId": "edgar-rice-burroughs",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "tarzan",
+  "predicate": "debut",
+  "year": 1912,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "arsene-lupin",
+  "predicate": "created_by",
+  "targetId": "maurice-leblanc",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "arsene-lupin",
+  "predicate": "debut",
+  "year": 1905,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "hercule-poirot",
+  "predicate": "created_by",
+  "targetId": "agatha-christie",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "hercule-poirot",
+  "predicate": "debut",
+  "year": 1920,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "miss-marple",
+  "predicate": "created_by",
+  "targetId": "agatha-christie",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "miss-marple",
+  "predicate": "debut",
+  "year": 1927,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "jules-maigret",
+  "predicate": "created_by",
+  "targetId": "georges-simenon",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "jules-maigret",
+  "predicate": "debut",
+  "year": 1931,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "jack-reacher",
+  "predicate": "created_by",
+  "targetId": "lee-child",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "jack-reacher",
+  "predicate": "debut",
+  "year": 1997,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "bob-morane",
+  "predicate": "created_by",
+  "targetId": "henri-vernes",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "bob-morane",
+  "predicate": "debut",
+  "year": 1953,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "joseph-rouletabille",
+  "predicate": "created_by",
+  "targetId": "gaston-leroux",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "joseph-rouletabille",
+  "predicate": "debut",
+  "year": 1907,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "jason-bourne",
+  "predicate": "created_by",
+  "targetId": "robert-ludlum",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "jason-bourne",
+  "predicate": "debut",
+  "year": 1980,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "jack-ryan",
+  "predicate": "created_by",
+  "targetId": "tom-clancy",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "jack-ryan",
+  "predicate": "debut",
+  "year": 1984,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "george-smiley",
+  "predicate": "created_by",
+  "targetId": "john-le-carre",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "george-smiley",
+  "predicate": "debut",
+  "year": 1961,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "alex-rider",
+  "predicate": "created_by",
+  "targetId": "anthony-horowitz",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "alex-rider",
+  "predicate": "debut",
+  "year": 2000,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "zorro",
+  "predicate": "created_by",
+  "targetId": "johnston-mcculley",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "zorro",
+  "predicate": "debut",
+  "year": 1919,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "phileas-fogg",
+  "predicate": "created_by",
+  "targetId": "jules-verne",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "phileas-fogg",
+  "predicate": "debut",
+  "year": 1872,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "robinson-crusoe",
+  "predicate": "created_by",
+  "targetId": "daniel-defoe",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "robinson-crusoe",
+  "predicate": "debut",
+  "year": 1719,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "lemuel-gulliver",
+  "predicate": "created_by",
+  "targetId": "jonathan-swift",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "lemuel-gulliver",
+  "predicate": "debut",
+  "year": 1726,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "dorothy-gale",
+  "predicate": "created_by",
+  "targetId": "l-frank-baum",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "dorothy-gale",
+  "predicate": "debut",
+  "year": 1900,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "john-watson",
+  "predicate": "created_by",
+  "targetId": "arthur-conan-doyle",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "john-watson",
+  "predicate": "debut",
+  "year": 1887,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "professor-moriarty",
+  "predicate": "created_by",
+  "targetId": "arthur-conan-doyle",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "professor-moriarty",
+  "predicate": "debut",
+  "year": 1893,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "james-bond",
+  "predicate": "created_by",
+  "targetId": "ian-fleming",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "james-bond",
+  "predicate": "debut",
+  "year": 1953,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "james-bond",
+  "predicate": "appears_in",
+  "targetId": "casino-royale",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "peter-pan",
+  "predicate": "created_by",
+  "targetId": "j-m-barrie",
+  "role": "créateur",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "peter-pan",
+  "predicate": "debut",
+  "year": 1902,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "sherlock-holmes",
+  "predicate": "debut",
+  "year": 1887,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "sherlock-holmes",
+  "predicate": "appears_in",
+  "targetId": "a-study-in-scarlet",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "john-watson",
+  "predicate": "appears_in",
+  "targetId": "a-study-in-scarlet",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "sherlock-holmes",
+  "predicate": "companion_of",
+  "targetId": "john-watson",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "john-watson",
+  "predicate": "companion_of",
+  "targetId": "sherlock-holmes",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "professor-moriarty",
+  "predicate": "enemy_of",
+  "targetId": "sherlock-holmes",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "tarzan",
+  "predicate": "appears_in",
+  "targetId": "tarzan-of-the-apes",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "hercule-poirot",
+  "predicate": "appears_in",
+  "targetId": "the-mysterious-affair-at-styles",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "jason-bourne",
+  "predicate": "appears_in",
+  "targetId": "the-bourne-identity",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "alex-rider",
+  "predicate": "appears_in",
+  "targetId": "stormbreaker",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "tarzan-of-the-apes",
+  "predicate": "created_by",
+  "targetId": "edgar-rice-burroughs",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "tarzan-of-the-apes",
+  "predicate": "publication",
+  "year": 1914,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "a-study-in-scarlet",
+  "predicate": "created_by",
+  "targetId": "arthur-conan-doyle",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "a-study-in-scarlet",
+  "predicate": "publication",
+  "year": 1887,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "casino-royale",
+  "predicate": "created_by",
+  "targetId": "ian-fleming",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "casino-royale",
+  "predicate": "publication",
+  "year": 1953,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "the-mysterious-affair-at-styles",
+  "predicate": "created_by",
+  "targetId": "agatha-christie",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "the-mysterious-affair-at-styles",
+  "predicate": "publication",
+  "year": 1920,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "the-bourne-identity",
+  "predicate": "created_by",
+  "targetId": "robert-ludlum",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "the-bourne-identity",
+  "predicate": "publication",
+  "year": 1980,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "stormbreaker",
+  "predicate": "created_by",
+  "targetId": "anthony-horowitz",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "stormbreaker",
+  "predicate": "publication",
+  "year": 2000,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "dracula",
+  "predicate": "publication",
+  "year": 1897,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "frankenstein",
+  "predicate": "publication",
+  "year": 1818,
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
   "subjectId": "quebec-city",
   "predicate": "founded_by",
   "targetId": "samuel-de-champlain",

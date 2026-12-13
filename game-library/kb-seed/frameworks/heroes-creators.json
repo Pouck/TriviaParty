@@ -1,0 +1,1032 @@
+{
+ "name": "heroes-creators",
+ "entities": [
+  {
+   "id": "edgar-rice-burroughs",
+   "type": "person",
+   "label": "Edgar Rice Burroughs",
+   "labelEn": "Edgar Rice Burroughs",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "maurice-leblanc",
+   "type": "person",
+   "label": "Maurice Leblanc",
+   "labelEn": "Maurice Leblanc",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "agatha-christie",
+   "type": "person",
+   "label": "Agatha Christie",
+   "labelEn": "Agatha Christie",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "georges-simenon",
+   "type": "person",
+   "label": "Georges Simenon",
+   "labelEn": "Georges Simenon",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "lee-child",
+   "type": "person",
+   "label": "Lee Child",
+   "labelEn": "Lee Child",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "henri-vernes",
+   "type": "person",
+   "label": "Henri Vernes",
+   "labelEn": "Henri Vernes",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "robert-ludlum",
+   "type": "person",
+   "label": "Robert Ludlum",
+   "labelEn": "Robert Ludlum",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "tom-clancy",
+   "type": "person",
+   "label": "Tom Clancy",
+   "labelEn": "Tom Clancy",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "john-le-carre",
+   "type": "person",
+   "label": "John le Carré",
+   "labelEn": "John le Carre",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "anthony-horowitz",
+   "type": "person",
+   "label": "Anthony Horowitz",
+   "labelEn": "Anthony Horowitz",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "johnston-mcculley",
+   "type": "person",
+   "label": "Johnston McCulley",
+   "labelEn": "Johnston McCulley",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "daniel-defoe",
+   "type": "person",
+   "label": "Daniel Defoe",
+   "labelEn": "Daniel Defoe",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "jonathan-swift",
+   "type": "person",
+   "label": "Jonathan Swift",
+   "labelEn": "Jonathan Swift",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "l-frank-baum",
+   "type": "person",
+   "label": "L. Frank Baum",
+   "labelEn": "L. Frank Baum",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "j-m-barrie",
+   "type": "person",
+   "label": "J. M. Barrie",
+   "labelEn": "J. M. Barrie",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "ian-fleming",
+   "type": "person",
+   "label": "Ian Fleming",
+   "labelEn": "Ian Fleming",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "tarzan",
+   "type": "fictional-character",
+   "label": "Tarzan",
+   "labelEn": "Tarzan",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "arsene-lupin",
+   "type": "fictional-character",
+   "label": "Arsène Lupin",
+   "labelEn": "Arsène Lupin",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "hercule-poirot",
+   "type": "fictional-character",
+   "label": "Hercule Poirot",
+   "labelEn": "Hercule Poirot",
+   "article": "",
+   "aliases": [
+    "Poirot"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "miss-marple",
+   "type": "fictional-character",
+   "label": "Miss Marple",
+   "labelEn": "Miss Marple",
+   "article": "",
+   "aliases": [
+    "Jane Marple"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "jules-maigret",
+   "type": "fictional-character",
+   "label": "Maigret",
+   "labelEn": "Jules Maigret",
+   "article": "",
+   "aliases": [
+    "Commissaire Maigret"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "jack-reacher",
+   "type": "fictional-character",
+   "label": "Jack Reacher",
+   "labelEn": "Jack Reacher",
+   "article": "",
+   "aliases": [
+    "Reacher"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "bob-morane",
+   "type": "fictional-character",
+   "label": "Bob Morane",
+   "labelEn": "Bob Morane",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "joseph-rouletabille",
+   "type": "fictional-character",
+   "label": "Joseph Rouletabille",
+   "labelEn": "Joseph Rouletabille",
+   "article": "",
+   "aliases": [
+    "Rouletabille"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "jason-bourne",
+   "type": "fictional-character",
+   "label": "Jason Bourne",
+   "labelEn": "Jason Bourne",
+   "article": "",
+   "aliases": [
+    "Bourne"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "jack-ryan",
+   "type": "fictional-character",
+   "label": "Jack Ryan",
+   "labelEn": "Jack Ryan",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "george-smiley",
+   "type": "fictional-character",
+   "label": "George Smiley",
+   "labelEn": "George Smiley",
+   "article": "",
+   "aliases": [
+    "Smiley"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "alex-rider",
+   "type": "fictional-character",
+   "label": "Alex Rider",
+   "labelEn": "Alex Rider",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "zorro",
+   "type": "fictional-character",
+   "label": "Zorro",
+   "labelEn": "Zorro",
+   "article": "",
+   "aliases": [
+    "Don Diego de la Vega"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "phileas-fogg",
+   "type": "fictional-character",
+   "label": "Phileas Fogg",
+   "labelEn": "Phileas Fogg",
+   "article": "",
+   "aliases": [
+    "Fogg"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "robinson-crusoe",
+   "type": "fictional-character",
+   "label": "Robinson Crusoé",
+   "labelEn": "Robinson Crusoe",
+   "article": "",
+   "aliases": [
+    "Robinson Crusoe"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "lemuel-gulliver",
+   "type": "fictional-character",
+   "label": "Lemuel Gulliver",
+   "labelEn": "Lemuel Gulliver",
+   "article": "",
+   "aliases": [
+    "Gulliver"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "dorothy-gale",
+   "type": "fictional-character",
+   "label": "Dorothy Gale",
+   "labelEn": "Dorothy Gale",
+   "article": "",
+   "aliases": [
+    "Dorothée"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "f"
+  },
+  {
+   "id": "john-watson",
+   "type": "fictional-character",
+   "label": "John Watson",
+   "labelEn": "John Watson",
+   "article": "",
+   "aliases": [
+    "Docteur Watson",
+    "Dr Watson"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "professor-moriarty",
+   "type": "fictional-character",
+   "label": "Professeur Moriarty",
+   "labelEn": "Professor Moriarty",
+   "article": "",
+   "aliases": [
+    "James Moriarty",
+    "Moriarty"
+   ],
+   "categoryIds": [
+    "literature"
+   ],
+   "gender": "m"
+  },
+  {
+   "id": "tarzan-of-the-apes",
+   "type": "book",
+   "label": "Tarzan chez les singes",
+   "labelEn": "Tarzan of the Apes",
+   "article": "",
+   "aliases": [
+    "Tarzan of the Apes"
+   ],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "a-study-in-scarlet",
+   "type": "book",
+   "label": "Une étude en rouge",
+   "labelEn": "A Study in Scarlet",
+   "article": "",
+   "aliases": [
+    "Étude en rouge"
+   ],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "casino-royale",
+   "type": "book",
+   "label": "Casino Royale",
+   "labelEn": "Casino Royale",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "the-mysterious-affair-at-styles",
+   "type": "book",
+   "label": "La Mystérieuse Affaire de Styles",
+   "labelEn": "The Mysterious Affair at Styles",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "the-bourne-identity",
+   "type": "book",
+   "label": "La Mémoire dans la peau",
+   "labelEn": "The Bourne Identity",
+   "article": "",
+   "aliases": [
+    "The Bourne Identity"
+   ],
+   "categoryIds": [
+    "literature"
+   ]
+  },
+  {
+   "id": "stormbreaker",
+   "type": "book",
+   "label": "Stormbreaker",
+   "labelEn": "Stormbreaker",
+   "article": "",
+   "aliases": [],
+   "categoryIds": [
+    "literature"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "s": "tarzan",
+   "p": "created_by",
+   "t": "edgar-rice-burroughs",
+   "role": "créateur"
+  },
+  {
+   "s": "tarzan",
+   "p": "debut",
+   "year": 1912
+  },
+  {
+   "s": "arsene-lupin",
+   "p": "created_by",
+   "t": "maurice-leblanc",
+   "role": "créateur"
+  },
+  {
+   "s": "arsene-lupin",
+   "p": "debut",
+   "year": 1905
+  },
+  {
+   "s": "hercule-poirot",
+   "p": "created_by",
+   "t": "agatha-christie",
+   "role": "créateur"
+  },
+  {
+   "s": "hercule-poirot",
+   "p": "debut",
+   "year": 1920
+  },
+  {
+   "s": "miss-marple",
+   "p": "created_by",
+   "t": "agatha-christie",
+   "role": "créateur"
+  },
+  {
+   "s": "miss-marple",
+   "p": "debut",
+   "year": 1927
+  },
+  {
+   "s": "jules-maigret",
+   "p": "created_by",
+   "t": "georges-simenon",
+   "role": "créateur"
+  },
+  {
+   "s": "jules-maigret",
+   "p": "debut",
+   "year": 1931
+  },
+  {
+   "s": "jack-reacher",
+   "p": "created_by",
+   "t": "lee-child",
+   "role": "créateur"
+  },
+  {
+   "s": "jack-reacher",
+   "p": "debut",
+   "year": 1997
+  },
+  {
+   "s": "bob-morane",
+   "p": "created_by",
+   "t": "henri-vernes",
+   "role": "créateur"
+  },
+  {
+   "s": "bob-morane",
+   "p": "debut",
+   "year": 1953
+  },
+  {
+   "s": "joseph-rouletabille",
+   "p": "created_by",
+   "t": "gaston-leroux",
+   "role": "créateur"
+  },
+  {
+   "s": "joseph-rouletabille",
+   "p": "debut",
+   "year": 1907
+  },
+  {
+   "s": "jason-bourne",
+   "p": "created_by",
+   "t": "robert-ludlum",
+   "role": "créateur"
+  },
+  {
+   "s": "jason-bourne",
+   "p": "debut",
+   "year": 1980
+  },
+  {
+   "s": "jack-ryan",
+   "p": "created_by",
+   "t": "tom-clancy",
+   "role": "créateur"
+  },
+  {
+   "s": "jack-ryan",
+   "p": "debut",
+   "year": 1984
+  },
+  {
+   "s": "george-smiley",
+   "p": "created_by",
+   "t": "john-le-carre",
+   "role": "créateur"
+  },
+  {
+   "s": "george-smiley",
+   "p": "debut",
+   "year": 1961
+  },
+  {
+   "s": "alex-rider",
+   "p": "created_by",
+   "t": "anthony-horowitz",
+   "role": "créateur"
+  },
+  {
+   "s": "alex-rider",
+   "p": "debut",
+   "year": 2000
+  },
+  {
+   "s": "zorro",
+   "p": "created_by",
+   "t": "johnston-mcculley",
+   "role": "créateur"
+  },
+  {
+   "s": "zorro",
+   "p": "debut",
+   "year": 1919
+  },
+  {
+   "s": "phileas-fogg",
+   "p": "created_by",
+   "t": "jules-verne",
+   "role": "créateur"
+  },
+  {
+   "s": "phileas-fogg",
+   "p": "debut",
+   "year": 1872
+  },
+  {
+   "s": "robinson-crusoe",
+   "p": "created_by",
+   "t": "daniel-defoe",
+   "role": "créateur"
+  },
+  {
+   "s": "robinson-crusoe",
+   "p": "debut",
+   "year": 1719
+  },
+  {
+   "s": "lemuel-gulliver",
+   "p": "created_by",
+   "t": "jonathan-swift",
+   "role": "créateur"
+  },
+  {
+   "s": "lemuel-gulliver",
+   "p": "debut",
+   "year": 1726
+  },
+  {
+   "s": "dorothy-gale",
+   "p": "created_by",
+   "t": "l-frank-baum",
+   "role": "créateur"
+  },
+  {
+   "s": "dorothy-gale",
+   "p": "debut",
+   "year": 1900
+  },
+  {
+   "s": "john-watson",
+   "p": "created_by",
+   "t": "arthur-conan-doyle",
+   "role": "créateur"
+  },
+  {
+   "s": "john-watson",
+   "p": "debut",
+   "year": 1887
+  },
+  {
+   "s": "professor-moriarty",
+   "p": "created_by",
+   "t": "arthur-conan-doyle",
+   "role": "créateur"
+  },
+  {
+   "s": "professor-moriarty",
+   "p": "debut",
+   "year": 1893
+  },
+  {
+   "s": "james-bond",
+   "p": "created_by",
+   "t": "ian-fleming",
+   "role": "créateur"
+  },
+  {
+   "s": "james-bond",
+   "p": "debut",
+   "year": 1953
+  },
+  {
+   "s": "james-bond",
+   "p": "appears_in",
+   "t": "casino-royale"
+  },
+  {
+   "s": "peter-pan",
+   "p": "created_by",
+   "t": "j-m-barrie",
+   "role": "créateur"
+  },
+  {
+   "s": "peter-pan",
+   "p": "debut",
+   "year": 1902
+  },
+  {
+   "s": "sherlock-holmes",
+   "p": "debut",
+   "year": 1887
+  },
+  {
+   "s": "sherlock-holmes",
+   "p": "appears_in",
+   "t": "a-study-in-scarlet"
+  },
+  {
+   "s": "john-watson",
+   "p": "appears_in",
+   "t": "a-study-in-scarlet"
+  },
+  {
+   "s": "sherlock-holmes",
+   "p": "companion_of",
+   "t": "john-watson"
+  },
+  {
+   "s": "john-watson",
+   "p": "companion_of",
+   "t": "sherlock-holmes"
+  },
+  {
+   "s": "professor-moriarty",
+   "p": "enemy_of",
+   "t": "sherlock-holmes"
+  },
+  {
+   "s": "tarzan",
+   "p": "appears_in",
+   "t": "tarzan-of-the-apes"
+  },
+  {
+   "s": "hercule-poirot",
+   "p": "appears_in",
+   "t": "the-mysterious-affair-at-styles"
+  },
+  {
+   "s": "jason-bourne",
+   "p": "appears_in",
+   "t": "the-bourne-identity"
+  },
+  {
+   "s": "alex-rider",
+   "p": "appears_in",
+   "t": "stormbreaker"
+  },
+  {
+   "s": "tarzan-of-the-apes",
+   "p": "created_by",
+   "t": "edgar-rice-burroughs"
+  },
+  {
+   "s": "tarzan-of-the-apes",
+   "p": "publication",
+   "year": 1914
+  },
+  {
+   "s": "a-study-in-scarlet",
+   "p": "created_by",
+   "t": "arthur-conan-doyle"
+  },
+  {
+   "s": "a-study-in-scarlet",
+   "p": "publication",
+   "year": 1887
+  },
+  {
+   "s": "casino-royale",
+   "p": "created_by",
+   "t": "ian-fleming"
+  },
+  {
+   "s": "casino-royale",
+   "p": "publication",
+   "year": 1953
+  },
+  {
+   "s": "the-mysterious-affair-at-styles",
+   "p": "created_by",
+   "t": "agatha-christie"
+  },
+  {
+   "s": "the-mysterious-affair-at-styles",
+   "p": "publication",
+   "year": 1920
+  },
+  {
+   "s": "the-bourne-identity",
+   "p": "created_by",
+   "t": "robert-ludlum"
+  },
+  {
+   "s": "the-bourne-identity",
+   "p": "publication",
+   "year": 1980
+  },
+  {
+   "s": "stormbreaker",
+   "p": "created_by",
+   "t": "anthony-horowitz"
+  },
+  {
+   "s": "stormbreaker",
+   "p": "publication",
+   "year": 2000
+  },
+  {
+   "s": "dracula",
+   "p": "publication",
+   "year": 1897
+  },
+  {
+   "s": "frankenstein",
+   "p": "publication",
+   "year": 1818
+  }
+ ],
+ "riddles": [
+  {
+   "id": "tarzan",
+   "hard": [
+    "Mon créateur a aussi imaginé John Carter sur Mars."
+   ],
+   "medium": [
+    "Je suis élevé par des singes."
+   ],
+   "easy": [
+    "Je suis le seigneur de la jungle."
+   ]
+  },
+  {
+   "id": "arsene-lupin",
+   "hard": [
+    "Mon créateur m’a opposé à Herlock Sholmès."
+   ],
+   "medium": [
+    "Je suis un cambrioleur gentleman."
+   ],
+   "easy": [
+    "Je suis le héros de Maurice Leblanc."
+   ]
+  },
+  {
+   "id": "hercule-poirot",
+   "hard": [
+    "Je suis un réfugié belge en Angleterre."
+   ],
+   "medium": [
+    "Je suis fier de mes moustaches et de mes petites cellules grises."
+   ],
+   "easy": [
+    "Je suis le détective belge d’Agatha Christie."
+   ]
+  },
+  {
+   "id": "jules-maigret",
+   "hard": [
+    "Mon bureau est au 36, quai des Orfèvres."
+   ],
+   "medium": [
+    "Je suis commissaire à la Police judiciaire de Paris."
+   ],
+   "easy": [
+    "Je suis le commissaire à la pipe de Georges Simenon."
+   ]
+  },
+  {
+   "id": "jack-reacher",
+   "hard": [
+    "Je suis un ancien policier militaire sans domicile fixe."
+   ],
+   "medium": [
+    "Je mesure près de deux mètres."
+   ],
+   "easy": [
+    "Je suis le héros de Lee Child."
+   ]
+  },
+  {
+   "id": "bob-morane",
+   "hard": [
+    "Mon ami fidèle s’appelle Bill Ballantine."
+   ],
+   "medium": [
+    "Mon pire ennemi est l’Ombre Jaune."
+   ],
+   "easy": [
+    "Je suis l’aventurier d’Henri Vernes."
+   ]
+  },
+  {
+   "id": "jason-bourne",
+   "hard": [
+    "On m’a trouvé en mer, des balles dans le dos."
+   ],
+   "medium": [
+    "Je souffre d’amnésie."
+   ],
+   "easy": [
+    "Je suis l’agent secret amnésique incarné au cinéma par Matt Damon."
+   ]
+  },
+  {
+   "id": "miss-marple",
+   "hard": [
+    "Je vis à St. Mary Mead."
+   ],
+   "medium": [
+    "Je suis une vieille dame qui tricote et résout des crimes."
+   ],
+   "easy": [
+    "Je suis la vieille détective d’Agatha Christie."
+   ]
+  },
+  {
+   "id": "phileas-fogg",
+   "hard": [
+    "Je suis membre du Reform Club."
+   ],
+   "medium": [
+    "J’ai parié vingt mille livres."
+   ],
+   "easy": [
+    "J’ai fait le tour du monde en quatre-vingts jours."
+   ]
+  },
+  {
+   "id": "zorro",
+   "hard": [
+    "Mon vrai nom est Don Diego de la Vega."
+   ],
+   "medium": [
+    "Je marque mes victoires d’un Z."
+   ],
+   "easy": [
+    "Je suis le justicier masqué de la Californie espagnole."
+   ]
+  },
+  {
+   "id": "alex-rider",
+   "hard": [
+    "Mon oncle Ian est mort dans des conditions mystérieuses."
+   ],
+   "medium": [
+    "Je suis un espion adolescent."
+   ],
+   "easy": [
+    "Je suis le jeune héros de Stormbreaker."
+   ]
+  },
+  {
+   "id": "george-smiley",
+   "hard": [
+    "Ma femme Ann m’a trahi."
+   ],
+   "medium": [
+    "Je suis un espion discret et mal habillé."
+   ],
+   "easy": [
+    "Je suis le gros espion discret du Cirque."
+   ]
+  }
+ ],
+ "circles": [
+  {
+   "id": "detectives-fictifs",
+   "members": [
+    "hercule-poirot",
+    "miss-marple",
+    "jules-maigret",
+    "joseph-rouletabille",
+    "john-watson"
+   ],
+   "extend": false
+  }
+ ],
+ "retype": {
+  "james-bond": "fictional-character",
+  "sherlock-holmes": "fictional-character"
+ }
+}

@@ -6650,14 +6650,15 @@
  },
  {
   "id": "sherlock-holmes",
-  "type": "question-anchor",
+  "type": "fictional-character",
   "label": "Sherlock Holmes",
   "aliases": [],
   "categoryIds": [
    "literature"
   ],
   "verified": false,
-  "labelEn": "Sherlock Holmes"
+  "labelEn": "Sherlock Holmes",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "bong-joon-ho",
@@ -9216,7 +9217,7 @@
  },
  {
   "id": "james-bond",
-  "type": "question-anchor",
+  "type": "fictional-character",
   "label": "James Bond",
   "aliases": [
    "Bond",
@@ -9226,7 +9227,8 @@
    "cinema"
   ],
   "verified": false,
-  "labelEn": "James Bond"
+  "labelEn": "James Bond",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "to-wash-ones-dirty-laundry-among-the-family",

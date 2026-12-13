@@ -1029,6 +1029,17 @@
   "fw": "fairy-tales"
  },
  {
+  "id": "detectives-fictifs",
+  "members": [
+   "hercule-poirot",
+   "miss-marple",
+   "jules-maigret",
+   "joseph-rouletabille",
+   "john-watson"
+  ],
+  "fw": "heroes-creators"
+ },
+ {
   "id": "compagnons-de-robin",
   "members": [
    "little-john",

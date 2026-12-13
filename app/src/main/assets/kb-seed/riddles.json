@@ -7062,6 +7062,174 @@
   "fw": "greek-myth"
  },
  {
+  "id": "tarzan",
+  "hard": [
+   "Mon créateur a aussi imaginé John Carter sur Mars."
+  ],
+  "medium": [
+   "Je suis élevé par des singes."
+  ],
+  "easy": [
+   "Je suis le seigneur de la jungle."
+  ],
+  "exclude": [],
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "arsene-lupin",
+  "hard": [
+   "Mon créateur m’a opposé à Herlock Sholmès."
+  ],
+  "medium": [
+   "Je suis un cambrioleur gentleman."
+  ],
+  "easy": [
+   "Je suis le héros de Maurice Leblanc."
+  ],
+  "exclude": [],
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "hercule-poirot",
+  "hard": [
+   "Je suis un réfugié belge en Angleterre."
+  ],
+  "medium": [
+   "Je suis fier de mes moustaches et de mes petites cellules grises."
+  ],
+  "easy": [
+   "Je suis le détective belge d’Agatha Christie."
+  ],
+  "exclude": [],
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "jules-maigret",
+  "hard": [
+   "Mon bureau est au 36, quai des Orfèvres."
+  ],
+  "medium": [
+   "Je suis commissaire à la Police judiciaire de Paris."
+  ],
+  "easy": [
+   "Je suis le commissaire à la pipe de Georges Simenon."
+  ],
+  "exclude": [],
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "jack-reacher",
+  "hard": [
+   "Je suis un ancien policier militaire sans domicile fixe."
+  ],
+  "medium": [
+   "Je mesure près de deux mètres."
+  ],
+  "easy": [
+   "Je suis le héros de Lee Child."
+  ],
+  "exclude": [],
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "bob-morane",
+  "hard": [
+   "Mon ami fidèle s’appelle Bill Ballantine."
+  ],
+  "medium": [
+   "Mon pire ennemi est l’Ombre Jaune."
+  ],
+  "easy": [
+   "Je suis l’aventurier d’Henri Vernes."
+  ],
+  "exclude": [],
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "jason-bourne",
+  "hard": [
+   "On m’a trouvé en mer, des balles dans le dos."
+  ],
+  "medium": [
+   "Je souffre d’amnésie."
+  ],
+  "easy": [
+   "Je suis l’agent secret amnésique incarné au cinéma par Matt Damon."
+  ],
+  "exclude": [],
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "miss-marple",
+  "hard": [
+   "Je vis à St. Mary Mead."
+  ],
+  "medium": [
+   "Je suis une vieille dame qui tricote et résout des crimes."
+  ],
+  "easy": [
+   "Je suis la vieille détective d’Agatha Christie."
+  ],
+  "exclude": [],
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "phileas-fogg",
+  "hard": [
+   "Je suis membre du Reform Club."
+  ],
+  "medium": [
+   "J’ai parié vingt mille livres."
+  ],
+  "easy": [
+   "J’ai fait le tour du monde en quatre-vingts jours."
+  ],
+  "exclude": [],
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "zorro",
+  "hard": [
+   "Mon vrai nom est Don Diego de la Vega."
+  ],
+  "medium": [
+   "Je marque mes victoires d’un Z."
+  ],
+  "easy": [
+   "Je suis le justicier masqué de la Californie espagnole."
+  ],
+  "exclude": [],
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "alex-rider",
+  "hard": [
+   "Mon oncle Ian est mort dans des conditions mystérieuses."
+  ],
+  "medium": [
+   "Je suis un espion adolescent."
+  ],
+  "easy": [
+   "Je suis le jeune héros de Stormbreaker."
+  ],
+  "exclude": [],
+  "fw": "heroes-creators"
+ },
+ {
+  "id": "george-smiley",
+  "hard": [
+   "Ma femme Ann m’a trahi."
+  ],
+  "medium": [
+   "Je suis un espion discret et mal habillé."
+  ],
+  "easy": [
+   "Je suis le gros espion discret du Cirque."
+  ],
+  "exclude": [],
+  "fw": "heroes-creators"
+ },
+ {
   "id": "samuel-de-champlain",
   "hard": [
    "Je suis né à Brouage, en Saintonge."
