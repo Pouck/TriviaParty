@@ -1,0 +1,177 @@
+{"n": 1, "interest": 2, "note": "Prairie drought clue gives a Canadian angle on a world event."}
+{"n": 2, "interest": 2, "note": "Charade plus the Méduse link to a famous painting.", "pattern": {"name": "Common noun in famous title", "when": "common-noun entity whose label appears in the title of a famous work (painting, novel, film) in the base", "shape": "Clue naming the work without the word: « La Méduse a rendu célèbre l’un des miens. »"}}
+{"n": 3, "interest": 2, "note": "Named after Zelda Fitzgerald: a real person behind a game princess.", "pattern": {"name": "Character named after real person", "when": "fictional character with named_after pointing to a real human entity", "shape": "« Mon prénom aurait été inspiré par l’épouse d’un écrivain américain. »"}}
+{"n": 4, "interest": 1, "note": "Pleasant but each clue is textbook; eight-minute light is the only small hook."}
+{"n": 5, "interest": 1, "note": "No African representative is a striking clue, but the rest is a textbook summary."}
+{"n": 6, "interest": 1, "note": "Exile in Brussels is a nice detail; shares a name with the David statue in card 10.", "pattern": {"name": "Same name, other category", "when": "two entities of different types whose labels share a distinctive word (person surname = artwork subject, character = animal)", "shape": "Clue or intrus linking both: le peintre Jacques-Louis David et le David de Donatello."}}
+{"n": 7, "interest": 1, "note": "Classic, fine; \"Albert Camus m’a écrit\" reads oddly."}
+{"n": 8, "interest": 2, "note": "Swallowed by a cow, and at King Arthur’s court: unexpected facts. Petit Poucet as option is a nice trap."}
+{"n": 9, "interest": 2, "note": "Moving stones and below-sea-level point are surprising."}
+{"n": 10, "interest": 1, "pattern": {"name": "Same name, other category", "when": "two entities of different types whose labels share a distinctive word (person surname = artwork subject)", "shape": "« Ce David-là n’a jamais peint : c’est Donatello qui l’a fondu. » (link to Jacques-Louis David)"}}
+{"n": 11, "interest": 1, "note": "Replaceable teeth and cartilage are nice facts, plainly delivered."}
+{"n": 12, "interest": 1}
+{"n": 13, "interest": 2, "note": "« Personne » trick and feigned madness: wordplay and lesser-known episode.", "pattern": {"name": "Same name, other category", "when": "an alias or nickname of one entity equals a key word in the label of another (Ulysses’ alias « Personne », Affaire « personne »)", "shape": "« Ulysse s’est fait appeler ainsi ; au Canada, une affaire de 1929 porte ce nom. »"}}
+{"n": 14, "interest": 1, "defects": ["flat"], "note": "Last clue gives it away; Dickens clue is the only angle."}
+{"n": 15, "interest": 1, "defects": ["repetitive"], "note": "\"Je dois mon existence à\" also in 3 and 20."}
+{"n": 16, "interest": 2, "note": "Explains an odd name with a double meaning.", "pattern": {"name": "Explain the odd name", "when": "label contains a common word whose usual meaning differs from the entity type (alias or etymology fact available)", "shape": "« Mon surnom désigne d’ordinaire un enfant né hors mariage. »"}}
+{"n": 17, "interest": 2, "note": "Charade car + table works well.", "pattern": {"name": "Charade from word parts", "when": "answer is a common noun whose syllables each spell another dictionary word in the base", "shape": "« Mon premier transporte des passagers, mon second sert à manger, et mon tout part à l’école. »"}}
+{"n": 18, "interest": 2, "note": "Canadian pride item, name explained by its parts.", "pattern": {"name": "Charade from word parts", "when": "label is a compound of two known words or names (country + English noun)", "shape": "« Mon nom réunit celui d’un pays et un membre en anglais. »"}}
+{"n": 19, "interest": 2, "note": "Only amendment ever fully repealed: surprising fact.", "pattern": {"name": "Only one of its kind", "when": "entity carries a fact unique within its class (only member with repealed/abolished/end date among siblings)", "shape": "« Je suis le seul de mon genre à avoir été entièrement abrogé. »"}}
+{"n": 20, "interest": 1, "defects": ["repetitive"], "note": "\"fait partie de mes personnages\" twice; a list of characters."}
+{"n": 21, "interest": 1, "note": "Val sans retour is a nice clue."}
+{"n": 22, "interest": 2, "note": "Jiminy Cricket links animal to fiction.", "pattern": {"name": "Famous fictional member of species", "when": "fictional character whose species/instance_of is the answer animal", "shape": "« Dans Pinocchio, Jiminy est l’un des miens. »"}}
+{"n": 23, "interest": 1, "note": "Long clues, solid but dense."}
+{"n": 24, "interest": 2, "note": "Indigenous creation story behind the name Turtle Island.", "pattern": {"name": "Place named from a myth", "when": "place with an alias or named_after pointing to a mythological creature or figure", "shape": "« Le nom Turtle Island rappelle mon rôle. »"}}
+{"n": 25, "interest": 1}
+{"n": 26, "interest": 1, "note": "Two continents is a small hook (see 96)."}
+{"n": 27, "interest": 1, "defects": ["flat", "repetitive"], "note": "Four \"Je suis/Je ...\" statements, very plain."}
+{"n": 28, "interest": 1, "note": "Options are Jujutsu Kaisen characters including Panda: accidental homonym the card could use.", "pattern": {"name": "Same name, other category", "when": "fictional character whose label equals a common animal or object entity label", "shape": "« Je suis un ours de Chine… et un élève de Jujutsu Kaisen. »"}}
+{"n": 29, "interest": 2, "note": "War-time doors and January: good facts.", "pattern": {"name": "Word named after a deity", "when": "month, weekday, planet or common word with named_after pointing to a mythological figure", "shape": "« Le mois de janvier me doit son nom. »"}}
+{"n": 30, "interest": 0, "defects": ["flat"]}
+{"n": 31, "interest": 1, "note": "Champlain as option is a fair trap for Québec players."}
+{"n": 32, "interest": 0, "defects": ["flat"]}
+{"n": 33, "interest": 0, "defects": ["flat"], "note": "Answer obvious from the name."}
+{"n": 34, "interest": 0, "defects": ["flat"], "note": "Misses that three of her sons became kings.", "pattern": {"name": "Parent of several rulers", "when": "person with at least two children holding the same position (king, president)", "shape": "« Trois de ses fils ont été rois de France : François II, Charles IX et… »"}}
+{"n": 35, "interest": 1}
+{"n": 36, "interest": 0, "defects": ["flat"]}
+{"n": 37, "interest": 1, "note": "Misses that Conan Edogawa is named after Conan Doyle (card 50).", "pattern": {"name": "Character named after real person", "when": "fictional character with named_after pointing to a real author or person", "shape": "« Son prénom vient du créateur de Sherlock Holmes. »"}}
+{"n": 38, "interest": 1}
+{"n": 39, "interest": 1, "note": "Bare form of the rubric’s Petit Caporal hook; the contrast is lost.", "pattern": {"name": "Nickname contradicts the fame", "when": "person with a nickname containing a diminutive or humble word (petit, caporal) and a high position_held", "shape": "« Le grand empereur, on l’appelait… le Petit Caporal. »"}}
+{"n": 40, "interest": 1}
+{"n": 41, "interest": 1}
+{"n": 42, "interest": 0, "defects": ["flat"], "note": "\"chef de quel pays ou groupe\" is mechanical."}
+{"n": 43, "interest": 1, "defects": ["repetitive"], "note": "Dragon Ball again (43, 55, 68, 88, 124, 126)."}
+{"n": 44, "interest": 1, "note": "Could link to La Mort de Marat by David (card 175).", "pattern": {"name": "Event depicted in painting", "when": "event or death (killed_by) that is the depicts target of a known painting", "shape": "« Charlotte Corday l’a tué ; David a peint sa mort dans sa baignoire. »"}}
+{"n": 45, "interest": 1}
+{"n": 46, "interest": 1}
+{"n": 47, "interest": 0, "defects": ["flat"]}
+{"n": 48, "interest": 0, "defects": ["flat"], "note": "Four presidents carved, only one asked."}
+{"n": 49, "interest": 0, "defects": ["flat"]}
+{"n": 50, "interest": 1, "pattern": {"name": "Character named after real person", "when": "author who is the named_after target of a fictional character elsewhere in the base", "shape": "« Son nom a aussi donné son prénom au héros de Détective Conan. »"}}
+{"n": 51, "interest": 1}
+{"n": 52, "interest": 1}
+{"n": 53, "interest": 0, "defects": ["flat"]}
+{"n": 54, "interest": 1}
+{"n": 55, "interest": 1, "defects": ["repetitive"], "note": "Same template as 54."}
+{"n": 56, "interest": 1}
+{"n": 57, "interest": 1, "defects": ["flat"], "note": "\"Quel lieu se trouve à Xi’an\" undersells the terracotta army."}
+{"n": 58, "interest": 1}
+{"n": 59, "interest": 0, "defects": ["flat"], "note": "Obscure creators, bare lookup."}
+{"n": 60, "interest": 1}
+{"n": 61, "interest": 1}
+{"n": 62, "interest": 0, "defects": ["flat"], "note": "Caesar had many enemies; bare and obscure."}
+{"n": 63, "interest": 1}
+{"n": 64, "interest": 1}
+{"n": 65, "interest": 1}
+{"n": 66, "interest": 0, "defects": ["flat"]}
+{"n": 67, "interest": 1}
+{"n": 68, "interest": 1, "note": "Misses that Piccolo was first Goku’s enemy.", "pattern": {"name": "Enemy turned ally", "when": "X enemy_of Y and X mentor_of/partner_of Y or Y’s child", "shape": "« Ancien ennemi de Son Goku, il devient le mentor de son fils. »"}}
+{"n": 69, "interest": 0, "defects": ["flat"]}
+{"n": 70, "interest": 1, "note": "Billy the Kid is a real outlaw in a comic.", "pattern": {"name": "Real person in fiction", "when": "real human entity that appears_in or is enemy_of a fictional character", "shape": "« Ce hors-la-loi bien réel croise Lucky Luke. »"}}
+{"n": 71, "interest": 1}
+{"n": 72, "interest": 1, "note": "Misses that the partner became enemy and son-in-law.", "pattern": {"name": "Enemy turned ally", "when": "X partner_of Y and X enemy_of Y (or spouse_of Y’s child)", "shape": "« Allié puis ennemi de César, il fut aussi son gendre. »"}}
+{"n": 73, "interest": 1, "note": "Misses the famous twist: Zelda is not the hero.", "pattern": {"name": "Title character isn’t the hero", "when": "work whose title contains a character label different from its main character/protagonist", "shape": "« Dans The Legend of Zelda, le héros ne s’appelle pas Zelda : c’est… »"}}
+{"n": 74, "interest": 1}
+{"n": 75, "interest": 1}
+{"n": 76, "interest": 1}
+{"n": 77, "interest": 1}
+{"n": 78, "interest": 1}
+{"n": 79, "interest": 1}
+{"n": 80, "interest": 0, "defects": ["flat"], "note": "Intrus from another universe is obvious."}
+{"n": 81, "interest": 2, "note": "Invites recalling each scene.", "pattern": {"name": "Spot the depicted animal", "when": "paintings with depicts = an animal; intrus lacks it (or has another animal)", "shape": "« Dans laquelle de ces œuvres ne voit-on pas le cheval ? »"}}
+{"n": 82, "interest": 1}
+{"n": 83, "interest": 0, "defects": ["flat", "repetitive"], "note": "Obvious intrus; Miyazaki films reused in 84."}
+{"n": 84, "interest": 1, "defects": ["repetitive"]}
+{"n": 85, "interest": 1}
+{"n": 86, "interest": 0, "defects": ["flat"], "note": "Intrus from another universe."}
+{"n": 87, "interest": 1}
+{"n": 88, "interest": 1}
+{"n": 89, "interest": 1}
+{"n": 90, "interest": 1}
+{"n": 91, "interest": 0, "defects": ["flat"], "note": "Obscure architects."}
+{"n": 92, "interest": 0, "defects": ["flat"]}
+{"n": 93, "interest": 1}
+{"n": 94, "interest": 1, "note": "Two-province answer matches the film’s bilingual premise."}
+{"n": 95, "interest": 1, "note": "Title gives the count away."}
+{"n": 96, "interest": 2, "note": "Egypt on two continents is surprising.", "pattern": {"name": "Spans two continents", "when": "country or city with two values for continent/located_in", "shape": "« Sur quel continent situe-t-on l’Égypte ? » with two-answer options."}}
+{"n": 97, "interest": 1}
+{"n": 98, "interest": 0, "defects": ["flat"]}
+{"n": 99, "interest": 1, "note": "Misses that it is still unfinished.", "pattern": {"name": "Still unfinished landmark", "when": "building with construction start date and no completion date", "shape": "« Commencée dans les années 1880, elle n’est toujours pas achevée. »"}}
+{"n": 100, "interest": 1}
+{"n": 101, "interest": 1}
+{"n": 102, "interest": 1}
+{"n": 103, "interest": 1, "note": "\"le discours\" is vague."}
+{"n": 104, "interest": 0, "defects": ["flat"]}
+{"n": 105, "interest": 1}
+{"n": 106, "interest": 0, "defects": ["flat"]}
+{"n": 107, "interest": 1}
+{"n": 108, "interest": 1, "note": "Could say it was the last province to join.", "pattern": {"name": "Last to join", "when": "member of a class with the latest join/inception date (province joining Confederation, state joining union)", "shape": "« Dernière province à entrer dans la Confédération, en quelle année ? »"}}
+{"n": 109, "interest": 1}
+{"n": 110, "interest": 1}
+{"n": 111, "interest": 1}
+{"n": 112, "interest": 1}
+{"n": 113, "interest": 1}
+{"n": 114, "interest": 1}
+{"n": 115, "interest": 1}
+{"n": 116, "interest": 1}
+{"n": 117, "interest": 1}
+{"n": 118, "interest": 1}
+{"n": 119, "interest": 0, "defects": ["flat"], "note": "Obscure building."}
+{"n": 120, "interest": 1}
+{"n": 121, "interest": 1}
+{"n": 122, "interest": 1}
+{"n": 123, "interest": 0, "defects": ["flat"], "note": "Obscure building."}
+{"n": 124, "interest": 1, "defects": ["repetitive"]}
+{"n": 125, "interest": 1}
+{"n": 126, "interest": 1, "defects": ["repetitive"]}
+{"n": 127, "interest": 1}
+{"n": 128, "interest": 1}
+{"n": 129, "interest": 1}
+{"n": 130, "interest": 1}
+{"n": 131, "interest": 1}
+{"n": 132, "interest": 1}
+{"n": 133, "interest": 1, "defects": ["repetitive"]}
+{"n": 134, "interest": 2, "note": "Few months in office, first woman PM.", "pattern": {"name": "Shortest time in office", "when": "position_held with start and end dates less than about a year apart", "shape": "« Qui était à la tête du gouvernement du Canada pendant quelques mois seulement, en 1993 ? »"}}
+{"n": 135, "interest": 1, "defects": ["repetitive"]}
+{"n": 136, "interest": 1}
+{"n": 137, "interest": 1, "defects": ["repetitive"]}
+{"n": 138, "interest": 1, "note": "Reminds that a queen reigned over Canada; small twist."}
+{"n": 139, "interest": 1, "defects": ["repetitive"]}
+{"n": 140, "interest": 2, "note": "Very short reign.", "pattern": {"name": "Shortest time in office", "when": "position_held with start and end dates less than about a year apart", "shape": "« Quel roi régnait sur la France pendant à peine plus d’un an, vers 1560 ? »"}}
+{"n": 141, "interest": 1}
+{"n": 142, "interest": 1}
+{"n": 143, "interest": 1}
+{"n": 144, "interest": 1}
+{"n": 145, "interest": 1, "defects": ["flat"]}
+{"n": 146, "interest": 2, "note": "IMAX being Canadian surprises many.", "pattern": {"name": "Surprising Canadian origin", "when": "world-famous invention or brand with country_of_origin Canada", "shape": "« Quel système de cinéma sur écran géant a été développé au Canada ? »"}}
+{"n": 147, "interest": 2, "note": "Cross-category look at titles.", "pattern": {"name": "Hidden word in titles", "when": "work titles containing the label of an entity of a given type (place, animal, colour)", "shape": "« Dans lequel de ces titres d’œuvres ne trouve-t-on aucun nom de lieu ? »"}}
+{"n": 148, "interest": 2, "pattern": {"name": "Hidden word in titles", "when": "work titles containing the label of an animal entity", "shape": "« Dans lequel de ces titres d’œuvres ne trouve-t-on aucun animal ? »"}}
+{"n": 149, "interest": 1, "note": "Image not seen; rebus format is playful."}
+{"n": 150, "interest": 1, "note": "Image not seen."}
+{"n": 151, "interest": 1, "note": "Image not seen."}
+{"n": 152, "interest": 1, "note": "Image not seen."}
+{"n": 153, "interest": 0, "defects": ["flat"], "note": "\"se déroule dans Poudlard\" mechanical, obvious."}
+{"n": 154, "interest": 1}
+{"n": 155, "interest": 0, "defects": ["flat"]}
+{"n": 156, "interest": 1}
+{"n": 157, "interest": 1, "note": "Misses that Black Organization members are named after drinks (Gin, Vodka, Vermouth).", "pattern": {"name": "Group with themed names", "when": "group whose member_of entities have codenames all in one category (drinks, colours, planets)", "shape": "« Gin, Vodka, Vermouth… quel autre alcool est un membre de l’Organisation ? »"}}
+{"n": 158, "interest": 1, "note": "Could contrast with Delaroche’s mule version.", "pattern": {"name": "Two works, same subject", "when": "two artworks with the same depicts event or person by different creators", "shape": "« David le montre sur un cheval cabré ; Delaroche, sur une mule. »"}}
+{"n": 159, "interest": 1}
+{"n": 160, "interest": 0, "defects": ["flat"], "note": "The name gives the date away."}
+{"n": 161, "interest": 0, "defects": ["flat", "repetitive"]}
+{"n": 162, "interest": 0, "defects": ["flat"], "note": "Absurd false statement."}
+{"n": 163, "interest": 0, "defects": ["flat"]}
+{"n": 164, "interest": 0, "defects": ["flat"]}
+{"n": 165, "interest": 0, "defects": ["flat"]}
+{"n": 166, "interest": 1, "defects": ["flat"], "pattern": {"name": "Place named from a myth", "when": "fictional place whose label matches a mythological figure (named_after or same label)", "shape": "« Pandora, la lune d’Avatar, porte le nom de la femme à la boîte de la mythologie. »"}}
+{"n": 167, "interest": 1, "defects": ["repetitive"]}
+{"n": 168, "interest": 1, "defects": ["repetitive"]}
+{"n": 169, "interest": 1, "note": "Manneken-Pis amid paintings is a nice surprise."}
+{"n": 170, "interest": 1, "defects": ["repetitive"]}
+{"n": 171, "interest": 1, "defects": ["repetitive"]}
+{"n": 172, "interest": 1}
+{"n": 173, "interest": 1}
+{"n": 174, "interest": 1, "defects": ["repetitive"]}
+{"n": 175, "interest": 1}
+{"n": 176, "interest": 1, "defects": ["repetitive"]}
+{"batch": "repetition", "patterns": ["Je dois mon existence à: 3, 15, 20", "Dragon Ball relations: 43, 55, 68, 88, 124, 126", "Qui est la/le conjoint(e) de: 54, 55, 126", "Qui est un enfant de: 34, 38, 124", "À qui appartient: 35, 40, 51", "est un proche de: 52, 61, 161", "Qui était président ... au début/milieu des années: 133, 135, 137, 139", "Intrus from an unrelated universe: 80, 83, 86", "Lou ! always last in BD orderings: 168, 171, 174; Seneca Falls in 167, 170, 176", "Vrai/Faux mostly Vrai and X fait partie de / se déroule dans: 153-166"]}

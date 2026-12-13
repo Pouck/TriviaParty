@@ -1,0 +1,29 @@
+{"n": 1, "verdict": "formulation", "defects": ["clue-order", "clue-too-easy", "leak"], "better_order": [3, 2, 1, 4], "note": "New Deal as first clue nearly gives it; last clue uses 'grande', a word of the answer."}
+{"n": 2, "verdict": "formulation", "defects": ["clue-order"], "better_order": [2, 1, 3, 4], "note": "La Méduse points straight to the raft; 'ni coque ni quille' is harder. Charade rat+dos is a good hook."}
+{"n": 3, "verdict": "formulation", "defects": ["clue-order"], "better_order": [3, 2, 1, 4], "note": "Miyamoto clue is broadest, should open; Sheik disguise is gamer-specific. Fitzgerald clue is a nice surprising hook."}
+{"n": 4, "verdict": "formulation", "defects": ["clue-order", "clue-too-easy"], "better_order": [2, 4, 1, 3], "note": "Eight-minute light is a famous giveaway first; 'je me lève à l'est' is weakest and belongs early."}
+{"n": 5, "verdict": "bonne", "defects": [], "note": ""}
+{"n": 6, "verdict": "bonne", "defects": [], "note": ""}
+{"n": 7, "verdict": "bonne", "defects": [], "note": ""}
+{"n": 8, "verdict": "formulation", "defects": ["clue-order"], "better_order": [3, 1, 2, 4], "note": "'Contes anglais' is the broadest clue and should come first. Finger-size last clue is a fair hook on 'Pouce'."}
+{"n": 9, "verdict": "bonne", "defects": [], "note": ""}
+{"n": 10, "verdict": "formulation", "defects": ["clue-order", "sticks-out"], "better_order": [2, 1, 3, 4], "note": "'Mon style : la Renaissance' is a bare, broad label in a different register; it should open."}
+{"n": 11, "verdict": "bonne", "defects": [], "note": ""}
+{"n": 12, "verdict": "bonne", "defects": [], "note": ""}
+{"n": 13, "verdict": "formulation", "defects": ["clue-order"], "better_order": [2, 1, 3, 4], "note": "The 'Personne' trick is famous and gives Ulysses away; feigned madness is the hardest clue and should open."}
+{"n": 14, "verdict": "ennui", "defects": ["sticks-out", "clue-too-easy"], "note": "Paris is too easy; Seine and Arc de triomphe give it at once. Dickens clue sticks out; 'rues traversées' awkward."}
+{"n": 15, "verdict": "formulation", "defects": ["clue-order"], "better_order": [3, 1, 2, 4], "note": "Miyazaki clue fits many films and should open. 'Ma demeure marche' is odd when the speaker is the film."}
+{"n": 16, "verdict": "formulation", "defects": ["term", "obscure"], "note": "'Fusée' is jargon for families; answer hard to type. Last clue on 'bâtarde' is a good hook."}
+{"n": 17, "verdict": "bonne", "defects": [], "note": ""}
+{"n": 18, "verdict": "bonne", "defects": [], "note": ""}
+{"n": 19, "verdict": "bonne", "defects": [], "note": ""}
+{"n": 20, "verdict": "formulation", "defects": ["repetitive", "clue-order"], "better_order": [3, 1, 2, 4], "note": "Three 'fait partie de mes personnages' clues: bare list. Homère fits the Iliad too and should open."}
+{"n": 21, "verdict": "formulation", "defects": ["clue-order", "clue-too-easy"], "better_order": [3, 2, 1, 4], "note": "Paimpont first is a direct identification; 'en Bretagne' is the broadest clue and should open."}
+{"n": 22, "verdict": "bonne", "defects": [], "note": ""}
+{"n": 23, "verdict": "formulation", "defects": ["clue-too-easy"], "better_order": [1, 3, 2, 4], "note": "'Je domine Athènes depuis un plateau rocheux' already names the Acropolis at clue 2."}
+{"n": 24, "verdict": "fausse", "defects": ["wrong-fact", "leak"], "note": "The myth's turtle is not specifically a green turtle (marine species). 'Turtle Island' translates the answer word."}
+{"n": 25, "verdict": "formulation", "defects": ["clue-order"], "better_order": [2, 1, 3, 4], "note": "Gamma rays point to Hulk for many; 'scientifique' is broadest and should open."}
+{"n": 26, "verdict": "formulation", "defects": ["clue-order"], "better_order": [2, 1, 3, 4], "note": "Bosphorus is more telling than Europe/Asia span. 'Traverse ma ville' is odd when the city speaks."}
+{"n": 27, "verdict": "ennui", "defects": ["clue-too-easy", "clue-order"], "better_order": [2, 3, 1, 4], "note": "Sega hero first gives Sonic away; all clues are bland and easy."}
+{"n": 28, "verdict": "formulation", "defects": ["ambiguous"], "note": "Options are Jujutsu Kaisen characters but clues describe the animal. 'Ours associé à ce régime' is awkward."}
+{"n": 29, "verdict": "bonne", "defects": [], "note": ""}
