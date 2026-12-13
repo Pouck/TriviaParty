@@ -19,6 +19,29 @@ class HostlessSetupTest {
         } finally { server.stop() }
     }
 
+    @Test fun aHostlessGamePlaysEveryQuestionOfItsCategoriesNotJustOnePerCategory() {
+        val categories = com.example.triviaparty.data.QuestionBankRepository.sampleCategories.take(3)
+        val hosted = start(GameEvent.HostStartGame(categories, totalRounds = categories.size))
+        val hostless = start(GameEvent.HostStartGame(categories, totalRounds = categories.size, hostless = HostlessSetup(2)))
+        assertEquals(categories.size, hosted.totalRounds)
+        assertTrue(hostless.totalRounds > categories.size)
+    }
+
+    @Test fun anAnswerThatCannotBeContestedDoesNotKeepTheRevealWaiting() {
+        val server = GameServer()
+        try {
+            val open = GameServer::class.java.getDeclaredMethod("openReview", GameSession::class.java).apply { isAccessible = true }
+            val q = Question.MultipleChoice("m", "Test", "Q", options = listOf("A", "B"), correctOptionIndex = 0)
+            val s = GameSession("r", state = GameState.REVEAL_ANSWER, currentQuestion = q, hostless = HostlessSetup(1, true),
+                teams = listOf(Team("a", "Solo", sessionToken = "t")),
+                submissions = mapOf("a" to AnswerSubmission("a", "m", AnswerValue.MultipleChoiceSelection(0), true, 0L, 0, isCorrect = true)))
+            assertNull((open.invoke(server, s) as GameSession).contestWindowEndsMs)
+            val typed = s.copy(currentQuestion = Question.TextAnswer("w", "Test", "Q", acceptableAnswers = listOf("Yes")),
+                submissions = mapOf("a" to AnswerSubmission("a", "w", AnswerValue.TextSelection("Yes"), true, 0L, 0, isCorrect = true, typedText = "Yes")))
+            assertNotNull((open.invoke(server, typed) as GameSession).contestWindowEndsMs)
+        } finally { server.stop() }
+    }
+
     @Test fun aNormalGameIsNotHostless() {
         assertNull(start(GameEvent.HostStartGame(emptyList())).hostless)
         val decoded = Json.decodeFromString(GameEvent.HostStartGame.serializer(), """{"categories":["Test"]}""")

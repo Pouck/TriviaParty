@@ -681,7 +681,10 @@ class GameServer(
         // The setup flow sends the intended playable question count (for example,
         // six questions per generated package). Do not expand it back to every
         // question in the source bank here.
-        val configuredRounds = event.totalRounds.coerceIn(1, totalAvailableQuestions.coerceAtLeast(1))
+        // Nobody in a hostless game picks how many questions to play: it plays every question of the
+        // chosen categories (a vote sets its own total once it closes).
+        val configuredRounds = if (event.hostless != null && voting == null) totalAvailableQuestions.coerceAtLeast(1)
+            else event.totalRounds.coerceIn(1, totalAvailableQuestions.coerceAtLeast(1))
 
         val freshRoomId = generateRoomId()
         val sessionRevealMode = listOf("PIXELATE", "BLUR", "SHUFFLE", "UNCOVER").random()
@@ -877,7 +880,9 @@ class GameServer(
     /** The reveal opens the contest window, and sends every near miss straight to a vote. */
     private fun openReview(session: GameSession): GameSession {
         val now = clock()
-        var result = session.copy(contestWindowEndsMs = now + HostlessTiming.CONTEST_WINDOW_MS)
+        // Only typed answers can be contested, so only they keep the reveal waiting for a dispute.
+        val typed = session.teams.any { session.typedAnswer(it.id) != null }
+        var result = session.copy(contestWindowEndsMs = if (typed) now + HostlessTiming.CONTEST_WINDOW_MS else null)
         val question = result.currentQuestion ?: return result
         for (team in result.teams) {
             val text = result.typedAnswer(team.id) ?: continue

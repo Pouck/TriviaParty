@@ -161,6 +161,23 @@ fun HostScreen(
                         }
                     }
                 }
+            } else if (game.hostless?.testMode == true) {
+                // Solo test: the phone plays its own team in the page the other players would use.
+                val playUrl = "http://127.0.0.1:${server.port}/play?room=${game.roomId}"
+                androidx.compose.ui.viewinterop.AndroidView(
+                    modifier = Modifier.fillMaxSize().padding(top = 52.dp),
+                    factory = { context ->
+                        android.webkit.WebView(context).apply {
+                            settings.javaScriptEnabled = true
+                            settings.domStorageEnabled = true
+                            settings.mediaPlaybackRequiresUserGesture = false
+                            setBackgroundColor(android.graphics.Color.parseColor("#12121D"))
+                            webViewClient = android.webkit.WebViewClient()
+                            loadUrl(playUrl)
+                        }
+                    },
+                    onRelease = { it.destroy() }
+                )
             } else {
                 PrivateHostDashboard(game, client, hasMoreInCategory, hasAnyUnplayedQuestion,
                     onEditTeam = { editingTeam = it; scoreText = it.score.toString() })
