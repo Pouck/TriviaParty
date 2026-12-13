@@ -71,7 +71,9 @@ fun GameSession.openContest(id: String, kind: ContestKind, byTeamId: String?, ta
     val question = currentQuestion ?: return this
     val ruling = submissions[targetTeamId]?.isCorrect ?: return this
     val excluded = byTeamId ?: targetTeamId
-    val voters = activeTeams(nowMs).filter { it.id != excluded }.map { it.id }
+    val others = activeTeams(nowMs).filter { it.id != excluded }.map { it.id }
+    // Alone in test mode there is nobody else to ask, so the lone team votes on its own dispute.
+    val voters = if (others.isEmpty() && hostless?.testMode == true) listOf(excluded) else others
     val contest = Contest(id, question.id, kind, targetTeamId, byTeamId, toCorrect = !ruling, voterIds = voters,
         deadlineMs = nowMs + HostlessTiming.CONTEST_VOTE_MS)
     return copy(contests = contests + contest)

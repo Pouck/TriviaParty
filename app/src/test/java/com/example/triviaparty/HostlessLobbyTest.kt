@@ -127,3 +127,27 @@ class HostlessLobbyTest {
         } finally { s.stop() }
     }
 }
+
+class HostlessTestModeTest {
+    private fun solo(testMode: Boolean) = GameSession("r", state = GameState.LOBBY, hostless = HostlessSetup(if (testMode) 1 else 2, testMode),
+        teams = listOf(Team("a", "Solo", sessionToken = "t")), readyTeamIds = listOf("a"))
+
+    @Test fun aSingleReadyTeamStartsAGameInTestMode() {
+        assertEquals(LobbyDecision.START, solo(true).lobbyDecision(0))
+    }
+
+    @Test fun withoutTestModeOneTeamStillWaitsForAnother() {
+        val s = solo(false).copy(lobbyDeadlineMs = 1_000L)
+        assertEquals(LobbyDecision.EXTEND, s.lobbyDecision(2_000L))
+    }
+
+    @Test fun aLoneTeamVotesOnItsOwnDisputeInTestMode() {
+        val q = Question.TextAnswer("w", "Test", "Question", acceptableAnswers = listOf("Yes"))
+        val s = solo(true).copy(state = GameState.REVEAL_ANSWER, currentQuestion = q,
+            submissions = mapOf("a" to AnswerSubmission("a", "w", AnswerValue.TextSelection("No"), true, 0L, 0, isCorrect = false, typedText = "No")))
+        val opened = s.openContest("c", ContestKind.CONTEST, "a", "a", 0L)
+        assertEquals(listOf("a"), opened.contests.single().voterIds)
+        assertNull(solo(false).copy(state = GameState.REVEAL_ANSWER, currentQuestion = q, submissions = s.submissions)
+            .openContest("c", ContestKind.CONTEST, "a", "a", 0L).contests.singleOrNull()?.voterIds?.firstOrNull())
+    }
+}

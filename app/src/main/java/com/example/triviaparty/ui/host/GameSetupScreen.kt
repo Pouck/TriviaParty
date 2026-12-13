@@ -45,6 +45,7 @@ fun GameSetupScreen(
     var buzzerSoundsEnabled by remember { mutableStateOf(audioPreferences.getBoolean("buzzer-sounds-enabled", false)) }
     var teamMode by remember { mutableStateOf(audioPreferences.getBoolean("team-mode-enabled", false)) }
     var hostlessEnabled by remember { mutableStateOf(audioPreferences.getBoolean("hostless-enabled", false)) }
+    var hostlessTest by remember { mutableStateOf(audioPreferences.getBoolean("hostless-test", false)) }
     var hostlessTeams by remember { mutableIntStateOf(audioPreferences.getInt("hostless-teams", 4).coerceIn(2, 16)) }
 
     // A finished vote game leaves generated packages behind that shrink the list to a handful of
@@ -325,6 +326,15 @@ fun GameSetupScreen(
                             Text("Sans animateur", color = Color.White, modifier = Modifier.padding(start = 10.dp), softWrap = false, fontSize = 13.sp)
                         }
                         if (hostlessEnabled) {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Switch(
+                                    checked = hostlessTest,
+                                    onCheckedChange = { hostlessTest = it; audioPreferences.edit().putBoolean("hostless-test", it).apply() }
+                                )
+                                Text("Test en solo", color = Color.White, modifier = Modifier.padding(start = 10.dp), softWrap = false, fontSize = 13.sp)
+                            }
+                        }
+                        if (hostlessEnabled && !hostlessTest) {
                             CountStepper("Équipes", hostlessTeams, 2, 16) { hostlessTeams = it; audioPreferences.edit().putInt("hostless-teams", it).apply() }
                         }
                     }
@@ -368,7 +378,7 @@ fun GameSetupScreen(
                             teamMode,
                             buzzerSoundsEnabled,
                             true,
-                            if (hostlessEnabled) com.example.triviaparty.model.HostlessSetup(hostlessTeams) else null
+                            if (!hostlessEnabled) null else if (hostlessTest) com.example.triviaparty.model.HostlessSetup(1, testMode = true) else com.example.triviaparty.model.HostlessSetup(hostlessTeams)
                         )
                     },
                     enabled = selectedCategories.isNotEmpty() && totalQuestions > 0,

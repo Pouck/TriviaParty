@@ -849,7 +849,7 @@ class GameServer(
         // The team that paused cannot hold the game up by leaving.
         if (left.pausedByTeamId == event.teamId) { left = left.resumed(clock()); isTimerPaused = false }
         val remaining = left.teams.count { it.id !in left.quitTeamIds }
-        if (remaining <= 1 && left.state != GameState.LOBBY) {
+        if (remaining < (left.hostless?.minTeams ?: HostlessSetup.MIN_TEAMS) && left.state != GameState.LOBBY) {
             stopTimer(); stopAnswerTimer()
             left = left.copy(state = GameState.GAME_ENDED)
         }

@@ -32,6 +32,7 @@ class HostlessSetupTest {
     @Test fun theTeamCountStaysWithinTheLimits() {
         assertEquals(2, start(GameEvent.HostStartGame(emptyList(), hostless = HostlessSetup(1))).hostless?.teamSlots)
         assertEquals(16, start(GameEvent.HostStartGame(emptyList(), hostless = HostlessSetup(40))).hostless?.teamSlots)
+        assertEquals(HostlessSetup(1, testMode = true), start(GameEvent.HostStartGame(emptyList(), hostless = HostlessSetup(1, testMode = true))).hostless)
     }
 
     @Test fun theSetupSurvivesSerialisation() {

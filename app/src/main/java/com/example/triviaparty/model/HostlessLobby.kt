@@ -41,7 +41,7 @@ fun GameSession.lobbyDecision(nowMs: Long): LobbyDecision {
     if (teams.size >= setup.teamSlots && allReady) return LobbyDecision.START
     val deadline = lobbyDeadlineMs ?: return LobbyDecision.WAIT
     if (nowMs < deadline) return LobbyDecision.WAIT
-    return if (teams.size >= HostlessSetup.MIN_TEAMS) LobbyDecision.START else LobbyDecision.EXTEND
+    return if (teams.size >= setup.minTeams) LobbyDecision.START else LobbyDecision.EXTEND
 }
 
 /**
