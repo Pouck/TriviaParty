@@ -106,6 +106,8 @@ data class GameSession(
     /** Teams refused once on this question: their stake is lost even if a later clue lets them answer correctly. */
     val wagerForfeitTeamIds: List<String> = emptyList(),
     val categoryWagerResultsShown: Boolean = false,
+    /** Every typed answer given to the current question with its ruling, wrong ones included. */
+    val answerLog: List<AnswerAttempt> = emptyList(),
     val playedQuestionIds: List<String> = emptyList(),
     val hostIpAddress: String = "127.0.0.1",
     val audioBankVersion: String = "classical-answer-cues-20261025"

@@ -782,7 +782,9 @@
       var name = state.answeringTeam || "";
       var key = state.roomId + '/' + (state.question && state.question.id || state.round) + '/' + name;
       var fresh = key !== floorKey;
-      floorQuestion.textContent = state.question ? questionText(String(state.question.prompt || '').split('\n')[0]) : "";
+      // A buzzer round hides its question while a team answers, so nobody keeps pounding the buzzer.
+      var hideQuestion = !reviewing && state.question && state.question.answerMode === "BUZZER";
+      floorQuestion.textContent = state.question && !hideQuestion ? questionText(String(state.question.prompt || '').split('\n')[0]) : "";
       if (fresh) {
         floorKey = key; floorCounted = false;
         floorHollow.textContent = name; floorFill.textContent = name;
@@ -886,11 +888,13 @@
       }
       state.teams.forEach(function (team, index) {
         if (resultPhase && baseScores[team.name] == null) baseScores[team.name] = team.score;
-        var gain = resultPhase ? team.score - baseScores[team.name] : 0;
+        var total = resultPhase ? team.score - baseScores[team.name] : 0;
+        // The stake's outcome and the pot share are shown on their own; what is left is the question's reward.
+        var gain = resultPhase ? total - (team.wagerApplied || 0) - (team.potShare || 0) : 0;
         var result = team.answerResult;
         if (result == null && state.phase !== 'QUESTION_ACTIVE' && team.correct === true) result = true;
         if (result == null && verdicts[team.name] != null) result = verdicts[team.name];
-        if (result == null && gain !== 0) result = gain > 0;
+        if (result == null && total !== 0) result = total > 0;
         if (!resultPhase) result = null;
         var floor = state.answeringTeam === team.name;
         var card = node("div", null, "team" + (floor ? " answering-team" : "") + (result === true ? " correct-team" : result === false ? " incorrect-team" : ""));
@@ -900,12 +904,27 @@
         card.appendChild(node("span", team.name, "team-name"));
         var box = node("span", null, "scorebox"); box.appendChild(node("b", team.score, "score"));
         if (gain !== 0) box.appendChild(node("i", gain > 0 ? "+" + gain : "−" + -gain, "gain" + (gain < 0 ? " negative" : "")));
+        if (resultPhase && team.potShare > 0) box.appendChild(node("i", "+" + team.potShare + " cagnotte", "gain pot-gain"));
         card.appendChild(box);
         card.appendChild(node("span", rank, "rank" + (rank === 1 && team.score > 0 ? " lead" : "")));
         if (team.quit) card.appendChild(node("small", "A quitté"));
         else if (team.connected === false) card.appendChild(node("small", "Hors ligne"));
-        else if (team.typed) card.appendChild(node("small", "« " + team.typed + " »", "typed"));
-        if (team.vote != null) card.appendChild(node("span", team.vote ? "Approuvé" : "Refusé", "vote-banner " + (team.vote ? "yes" : "no")));
+        // Above the tile, nearest first: the stake and its outcome, the vote cast, then the typed answers.
+        var above = node("div", null, "above"), aboveCount = 0;
+        if (resultPhase && team.wager > 0) {
+          var won = team.wagerDelta;
+          aboveCount++;
+          above.appendChild(node("span", won == null ? "Mise " + team.wager : (won > 0 ? "+" : "−") + Math.abs(won) + " mise",
+            "wager-badge" + (won == null ? "" : won > 0 ? " win" : " loss")));
+        }
+        if (team.vote != null) aboveCount++;
+        if (team.vote != null) above.appendChild(node("span", team.vote ? "Approuvé" : "Refusé", "vote-banner " + (team.vote ? "yes" : "no")));
+        (team.attempts || []).slice(-2).reverse().forEach(function (attempt) {
+          aboveCount++;
+          above.appendChild(node("span", (attempt.correct ? "✓ " : "✗ ") + attempt.text, "attempt " + (attempt.correct ? "yes" : "no")));
+        });
+        if (!(team.attempts || []).length && team.typed) { aboveCount++; above.appendChild(node("span", "« " + team.typed + " »", "attempt")); }
+        if (aboveCount) card.appendChild(above);
         if (state.hostless && team.ready && !team.quit) card.className += " ready";
         if (team.quit) card.style.opacity = ".45";
         scores.appendChild(card);

@@ -31,7 +31,7 @@ fun GameSession.pendingReversal(): JudgementReversal? {
     val team = teams.find { it.id == last.teamId } ?: return null
     val nowCorrect = !last.correct
     val newPoints = if (nowCorrect) question.reward(submission.flipNumberWhenLocked, submission.elapsedSecondsInFlipWhenLocked)
-        else -judgedWrongPenalty(last.written)
+        else -question.refusedAnswerPenalty(last.written)
     return JudgementReversal(team.id, team.name, nowCorrect, last.points, newPoints)
 }
 
@@ -43,8 +43,10 @@ fun GameSession.reverseLastJudgement(): GameSession? {
     val reversal = pendingReversal() ?: return null
     val last = lastJudgement ?: return null
     var result = unsettleCategoryWagers().unclaimPot()
-    val potDelta = if (reversal.nowCorrect || last.written) 0 else -reversal.newPoints
+    val potDelta = if (reversal.nowCorrect) 0 else -reversal.newPoints
     result = result.copy(
+        wagerForfeitTeamIds = if (reversal.nowCorrect) result.wagerForfeitTeamIds - reversal.teamId
+            else (result.wagerForfeitTeamIds + reversal.teamId).distinct(),
         teams = result.teams.map { if (it.id == reversal.teamId) it.copy(score = it.score - reversal.oldPoints + reversal.newPoints) else it },
         pot = result.pot - last.potDelta + potDelta,
         submissions = result.submissions + (reversal.teamId to submissions.getValue(reversal.teamId).copy(isCorrect = reversal.nowCorrect)),

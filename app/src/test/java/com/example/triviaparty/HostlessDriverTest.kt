@@ -22,7 +22,8 @@ class HostlessDriverTest {
 
     @Test fun categoryIntroLastsUntilItsDeadline() {
         assertEquals(WAIT, game(GameState.CATEGORY_INTRO).driverStep(999))
-        assertEquals(OFFER_WAGER, game(GameState.CATEGORY_INTRO).driverStep(1_000))
+        assertEquals(OFFER_WAGER, game(GameState.CATEGORY_INTRO) { copy(playedQuestionIds = listOf("earlier")) }.driverStep(1_000))
+        assertEquals(START_QUESTION, game(GameState.CATEGORY_INTRO).driverStep(1_000))   // the very first category has no wager
     }
 
     @Test fun wagersEndWhenEveryConnectedTeamHasChosenOrAtTheDeadline() {
@@ -103,11 +104,7 @@ class HostlessDriverTest {
             assertEquals(now + HostlessTiming.CATEGORY_INTRO_MS, s.gameSession.value.phaseDeadlineMs)
             now += HostlessTiming.CATEGORY_INTRO_MS - 1; tick(s)
             assertEquals(GameState.CATEGORY_INTRO, s.gameSession.value.state)
-            now += 1; tick(s)
-            assertEquals(GameState.WAGER_OPEN, s.gameSession.value.state)
-            tick(s)                                              // wager wait begins
-            state(s).value = s.gameSession.value.copy(categoryWagers = mapOf("a" to 20, "b" to 0))
-            tick(s)
+            now += 1; tick(s)                                    // no wager before the very first question
             assertEquals(GameState.QUESTION_ACTIVE, s.gameSession.value.state)
             assertEquals(1, s.gameSession.value.roundNumber)
         } finally { s.stop() }

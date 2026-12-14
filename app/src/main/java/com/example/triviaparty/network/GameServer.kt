@@ -73,6 +73,9 @@ class GameServer(
     private var serverEngine: ApplicationEngine? = null
     private val playHistory = com.example.triviaparty.data.QuestionPlayHistory(
         importedPackagesDirectory?.parentFile?.let { File(it, "question-history.json") })
+    /** How often each category was played, so a random draw avoids the ones seen lately. */
+    private val categoryHistory = com.example.triviaparty.data.QuestionPlayHistory(
+        importedPackagesDirectory?.parentFile?.let { File(it, "category-history.json") })
 
     private val _gameSession = MutableStateFlow(GameSession(roomId = generateRoomId(), hostIpAddress = NetworkUtils.getLocalIpAddress()))
     val gameSession: StateFlow<GameSession> = _gameSession.asStateFlow()
@@ -1206,7 +1209,7 @@ class GameServer(
             categoryWagerSettled = false,
             categoryWagerResultsShown = false,
             potClaim = null,
-            contests = emptyList(), contestWindowEndsMs = null, voteBanners = emptyMap(), wagerForfeitTeamIds = emptyList(),
+            contests = emptyList(), contestWindowEndsMs = null, voteBanners = emptyMap(), wagerForfeitTeamIds = emptyList(), answerLog = emptyList(),
             currentFlipNumber = 0,
             elapsedSecondsInFlip = 0,
             submissions = emptyMap(),
@@ -1331,12 +1334,16 @@ class GameServer(
         val question=current.currentQuestion ?: return
         if(current.state!=GameState.ANSWER_REVIEW || current.currentCategoryAnswerMode!=CategoryAnswerMode.WRITTEN || question.id!=event.questionId || current.validatedWrittenTeamId!=null) return
         val submission=current.pendingWrittenAnswers().firstOrNull { it.teamId==event.teamId } ?: return
-        // Written answers cost nothing when refused; the pot is shared once the whole review is done.
-        val reward=if(event.correct) question.reward(submission.flipNumberWhenLocked,submission.elapsedSecondsInFlipWhenLocked)
-            else -judgedWrongPenalty(written=true)
+        // A refused written answer costs nothing, except for "Qui suis-je ?", which charges the buzzer penalty
+        // into the pot like an oral one. A pass costs nothing. The pot is shared once the whole review is done.
+        val penalty=if(!event.correct && !submission.declined) question.refusedAnswerPenalty(written=true) else 0
+        val reward=if(event.correct) question.reward(submission.flipNumberWhenLocked,submission.elapsedSecondsInFlipWhenLocked) else -penalty
         _gameSession.value=current.copy(teams=current.teams.map { if(it.id==event.teamId) it.copy(score=it.score+reward) else it },
+            pot=current.pot+penalty,
+            wagerForfeitTeamIds=if(event.correct) current.wagerForfeitTeamIds else (current.wagerForfeitTeamIds+event.teamId).distinct(),
             submissions=current.submissions+(event.teamId to submission.copy(isCorrect=event.correct)),validatedWrittenTeamId=event.teamId,
-            lastJudgement=LastJudgement(event.teamId,question.id,event.correct,reward,written=true))
+            lastJudgement=LastJudgement(event.teamId,question.id,event.correct,reward,potDelta=penalty,written=true))
+            .logAnswer(event.teamId,(submission.answer as? AnswerValue.TextSelection)?.text.takeUnless { submission.declined },event.correct)
         if(event.playSound) triggerAnswerSound(if(event.correct) "good" else "bad",true)
         broadcastState()
     }
@@ -1510,6 +1517,7 @@ class GameServer(
     }
 
     private fun introduceCategory(question: Question, category: String) {
+        categoryHistory.record(category)
         stopTimer()
         stopAnswerTimer()
         val currentSession = _gameSession.value
@@ -1555,6 +1563,8 @@ class GameServer(
     private fun offerCategoryWager() {
         val session = _gameSession.value
         if (session.state != GameState.CATEGORY_INTRO) return
+        // Nobody has points yet in the very first category, so there is nothing to wager against.
+        if (session.playedQuestionIds.isEmpty()) return
         val question = session.currentQuestion ?: return
         _gameSession.value = session.copy(state = GameState.WAGER_OPEN,
             categoryWagerQuestionId = question.id,
@@ -1657,10 +1667,11 @@ class GameServer(
                 answerTimerTeamId = null,
                 answerTimerRemainingSeconds = null,
                 answerTimerRunning = false
-            ).let { it.claimPot(listOf(event.teamId)) }.settleCategoryWagers()
+            ).logAnswer(event.teamId, submission.typedText, true).let { it.claimPot(listOf(event.teamId)) }.settleCategoryWagers()
         } else {
             stopAnswerTimer()
             val rejected = session.rejectOralAnswer(event.teamId).advanceBuzzQueue()
+                .logAnswer(event.teamId, submission.typedText, false)
                 .copy(lastJudgement = LastJudgement(event.teamId, question.id, false, -Scoring.BUZZER_PENALTY,
                     potDelta = Scoring.BUZZER_PENALTY, written = false))
             _gameSession.value = rejected

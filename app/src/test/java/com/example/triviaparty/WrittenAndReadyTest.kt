@@ -39,7 +39,7 @@ class WrittenAndReadyTest {
         val s=GameServer();try {seed(s);val q=Question.GuessWho("clues","Test",basePoints=20,clues=listOf("One","Two","Three","Four"),acceptableAnswers=listOf("Expected"));start(s,q)
             for(id in listOf("a","b"))call(s,"handlePlayerReady",GameEvent.PlayerReady(id,q.id,0));assertFalse(s.gameSession.value.questionReading);assertFalse(TvState.from(s.gameSession.value).playersReadyReading)
             begin(s);lock(s,"a","Wrong");lock(s,"b","Also wrong");judge(s,"a",false);judge(s,"b",false)
-            assertEquals(listOf(0,0),s.gameSession.value.teams.map {it.score});   // written answers cost nothing
+            assertEquals(listOf(-5,-5),s.gameSession.value.teams.map {it.score});   // a refused "Qui suis-je ?" answer costs the penalty even when written
             assertEquals(GameState.QUESTION_ACTIVE,s.gameSession.value.state);assertFalse(s.gameSession.value.questionReading);assertEquals(1,s.gameSession.value.currentFlipNumber)
             repeat(8){tick(s)};assertEquals(8,s.gameSession.value.elapsedSecondsInFlip)
         }finally{s.stop()}

@@ -32,7 +32,8 @@ fun GameSession.driverStep(nowMs: Long): DriverStep {
             if (vote != null && !vote.completed && (due || present.isNotEmpty() && present.all { it.id in vote.ballots }))
                 DriverStep.CLOSE_VOTE else DriverStep.WAIT
         }
-        GameState.CATEGORY_INTRO -> if (due) DriverStep.OFFER_WAGER else DriverStep.WAIT
+        // The first category has no wager: nobody has points to stake yet.
+        GameState.CATEGORY_INTRO -> if (!due) DriverStep.WAIT else if (playedQuestionIds.isEmpty()) DriverStep.START_QUESTION else DriverStep.OFFER_WAGER
         GameState.WAGER_OPEN ->
             if (due || present.isNotEmpty() && present.all { it.id in categoryWagers }) DriverStep.START_QUESTION else DriverStep.WAIT
         GameState.REVEAL_ANSWER -> {

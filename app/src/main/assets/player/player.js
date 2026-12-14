@@ -497,7 +497,17 @@
       queued: 'Buzz enregistré · attendez votre tour', blocked: 'Une autre équipe répond', incorrect: 'Mauvaise réponse · désactivé',
       correct: 'Bonne réponse', ended: 'Partie terminée', disconnected: 'Reconnexion…'
     };
-    const scene = $('scene'); scene.replaceChildren(); $('feedback').textContent = '';
+    const scene = $('scene');
+    // Rebuilding the scene drops the focused text field and with it the keyboard: put the focus back afterwards.
+    const typing = typeof document !== 'undefined' && document.activeElement && scene.contains && scene.contains(document.activeElement) &&
+      document.activeElement.tagName === 'INPUT' ? { start: document.activeElement.selectionStart, end: document.activeElement.selectionEnd } : null;
+    if (typing && typeof queueMicrotask === 'function') queueMicrotask(() => {
+      const field = scene.querySelector && scene.querySelector('input[type="text"]');
+      if (!field || field.disabled) return;
+      field.focus({ preventScroll: true });
+      try { field.setSelectionRange(typing.start ?? field.value.length, typing.end ?? field.value.length); } catch (_) {}
+    });
+    scene.replaceChildren(); $('feedback').textContent = '';
     if(status==='teammate'&&state.state==='QUESTION_ACTIVE'&&!state.questionReading)
       scene.append(node('p','Un co\u00e9quipier r\u00e9pond d\u00e9j\u00e0 pour votre \u00e9quipe.','waiting-message'));
     if(state.questionReading && state.readingQuestionId) {
@@ -590,7 +600,7 @@
       const stakeButtons = [], row = node('div', null, 'wager-stakes');
       stakes.forEach(amount => { const each = button(amount + ' pts', () => choose(amount), chosen === amount ? 'selected' : 'option', locked || !joined); stakeButtons.push(each); row.append(each); });
       scene.append(row);
-      const none = button('Pas de mise', () => choose(0), chosen === 0 ? 'selected' : 'option', locked || !joined); stakeButtons.push(none);
+      const none = button('Pas de mise', () => choose(0), chosen === 0 ? 'selected centered' : 'option centered', locked || !joined); stakeButtons.push(none);
       scene.append(none);
       scene.append(node('p', locked ? 'Mise confirmée : ' + chosen + ' pts' : (state.teamMode ? 'Touchez un montant : un coéquipier doit l’approuver.' : 'Touchez un montant pour verrouiller votre mise.'), 'muted'));
       return;

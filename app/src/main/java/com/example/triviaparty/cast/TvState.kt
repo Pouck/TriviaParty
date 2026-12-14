@@ -160,6 +160,19 @@ data class TvState(
                     val matching = q != null && submission?.questionId == q.id && submission.isLocked
                     val result = if(!matching) null else if(reveal || session.state==GameState.ANSWER_REVIEW) submission?.isCorrect
                         else if(session.state==GameState.QUESTION_ACTIVE) q?.choiceVerdict(submission!!.answer) else null
+                    // The stake rides above the tile; its outcome shows as soon as the team's own answer is ruled on.
+                    val wagerOn = q != null && session.categoryWagerQuestionId == q.id && it.id in session.categoryWagerLimits
+                    val stake = if (wagerOn) session.categoryWagers[it.id]?.takeIf { amount -> amount > 0 } else null
+                    val settled = session.categoryWagerResults.firstOrNull { r -> r.teamId == it.id }?.takeIf { session.categoryWagerSettled }
+                    val ruled = if (matching) submission?.isCorrect else null
+                    val wagerDelta = when {
+                        stake == null -> null
+                        settled != null -> settled.delta
+                        it.id in session.wagerForfeitTeamIds || ruled == false -> -stake
+                        ruled == true -> stake
+                        else -> null
+                    }
+                    val wagerApplied = if (stake != null) settled?.delta ?: 0 else 0
                     TvTeam(it.name, it.score, submission?.isLocked == true, it.isConnected,
                         correct = reveal && q != null && submission?.questionId == q.id &&
                             submission.isLocked && submission.isCorrect == true,
@@ -167,7 +180,10 @@ data class TvState(
                         ready = session.hostless != null && it.id in session.readyTeamIds,
                         vote = session.voteBanners[it.id],
                         typed = if (session.hostless != null && reveal) session.typedAnswer(it.id) else null,
-                        quit = it.id in session.quitTeamIds)
+                        quit = it.id in session.quitTeamIds,
+                        wager = stake, wagerDelta = wagerDelta, wagerApplied = wagerApplied,
+                        potShare = if (q != null) session.potClaim?.takeIf { c -> c.questionId == q.id }?.shares?.get(it.id) ?: 0 else 0,
+                        attempts = if (session.hostless != null && q != null) attemptsOf(session, it.id) else emptyList())
                 },
                 flip = session.currentFlipNumber,
                 secondsRemaining = (config.secondsPerFlip - session.elapsedSecondsInFlip).coerceAtLeast(0),
@@ -192,7 +208,25 @@ data class TvState(
 data class TvTeam(val name: String, val score: Int, val locked: Boolean, val connected: Boolean,
     val correct: Boolean = false, val answerResult: Boolean? = null,val colorIndex: Int = 0,
     /** Hostless games: ready for the next step, the vote cast above the tile, the typed answer, and having left. */
-    val ready: Boolean = false, val vote: Boolean? = null, val typed: String? = null, val quit: Boolean = false)
+    val ready: Boolean = false, val vote: Boolean? = null, val typed: String? = null, val quit: Boolean = false,
+    /** Stake on the current question, what it wins or loses once known, and what the score already holds of it. */
+    val wager: Int? = null, val wagerDelta: Int? = null, val wagerApplied: Int = 0,
+    /** This team's share of the pot for the current question, already in its score. */
+    val potShare: Int = 0,
+    /** Typed answers to the current question, wrong ones included, oldest first. */
+    val attempts: List<TvAttempt> = emptyList())
+
+@Serializable data class TvAttempt(val text: String, val correct: Boolean)
+
+/** The answers a team typed for this question; the last one follows the current ruling, which a vote may have changed. */
+private fun attemptsOf(session: GameSession, teamId: String): List<TvAttempt> {
+    val own = session.answerLog.filter { it.teamId == teamId }
+    val final = session.submissions[teamId]?.isCorrect
+    return own.mapIndexed { index, attempt ->
+        val last = index == own.lastIndex && final != null && attempt.text == session.typedAnswer(teamId)
+        TvAttempt(attempt.text, if (last) final == true else attempt.correct)
+    }
+}
 
 @Serializable
 data class TvQuestion(

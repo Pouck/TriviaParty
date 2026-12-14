@@ -65,7 +65,8 @@ class CategoryWagerTest {
             if (arg == null) method.invoke(server) else method.invoke(server, arg)
         }
         state.value = GameSession("test", state = GameState.CATEGORY_INTRO, currentCategory = "Test",
-            currentQuestion = question, teams = listOf(team("a", 100), team("b", 5)), totalRounds = 1)
+            currentQuestion = question, teams = listOf(team("a", 100), team("b", 5)), totalRounds = 2,
+            playedQuestionIds = listOf("earlier"))
         try {
             invoke("offerCategoryWager")
             assertEquals(GameState.WAGER_OPEN, state.value.state)

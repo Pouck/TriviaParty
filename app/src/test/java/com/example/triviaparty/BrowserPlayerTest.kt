@@ -46,6 +46,10 @@ class BrowserPlayerTest {
                 host.stateWhere { it["teams"]!!.jsonArray.any { team -> team.jsonObject["score"]!!.jsonPrimitive.int == 100 } }
                 host.sendEvent(GameEvent.HostBeginCategorySelect)
                 host.stateWhere { it["state"]!!.jsonPrimitive.content == "CATEGORY_INTRO" }
+                // The very first category has no wager, so pretend an earlier question was played.
+                @Suppress("UNCHECKED_CAST") (GameServer::class.java.getDeclaredField("_gameSession").apply { isAccessible = true }
+                    .get(server) as kotlinx.coroutines.flow.MutableStateFlow<com.example.triviaparty.model.GameSession>)
+                    .let { flow -> flow.value = flow.value.copy(playedQuestionIds = listOf("earlier")) }
                 host.sendEvent(GameEvent.HostOfferCategoryWager)
                 val offered = a.stateWhere { it["state"]!!.jsonPrimitive.content == "WAGER_OPEN" }
                 assertEquals(JsonNull, offered["currentQuestion"])

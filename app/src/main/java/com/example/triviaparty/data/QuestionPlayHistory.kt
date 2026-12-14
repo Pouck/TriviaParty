@@ -33,5 +33,19 @@ class QuestionPlayHistory(private val file: File? = null) {
  * Play order for one category in one game: shuffled with [seed] (stable for the whole game, so
  * repeated calls agree), then stably sorted so the least-played questions come first.
  */
+/**
+ * Categories for a random draw: the least-played first (ties shuffled), and every subject once before any
+ * subject comes back, so a draw neither repeats last game's categories nor offers two of one subject.
+ */
+fun pickRandomCategories(all: List<String>, count: Int, subjectOf: (String) -> String,
+    playCount: (String) -> Int, random: Random): List<String> {
+    val ordered = all.shuffled(random).sortedBy(playCount)
+    val picked = mutableListOf<String>()
+    val subjects = mutableSetOf<String>()
+    for (category in ordered) if (picked.size < count && subjects.add(subjectOf(category))) picked += category
+    for (category in ordered) if (picked.size < count && category !in picked) picked += category
+    return picked
+}
+
 fun <T> orderForPlay(items: List<T>, seed: Long, playCount: (T) -> Int): List<T> =
     items.shuffled(Random(seed)).sortedBy(playCount)

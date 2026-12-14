@@ -144,7 +144,11 @@ fun GameSetupScreen(
                             CountStepper("Nombre de catégories", randomCount, 1, minOf(20, allCategories.size)) { randomCount = it }
                             FilledTonalButton(
                                 onClick = {
-                                    val picked = allCategories.shuffled(Random(System.currentTimeMillis())).take(randomCount)
+                                    val subjects = GamePackageRepository.packages.flatMap { pack ->
+                                        GamePackageRepository.categoryNamesFor(pack).map { it to pack.browseGroup() } }.toMap()
+                                    val history = com.example.triviaparty.data.QuestionPlayHistory(File(context.filesDir, "category-history.json"))
+                                    val picked = com.example.triviaparty.data.pickRandomCategories(allCategories, randomCount,
+                                        { subjects[it] ?: it }, { history.count(it) }, Random(System.currentTimeMillis()))
                                     selectedCategories.clear()
                                     selectedCategories.addAll(picked)
                                 },

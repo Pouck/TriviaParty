@@ -47,7 +47,9 @@ fun GameSession.settleCategoryWagers(): GameSession {
     val deltas = results.associate { it.teamId to it.delta }
     return copy(teams = teams.map { it.copy(score = it.score + (deltas[it.id] ?: 0)) },
         pot = pot + results.filter { !it.correct }.sumOf { it.amount },
-        categoryWagerResults = results, categoryWagerSettled = true)
+        // A hostless game shows each stake's outcome above the team's tile instead of stopping on a results screen.
+        categoryWagerResults = results, categoryWagerSettled = true,
+        categoryWagerResultsShown = categoryWagerResultsShown || hostless != null)
 }
 
 /** Takes a settlement back, including the stakes it put in the pot, so the question can be judged again. */

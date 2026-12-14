@@ -152,7 +152,7 @@ internal fun PrivateHostDashboard(game: GameSession, client: GameClient, hasMore
                 }
                 GameState.SUBJECT_VOTING -> SubjectVotePanel(game) { send(it) }
                 GameState.CATEGORY_INTRO -> {
-                    Action("PROPOSER UNE MISE", event = GameEvent.HostOfferCategoryWager)
+                    if(game.playedQuestionIds.isNotEmpty()) Action("PROPOSER UNE MISE", event = GameEvent.HostOfferCategoryWager)
                     Action("COMMENCER", event = GameEvent.HostNextQuestion())
                 }
                 GameState.WAGER_OPEN -> {

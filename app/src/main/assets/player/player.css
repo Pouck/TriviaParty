@@ -43,6 +43,7 @@ button.buzz:disabled { opacity: 1; }
 .game-result { text-align: center; font-size: 2rem; font-weight: bold; color: #ffd700; }
 
 input[type="range"] { width: 100%; min-height: 64px; padding: 0; accent-color: #ffd54f; }
+.wager-stakes button, button.centered { text-align: center; }
 .wager-stakes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 12px 0; }
 .wager-stakes button { font-size: 1.6rem; padding: 18px 0; }
 .wager-amount { font-size: 2.4rem; color: #ffd54f; font-weight: bold; margin: 12px 0; }

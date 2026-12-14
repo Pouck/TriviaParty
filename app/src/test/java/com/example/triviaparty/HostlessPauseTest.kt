@@ -91,7 +91,7 @@ class HostlessPauseTest {
             tick(s)
             assertEquals(GameState.CATEGORY_INTRO, s.gameSession.value.state)
             t += HostlessTiming.CATEGORY_INTRO_MS; tick(s)
-            assertEquals(GameState.WAGER_OPEN, s.gameSession.value.state)
+            assertEquals(GameState.QUESTION_ACTIVE, s.gameSession.value.state)
         } finally { s.stop() }
     }
 
