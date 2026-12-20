@@ -1086,7 +1086,8 @@
       scene.className = state.phase === "WAGER_RESULTS" ? "wager-results-scene" : state.phase === "CATEGORY_INTRO" ? "category-intro-scene" : state.phase === "WAGER_OPEN" ? "wager-open-scene" : state.phase === "GAME_ENDED" ? "final-scene" : isQuestion ? "question-scene" : "";
       var categoryHash = Array.from(state.category || '').reduce(function (hash, character) { return (hash * 31 + character.charCodeAt(0)) | 0; }, 0);
       var categoryHue = ((categoryHash % 360) + 360) % 360;
-      scene.style.background = ['CATEGORY_INTRO','WAGER_OPEN'].indexOf(state.phase) >= 0 ? 'linear-gradient(135deg,hsl(' + categoryHue + ',52%,25%),hsl(' + ((categoryHue + 35) % 360) + ',45%,13%))' : '';
+      // The round keeps the colour of its first page until the next category.
+      scene.style.background = (isQuestion || ['CATEGORY_INTRO','WAGER_OPEN','ROUND_SUMMARY'].indexOf(state.phase) >= 0) && state.category ? 'linear-gradient(135deg,hsl(' + categoryHue + ',52%,25%),hsl(' + ((categoryHue + 35) % 360) + ',45%,13%))' : '';
       if (layoutObserver) layoutObserver.disconnect();
       displayedQuestionId = null; displayedImageRevealStep = -1; displayedProgressiveImage = false; questionOptions = []; answerSlot = null; answerText = null;
       questionLayout = null; questionDetails = null; fitKey = '';
