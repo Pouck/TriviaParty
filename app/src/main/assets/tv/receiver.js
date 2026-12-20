@@ -388,7 +388,7 @@
       var oldBed=musicBed,base=origin||(root.location&&root.location.origin)||'';musicBed=musicBed||newAudio(base+catMusicUrl);musicBed.preload='auto';musicBed.pause();musicBed.currentTime=0;musicBed.volume=0;
       musicBed.onerror=function(){if(token===musicToken)report({name:'MediaError',code:musicBed.error&&musicBed.error.code},true);};
       playMusicMedia(musicBed,token);
-      fadeMusic(musicBed,.18,800,token);fadeMusic(musicCue,0,800,token,function(){if(musicCue){musicCue.pause();musicCue.currentTime=0;}});
+      fadeMusic(musicBed,.32,800,token);fadeMusic(musicCue,0,800,token,function(){if(musicCue){musicCue.pause();musicCue.currentTime=0;}});
       if(oldBed&&oldBed!==musicBed)fadeMusic(oldBed,0,400,token,function(){oldBed.pause();oldBed.currentTime=0;});
     }
     function startMusic(request){
@@ -398,14 +398,14 @@
       if(request.mode==='IMAGE_GUESS_WHO'){
         musicCue=musicCue||warmedAnitra||newAudio(base+anitraMusicUrl);warmedAnitra=null;musicCue.preload='auto';musicCue.pause();musicCue.currentTime=0;musicCue.playbackRate=1;musicCue.volume=0;
         musicCue.onerror=function(){if(token===musicToken)report({name:'MediaError',code:musicCue.error&&musicCue.error.code},true);};
-        playMusicMedia(musicCue,token);fadeMusic(musicCue,.26,650,token);
+        playMusicMedia(musicCue,token);fadeMusic(musicCue,.45,650,token);
         [oldCue,oldBed].forEach(function(player){if(player&&player!==musicCue)fadeMusic(player,0,650,token,function(){player.pause();player.currentTime=0;player.playbackRate=1;});});
         musicTimer=root.setTimeout(function(){if(token===musicToken)fadeMusic(musicCue,0,850,token,function(){musicCue.pause();musicCue.currentTime=0;});},Math.max(0,(Math.max(.85,Number(request.duration)||32)-.85)*1000));
         return;
       }
       musicCue=musicCue||warmedAnitra||newAudio(base+anitraMusicUrl);warmedAnitra=null;musicCue.preload='auto';musicCue.pause();musicCue.currentTime=0;musicCue.playbackRate=1;musicCue.volume=0;
       musicCue.onerror=function(){if(token===musicToken)report({name:'MediaError',code:musicCue.error&&musicCue.error.code},true);};
-      playMusicMedia(musicCue,token);fadeMusic(musicCue,.26,650,token);
+      playMusicMedia(musicCue,token);fadeMusic(musicCue,.45,650,token);
       [oldCue,oldBed].forEach(function(player){if(player&&player!==musicCue){if(request.speedUp)player.playbackRate=1.8;fadeMusic(player,0,request.speedUp?1000:650,token,function(){player.pause();player.currentTime=0;player.playbackRate=1;});}});
       if(request.mode==='GUESS_WHO')musicTimer=root.setTimeout(function(){startMusicBed(token);},4125);
       else musicTimer=root.setTimeout(function(){if(token===musicToken)fadeMusic(musicCue,0,850,token,function(){musicCue.pause();musicCue.currentTime=0;});},Math.max(500,(request.duration-.5)*1000));
@@ -1086,7 +1086,8 @@
       scene.className = state.phase === "WAGER_RESULTS" ? "wager-results-scene" : state.phase === "CATEGORY_INTRO" ? "category-intro-scene" : state.phase === "WAGER_OPEN" ? "wager-open-scene" : state.phase === "GAME_ENDED" ? "final-scene" : isQuestion ? "question-scene" : "";
       var categoryHash = Array.from(state.category || '').reduce(function (hash, character) { return (hash * 31 + character.charCodeAt(0)) | 0; }, 0);
       var categoryHue = ((categoryHash % 360) + 360) % 360;
-      scene.style.background = ['CATEGORY_INTRO','WAGER_OPEN'].indexOf(state.phase) >= 0 ? 'linear-gradient(135deg,hsl(' + categoryHue + ',52%,25%),hsl(' + ((categoryHue + 35) % 360) + ',45%,13%))' : '';
+      // The round keeps the colour of its first page until the next category.
+      scene.style.background = (isQuestion || ['CATEGORY_INTRO','WAGER_OPEN','ROUND_SUMMARY'].indexOf(state.phase) >= 0) && state.category ? 'linear-gradient(135deg,hsl(' + categoryHue + ',52%,25%),hsl(' + ((categoryHue + 35) % 360) + ',45%,13%))' : '';
       if (layoutObserver) layoutObserver.disconnect();
       displayedQuestionId = null; displayedImageRevealStep = -1; displayedProgressiveImage = false; questionOptions = []; answerSlot = null; answerText = null;
       questionLayout = null; questionDetails = null; fitKey = '';
