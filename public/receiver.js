@@ -215,6 +215,100 @@
     draw();
   }
 
+  // Some Cast devices cannot start HTMLMediaElement playback (PIPELINE_ERROR_INITIALIZATION_FAILED)
+  // although Web Audio works. This wrapper offers the small subset of the Audio element API
+  // used below (play/pause/currentTime/volume/playbackRate/onended/onerror) on top of Web Audio.
+  function WebAudioElement(context, url) {
+    var self = this, buffer = null, loading = null, loadedUrl = null, source = null, gain = null;
+    var src = url || '', volume = 1, rate = 1, offset = 0, startedAt = 0;
+    self.paused = true; self.ended = false; self.muted = false; self.preload = 'auto';
+    self.error = null; self.onended = null; self.onerror = null;
+    function position() {
+      if (self.paused) return offset;
+      var length = buffer ? buffer.duration : 0;
+      var played = offset + (context.currentTime - startedAt) * rate;
+      return length ? Math.min(played, length) : played;
+    }
+    function stopSource() {
+      if (!source) return;
+      source.onended = null;
+      try { source.stop(0); } catch (_) {}
+      try { source.disconnect(); } catch (_) {}
+      source = null;
+    }
+    function applyGain() { if (gain) gain.gain.value = self.muted ? 0 : volume; }
+    function fail(code) {
+      self.error = { code: code, message: 'WebAudio load failed' };
+      if (typeof self.onerror === 'function') { try { self.onerror({ target: self }); } catch (_) {} }
+    }
+    function load() {
+      if (loading && loadedUrl === src) return loading;
+      var requested = loadedUrl = src;
+      buffer = null; self.error = null;
+      loading = root.fetch(requested).then(function (response) {
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        return response.arrayBuffer();
+      }).then(function (bytes) {
+        return new Promise(function (resolve, reject) {
+          var pending = context.decodeAudioData(bytes, resolve, reject);
+          if (pending && pending.then) pending.then(resolve, reject);
+        });
+      }).then(function (decoded) {
+        if (requested === src) buffer = decoded;
+        return decoded;
+      }, function (error) {
+        if (requested === src) fail(2);
+        throw error;
+      });
+      return loading;
+    }
+    function start() {
+      stopSource();
+      if (!buffer || self.paused) return;
+      var length = buffer.duration;
+      if (offset >= length) offset = 0;
+      source = context.createBufferSource(); source.buffer = buffer;
+      source.playbackRate.value = rate;
+      gain = gain || context.createGain(); applyGain();
+      source.connect(gain); gain.connect(context.destination);
+      var current = source;
+      current.onended = function () {
+        if (source !== current) return;
+        source = null; self.paused = true; self.ended = true; offset = 0;
+        if (typeof self.onended === 'function') { try { self.onended({ target: self }); } catch (_) {} }
+      };
+      startedAt = context.currentTime;
+      current.start(0, offset);
+    }
+    Object.defineProperty(self, 'src', {
+      get: function () { return src; },
+      set: function (value) { stopSource(); src = String(value || ''); buffer = null; loading = null; loadedUrl = null; offset = 0; self.paused = true; self.ended = false; }
+    });
+    Object.defineProperty(self, 'volume', { get: function () { return volume; }, set: function (value) { volume = Math.max(0, Math.min(1, Number(value) || 0)); applyGain(); } });
+    Object.defineProperty(self, 'playbackRate', {
+      get: function () { return rate; },
+      set: function (value) {
+        var next = Number(value) || 1;
+        if (!self.paused && source) { offset = position(); startedAt = context.currentTime; source.playbackRate.value = next; }
+        rate = next;
+      }
+    });
+    Object.defineProperty(self, 'currentTime', {
+      get: function () { return position(); },
+      set: function (value) { offset = Math.max(0, Number(value) || 0); if (!self.paused) start(); }
+    });
+    self.load = function () { load().catch(function () {}); };
+    self.play = function () {
+      self.paused = false; self.ended = false;
+      var resume = context.state === 'suspended' && context.resume ? Promise.resolve(context.resume()).catch(function () {}) : Promise.resolve();
+      return resume.then(load).then(function () { if (!self.paused) start(); });
+    };
+    self.pause = function () {
+      if (self.paused) return;
+      offset = position(); self.paused = true; stopSource();
+    };
+  }
+
   function makeSoundPlayer(doc, options) {
     options = options || {};
     var audioVersion=null;
@@ -256,7 +350,17 @@
     // its origin is already valid before the first game-state message arrives.
     // This lets the sound check at Cast startup fetch its MP3 without waiting
     // for the host's first state broadcast.
-    var queued=[],audio, origin = root.location ? root.location.origin : null, control = doc.getElementById('tv-audio-control'), enabled = !options.localAudio, attempt = 0, controlTimeout=null;
+    // Hosted (HTTPS) Cast receivers play through Web Audio; see WebAudioElement.
+    var sharedAudioContext = null;
+    function newAudio(url) {
+      var Context = root.AudioContext || root.webkitAudioContext;
+      if (root.location && root.location.protocol === 'https:' && Context && root.fetch) {
+        sharedAudioContext = sharedAudioContext || new Context();
+        return new WebAudioElement(sharedAudioContext, url);
+      }
+      return new root.Audio(url);
+    }
+    var queued=[],audio, origin = root.location && root.location.protocol !== 'https:' ? root.location.origin : null, control = doc.getElementById('tv-audio-control'), enabled = !options.localAudio, attempt = 0, controlTimeout=null;
     var anitraMusicUrl='/tv/music/anitra-dance.mp3';
     var catMusicUrl='/tv/music/cat-theme.mp3';
     var desiredMusic=null, activeMusicKey=null, musicCue=null, musicBed=null, musicToken=0, musicTimer=null, musicPaused=false;
@@ -281,10 +385,10 @@
     }
     function startMusicBed(token){
       if(token!==musicToken||!desiredMusic||desiredMusic.mode!=='GUESS_WHO')return;
-      var oldBed=musicBed,base=origin||(root.location&&root.location.origin)||'';musicBed=musicBed||new root.Audio(base+catMusicUrl);musicBed.preload='auto';musicBed.pause();musicBed.currentTime=0;musicBed.volume=0;
+      var oldBed=musicBed,base=origin||(root.location&&root.location.origin)||'';musicBed=musicBed||newAudio(base+catMusicUrl);musicBed.preload='auto';musicBed.pause();musicBed.currentTime=0;musicBed.volume=0;
       musicBed.onerror=function(){if(token===musicToken)report({name:'MediaError',code:musicBed.error&&musicBed.error.code},true);};
       playMusicMedia(musicBed,token);
-      fadeMusic(musicBed,.18,800,token);fadeMusic(musicCue,0,800,token,function(){if(musicCue){musicCue.pause();musicCue.currentTime=0;}});
+      fadeMusic(musicBed,.32,800,token);fadeMusic(musicCue,0,800,token,function(){if(musicCue){musicCue.pause();musicCue.currentTime=0;}});
       if(oldBed&&oldBed!==musicBed)fadeMusic(oldBed,0,400,token,function(){oldBed.pause();oldBed.currentTime=0;});
     }
     function startMusic(request){
@@ -292,16 +396,16 @@
       activeMusicKey=request.key;musicPaused=false;
       var base=origin||(root.location&&root.location.origin)||'';
       if(request.mode==='IMAGE_GUESS_WHO'){
-        musicCue=musicCue||warmedAnitra||new root.Audio(base+anitraMusicUrl);warmedAnitra=null;musicCue.preload='auto';musicCue.pause();musicCue.currentTime=0;musicCue.playbackRate=1;musicCue.volume=0;
+        musicCue=musicCue||warmedAnitra||newAudio(base+anitraMusicUrl);warmedAnitra=null;musicCue.preload='auto';musicCue.pause();musicCue.currentTime=0;musicCue.playbackRate=1;musicCue.volume=0;
         musicCue.onerror=function(){if(token===musicToken)report({name:'MediaError',code:musicCue.error&&musicCue.error.code},true);};
-        playMusicMedia(musicCue,token);fadeMusic(musicCue,.26,650,token);
+        playMusicMedia(musicCue,token);fadeMusic(musicCue,.45,650,token);
         [oldCue,oldBed].forEach(function(player){if(player&&player!==musicCue)fadeMusic(player,0,650,token,function(){player.pause();player.currentTime=0;player.playbackRate=1;});});
         musicTimer=root.setTimeout(function(){if(token===musicToken)fadeMusic(musicCue,0,850,token,function(){musicCue.pause();musicCue.currentTime=0;});},Math.max(0,(Math.max(.85,Number(request.duration)||32)-.85)*1000));
         return;
       }
-      musicCue=musicCue||warmedAnitra||new root.Audio(base+anitraMusicUrl);warmedAnitra=null;musicCue.preload='auto';musicCue.pause();musicCue.currentTime=0;musicCue.playbackRate=1;musicCue.volume=0;
+      musicCue=musicCue||warmedAnitra||newAudio(base+anitraMusicUrl);warmedAnitra=null;musicCue.preload='auto';musicCue.pause();musicCue.currentTime=0;musicCue.playbackRate=1;musicCue.volume=0;
       musicCue.onerror=function(){if(token===musicToken)report({name:'MediaError',code:musicCue.error&&musicCue.error.code},true);};
-      playMusicMedia(musicCue,token);fadeMusic(musicCue,.26,650,token);
+      playMusicMedia(musicCue,token);fadeMusic(musicCue,.45,650,token);
       [oldCue,oldBed].forEach(function(player){if(player&&player!==musicCue){if(request.speedUp)player.playbackRate=1.8;fadeMusic(player,0,request.speedUp?1000:650,token,function(){player.pause();player.currentTime=0;player.playbackRate=1;});}});
       if(request.mode==='GUESS_WHO')musicTimer=root.setTimeout(function(){startMusicBed(token);},4125);
       else musicTimer=root.setTimeout(function(){if(token===musicToken)fadeMusic(musicCue,0,850,token,function(){musicCue.pause();musicCue.currentTime=0;});},Math.max(500,(request.duration-.5)*1000));
@@ -322,8 +426,8 @@
     function primeMusicPlayers() {
       if(!root.Audio || desiredMusic) return;
       var base=origin||(root.location&&root.location.origin)||'';
-      if(!musicCue) { musicCue=warmedAnitra||new root.Audio(base+anitraMusicUrl); warmedAnitra=null; }
-      if(!musicBed) musicBed=new root.Audio(base+catMusicUrl);
+      if(!musicCue) { musicCue=warmedAnitra||newAudio(base+anitraMusicUrl); warmedAnitra=null; }
+      if(!musicBed) musicBed=newAudio(base+catMusicUrl);
       musicAssetOrigin=origin;
       [musicCue,musicBed].forEach(function(player){
         if(!player || !player.paused) return;
@@ -368,7 +472,7 @@
         } catch(_) {buzzerSource=null;}
       }
       var url = origin + '/tv/sounds/' + file + (audioVersion?'?v='+encodeURIComponent(audioVersion):'');
-      if (!audio) audio = new root.Audio(url); else audio.src = url;
+      if (!audio) audio = newAudio(url); else audio.src = url;
       audio.volume = /^game-end/.test(file) ? 0.38 : 0.70;
       audio.preload = 'auto';
       var thisAttempt = ++attempt;
@@ -410,11 +514,15 @@
       setVersion: function(version) { audioVersion=typeof version==='string'?version:null;warmBuzzer(); },
       setOrigin: function (joinUrl) {
         try {
-          var nextOrigin = root.location ? root.location.origin : (joinUrl ? new URL(joinUrl).origin : null);
+          // Hosted on HTTPS (GitHub Pages), the page's own origin has no game audio:
+          // the sound files live on the host phone, whose address arrives in joinUrl.
+          var hosted = root.location && root.location.protocol === 'https:';
+          var nextOrigin = hosted ? (joinUrl ? new URL(joinUrl).origin : origin)
+            : root.location ? root.location.origin : (joinUrl ? new URL(joinUrl).origin : null);
           origin = nextOrigin;
           if (!options.localAudio && musicAssetOrigin !== origin) {
             musicAssetOrigin = origin;
-            warmedAnitra = root.Audio ? new root.Audio(origin + anitraMusicUrl) : null;
+            warmedAnitra = root.Audio ? newAudio(origin + anitraMusicUrl) : null;
             if (warmedAnitra) {
               warmedAnitra.preload = 'auto';
               warmedAnitra.load();
@@ -437,11 +545,11 @@
     var lastBuzzerId = null, soundPlayer = makeSoundPlayer(doc,options);
     var lastPhase = null;
     var allowedMediaOrigin = null;
-    var feedbackTimeout, feedbackQuestion = null;
+    var verdictKey = null, verdicts = {}, lastFloor = null, baseScores = {};
     var lastScene = "";
     var hourglass, topSand, bottomSand, sandStream, timerLabel;
     var lastTimerFlip = -1;
-    var overlayGlass, overlayTop, overlayBottom, overlayStream, overlayLabel, overlayAnswer, overlayName;
+    var floorQuestion, floorName, floorHollow, floorFill, floorReply, floorKey = null, floorCounted = false;
     var displayedQuestionId = null, displayedImageRevealStep = -1, displayedProgressiveImage = false, questionOptions = [], answerSlot, answerText, promptNode, questionLayout, questionDetails;
     var fitKey = '', layoutObserver;
     var scoreKey = '';
@@ -456,7 +564,9 @@
     function clear(element) { while (element.firstChild) element.removeChild(element.firstChild); }
     function text(id, value) { doc.getElementById(id).textContent = value; }
     function choices(parent, items) {
-      var list = node("ul", null, "options");
+      // Letter the cards unless the content already carries its own letters.
+      var lettered = items.length <= 6 && !items.some(function (item) { return /^\s*[A-F]\s*(?:[).:\u2014\u2013-]|$)/i.test(String(item)); });
+      var list = node("ul", null, "options" + (lettered ? " lettered" : "") + (items.length > 8 ? " many" : ""));
       items.forEach(function (item) {
         var option = node('li'); option.appendChild(node('span', item, 'choice-text')); list.appendChild(option);
       });
@@ -493,61 +603,72 @@
         if(countNode)countNode.textContent=count+" indices au total";
       }
       clear(progressiveClueList);
-      parts.forEach(function(clue){progressiveClueList.appendChild(node('span',questionText(clue.replace(/^\d+\.\s*/,'')),'clue-text'));});
-    }
-    // Older TV browsers may not support text-wrap: balance. Find the narrowest
-    // text measure that retains the line count, leaving the surrounding panel fixed.
-    function balanceLegacy(element) {
-      if (root.CSS && root.CSS.supports && root.CSS.supports('text-wrap', 'balance')) return;
-      if (!element || !element.getBoundingClientRect || !element.textContent.trim()) return;
-      element.style.width = '';
-      var bounds = element.getBoundingClientRect(), size = parseFloat(root.getComputedStyle(element).fontSize);
-      if (!bounds.width || bounds.height < size * 1.5) return;
-      var low = bounds.width * .35, high = bounds.width;
-      for (var i = 0; i < 9; i++) {
-        var width = (low + high) / 2; element.style.width = width + 'px';
-        if (element.getBoundingClientRect().height <= bounds.height + 1) high = width; else low = width;
+      // Every clue owns a row from the start, so a new clue never shifts earlier ones.
+      var rows=Math.max(count,parts.length),height=Math.min(100,Math.floor(380/Math.max(1,rows)));
+      for(var i=0;i<rows;i++){
+        var row=i<parts.length?node('span',questionText(parts[i].replace(/^\d+\.\s*/,'')),'clue-text'):node('span',null,'clue-slot');
+        row.style.height=height+'px';progressiveClueList.appendChild(row);
       }
-      element.style.width = Math.min(bounds.width, Math.ceil(high) + 2) + 'px';
     }
+    // Space kept free under the question for an answer that appears later.
+    function answerReserve() {
+      if (questionOptions.length || chronologyLines.length) return 0;
+      return String(questionDetails.className).indexOf('progressive-clues') >= 0 ? 156 : 240;
+    }
+    function shrinkToFit(element, fits) {
+      element.style.fontSize = '';
+      if (fits()) return;
+      var low = 4, high = parseFloat(root.getComputedStyle(element).fontSize);
+      for (var i = 0; i < 10; i++) {
+        var size = (low + high) / 2; element.style.fontSize = size + 'px';
+        if (fits()) low = size; else high = size;
+      }
+      element.style.fontSize = Math.floor(low * 10) / 10 + 'px';
+    }
+    // Layout measurements (client/offset/scroll sizes) ignore the stage scale.
     function fitLayout() {
       if (!questionLayout || !questionDetails || !root.getComputedStyle || !questionLayout.clientWidth) return;
-      var key = JSON.stringify([promptNode.sourcePrompt, answerText.textContent, questionLayout.clientWidth, questionLayout.clientHeight]);
-      if (key === fitKey) return;
-      fitKey = key;
-        var elements = Array.prototype.slice.call(questionDetails.querySelectorAll('h1, .clue-title, .clue-text, .options li, .chronology-line'));
-        // Image buzzer prompts are short and have a reserved row. Scaling them
-        // to fit answer text makes the prompt unexpectedly tiny.
-        if (questionLayout.classList.contains('image-buzzer')) elements = elements.filter(function (element) { return element !== promptNode; });
-      elements.forEach(function (element) { element.style.fontSize = ''; element.style.width = ''; });
-      var sizes = elements.map(function (element) { return parseFloat(root.getComputedStyle(element).fontSize); });
-      function apply(scale) { elements.forEach(function (element, i) { element.style.fontSize = sizes[i] * scale + 'px'; }); }
-      function fits() { return questionDetails.scrollHeight <= questionDetails.clientHeight + 1 && questionDetails.scrollWidth <= questionDetails.clientWidth + 1; }
-      if (!fits()) {
-        var low = 0, high = 1;
-        for (var i = 0; i < 10; i++) { var scale = (low + high) / 2; apply(scale); if (fits()) low = scale; else high = scale; }
-        apply(low);
-      }
-      balanceLegacy(promptNode);
-      Array.prototype.forEach.call(questionDetails.querySelectorAll('.choice-text'), balanceLegacy);
-      if (answerText.textContent) {
-        var style = root.getComputedStyle(answerSlot);
-        var height = answerSlot.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom);
-        var width = answerSlot.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
-        var base = parseFloat(style.fontSize);
-        answerText.style.fontSize = base + 'px'; answerText.style.width = '';
-        function answerFits() { return answerText.scrollHeight <= height + 1 && answerText.scrollWidth <= width + 1; }
-        if (!answerFits()) {
-          var small = 1, large = base;
-          for (var j = 0; j < 10; j++) {
-            var font = (small + large) / 2; answerText.style.fontSize = font + 'px';
-            if (answerFits()) small = font; else large = font;
-          }
-          answerText.style.fontSize = Math.floor(small * 10) / 10 + 'px';
+      var key = JSON.stringify([promptNode.sourcePrompt, questionLayout.clientWidth, questionLayout.clientHeight]);
+      if (key !== fitKey) {
+        fitKey = key;
+        var reserve = answerReserve(), available = questionLayout.clientHeight;
+        var elements = Array.prototype.slice.call(questionDetails.querySelectorAll('h1, .options li, .chronology-line'));
+        elements.forEach(function (element) { element.style.fontSize = ''; });
+        questionDetails.style.marginBottom = '';
+        var sizes = elements.map(function (element) { return parseFloat(root.getComputedStyle(element).fontSize); });
+        var apply = function (scale) { elements.forEach(function (element, i) { element.style.fontSize = sizes[i] * scale + 'px'; }); };
+        var fits = function () {
+          return questionDetails.offsetHeight <= available - reserve && questionDetails.scrollWidth <= questionDetails.clientWidth + 1 &&
+            elements.every(function (element) { return element.className.indexOf('chronology-line') < 0 || element.scrollHeight <= element.clientHeight + 1; });
+        };
+        if (!fits()) {
+          var low = 0, high = 1;
+          for (var i = 0; i < 10; i++) { var scale = (low + high) / 2; apply(scale); if (fits()) low = scale; else high = scale; }
+          apply(low);
         }
-        balanceLegacy(answerText);
+        // Short questions are centred. Long ones start higher, so the answer still fits below.
+        var excess = 2 * reserve + questionDetails.offsetHeight - available;
+        if (excess > 0) questionDetails.style.marginBottom = excess + 'px';
       }
+      Array.prototype.forEach.call(questionDetails.querySelectorAll('.clue-list .clue-text'), function (row) {
+        shrinkToFit(row, function () { return row.scrollHeight <= row.clientHeight + 1; });
+      });
+      if (answerText.textContent) shrinkToFit(answerText, function () {
+        return answerText.offsetHeight <= answerSlot.clientHeight + 1 && answerText.scrollWidth <= answerText.clientWidth + 1;
+      });
     }
+    function fitStage() {
+      var stage = doc.getElementById('stage');
+      // TV browsers can widen innerWidth to fit the unscaled 1920 px stage; the root element
+      // keeps the size of the screen.
+      var page = doc.documentElement;
+      var width = page && page.clientWidth || root.innerWidth, height = page && page.clientHeight || root.innerHeight;
+      if (!stage || !stage.style || !width || !height) return;
+      var scale = Math.min(width / 1920, height / 1080);
+      stage.style.transform = 'translate(' + (width - 1920 * scale) / 2 + 'px,' + (height - 1080 * scale) / 2 + 'px) scale(' + scale + ')';
+    }
+    fitStage();
+    if (root.addEventListener) root.addEventListener('resize', fitStage);
     if (root.addEventListener) root.addEventListener('resize', function () { fitKey = ''; fitLayout(); });
     function revealChronology(answer) {
       if (chronologyRevealed) return true;
@@ -582,6 +703,35 @@
       });
       return true;
     }
+    function shapeVisual(wrapper, image) {
+      if (!image.naturalWidth || !image.naturalHeight) return;
+      var ratio = image.naturalWidth / image.naturalHeight, width = Math.min(1100, 866 * ratio);
+      wrapper.style.width = width + 'px'; wrapper.style.height = width / ratio + 'px';
+    }
+    function addTarget(wrapper, t) {
+      if (!t) return;
+      var circle = t.type && t.type.indexOf("CenterRadius") >= 0;
+      var left = circle ? t.xRatio - t.maxDistanceRatio : t.minXRatio;
+      var top = circle ? t.yRatio - t.maxDistanceRatio : t.minYRatio;
+      var width = circle ? t.maxDistanceRatio * 2 : t.maxXRatio - t.minXRatio;
+      var height = circle ? t.maxDistanceRatio * 2 : t.maxYRatio - t.minYRatio;
+      if (![left, top, width, height].every(Number.isFinite)) return;
+      var target = node("div", null, "target" + (circle ? " circle" : ""));
+      target.style.left = left * 100 + "%";
+      target.style.top = top * 100 + "%";
+      target.style.width = width * 100 + "%";
+      target.style.height = height * 100 + "%";
+      wrapper.appendChild(target);
+    }
+    // The question's picture is kept at the reveal, so the solution is marked on it in place.
+    function revealOnPicture(question) {
+      var wrapper = questionLayout && questionLayout.querySelector && questionLayout.querySelector(".visual");
+      if (!wrapper) return;
+      if (!wrapper.querySelector(".target")) addTarget(wrapper, question.mapTarget);
+      Array.prototype.forEach.call(wrapper.querySelectorAll(".map-choice"), function (marker) {
+        if (marker.textContent === question.answer) marker.className = "map-choice correct";
+      });
+    }
     function visual(parent, question, reveal, state) {
       var url = safeImageUrl(question.imageUrl,root.location,allowedMediaOrigin);
       if (!url) {
@@ -605,26 +755,180 @@
       image.src = url;
       image.alt = "Question illustration";
       image.onerror = function () { wrapper.textContent = "Image unavailable"; };
-      image.onload = function () { applyImageReveal(wrapper, image, question, reveal, state); };
+      image.onload = function () { shapeVisual(wrapper, image); applyImageReveal(wrapper, image, question, reveal, state); };
       wrapper.appendChild(image);
-      var t = reveal && question.mapTarget;
-      if (t) {
-        var circle = t.type && t.type.indexOf("CenterRadius") >= 0;
-        var left = circle ? t.xRatio - t.maxDistanceRatio : t.minXRatio;
-        var top = circle ? t.yRatio - t.maxDistanceRatio : t.minYRatio;
-        var width = circle ? t.maxDistanceRatio * 2 : t.maxXRatio - t.minXRatio;
-        var height = circle ? t.maxDistanceRatio * 2 : t.maxYRatio - t.minYRatio;
-        if ([left, top, width, height].every(Number.isFinite)) {
-          var target = node("div", null, "target" + (circle ? " circle" : ""));
-          target.style.left = left * 100 + "%";
-          target.style.top = top * 100 + "%";
-          target.style.width = width * 100 + "%";
-          target.style.height = height * 100 + "%";
-          wrapper.appendChild(target);
+      if (reveal) addTarget(wrapper, question.mapTarget);
+      parent.appendChild(wrapper);
+      if (image.complete && image.naturalWidth) { shapeVisual(wrapper, image); applyImageReveal(wrapper, image, question, reveal, state); }
+    }
+    // A team has the floor: its name on top, and one slot below that holds
+    // "À vous !" and then, in the same place, the team's answer and verdict.
+    function renderFloor(state, onFloor, reviewing, counting) {
+      var overlay = doc.getElementById("answer-overlay");
+      if (!floorName) {
+        floorQuestion = node("div", null, "floor-question"); overlay.appendChild(floorQuestion);
+        var holder = node("div", null, "floor-name"); floorName = node("div", null, "drain");
+        floorHollow = node("span", null, "drain-hollow"); floorFill = node("span", null, "drain-fill");
+        floorName.appendChild(floorHollow); floorName.appendChild(floorFill); holder.appendChild(floorName); overlay.appendChild(holder);
+        floorReply = node("div", null, "floor-reply"); overlay.appendChild(floorReply);
+      }
+      overlay.style.display = onFloor ? "flex" : "none";
+      overlay.className = reviewing && state.submittedAnswerResult != null ? (state.submittedAnswerResult ? "review-correct" : "review-incorrect") : "";
+      if (!onFloor) {
+        floorKey = null; floorCounted = false;
+        floorQuestion.textContent = ""; floorHollow.textContent = ""; floorFill.textContent = ""; clear(floorReply);
+        return;
+      }
+      var name = state.answeringTeam || "";
+      var key = state.roomId + '/' + (state.question && state.question.id || state.round) + '/' + name;
+      var fresh = key !== floorKey;
+      // A buzzer round hides its question while a team answers, so nobody keeps pounding the buzzer.
+      var hideQuestion = !reviewing && state.question && state.question.answerMode === "BUZZER";
+      floorQuestion.textContent = state.question && !hideQuestion ? questionText(String(state.question.prompt || '').split('\n')[0]) : "";
+      if (fresh) {
+        floorKey = key; floorCounted = false;
+        floorHollow.textContent = name; floorFill.textContent = name;
+        floorFill.style.transition = "none"; setDrain(0);
+        floorName.style.fontSize = "";
+        if (floorName.offsetWidth && root.getComputedStyle) {
+          var size = parseFloat(root.getComputedStyle(floorName).fontSize);
+          while (floorName.scrollWidth > 1700 && size > 60) { size -= 6; floorName.style.fontSize = size + "px"; }
+        }
+        void floorFill.offsetWidth;
+        floorFill.style.transition = "";
+      }
+      // The name drains over the answer time and keeps its level once the answer shows.
+      if (!reviewing) {
+        var total = Math.max(1, state.answerTimeSeconds || 10);
+        if (counting) {
+          floorCounted = true;
+          var left = state.answerSecondsRemaining;
+          // Aim one second ahead: the one-second CSS transition then tracks the clock.
+          if (!state.timerPaused && left < total) left = Math.max(0, left - 1);
+          setDrain(Math.max(0, Math.min(1, 1 - left / total)));
+        } else if (floorCounted) setDrain(1);
+      }
+      var replyKind = reviewing ? "said" : "yours", reply = floorReply.firstChild;
+      var replyText = reviewing ? state.submittedAnswer : "À vous !";
+      if (fresh || !reply || reply.className !== replyKind || reply.textContent !== replyText) {
+        clear(floorReply); reply = node("div", replyText, replyKind); floorReply.appendChild(reply);
+        if (reviewing && reply.clientHeight && root.getComputedStyle) {
+          shrinkToFit(reply, function () { return reply.scrollHeight <= reply.clientHeight + 1 && reply.scrollWidth <= reply.clientWidth + 1; });
         }
       }
-      parent.appendChild(wrapper);
-      if (image.complete && image.naturalWidth) applyImageReveal(wrapper, image, question, reveal, state);
+    }
+    function setDrain(level) {
+      // The glyphs occupy roughly 16%-96% of the line box.
+      floorFill.style.clipPath = "inset(" + (level <= 0 ? 0 : level >= 1 ? 100 : 16 + level * 80) + "% 0 0 0)";
+    }
+    // Teams keep their place along the bottom; only values and colours change.
+    // Category intro: subject, title, then one line of facts in a single style.
+    function introduceCategory(state, info, scene) {
+      var parts = info.titleParts;
+      if (parts.length > 1) scene.appendChild(node("p", parts[0], "intro-subject"));
+      var title = node("h1", parts.slice(parts.length > 1 ? 1 : 0).join(" \u00b7 "), "intro-title");
+      scene.appendChild(title);
+      var count = state.categoryQuestionCount || 0;
+      var format = state.pictureReveal ? "L\u2019image se d\u00e9voile peu \u00e0 peu"
+        : info.types.length === 1 && info.types[0] === "Qui suis-je ?" ? "Des indices un \u00e0 un" : info.types.join(" \u00b7 ");
+      var answering = state.pictureReveal || state.categoryAnswerMode === "BUZZER" ? "Au buzzer"
+        : state.categoryAnswerMode === "WRITTEN" ? "R\u00e9ponses \u00e9crites" : "Sur votre t\u00e9l\u00e9phone";
+      var facts = node("div", null, "intro-facts");
+      [count + (count === 1 ? " question" : " questions"), format, answering].forEach(function (fact) {
+        if (fact) facts.appendChild(node("span", fact));
+      });
+      scene.appendChild(facts);
+      if (root.getComputedStyle && title.clientWidth) {
+        shrinkToFit(title, function () { return title.offsetHeight <= 440 && title.scrollWidth <= title.clientWidth + 1; });
+        shrinkToFit(facts, function () { return facts.scrollWidth <= facts.clientWidth + 1; });
+      }
+    }
+    // Final standings: heading, result and rows keep their places whatever the outcome.
+    function showStandings(state, ranked, scene) {
+      scene.appendChild(node("p", "Classement final", "final-title"));
+      var best = Math.max.apply(null, state.teams.map(function (team) { return team.score; }));
+      var winners = best > 0 ? state.teams.filter(function (team) { return team.score === best; }) : [];
+      var headline = node("p", null, "winner-line" + (winners.length ? "" : " no-winner"));
+      var words = node("span", !winners.length ? "Aucun point cette fois" : winners.length === 1 ? "Victoire\u00a0: " + winners[0].name
+        : winners.length === 2 ? "\u00c9galit\u00e9 en t\u00eate\u00a0!" : "\u00c9galit\u00e9 \u00e0 " + winners.length + "\u00a0!");
+      headline.appendChild(words); scene.appendChild(headline);
+      var two = ranked.length > 5, rows = two ? Math.ceil(ranked.length / 2) : ranked.length;
+      var board = node("div", null, "final-podium" + (two ? " two" : ""));
+      board.style.gridAutoRows = Math.min(two ? 90 : 96, Math.floor((710 - 14 * (rows - 1)) / Math.max(1, rows))) + "px";
+      if (two) { board.style.gridTemplateRows = "repeat(" + rows + "," + board.style.gridAutoRows + ")"; board.style.gridAutoFlow = "column"; }
+      ranked.forEach(function (team) {
+        var rank = 1 + ranked.filter(function (other) { return other.score > team.score; }).length;
+        var line = node("p", null, "podium-line" + (winners.length && rank === 1 ? " win" : ""));
+        var colorIndex = Number.isFinite(team.colorIndex) ? team.colorIndex : state.teams.indexOf(team);
+        line.style.backgroundColor = teamColour(colorIndex);
+        line.appendChild(node("span", winners.length ? rank : "\u2013", "podium-rank"));
+        line.appendChild(node("span", team.name, "podium-name"));
+        line.appendChild(node("span", team.score, "podium-score"));
+        board.appendChild(line);
+      });
+      scene.appendChild(board);
+      if (root.getComputedStyle && headline.clientWidth) shrinkToFit(headline, function () { return words.offsetWidth <= 1760; });
+    }
+    function teamColour(colorIndex) { return "hsl(" + (colorIndex * 137.508 + 205) % 360 + ",38%,24%)"; }
+    function renderScores(state, onFloor) {
+      var scores = doc.getElementById("scores");
+      var count = state.teams.length;
+      scores.className = (count > 8 ? "n8 many" : count > 6 ? "n8" : count > 4 ? "n6" : "") + (onFloor ? " focus" : "");
+      var nextScoreKey = JSON.stringify([state.teams, state.answeringTeam, state.phase, verdictKey, verdicts, state.pot || 0, state.hostless || false]);
+      if (nextScoreKey === scoreKey) return;
+      scoreKey = nextScoreKey;
+      clear(scores); scores.style.display = "";
+      var resultPhase = ['QUESTION_ACTIVE','ANSWER_REVIEW','REVEAL_ANSWER','ROUND_SUMMARY'].indexOf(state.phase) >= 0;
+      // The pot holds penalties and lost wagers for the next correct answer; its tile always takes the same place.
+      if (state.phase !== 'LOBBY') {
+        var pot = node("div", null, "pot");
+        pot.appendChild(node("span", "Cagnotte", "pot-label"));
+        pot.appendChild(node("b", state.pot || 0, "pot-value"));
+        scores.appendChild(pot);
+      }
+      state.teams.forEach(function (team, index) {
+        if (resultPhase && baseScores[team.name] == null) baseScores[team.name] = team.score;
+        var total = resultPhase ? team.score - baseScores[team.name] : 0;
+        // The stake's outcome and the pot share are shown on their own; what is left is the question's reward.
+        var gain = resultPhase ? total - (team.wagerApplied || 0) - (team.potShare || 0) : 0;
+        var result = team.answerResult;
+        if (result == null && state.phase !== 'QUESTION_ACTIVE' && team.correct === true) result = true;
+        if (result == null && verdicts[team.name] != null) result = verdicts[team.name];
+        if (result == null && total !== 0) result = total > 0;
+        if (!resultPhase) result = null;
+        var floor = state.answeringTeam === team.name;
+        var card = node("div", null, "team" + (floor ? " answering-team" : "") + (result === true ? " correct-team" : result === false ? " incorrect-team" : ""));
+        var colorIndex = Number.isFinite(team.colorIndex) ? team.colorIndex : index;
+        if (result == null && !floor) card.style.backgroundColor = teamColour(colorIndex);
+        var rank = 1 + state.teams.filter(function (other) { return other.score > team.score; }).length;
+        card.appendChild(node("span", team.name, "team-name"));
+        var box = node("span", null, "scorebox"); box.appendChild(node("b", team.score, "score"));
+        if (gain !== 0) box.appendChild(node("i", gain > 0 ? "+" + gain : "−" + -gain, "gain" + (gain < 0 ? " negative" : "")));
+        if (resultPhase && team.potShare > 0) box.appendChild(node("i", "+" + team.potShare + " cagnotte", "gain pot-gain"));
+        card.appendChild(box);
+        card.appendChild(node("span", rank, "rank" + (rank === 1 && team.score > 0 ? " lead" : "")));
+        if (team.quit) card.appendChild(node("small", "A quitté"));
+        else if (team.connected === false) card.appendChild(node("small", "Hors ligne"));
+        // Above the tile, nearest first: the stake and its outcome, the vote cast, then the typed answers.
+        var above = node("div", null, "above"), aboveCount = 0;
+        if (resultPhase && team.wager > 0) {
+          var won = team.wagerDelta;
+          aboveCount++;
+          above.appendChild(node("span", won == null ? "Mise " + team.wager : (won > 0 ? "+" : "−") + Math.abs(won) + " mise",
+            "wager-badge" + (won == null ? "" : won > 0 ? " win" : " loss")));
+        }
+        if (team.vote != null) aboveCount++;
+        if (team.vote != null) above.appendChild(node("span", team.vote ? "Approuvé" : "Refusé", "vote-banner " + (team.vote ? "yes" : "no")));
+        (team.attempts || []).slice(-2).reverse().forEach(function (attempt) {
+          aboveCount++;
+          above.appendChild(node("span", (attempt.correct ? "✓ " : "✗ ") + attempt.text, "attempt " + (attempt.correct ? "yes" : "no")));
+        });
+        if (!(team.attempts || []).length && team.typed) { aboveCount++; above.appendChild(node("span", "« " + team.typed + " »", "attempt")); }
+        if (aboveCount) card.appendChild(above);
+        if (state.hostless && team.ready && !team.quit) card.className += " ready";
+        if (team.quit) card.style.opacity = ".45";
+        scores.appendChild(card);
+      });
     }
     function render(state) {
       // A new room ends the previous room's audio session. Stop it before
@@ -641,7 +945,10 @@
       if(state.answerSecondsRemaining!=null)musicMode=null;
       var musicKey=musicMode==='GUESS_WHO' || musicMode==='IMAGE_GUESS_WHO' || musicMode
         ? state.roomId+'/'+(state.question&&state.question.id||state.round)+'/thinking' : null;
-      soundPlayer.setMusic(musicMode?{mode:musicMode,key:musicKey,paused:!!state.timerPaused,duration:state.secondsPerFlip||32,speedUp:!!state.speedUpMusicForClueTransition}:null);
+      // Text-clue "Qui suis-je ?" restarts its soundtrack at every clue: the intro and bed last about
+      // 14 s, so a key per question left clues 2+ silent. The deferral key above stays per question.
+      var soundtrackKey=musicKey&&musicMode==='GUESS_WHO'?musicKey+'/clue-'+(Number(state.flip)||0):musicKey;
+      soundPlayer.setMusic(musicMode?{mode:musicMode,key:soundtrackKey,paused:!!state.timerPaused,duration:state.secondsPerFlip||32,speedUp:!!state.speedUpMusicForClueTransition}:null);
       if(musicKey && pendingMusicKey===musicKey && pendingMusicTimer){pendingMusicState=state;return;}
       if(musicKey && musicKey!==revealedMusicKey){
         pendingMusicKey=musicKey;pendingMusicState=state;
@@ -650,12 +957,11 @@
         return;
       }
       if(!musicKey){if(pendingMusicTimer)root.clearTimeout(pendingMusicTimer);pendingMusicTimer=null;pendingMusicKey=null;pendingMusicState=null;revealedMusicKey=null;}
-      var feedback = doc.getElementById('answer-feedback');
-      var feedbackKey = state.roomId + '/' + (state.question && state.question.id || state.round);
-      if (lastSoundRoom !== state.roomId || feedbackQuestion !== feedbackKey || lastPhase !== state.phase && ['QUESTION_ACTIVE','ANSWER_REVIEW','REVEAL_ANSWER','ROUND_SUMMARY'].indexOf(state.phase)<0) {
-        if (feedbackTimeout) root.clearTimeout(feedbackTimeout);
-        feedback.style.display = 'none';
-        feedbackQuestion = feedbackKey;
+      var questionKey = state.roomId + '/' + (state.question && state.question.id || state.round);
+      var inQuestion = ['QUESTION_ACTIVE','ANSWER_REVIEW','REVEAL_ANSWER','ROUND_SUMMARY'].indexOf(state.phase) >= 0;
+      if (verdictKey !== questionKey || !inQuestion) {
+        verdictKey = inQuestion ? questionKey : null; verdicts = {}; lastFloor = null; baseScores = {};
+        if (inQuestion) state.teams.forEach(function (team) { baseScores[team.name] = team.score; });
       }
       var sameSoundRoom = lastSoundRoom === state.roomId;
       if (!sameSoundRoom) { lastSoundRoom = state.roomId; lastSoundId = state.answerSoundId || 0; lastBuzzerId = state.buzzerSoundId || 0; }
@@ -667,14 +973,8 @@
       // Buzzer audio is local to the player who presses; televisions stay silent.
       lastBuzzerId = Math.max(lastBuzzerId || 0,state.buzzerSoundId || 0);
       if ((state.answerSoundId || 0) > lastSoundId && ["good","bad"].indexOf(state.answerSound) >= 0) {
-        if (feedbackTimeout) root.clearTimeout(feedbackTimeout);
-        clear(feedback);
-        var mark = node('span', null, 'brush-mark');
-        feedback.appendChild(mark);
-        feedback.className = 'answer-feedback ' + state.answerSound;
-        feedback.setAttribute('aria-label', state.answerSound === 'good' ? 'Bonne réponse' : 'Mauvaise réponse');
-        feedback.style.display = 'flex';
-        feedbackTimeout = root.setTimeout(function () { feedback.style.display = 'none'; }, 2200);
+        var judged = state.answeringTeam || lastFloor;
+        if (judged && inQuestion) verdicts[judged] = state.answerSound === 'good';
         try {
           var classicalClip=state.answerSound==='good'?'aria-correct.mp3':'variation15-incorrect.mp3';
           if(state.answerSoundClip===classicalClip || state.answerSoundClip===classicalClip.replace(/\.mp3$/,'.wav')) soundPlayer.playSequence([classicalClip]);
@@ -685,6 +985,7 @@
         } catch (_) {}
       }
       lastSoundId = state.answerSoundId || 0;
+      if (state.answeringTeam) lastFloor = state.answeringTeam;
       var categoryInfo = categoryPresentation(state);
       text("category", state.phase === "SUBJECT_VOTING" ? "Choix des catégories" : state.category ? categoryInfo.titleParts.join(" · ") : "Salon");
       text("round", state.phase === "LOBBY" ? "" : state.phase === "SUBJECT_VOTING" ?
@@ -714,57 +1015,26 @@
       var timerFlip = state.flip;
       if (timerFlip !== lastTimerFlip) { hourglass.className = "hourglass " + (Number(state.flip) % 2 ? "turn-odd" : "turn-even"); lastTimerFlip = timerFlip; }
       timerLabel.textContent = !active ? "" : state.questionReading ? state.playersReadyReading ?
-        'Prêts : '+state.readyCount+'/'+state.connectedCount : "Lecture · réponses fermées" :
-        (state.pointsCountdown?'':seconds + " s · ") + state.points + " pts" + (state.timerPaused || answering ? " · Pause" : "");
-      text("answering", state.phase==='ANSWER_REVIEW'?(state.answeringTeam?state.answeringTeam+' · Validation':'L’hôte valide les réponses écrites…'):active && state.answeringTeam ? state.answeringTeam + " À LA PAROLE" : "");
-      var freeAnswer=state.question && ['BUZZER','WRITTEN'].indexOf(state.question.answerMode)>=0 || ['BUZZER','WRITTEN'].indexOf(state.categoryAnswerMode)>=0 || state.answeringTeam;
-      doc.getElementById('answering').className=freeAnswer?'':'compact-status';
-      var overlay = doc.getElementById("answer-overlay");
-      if (!overlayGlass) {
-        overlayName = node("div", null, "selected-player-name"); overlay.appendChild(overlayName);
-        overlayGlass = node("div", null, "hourglass answer-hourglass");
-        var vessel = node("div", null, "hourglass-vessel");
-        overlayTop = node("div", null, "sand-upper"); overlayBottom = node("div", null, "sand-lower");
-        overlayStream = node("div", null, "sand-stream");
-        vessel.appendChild(overlayTop); vessel.appendChild(overlayBottom); vessel.appendChild(overlayStream);
-        overlayGlass.appendChild(vessel); overlay.appendChild(overlayGlass);
-        overlayLabel = node("div", null, "answer-countdown"); overlay.appendChild(overlayLabel);
-        overlayAnswer = node("div", null, "submitted-answer"); overlay.appendChild(overlayAnswer);
-      }
-      var reviewing=state.phase==='ANSWER_REVIEW' && typeof state.submittedAnswer==='string';
-      overlay.style.display = answering || reviewing ? "flex" : "none";
-      doc.getElementById("scene").style.visibility=answering || reviewing ? "hidden" : "";
-      overlayGlass.style.display=answering?"":"none";
-      overlayAnswer.style.display=reviewing?"":"none";
-      overlayAnswer.textContent=reviewing?"Réponse : "+state.submittedAnswer:"";
-      overlayName.textContent=answering || reviewing ? state.answeringTeam || "" : "";
-      overlay.className=reviewing && state.submittedAnswerResult!=null ? (state.submittedAnswerResult?"review-correct":"review-incorrect") : "";
-      if(reviewing) text("answering",state.submittedAnswerResult===true?"Réponse acceptée":state.submittedAnswerResult===false?"Réponse refusée":"Validation de l’hôte");
-      else if(answering) text("answering","À LA PAROLE");
-      var answerFraction = Math.max(0, Math.min(1, (state.answerSecondsRemaining || 0) / Math.max(1, state.answerTimeSeconds || 10)));
-      overlayTop.style.height = (answerFraction * 42) + "%"; overlayBottom.style.height = ((1 - answerFraction) * 42) + "%";
-      overlayStream.style.display = answerFraction > 0 && !state.timerPaused ? "" : "none";
-      overlayLabel.textContent = answering ? state.answerSecondsRemaining + " s" : "";
+        'Prêts : '+state.readyCount+'/'+state.connectedCount : "Lecture · réponses fermées" : String(state.points);
+      timerLabel.className = "timer-label" + (active && state.questionReading ? " note" : "");
+      var reviewing = state.phase === 'ANSWER_REVIEW' && typeof state.submittedAnswer === 'string';
+      var onFloor = reviewing || active && !!state.answeringTeam;
+      renderFloor(state, onFloor, reviewing, answering);
+      var gateWait = ['REVEAL_ANSWER','WAGER_RESULTS','ROUND_SUMMARY'].indexOf(state.phase) >= 0;
+      var hostlessNote = !state.hostless ? null : state.pausedBy ? '⏸ Partie en pause · ' + state.pausedBy : state.contestText ? state.contestText :
+        state.phase === 'ANSWER_REVIEW' ? 'Correction des réponses…' : gateWait ? 'Prêts pour la suite : ' + state.readyCount + '/' + state.connectedCount : null;
+      text("answering", hostlessNote ? hostlessNote : state.phase === 'ANSWER_REVIEW' && !reviewing ?
+        (state.answeringTeam ? state.answeringTeam + ' · Validation' : 'L’hôte valide les réponses écrites…') : "");
+      doc.getElementById("answering").className = hostlessNote ? "hostless-note" : "";
+      doc.getElementById("scene").style.visibility = onFloor ? "hidden" : "";
+      timer.style.visibility = onFloor ? "hidden" : "";
+      renderScores(state, onFloor);
+      var stage = doc.getElementById("stage");
+      var showsPicture = inQuestion && !onFloor && state.question &&
+        (safeImageUrl(state.question.imageUrl, root.location, allowedMediaOrigin) || state.question.mapOptions && state.question.mapOptions.length);
+      stage.className = state.phase === "LOBBY" ? "lobby" : state.phase === "GAME_ENDED" ? "final" :
+        state.phase === "CATEGORY_INTRO" ? "intro bare" : state.phase === "WAGER_OPEN" ? "intro" : showsPicture ? "picture" : "";
       var ranked = state.teams.slice().sort(function (a, b) { return b.score - a.score; });
-      var nextScoreKey = JSON.stringify([ranked, state.answeringTeam, state.phase]);
-      if (nextScoreKey !== scoreKey) {
-        scoreKey = nextScoreKey;
-        var scores = doc.getElementById("scores"); clear(scores); scores.style.display = "";
-        ranked.forEach(function (team) {
-          var resultPhase = ['QUESTION_ACTIVE','ANSWER_REVIEW','REVEAL_ANSWER','ROUND_SUMMARY'].indexOf(state.phase) >= 0;
-          var result = team.answerResult;
-          if (result == null && state.phase !== 'QUESTION_ACTIVE' && team.correct === true) result = true;
-          var card = node("div", null, "team" + (state.phase === "GAME_ENDED" ? " podium-" + Math.min(4, 1 + ranked.filter(function (other) { return other.score > team.score; }).length) : "") + (state.answeringTeam === team.name ? " answering-team" : "") + (resultPhase && result === true ? " correct-team" : resultPhase && result === false ? " incorrect-team" : ""));
-          var colorIndex=Number.isFinite(team.colorIndex)?team.colorIndex:state.teams.indexOf(team);
-          var hue=(colorIndex*137.508+205)%360;
-          card.style.borderLeft='6px solid hsl('+hue+',65%,60%)';
-          if(!resultPhase || result==null) if(state.phase!=='GAME_ENDED' && state.answeringTeam!==team.name) card.style.backgroundColor='hsl('+hue+',38%,26%)';
-          var rank = 1 + ranked.filter(function (other) { return other.score > team.score; }).length;
-          card.appendChild(node("span", rank + ". " + team.name)); card.appendChild(node("b", team.score + " pts"));
-          if (team.connected === false) card.appendChild(node("small", "Hors ligne"));
-          scores.appendChild(card);
-        });
-      }
       // Timer ticks must not reload images or reset the scene's scroll position.
       var isQuestion = ["QUESTION_ACTIVE", "ANSWER_REVIEW", "REVEAL_ANSWER", "ROUND_SUMMARY"].indexOf(state.phase) >= 0;
       var qid = state.question && (state.question.id || state.question.imageUrl || "legacy-question");
@@ -778,6 +1048,7 @@
           if (originalImage) originalImage.hidden = false;
           displayedImageRevealStep = Math.max(0, Number(state.question.imageRevealSteps) - 1);
         }
+        revealOnPicture(state.question);
         var correct = state.question.answer;
         if (revealChronology(correct)) { fitLayout(); return; }
         if (questionOptions.length && (Number.isInteger(state.question.correctOptionIndex) || questionOptions.some(function (option) { return option.textContent === correct; }))) {
@@ -806,13 +1077,13 @@
         return;
       }
       var sceneKey = isQuestion ? JSON.stringify([state.roomId, qid, state.question.prompt, state.question.imageUrl]) :
-        JSON.stringify([state.roomId, state.phase, state.category, state.categoryQuestionTypes, state.categoryAnswerMode, state.categoryQuestionCount, state.categories, state.subjectVote, state.picker, state.wagerResults, state.joinUrl, state.joinQrUrl, state.phase === "LOBBY" ? state.teams.length : null]);
+        JSON.stringify([state.roomId, state.phase, state.category, state.categoryQuestionTypes, state.categoryAnswerMode, state.categoryQuestionCount, state.categories, state.subjectVote, state.picker, state.wagerResults, state.joinUrl, state.joinQrUrl, state.pictureReveal, state.phase === "LOBBY" ? state.teams.length : state.phase === "GAME_ENDED" ? state.teams.map(function (team) { return [team.name, team.score]; }) : null]);
       if (sceneKey === lastScene) return;
       lastScene = sceneKey;
       var scene = doc.getElementById("scene");
       if (scene.querySelectorAll) Array.prototype.forEach.call(scene.querySelectorAll("canvas.progressive-image"), stopImageReveal);
       clear(scene);
-      scene.className = state.phase === "WAGER_RESULTS" ? "wager-results-scene" : state.phase === "CATEGORY_INTRO" ? "category-intro-scene" : state.phase === "WAGER_OPEN" ? "wager-open-scene" : "";
+      scene.className = state.phase === "WAGER_RESULTS" ? "wager-results-scene" : state.phase === "CATEGORY_INTRO" ? "category-intro-scene" : state.phase === "WAGER_OPEN" ? "wager-open-scene" : state.phase === "GAME_ENDED" ? "final-scene" : isQuestion ? "question-scene" : "";
       var categoryHash = Array.from(state.category || '').reduce(function (hash, character) { return (hash * 31 + character.charCodeAt(0)) | 0; }, 0);
       var categoryHue = ((categoryHash % 360) + 360) % 360;
       scene.style.background = ['CATEGORY_INTRO','WAGER_OPEN'].indexOf(state.phase) >= 0 ? 'linear-gradient(135deg,hsl(' + categoryHue + ',52%,25%),hsl(' + ((categoryHue + 35) % 360) + ',45%,13%))' : '';
@@ -848,7 +1119,7 @@
           break;
         case "WAGER_RESULTS":
           scene.appendChild(node("h1", "Résultats des mises"));
-          var wagerGrid = node("div", null, "wager-grid");
+          var wagerGrid = node("div", null, "wager-grid" + ((state.wagerResults || []).length > 5 ? " two" : ""));
           (state.wagerResults || []).slice().sort(function (a, b) { return b.delta - a.delta; }).forEach(function (result) {
             wagerGrid.appendChild(node("p", result.teamName + " · Mise : " + result.amount + " · " +
               (result.amount === 0 ? "Aucune mise" : result.correct ? "Gagnée" : "Perdue") + " · " +
@@ -866,18 +1137,17 @@
           }
           scene.appendChild(node("p", "Même Wi-Fi que l’hôte · Scannez et jouez"));
           if (state.joinUrl) scene.appendChild(node("p", state.joinUrl, "join-url"));
-          scene.appendChild(node("p", state.teams.length + (state.teams.length === 1 ? " équipe prête" : " équipes prêtes")));
+          if (state.hostless) {
+            scene.appendChild(node("p", "Équipes : " + state.teams.length + " / " + state.teamSlots + " · Prêtes : " +
+              state.teams.filter(function (team) { return team.ready; }).length + "/" + state.teams.length));
+          } else scene.appendChild(node("p", state.teams.length + (state.teams.length === 1 ? " équipe prête" : " équipes prêtes")));
           break;
         case "CATEGORY_SELECT":
           scene.appendChild(node("h1", (state.picker || "Le joueur en tête") + " choisit une catégorie"));
           choices(scene, state.categories);
           break;
         case "CATEGORY_INTRO":
-          categoryHeading();
-          scene.appendChild(node("p", (state.categoryQuestionCount || 0) + " questions", "category-count"));
-          if (categoryInfo.types.length) scene.appendChild(node("p", categoryInfo.types.join(" · "), "category-types"));
-          scene.appendChild(node("p", categoryInfo.mode, "category-mode"));
-          if (state.clueCount > 0) scene.appendChild(node("p", state.clueCount + " indices pour cette question", "clue-count"));
+          introduceCategory(state, categoryInfo, scene);
           break;
         case "QUESTION_ACTIVE":
         case "ANSWER_REVIEW":
@@ -902,6 +1172,7 @@
             if (chronology) {
               details.className += ' chronology-details';
               var eventList = node('div', null, 'chronology-events');
+              eventList.style.gridAutoRows = Math.min(120, Math.floor(500 / events.length)) + 'px';
               events.forEach(function (event) {
                 var line = node('div', event.replace(/^\s*•\s*/, ''), 'chronology-line');
                 chronologyLines.push(line); eventList.appendChild(line);
@@ -918,6 +1189,7 @@
                 option.className = (Number.isInteger(question.correctOptionIndex) ? index === question.correctOptionIndex : option.textContent === question.answer) ? "correct-choice" : "wrong-choice";
               });
             }
+            if (question.options.length || chronology) details.className += " overlaid-answer";
             answerSlot = node("p", null, "answer answer-slot");
             answerText = node("span", null, "answer-text"); answerSlot.appendChild(answerText);
             setAnswer(reveal && (!questionOptions.length || !Number.isInteger(question.correctOptionIndex) && question.options.indexOf(question.answer) < 0) ? question.answer : '');
@@ -929,17 +1201,7 @@
           }
           break;
         case "GAME_ENDED":
-          scene.appendChild(node("h1", "Classement final", "final-title"));
-          var best = Math.max.apply(null, state.teams.map(function (team) { return team.score; }));
-          var winners = state.teams.filter(function (team) { return team.score > 0 && team.score === best; });
-          scene.appendChild(node("p", winners.length ? "Gagnant" + (winners.length > 1 ? "s : " : " : ") +
-            winners.map(function (team) { return team.name; }).join(" et ") : "Merci d’avoir joué !", "winner-line"));
-          var podium = node("div", null, "final-podium");
-          ranked.forEach(function (team) {
-            var rank = 1 + ranked.filter(function (other) { return other.score > team.score; }).length;
-            if (rank <= 3) podium.appendChild(node("p", rank + ". " + team.name + " · " + team.score + " pts", "podium-" + rank));
-          });
-          scene.appendChild(podium);
+          showStandings(state, ranked, scene);
           break;
       }
     }
@@ -967,13 +1229,16 @@
       if (!state) return;
       render(state);
       doc.getElementById("connection").textContent = "Connecté à l’hôte";
+      doc.getElementById("connection").className = "";
     });
     context.addEventListener(framework.system.EventType.READY, function () {
       context.getSenders().forEach(function (sender) { ready(sender.senderId); });
     });
     context.addEventListener(framework.system.EventType.SENDER_CONNECTED, function (event) { ready(event.senderId); });
     context.addEventListener(framework.system.EventType.SENDER_DISCONNECTED, function () {
-      if (!context.getSenders().length) doc.getElementById("connection").textContent = "Hôte déconnecté. Reconnectez depuis le téléphone.";
+      if (context.getSenders().length) return;
+      doc.getElementById("connection").textContent = "Hôte déconnecté. Reconnectez depuis le téléphone.";
+      doc.getElementById("connection").className = "alert";
     });
     var options = { disableIdleTimeout: true, skipPlayersLoad: true, customNamespaces: {} };
     options.customNamespaces[namespace] = framework.system.MessageType.JSON;
