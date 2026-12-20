@@ -870,6 +870,45 @@
       if (root.getComputedStyle && headline.clientWidth) shrinkToFit(headline, function () { return words.offsetWidth <= 1760; });
     }
     function teamColour(colorIndex) { return "hsl(" + (colorIndex * 137.508 + 205) % 360 + ",38%,24%)"; }
+    var potNode = null, potValue = null, potPending = null;
+    var SVG = "http://www.w3.org/2000/svg";
+    function svg(tag, attributes, parent) {
+      var element = doc.createElementNS(SVG, tag);
+      Object.keys(attributes).forEach(function (name) { element.setAttribute(name, attributes[name]); });
+      if (parent) parent.appendChild(element);
+      return element;
+    }
+    // A cauldron by the timer: full of coins when this question can pay the pot, empty otherwise, with the amount stamped on it.
+    function renderPot(state, onFloor) {
+      var stage = doc.getElementById("stage");
+      if (!potNode && stage) {
+        potNode = node("div", null, "");
+        potNode.id = "pot";
+        var art = svg("svg", { viewBox: "0 0 150 120", "class": "cauldron" }, potNode);
+        svg("path", { d: "M8 42 C-4 42 -4 70 14 72", fill: "none", stroke: "#6b6b78", "stroke-width": 6, "stroke-linecap": "round" }, art);
+        svg("path", { d: "M142 42 C154 42 154 70 136 72", fill: "none", stroke: "#6b6b78", "stroke-width": 6, "stroke-linecap": "round" }, art);
+        svg("path", { d: "M22 106 L16 118 M128 106 L134 118", stroke: "#4a4a55", "stroke-width": 7, "stroke-linecap": "round" }, art);
+        svg("path", { d: "M14 40 Q6 108 75 110 Q144 108 136 40 Z", fill: "#2b2b36", stroke: "#6b6b78", "stroke-width": 3 }, art);
+        svg("ellipse", { cx: 75, cy: 40, rx: 61, ry: 13, fill: "#101016", stroke: "#8a8a99", "stroke-width": 4 }, art);
+        var coins = svg("g", { "class": "coins" }, art);
+        svg("ellipse", { cx: 75, cy: 38, rx: 52, ry: 10, fill: "#e8b923" }, coins);
+        [[40, 33], [58, 28], [78, 26], [97, 29], [112, 34], [66, 35], [88, 36]].forEach(function (c) {
+          svg("ellipse", { cx: c[0], cy: c[1], rx: 11, ry: 8, fill: "#ffd23f", stroke: "#b8860b", "stroke-width": 2 }, coins);
+        });
+        potValue = svg("text", { x: 75, y: 92, "text-anchor": "middle", "class": "stamp" }, art);
+        potPending = node("span", "", "pot-pending");
+        potNode.appendChild(potPending);
+        stage.appendChild(potNode);
+      }
+      if (!potNode) return;
+      var shown = ['LOBBY', 'GAME_ENDED', 'SUBJECT_VOTING', 'CATEGORY_INTRO'].indexOf(state.phase) < 0 && !onFloor;
+      var amount = state.pot || 0, pending = state.potPending || 0;
+      potNode.style.visibility = shown ? "visible" : "hidden";
+      potNode.className = amount > 0 ? "full" : "empty";
+      potValue.textContent = String(amount);
+      // Points lost on this question cannot be won on it: they wait outside the cauldron until the next question.
+      potPending.textContent = pending > 0 ? "+" + pending + " à venir" : "";
+    }
     function renderScores(state, onFloor) {
       var scores = doc.getElementById("scores");
       var count = state.teams.length;
@@ -879,13 +918,6 @@
       scoreKey = nextScoreKey;
       clear(scores); scores.style.display = "";
       var resultPhase = ['QUESTION_ACTIVE','ANSWER_REVIEW','REVEAL_ANSWER','ROUND_SUMMARY'].indexOf(state.phase) >= 0;
-      // The pot holds penalties and lost wagers for the next correct answer; its tile always takes the same place.
-      if (state.phase !== 'LOBBY') {
-        var pot = node("div", null, "pot");
-        pot.appendChild(node("span", "Cagnotte", "pot-label"));
-        pot.appendChild(node("b", state.pot || 0, "pot-value"));
-        scores.appendChild(pot);
-      }
       state.teams.forEach(function (team, index) {
         if (resultPhase && baseScores[team.name] == null) baseScores[team.name] = team.score;
         var total = resultPhase ? team.score - baseScores[team.name] : 0;
@@ -917,13 +949,17 @@
           above.appendChild(node("span", won == null ? "Mise " + team.wager : (won > 0 ? "+" : "−") + Math.abs(won) + " mise",
             "wager-badge" + (won == null ? "" : won > 0 ? " win" : " loss")));
         }
-        if (team.vote != null) aboveCount++;
-        if (team.vote != null) above.appendChild(node("span", team.vote ? "Approuvé" : "Refusé", "vote-banner " + (team.vote ? "yes" : "no")));
-        (team.attempts || []).slice(-2).reverse().forEach(function (attempt) {
+        // At most two rows, so the revealed answer keeps its room: the stake, then the vote or the latest answer.
+        if (team.vote != null) {
           aboveCount++;
-          above.appendChild(node("span", (attempt.correct ? "✓ " : "✗ ") + attempt.text, "attempt " + (attempt.correct ? "yes" : "no")));
-        });
-        if (!(team.attempts || []).length && team.typed) { aboveCount++; above.appendChild(node("span", "« " + team.typed + " »", "attempt")); }
+          above.appendChild(node("span", team.vote ? "Approuvé" : "Refusé", "vote-banner " + (team.vote ? "yes" : "no")));
+        } else {
+          (team.attempts || []).slice(-1).forEach(function (attempt) {
+            aboveCount++;
+            above.appendChild(node("span", (attempt.correct ? "✓ " : "✗ ") + attempt.text, "attempt " + (attempt.correct ? "yes" : "no")));
+          });
+          if (!(team.attempts || []).length && team.typed) { aboveCount++; above.appendChild(node("span", "« " + team.typed + " »", "attempt")); }
+        }
         if (aboveCount) card.appendChild(above);
         if (state.hostless && team.ready && !team.quit) card.className += " ready";
         if (team.quit) card.style.opacity = ".45";
@@ -1014,21 +1050,23 @@
       sandStream.style.display = fraction > 0 && !state.timerPaused && !answering ? "" : "none";
       var timerFlip = state.flip;
       if (timerFlip !== lastTimerFlip) { hourglass.className = "hourglass " + (Number(state.flip) % 2 ? "turn-odd" : "turn-even"); lastTimerFlip = timerFlip; }
-      timerLabel.textContent = !active ? "" : state.questionReading ? state.playersReadyReading ?
+      var waitingForReady = state.hostless && ['REVEAL_ANSWER','WAGER_RESULTS','ROUND_SUMMARY'].indexOf(state.phase) >= 0;
+      timerLabel.textContent = waitingForReady ? 'Prêts : ' + state.readyCount + '/' + state.connectedCount : !active ? "" : state.questionReading ? state.playersReadyReading ?
         'Prêts : '+state.readyCount+'/'+state.connectedCount : "Lecture · réponses fermées" : String(state.points);
-      timerLabel.className = "timer-label" + (active && state.questionReading ? " note" : "");
+      timerLabel.className = "timer-label" + (waitingForReady || active && state.questionReading ? " note" : "");
       var reviewing = state.phase === 'ANSWER_REVIEW' && typeof state.submittedAnswer === 'string';
       var onFloor = reviewing || active && !!state.answeringTeam;
       renderFloor(state, onFloor, reviewing, answering);
       var gateWait = ['REVEAL_ANSWER','WAGER_RESULTS','ROUND_SUMMARY'].indexOf(state.phase) >= 0;
       var hostlessNote = !state.hostless ? null : state.pausedBy ? '⏸ Partie en pause · ' + state.pausedBy : state.contestText ? state.contestText :
-        state.phase === 'ANSWER_REVIEW' ? 'Correction des réponses…' : gateWait ? 'Prêts pour la suite : ' + state.readyCount + '/' + state.connectedCount : null;
+        state.phase === 'ANSWER_REVIEW' ? 'Correction des réponses…' : null;
       text("answering", hostlessNote ? hostlessNote : state.phase === 'ANSWER_REVIEW' && !reviewing ?
         (state.answeringTeam ? state.answeringTeam + ' · Validation' : 'L’hôte valide les réponses écrites…') : "");
       doc.getElementById("answering").className = hostlessNote ? "hostless-note" : "";
       doc.getElementById("scene").style.visibility = onFloor ? "hidden" : "";
       timer.style.visibility = onFloor ? "hidden" : "";
       renderScores(state, onFloor);
+      renderPot(state, onFloor);
       var stage = doc.getElementById("stage");
       var showsPicture = inQuestion && !onFloor && state.question &&
         (safeImageUrl(state.question.imageUrl, root.location, allowedMediaOrigin) || state.question.mapOptions && state.question.mapOptions.length);
