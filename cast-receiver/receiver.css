@@ -13,7 +13,7 @@ h1, .clue-text, .choice-text, .chronology-line, .answer-text, .said { text-wrap:
 header { position: absolute; left: 52px; top: 34px; max-width: 520px; z-index: 5; display: flex; flex-direction: column; gap: 4px; }
 #category { font-size: 32px; font-weight: 700; line-height: 1.3; }
 #round { font-size: 28px; color: #a8aac2; }
-#stage.picture header { left: 1180px; max-width: 460px; }
+#stage.picture header { left: 1180px; max-width: 270px; }
 #stage.intro header, #stage.final header, #stage.lobby header { display: none; }
 
 #timer { position: absolute; right: 52px; top: 34px; height: 109px; z-index: 5; display: flex; flex-direction: row-reverse; align-items: center; gap: 22px; }
@@ -59,12 +59,6 @@ header { position: absolute; left: 52px; top: 34px; max-width: 520px; z-index: 5
 #scores.many .scorebox { font-size: 34px; width: 2.6ch; margin-left: -1.3ch; }
 #scores.many .gain { left: 0; right: 0; bottom: 44px; margin: 0; font-size: 18px; line-height: 20px; text-align: center; }
 #scores.many .rank { display: none; }
-.pot { position: relative; flex: 0 0 190px; border-radius: 14px; background: #3a2f12; box-shadow: inset 0 0 0 4px #ffd700; }
-.pot-label { position: absolute; left: 0; right: 0; top: 14px; text-align: center; font-size: 26px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #ffd700; }
-.pot-value { position: absolute; left: 0; right: 0; bottom: 10px; text-align: center; font-size: 60px; line-height: 64px; font-weight: 700; font-variant-numeric: tabular-nums; color: #fff3b0; }
-#scores.many .pot { flex-basis: 120px; }
-#scores.many .pot-label { font-size: 18px; top: 10px; }
-#scores.many .pot-value { font-size: 40px; line-height: 44px; }
 .team.correct-team { background: #194d37; box-shadow: inset 0 0 0 4px #8bf0ad; }
 .team.incorrect-team { background: #63232e; box-shadow: inset 0 0 0 4px #ff8293; }
 #scores.focus .team { opacity: .3; }
@@ -82,7 +76,7 @@ header { position: absolute; left: 52px; top: 34px; max-width: 520px; z-index: 5
 
 /* ---------- question and reveal ---------- */
 #scene.question-scene { padding: 0; display: block; }
-.question-layout { position: absolute; left: 120px; top: 160px; width: 1680px; height: 724px; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+.question-layout { position: absolute; left: 120px; top: 160px; width: 1680px; height: 670px; display: flex; flex-direction: column; justify-content: center; align-items: center; }
 .question-details { position: relative; width: 100%; flex: 0 0 auto; display: flex; flex-direction: column; align-items: center; }
 #scene .question-details h1 { max-width: 1560px; font-size: 88px; line-height: 1.18; white-space: pre-line; overflow-wrap: break-word; }
 .options { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 26px; width: 1600px; margin: 70px 0 0; padding: 0; list-style: none; counter-reset: choice; }
@@ -211,3 +205,14 @@ select { font-size: 16px; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 #scores.many .gain.pot-gain { bottom: 66px; }
+
+/* ---------- the pot: a cauldron beside the timer ---------- */
+#pot { position: absolute; right: 310px; top: 34px; width: 150px; height: 109px; z-index: 5; }
+#pot .cauldron { width: 150px; height: 109px; display: block; overflow: visible; }
+#pot .coins { display: none; }
+#pot.full .coins { display: inline; }
+#pot .stamp { font-size: 44px; font-weight: 900; fill: #ffe58a; stroke: #1a1a20; stroke-width: 5px; paint-order: stroke; font-variant-numeric: tabular-nums; }
+#pot.empty .stamp { fill: #b9b9c8; }
+#pot .pot-pending { position: absolute; left: -20px; right: -20px; top: 112px; text-align: center; font-size: 22px; line-height: 26px; font-weight: 700; color: #ffd700; white-space: nowrap; }
+#stage.picture header { max-width: 270px; }
+.timer-label.note { max-width: 220px; }

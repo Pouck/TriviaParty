@@ -234,33 +234,36 @@ test('a hostless game shows slots and ready teams in the lobby, vote banners, ty
   const q = { id: 'q', prompt: 'Capitale ?', options: [], answer: 'Paris', imageUrl: null };
   const voted = teams.map((t, i) => ({ ...t, ready: false, typed: i ? 'Paris' : 'Pariss', vote: i ? true : null }));
   render(state({ phase: 'REVEAL_ANSWER', hostless: true, teamSlots: 2, question: q, teams: voted, contestText: 'Vote : « Pariss » de A — accepter ? (1/1)' }));
-  assert.match(tiles()[1].textContent, /Approuvé/); assert.match(tiles()[1].textContent, /« Paris »/);
+  assert.match(tiles()[1].textContent, /Approuvé/);   // the vote replaces the typed text, which the note names
   assert.doesNotMatch(tiles()[0].textContent, /Approuvé|Refusé/);
   assert.match(doc.getElementById('answering').textContent, /Vote : « Pariss » de A/);
   render(state({ phase: 'REVEAL_ANSWER', hostless: true, question: q, teams: voted.map(t => ({ ...t, vote: false })), pausedBy: 'B' }));
   assert.match(tiles()[0].textContent, /Refusé/);
   assert.match(doc.getElementById('answering').textContent, /Partie en pause · B/);
   render(state({ phase: 'REVEAL_ANSWER', hostless: true, question: q, teams: voted, readyCount: 1, connectedCount: 2 }));
-  assert.match(doc.getElementById('answering').textContent, /Prêts pour la suite : 1\/2/);
+  assert.match(doc.getElementById('timer').textContent, /Prêts : 1\/2/);   // the same corner as the reading gate
+  assert.doesNotMatch(doc.getElementById('answering').textContent, /Prêts/);
   render(state({ phase: 'REVEAL_ANSWER', question: q, teams: voted }));          // a hosted game keeps its old wording
   assert.equal(doc.getElementById('answering').textContent, '');
   render(state({ phase: 'REVEAL_ANSWER', hostless: true, question: q, teams: [{ ...voted[0], quit: true }, voted[1]] }));
   assert.match(tiles()[0].textContent, /A quitté/);
 });
 
-test('the pot tile shows the amount in every phase but the lobby, always in the first place', () => {
+test('the pot is a cauldron by the timer: full when the question can pay it, with what must wait shown apart', () => {
   const doc = documentStub();
   const render = currentReceiver.makeRenderer(doc);
   const teams = [20, 10].map((score, i) => ({ name: 'Team ' + i, score, connected: true }));
-  const pot = () => doc.getElementById('scores').children.filter(el => el.className === 'pot');
+  const pot = () => doc.getElementById('stage').children.find(el => el.id === 'pot');
   render(state({ phase: 'LOBBY', teams }));
-  assert.equal(pot().length, 0);
-  render(state({ phase: 'REVEAL_ANSWER', teams, pot: 15 }));
-  assert.equal(pot().length, 1);
-  assert.equal(doc.getElementById('scores').children[0].className, 'pot');
-  assert.match(pot()[0].textContent, /Cagnotte15/);
-  render(state({ phase: 'REVEAL_ANSWER', teams, pot: 0 }));
-  assert.match(pot()[0].textContent, /Cagnotte0/);
+  assert.equal(pot().style.visibility, 'hidden');
+  assert.equal(doc.getElementById('scores').children.filter(el => el.className === 'pot').length, 0);   // no tile in the strip
+  render(state({ phase: 'QUESTION_ACTIVE', teams, pot: 15, potPending: 10 }));
+  assert.equal(pot().style.visibility, 'visible');
+  assert.equal(pot().className, 'full');
+  assert.match(pot().textContent, /15/); assert.match(pot().textContent, /\+10 à venir/);
+  render(state({ phase: 'REVEAL_ANSWER', teams, pot: 0, potPending: 0 }));
+  assert.equal(pot().className, 'empty');
+  assert.doesNotMatch(pot().textContent, /à venir/);
 });
 
 test('current TV shows wager phases and ranks every team including ties', () => {
