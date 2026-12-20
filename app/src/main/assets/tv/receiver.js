@@ -388,7 +388,7 @@
       var oldBed=musicBed,base=origin||(root.location&&root.location.origin)||'';musicBed=musicBed||newAudio(base+catMusicUrl);musicBed.preload='auto';musicBed.pause();musicBed.currentTime=0;musicBed.volume=0;
       musicBed.onerror=function(){if(token===musicToken)report({name:'MediaError',code:musicBed.error&&musicBed.error.code},true);};
       playMusicMedia(musicBed,token);
-      fadeMusic(musicBed,.18,800,token);fadeMusic(musicCue,0,800,token,function(){if(musicCue){musicCue.pause();musicCue.currentTime=0;}});
+      fadeMusic(musicBed,.32,800,token);fadeMusic(musicCue,0,800,token,function(){if(musicCue){musicCue.pause();musicCue.currentTime=0;}});
       if(oldBed&&oldBed!==musicBed)fadeMusic(oldBed,0,400,token,function(){oldBed.pause();oldBed.currentTime=0;});
     }
     function startMusic(request){
@@ -398,14 +398,14 @@
       if(request.mode==='IMAGE_GUESS_WHO'){
         musicCue=musicCue||warmedAnitra||newAudio(base+anitraMusicUrl);warmedAnitra=null;musicCue.preload='auto';musicCue.pause();musicCue.currentTime=0;musicCue.playbackRate=1;musicCue.volume=0;
         musicCue.onerror=function(){if(token===musicToken)report({name:'MediaError',code:musicCue.error&&musicCue.error.code},true);};
-        playMusicMedia(musicCue,token);fadeMusic(musicCue,.26,650,token);
+        playMusicMedia(musicCue,token);fadeMusic(musicCue,.45,650,token);
         [oldCue,oldBed].forEach(function(player){if(player&&player!==musicCue)fadeMusic(player,0,650,token,function(){player.pause();player.currentTime=0;player.playbackRate=1;});});
         musicTimer=root.setTimeout(function(){if(token===musicToken)fadeMusic(musicCue,0,850,token,function(){musicCue.pause();musicCue.currentTime=0;});},Math.max(0,(Math.max(.85,Number(request.duration)||32)-.85)*1000));
         return;
       }
       musicCue=musicCue||warmedAnitra||newAudio(base+anitraMusicUrl);warmedAnitra=null;musicCue.preload='auto';musicCue.pause();musicCue.currentTime=0;musicCue.playbackRate=1;musicCue.volume=0;
       musicCue.onerror=function(){if(token===musicToken)report({name:'MediaError',code:musicCue.error&&musicCue.error.code},true);};
-      playMusicMedia(musicCue,token);fadeMusic(musicCue,.26,650,token);
+      playMusicMedia(musicCue,token);fadeMusic(musicCue,.45,650,token);
       [oldCue,oldBed].forEach(function(player){if(player&&player!==musicCue){if(request.speedUp)player.playbackRate=1.8;fadeMusic(player,0,request.speedUp?1000:650,token,function(){player.pause();player.currentTime=0;player.playbackRate=1;});}});
       if(request.mode==='GUESS_WHO')musicTimer=root.setTimeout(function(){startMusicBed(token);},4125);
       else musicTimer=root.setTimeout(function(){if(token===musicToken)fadeMusic(musicCue,0,850,token,function(){musicCue.pause();musicCue.currentTime=0;});},Math.max(500,(request.duration-.5)*1000));
@@ -782,7 +782,9 @@
       var name = state.answeringTeam || "";
       var key = state.roomId + '/' + (state.question && state.question.id || state.round) + '/' + name;
       var fresh = key !== floorKey;
-      floorQuestion.textContent = state.question ? questionText(String(state.question.prompt || '').split('\n')[0]) : "";
+      // A buzzer round hides its question while a team answers, so nobody keeps pounding the buzzer.
+      var hideQuestion = !reviewing && state.question && state.question.answerMode === "BUZZER";
+      floorQuestion.textContent = state.question && !hideQuestion ? questionText(String(state.question.prompt || '').split('\n')[0]) : "";
       if (fresh) {
         floorKey = key; floorCounted = false;
         floorHollow.textContent = name; floorFill.textContent = name;
@@ -872,18 +874,27 @@
       var scores = doc.getElementById("scores");
       var count = state.teams.length;
       scores.className = (count > 8 ? "n8 many" : count > 6 ? "n8" : count > 4 ? "n6" : "") + (onFloor ? " focus" : "");
-      var nextScoreKey = JSON.stringify([state.teams, state.answeringTeam, state.phase, verdictKey, verdicts]);
+      var nextScoreKey = JSON.stringify([state.teams, state.answeringTeam, state.phase, verdictKey, verdicts, state.pot || 0, state.hostless || false]);
       if (nextScoreKey === scoreKey) return;
       scoreKey = nextScoreKey;
       clear(scores); scores.style.display = "";
       var resultPhase = ['QUESTION_ACTIVE','ANSWER_REVIEW','REVEAL_ANSWER','ROUND_SUMMARY'].indexOf(state.phase) >= 0;
+      // The pot holds penalties and lost wagers for the next correct answer; its tile always takes the same place.
+      if (state.phase !== 'LOBBY') {
+        var pot = node("div", null, "pot");
+        pot.appendChild(node("span", "Cagnotte", "pot-label"));
+        pot.appendChild(node("b", state.pot || 0, "pot-value"));
+        scores.appendChild(pot);
+      }
       state.teams.forEach(function (team, index) {
         if (resultPhase && baseScores[team.name] == null) baseScores[team.name] = team.score;
-        var gain = resultPhase ? team.score - baseScores[team.name] : 0;
+        var total = resultPhase ? team.score - baseScores[team.name] : 0;
+        // The stake's outcome and the pot share are shown on their own; what is left is the question's reward.
+        var gain = resultPhase ? total - (team.wagerApplied || 0) - (team.potShare || 0) : 0;
         var result = team.answerResult;
         if (result == null && state.phase !== 'QUESTION_ACTIVE' && team.correct === true) result = true;
         if (result == null && verdicts[team.name] != null) result = verdicts[team.name];
-        if (result == null && gain !== 0) result = gain > 0;
+        if (result == null && total !== 0) result = total > 0;
         if (!resultPhase) result = null;
         var floor = state.answeringTeam === team.name;
         var card = node("div", null, "team" + (floor ? " answering-team" : "") + (result === true ? " correct-team" : result === false ? " incorrect-team" : ""));
@@ -893,9 +904,29 @@
         card.appendChild(node("span", team.name, "team-name"));
         var box = node("span", null, "scorebox"); box.appendChild(node("b", team.score, "score"));
         if (gain !== 0) box.appendChild(node("i", gain > 0 ? "+" + gain : "−" + -gain, "gain" + (gain < 0 ? " negative" : "")));
+        if (resultPhase && team.potShare > 0) box.appendChild(node("i", "+" + team.potShare + " cagnotte", "gain pot-gain"));
         card.appendChild(box);
         card.appendChild(node("span", rank, "rank" + (rank === 1 && team.score > 0 ? " lead" : "")));
-        if (team.connected === false) card.appendChild(node("small", "Hors ligne"));
+        if (team.quit) card.appendChild(node("small", "A quitté"));
+        else if (team.connected === false) card.appendChild(node("small", "Hors ligne"));
+        // Above the tile, nearest first: the stake and its outcome, the vote cast, then the typed answers.
+        var above = node("div", null, "above"), aboveCount = 0;
+        if (resultPhase && team.wager > 0) {
+          var won = team.wagerDelta;
+          aboveCount++;
+          above.appendChild(node("span", won == null ? "Mise " + team.wager : (won > 0 ? "+" : "−") + Math.abs(won) + " mise",
+            "wager-badge" + (won == null ? "" : won > 0 ? " win" : " loss")));
+        }
+        if (team.vote != null) aboveCount++;
+        if (team.vote != null) above.appendChild(node("span", team.vote ? "Approuvé" : "Refusé", "vote-banner " + (team.vote ? "yes" : "no")));
+        (team.attempts || []).slice(-2).reverse().forEach(function (attempt) {
+          aboveCount++;
+          above.appendChild(node("span", (attempt.correct ? "✓ " : "✗ ") + attempt.text, "attempt " + (attempt.correct ? "yes" : "no")));
+        });
+        if (!(team.attempts || []).length && team.typed) { aboveCount++; above.appendChild(node("span", "« " + team.typed + " »", "attempt")); }
+        if (aboveCount) card.appendChild(above);
+        if (state.hostless && team.ready && !team.quit) card.className += " ready";
+        if (team.quit) card.style.opacity = ".45";
         scores.appendChild(card);
       });
     }
@@ -989,8 +1020,12 @@
       var reviewing = state.phase === 'ANSWER_REVIEW' && typeof state.submittedAnswer === 'string';
       var onFloor = reviewing || active && !!state.answeringTeam;
       renderFloor(state, onFloor, reviewing, answering);
-      text("answering", state.phase === 'ANSWER_REVIEW' && !reviewing ?
+      var gateWait = ['REVEAL_ANSWER','WAGER_RESULTS','ROUND_SUMMARY'].indexOf(state.phase) >= 0;
+      var hostlessNote = !state.hostless ? null : state.pausedBy ? '⏸ Partie en pause · ' + state.pausedBy : state.contestText ? state.contestText :
+        state.phase === 'ANSWER_REVIEW' ? 'Correction des réponses…' : gateWait ? 'Prêts pour la suite : ' + state.readyCount + '/' + state.connectedCount : null;
+      text("answering", hostlessNote ? hostlessNote : state.phase === 'ANSWER_REVIEW' && !reviewing ?
         (state.answeringTeam ? state.answeringTeam + ' · Validation' : 'L’hôte valide les réponses écrites…') : "");
+      doc.getElementById("answering").className = hostlessNote ? "hostless-note" : "";
       doc.getElementById("scene").style.visibility = onFloor ? "hidden" : "";
       timer.style.visibility = onFloor ? "hidden" : "";
       renderScores(state, onFloor);
@@ -1051,7 +1086,8 @@
       scene.className = state.phase === "WAGER_RESULTS" ? "wager-results-scene" : state.phase === "CATEGORY_INTRO" ? "category-intro-scene" : state.phase === "WAGER_OPEN" ? "wager-open-scene" : state.phase === "GAME_ENDED" ? "final-scene" : isQuestion ? "question-scene" : "";
       var categoryHash = Array.from(state.category || '').reduce(function (hash, character) { return (hash * 31 + character.charCodeAt(0)) | 0; }, 0);
       var categoryHue = ((categoryHash % 360) + 360) % 360;
-      scene.style.background = ['CATEGORY_INTRO','WAGER_OPEN'].indexOf(state.phase) >= 0 ? 'linear-gradient(135deg,hsl(' + categoryHue + ',52%,25%),hsl(' + ((categoryHue + 35) % 360) + ',45%,13%))' : '';
+      // The round keeps the colour of its first page until the next category.
+      scene.style.background = (isQuestion || ['CATEGORY_INTRO','WAGER_OPEN','ROUND_SUMMARY'].indexOf(state.phase) >= 0) && state.category ? 'linear-gradient(135deg,hsl(' + categoryHue + ',52%,25%),hsl(' + ((categoryHue + 35) % 360) + ',45%,13%))' : '';
       if (layoutObserver) layoutObserver.disconnect();
       displayedQuestionId = null; displayedImageRevealStep = -1; displayedProgressiveImage = false; questionOptions = []; answerSlot = null; answerText = null;
       questionLayout = null; questionDetails = null; fitKey = '';
@@ -1102,7 +1138,10 @@
           }
           scene.appendChild(node("p", "Même Wi-Fi que l’hôte · Scannez et jouez"));
           if (state.joinUrl) scene.appendChild(node("p", state.joinUrl, "join-url"));
-          scene.appendChild(node("p", state.teams.length + (state.teams.length === 1 ? " équipe prête" : " équipes prêtes")));
+          if (state.hostless) {
+            scene.appendChild(node("p", "Équipes : " + state.teams.length + " / " + state.teamSlots + " · Prêtes : " +
+              state.teams.filter(function (team) { return team.ready; }).length + "/" + state.teams.length));
+          } else scene.appendChild(node("p", state.teams.length + (state.teams.length === 1 ? " équipe prête" : " équipes prêtes")));
           break;
         case "CATEGORY_SELECT":
           scene.appendChild(node("h1", (state.picker || "Le joueur en tête") + " choisit une catégorie"));
