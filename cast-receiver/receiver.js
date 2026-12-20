@@ -1043,10 +1043,12 @@
       var answering = active && Number.isFinite(state.answerSecondsRemaining);
       var duration = state.secondsPerFlip || 5;
       var seconds = state.secondsRemaining;
-      var fraction = Math.max(0, Math.min(1, (Number(seconds) || 0) / Math.max(1, duration)));
-      hourglass.style.display = active && !state.questionReading ? "" : "none";
+      // The glass stays on screen, empty, outside a running question, so nothing beside it moves.
+      var running = active && !state.questionReading;
+      var fraction = running ? Math.max(0, Math.min(1, (Number(seconds) || 0) / Math.max(1, duration))) : 0;
+      hourglass.style.display = "";
       topSand.style.height = (fraction * 42) + "%";
-      bottomSand.style.height = ((1 - fraction) * 42) + "%";
+      bottomSand.style.height = ((running ? 1 - fraction : 0) * 42) + "%";
       sandStream.style.display = fraction > 0 && !state.timerPaused && !answering ? "" : "none";
       var timerFlip = state.flip;
       if (timerFlip !== lastTimerFlip) { hourglass.className = "hourglass " + (Number(state.flip) % 2 ? "turn-odd" : "turn-even"); lastTimerFlip = timerFlip; }
