@@ -540,18 +540,18 @@ class GameServer(
         return true
     }
 
-    private fun disconnectPlayer(session:WebSocketSession) {
-        val teamId=clientSessions.remove(session) ?: return
-        val playerId=clientPlayerIds.remove(session)
-        if(playerId==null || !_gameSession.value.teamMode) {
-            if(!clientSessions.containsValue(teamId))markTeamDisconnected(teamId)
-            return
+    /** Runs under the same lock as every client event, so a closing socket cannot overwrite a change made at the same moment. */
+    private suspend fun disconnectPlayer(session:WebSocketSession) = kotlinx.coroutines.withContext(kotlinx.coroutines.NonCancellable) {
+        clientMutationMutex.withLock {
+            val teamId=clientSessions.remove(session) ?: return@withLock
+            val playerId=clientPlayerIds.remove(session)
+            if(playerId==null || !_gameSession.value.teamMode) {
+                if(!clientSessions.containsValue(teamId))markTeamDisconnected(teamId)
+                return@withLock
+            }
+            _gameSession.value=_gameSession.value.afterPlayerConnectionChanged(playerId,clientPlayerIds.containsValue(playerId))
+            broadcastState()
         }
-        val current=_gameSession.value
-        val players=current.players.map { if(it.id==playerId)it.copy(isConnected=clientPlayerIds.containsValue(playerId))else it }
-        val teamConnected=players.any { it.teamId==teamId && it.isConnected }
-        _gameSession.value=current.copy(players=players,teams=current.teams.map { if(it.id==teamId)it.copy(isConnected=teamConnected)else it })
-        broadcastState()
     }
 
     private fun handleUpdateDraftAnswer(session:WebSocketSession,event: GameEvent.UpdateDraftAnswer) {
@@ -1671,12 +1671,10 @@ class GameServer(
         val playerId=clientPlayerIds[socket] ?: return
         if(session.categoryWagerProposals[event.teamId]?.status==CategoryWagerStatus.PENDING)return
         val eligible=session.players.filter { it.teamId==event.teamId && it.isConnected && it.id!=playerId }.map { it.id }
-        if(eligible.isEmpty()) {
-            sendToSession(socket,GameEvent.ErrorEvent("Une mise doit être approuvée par au moins un coéquipier connecté."))
-            return
-        }
         val proposal=CategoryWagerProposal(UUID.randomUUID().toString(),event.amount,playerId,eligible)
-        _gameSession.value=session.copy(categoryWagerProposals=session.categoryWagerProposals+(event.teamId to proposal))
+        // Alone in the team: nobody to ask, the stake stands.
+        _gameSession.value=if(eligible.isEmpty())session.resolveWagerProposal(event.teamId,proposal)
+            else session.copy(categoryWagerProposals=session.categoryWagerProposals+(event.teamId to proposal))
         broadcastState()
     }
 
@@ -1691,17 +1689,7 @@ class GameServer(
             playerId in proposal.approvedPlayerIds || playerId in proposal.rejectedPlayerIds)return
         val updated=if(event.approve)proposal.copy(approvedPlayerIds=proposal.approvedPlayerIds+playerId)
             else proposal.copy(rejectedPlayerIds=proposal.rejectedPlayerIds+playerId)
-        val threshold=proposal.eligiblePlayerIds.size/2+1
-        var status=when {
-            updated.approvedPlayerIds.size>=threshold -> CategoryWagerStatus.ACCEPTED
-            updated.rejectedPlayerIds.size>proposal.eligiblePlayerIds.size-threshold -> CategoryWagerStatus.REJECTED
-            else -> CategoryWagerStatus.PENDING
-        }
-        if(status==CategoryWagerStatus.ACCEPTED && (session.categoryWagerLimits[event.teamId]==null || !Scoring.isValidStake(proposal.amount))) status=CategoryWagerStatus.REJECTED
-        val finalized=updated.copy(status=status)
-        _gameSession.value=session.copy(
-            categoryWagerProposals=session.categoryWagerProposals+(event.teamId to finalized),
-            categoryWagers=if(status==CategoryWagerStatus.ACCEPTED)session.categoryWagers+(event.teamId to proposal.amount)else session.categoryWagers)
+        _gameSession.value=session.resolveWagerProposal(event.teamId,updated)
         broadcastState()
     }
 
