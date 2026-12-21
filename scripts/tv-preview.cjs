@@ -52,8 +52,8 @@ server.listen(0,'127.0.0.1',async()=>{
     const wait=ms=>new Promise(r=>setTimeout(r,ms));
     const size=(width,height,deviceScaleFactor=1,mobile=false)=>send('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor,mobile},sessionId);
     await send('Runtime.enable',{},sessionId);await send('Page.enable',{},sessionId);await size(1920,1080);
-    const open=async()=>{await send('Page.navigate',{url:origin+'/tv?screen=1'},sessionId);await wait(350);// As display.js leaves it once connected, so the "waiting for the host" notice stays away.
-      await run("const c=document.getElementById('connection');c.textContent='Connecté à la partie sur le réseau local';c.className='';window.draw=TriviaReceiver.makeRenderer(document);1");};
+    const open=async()=>{await send('Page.navigate',{url:origin+'/tv?screen=1'},sessionId);for(let i=0;i<80&&await run("typeof TriviaReceiver").catch(()=>'undefined')==='undefined';i++)await wait(100);// As display.js leaves it once connected, so the "waiting for the host" notice stays away.
+      await run("const c=document.getElementById('connection');c.textContent='Connecté à la partie sur le réseau local';c.className='';window.draw=TriviaReceiver.makeRenderer(document);1").catch(async e=>{const info=await run('document.readyState+" "+location.href+" "+document.scripts.length+" "+typeof TriviaReceiver+" "+document.body.innerHTML.length').catch(x=>String(x));throw new Error(e.message+' | page errors: '+errors.join(' || ')+' | '+info)});};
     const show=async(s,ms=700)=>{await run('draw('+JSON.stringify(s)+');1');await wait(ms);};
     let shots=0;
     const shot=async name=>{const png=await send('Page.captureScreenshot',{format:'png'},sessionId);fs.writeFileSync(path.join(output,name+'.png'),Buffer.from(png.data,'base64'));shots++;};
@@ -121,6 +121,7 @@ server.listen(0,'127.0.0.1',async()=>{
       finalnone:base(4,null,{phase:'GAME_ENDED',teams:teams(4).map(t=>({...t,score:0}))}),
       final16:base(4,null,{phase:'GAME_ENDED',teams:[...teams(12),...teams(4).map((t,i)=>({...t,name:'Autre '+i,colorIndex:12+i}))]}),
       finalname:base(4,null,{phase:'GAME_ENDED',teams:teams(3).map((t,i)=>i?t:{...t,name:'Les incroyables explorateurs du dimanche après-midi',score:90})}),
+      potfull:base(4,{id:'pf',prompt:'Quelle est la capitale de l’Australie ?',options:['Sydney','Canberra','Melbourne','Perth'],answer:null},{pot:15,potPending:10}),
       reading:base(4,{id:'read',prompt:cases.chrono.q.prompt,options:[],answer:null},{questionReading:true,playersReadyReading:true,readyCount:1,connectedCount:4}),
       hostlesslobby:base(4,null,{phase:'LOBBY',hostless:true,teamSlots:6,joinUrl:'http://192.168.1.5:8080/play',joinQrUrl:'data:image/svg+xml;base64,'+Buffer.from(map).toString('base64'),teams:teams(4).map((t,i)=>({...t,ready:i<2}))}),
       hostlessvote:base(4,{id:'hv',prompt:'Quelle est la capitale de la France ?',options:[],answer:'Paris',imageUrl:null},{phase:'REVEAL_ANSWER',hostless:true,teamSlots:4,readyCount:1,connectedCount:4,
