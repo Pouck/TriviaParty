@@ -14,6 +14,13 @@ object QuestionBankRepository {
     @Volatile private var categoryMetadata: Map<String, CategoryQuestionFile> = emptyMap()
     @Volatile private var generatedMetadata: Map<String, CategoryQuestionFile> = emptyMap()
     @Volatile private var generatedQuestions: List<Question>? = null
+    /** The Ronde hématophage of the current game: a package that exists only for this game. */
+    @Volatile private var specialPackage: CategoryQuestionFile? = null
+
+    fun setSpecialPackage(file: CategoryQuestionFile?) { specialPackage = file }
+
+    /** Every question of the classic bank, for sources that pick across packages. */
+    fun allClassicQuestions(): List<Question> = categoryMetadata.values.flatMap { it.questions }
     @Volatile private var canonicalBank: CanonicalQuestionBank? = null
 
     // Memoized caches for taxonomy lookups to prevent UI thread blocking / O(N) traversal on every click
@@ -362,6 +369,7 @@ object QuestionBankRepository {
     )
 
     fun getQuestionsForCategory(category: String): List<Question> {
+        specialPackage?.takeIf { it.category.equals(category, ignoreCase = true) }?.let { return it.questions }
         return cachedCategoryQuestions.getOrPut(category.lowercase()) {
             generatedMetadata[category.lowercase()]?.questions
                 ?: categoryMetadata[category.lowercase()]?.questions
@@ -370,7 +378,7 @@ object QuestionBankRepository {
     }
 
     fun getCategoryPackage(category: String): CategoryQuestionFile? =
-        generatedMetadata[category.lowercase()] ?: categoryMetadata[category.lowercase()]
+        specialPackage?.takeIf { it.category.equals(category, ignoreCase = true) } ?: generatedMetadata[category.lowercase()] ?: categoryMetadata[category.lowercase()]
 
     /**
      * Builds chronology questions from distinct canonical subjects sharing a
@@ -456,6 +464,7 @@ object QuestionBankRepository {
     fun resetGeneratedPackages() {
         generatedMetadata = emptyMap()
         generatedQuestions = null
+        specialPackage = null
         cachedSubjectsForTaxonomyTag.clear()
         cachedQuestionsForTaxonomyTag.clear()
         cachedQuestionsForCanonicalSubject.clear()

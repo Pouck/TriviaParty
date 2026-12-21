@@ -19,6 +19,8 @@ sealed class GameEvent {
     @Serializable
     data class LockAnswer(val teamId: String, val questionId: String, val answer: AnswerValue) : GameEvent()
     /** A team says it is ready (or not) in the lobby of a hostless game. */
+    /** A team asks to take part in the special round (or withdraws). */
+    @Serializable data class SpecialVolunteer(val teamId: String, val volunteering: Boolean = true) : GameEvent()
     @Serializable data class SetLobbyReady(val teamId: String, val ready: Boolean = true) : GameEvent()
     /** The team that buzzed types its answer (hostless games). */
     @Serializable data class SubmitBuzzAnswer(val teamId: String, val questionId: String, val text: String) : GameEvent()
@@ -53,7 +55,9 @@ sealed class GameEvent {
         val teamMode: Boolean = false,
         val buzzerSoundsEnabled: Boolean = true,
         val limitQuestionsPerCategory: Boolean = false,
-        val hostless: com.example.triviaparty.model.HostlessSetup? = null
+        val hostless: com.example.triviaparty.model.HostlessSetup? = null,
+        /** Adds one Ronde hématophage somewhere between the first and the last package. */
+        val specialRounds: Boolean = false
     ) : GameEvent()
 
     @Serializable data class HostSkipCategory(val category: String) : GameEvent()

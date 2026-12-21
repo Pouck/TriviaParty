@@ -469,6 +469,10 @@
     const me = state.teams.find(team => team.id === teamId);
     $('team').textContent = state.teamMode && identity?.playerName ? identity.playerName+' · '+(me?.name||identity.teamName) : me?.name || identity?.teamName || '';
     $('score').textContent = (me?.score || 0) + ' pts';
+    // The Ronde hématophage: a red page, its own cagnotte, and only the teams taking part answer.
+    const special = state.specialRound && state.currentCategory === state.specialRound.category ? state.specialRound : null;
+    const sittingOut = Boolean(special && special.participantIds.length && !special.participantIds.includes(teamId));
+    if (typeof document !== 'undefined' && document.documentElement?.classList) document.documentElement.classList.toggle('special-round', Boolean(special));
     // The pot gathers wrong-answer penalties and lost stakes; the next right answer takes all of it.
     const potLine = $('pot');
     const inGame = !['LOBBY', 'GAME_ENDED'].includes(state.state);
@@ -476,8 +480,9 @@
     if (inGame) {
       // Points lost on this question wait for the next one; only the rest can be won now.
       const mark = state.potBeforeQuestion;
-      const pot = state.pot || 0;
-      const claimable = mark && mark.questionId === state.currentQuestion?.id ? Math.min(pot, mark.amount) : pot;
+      const lastSpecial = special?.lastResult && special.lastResult.questionId === state.currentQuestion?.id ? Object.values(special.lastResult.penalties || {}).reduce((a, b) => a + b, 0) : 0;
+      const pot = special ? special.cagnotte || 0 : state.pot || 0;
+      const claimable = special ? pot - lastSpecial : mark && mark.questionId === state.currentQuestion?.id ? Math.min(pot, mark.amount) : pot;
       const pending = pot - claimable;
       potLine.textContent = 'Cagnotte : ' + claimable + ' pts' + (pending > 0 ? ' \u00b7 +' + pending + ' \u00e0 venir' : '');
     }
@@ -500,7 +505,8 @@
       state.state === 'GAME_ENDED' ? state.teams.map(team => [team.id, team.score]) : null,
       state.subjectVoting, voteDraft,state.hostless?state.answerTimerTeamId:null,(state.hostless?[state.teams.length,state.hostless.teamSlots]:null),state.questionReading,state.readingQuestionId,state.currentCategoryAnswerMode==='WRITTEN'?0:state.currentFlipNumber,state.readyTeamIds,
       state.submissions?.[teamId]?.isLocked,state.submissions?.[teamId]?.isCorrect,state.submissions?.[teamId]?.answer?.text,
-      state.teamMode&&claimOwner!==playerId?claimOwner:null]);
+      state.teamMode&&claimOwner!==playerId?claimOwner:null,
+      special ? [special.volunteerIds, special.participantIds, special.cagnotte] : null]);
     if (signature === lastView) return;
     lastView = signature;
     const labels = {
@@ -627,8 +633,9 @@
     }
     if (choiceMode) {
       const choices = node('div', null, 'choices');
+      if (sittingOut) scene.append(node('p', 'Vous ne participez pas à la ronde hématophage : regardez le téléviseur.', 'waiting-message'));
       (state.currentQuestion.options || []).forEach((text, index) => {
-        const option = button(text, () => choose(index), index === selectedIndex ? 'selected' : 'option', status !== 'ready');
+        const option = button(text, () => choose(index), index === selectedIndex ? 'selected' : 'option', status !== 'ready' || sittingOut);
         option.setAttribute('aria-pressed', String(index === selectedIndex));
         choices.append(option);
       });
@@ -646,6 +653,14 @@
       const ready = (state.readyTeamIds || []).includes(teamId);
       scene.append(button(ready ? 'PRÊT ✓' : 'PRÊT POUR LA SUITE', () => { flushFeedback(); send(event('SetLobbyReady', { teamId, ready: !ready })); }, ready ? 'selected' : '', !online() || !joined));
       scene.append(node('p', ready ? 'En attente des autres équipes…' : 'La suite commence quand toutes les équipes sont prêtes, ou dans quelques secondes.'));
+    }
+    if (special && state.state === 'CATEGORY_INTRO' && !special.participantIds.length) {
+      const volunteering = (special.volunteerIds || []).includes(teamId);
+      scene.append(node('h2', 'Ronde hématophage'));
+      scene.append(node('p', 'La première bonne réponse prend 20 points aux autres équipes de la ronde, plus la cagnotte. Une mauvaise réponse coûte 10 points. Au moins deux équipes jouent : sans volontaires, elles sont tirées au sort.'));
+      scene.append(button(volunteering ? 'JE PARTICIPE ✓' : 'JE PARTICIPE', () => send(event('SpecialVolunteer', { teamId, volunteering: !volunteering })), volunteering ? 'selected' : '', !online() || !joined));
+      scene.append(node('p', volunteering ? 'Touchez de nouveau pour annuler.' : 'Touchez pour vous porter volontaire.', 'muted'));
+      return;
     }
     if (awaitingQuestion(state) || !state.currentQuestion) {
       const waiting = node('p', state.state === 'GAME_ENDED' ? 'Partie terminée' :

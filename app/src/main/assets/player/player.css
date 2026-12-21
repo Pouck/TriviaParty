@@ -81,3 +81,5 @@ header #sound-button { width:auto;min-height:0;padding:3px 12px;font-size:13px;l
 #feedback-panel .fb-flags button.on, #feedback-panel button.on.negative { background: #e45b67; border-color: #e45b67; color: #12121d; }
 #feedback-panel textarea { width: 100%; margin-top: 8px; padding: 10px; border: 1px solid #68687d; border-radius: 12px; background: #171723; color: white; font: inherit; font-size: 14px; height: 52px; resize: none; }
 #feedback-panel button.fb-send { margin-top: 8px; }
+:root.special-round { background: #3a0509; }
+:root.special-round .panel { background: #5a0b12; border-color: #8e1a24; }

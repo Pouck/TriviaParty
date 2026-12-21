@@ -34,7 +34,7 @@ import kotlin.random.Random
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun GameSetupScreen(
-    onStartGame: (selectedCategories: List<String>, totalRounds: Int, timingConfig: HourglassConfig, answerTimeSeconds: Int, categoryRules: Map<String, CategoryGameRules>, voteSettings: VoteSettings?, allAudiencesOnly: Boolean, questionsPerPackage: Int, answerSoundsEnabled: Boolean, teamMode: Boolean, buzzerSoundsEnabled: Boolean, limitQuestionsPerCategory: Boolean, hostless: com.example.triviaparty.model.HostlessSetup?) -> Unit,
+    onStartGame: (selectedCategories: List<String>, totalRounds: Int, timingConfig: HourglassConfig, answerTimeSeconds: Int, categoryRules: Map<String, CategoryGameRules>, voteSettings: VoteSettings?, allAudiencesOnly: Boolean, questionsPerPackage: Int, answerSoundsEnabled: Boolean, teamMode: Boolean, buzzerSoundsEnabled: Boolean, limitQuestionsPerCategory: Boolean, hostless: com.example.triviaparty.model.HostlessSetup?, specialRounds: Boolean) -> Unit,
     onSoloReview: (List<String>) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
@@ -44,6 +44,7 @@ fun GameSetupScreen(
     var answerSoundsEnabled by remember { mutableStateOf(audioPreferences.getBoolean("answer-sounds-enabled", false)) }
     var buzzerSoundsEnabled by remember { mutableStateOf(audioPreferences.getBoolean("buzzer-sounds-enabled", false)) }
     var teamMode by remember { mutableStateOf(audioPreferences.getBoolean("team-mode-enabled", false)) }
+    var specialRoundsEnabled by remember { mutableStateOf(audioPreferences.getBoolean("special-rounds-enabled", false)) }
     var hostlessEnabled by remember { mutableStateOf(audioPreferences.getBoolean("hostless-enabled", false)) }
     var hostlessTest by remember { mutableStateOf(audioPreferences.getBoolean("hostless-test", false)) }
     var hostlessTeams by remember { mutableIntStateOf(audioPreferences.getInt("hostless-teams", 4).coerceIn(2, 16)) }
@@ -324,6 +325,13 @@ fun GameSetupScreen(
                         }
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Switch(
+                                checked = specialRoundsEnabled,
+                                onCheckedChange = { specialRoundsEnabled = it; audioPreferences.edit().putBoolean("special-rounds-enabled", it).apply() }
+                            )
+                            Text("Rondes spéciales", color = Color.White, modifier = Modifier.padding(start = 10.dp), softWrap = false, fontSize = 13.sp)
+                        }
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Switch(
                                 checked = hostlessEnabled,
                                 onCheckedChange = { hostlessEnabled = it; audioPreferences.edit().putBoolean("hostless-enabled", it).apply() }
                             )
@@ -382,7 +390,8 @@ fun GameSetupScreen(
                             teamMode,
                             buzzerSoundsEnabled,
                             true,
-                            if (!hostlessEnabled) null else if (hostlessTest) com.example.triviaparty.model.HostlessSetup(1, testMode = true) else com.example.triviaparty.model.HostlessSetup(hostlessTeams)
+                            if (!hostlessEnabled) null else if (hostlessTest) com.example.triviaparty.model.HostlessSetup(1, testMode = true) else com.example.triviaparty.model.HostlessSetup(hostlessTeams),
+                            specialRoundsEnabled
                         )
                     },
                     enabled = selectedCategories.isNotEmpty() && totalQuestions > 0,

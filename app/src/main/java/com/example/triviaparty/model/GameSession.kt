@@ -61,6 +61,8 @@ data class GameSession(
     val potClaim: PotClaim? = null,
     /** The pot before this question's penalties went in; those penalties only become claimable on the next question. */
     val potBeforeQuestion: PotMark? = null,
+    /** The Ronde hématophage of this game, when special rounds are on. */
+    val specialRound: SpecialRound? = null,
     /** Set for a game without a host; null for a normal hosted game. */
     val hostless: HostlessSetup? = null,
     /** When the lobby of a hostless game stops waiting for missing teams (epoch milliseconds). */

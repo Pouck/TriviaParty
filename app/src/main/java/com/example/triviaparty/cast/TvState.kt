@@ -4,6 +4,8 @@ import com.example.triviaparty.model.GameSession
 import com.example.triviaparty.model.GameState
 import com.example.triviaparty.model.reward
 import com.example.triviaparty.model.claimablePot
+import com.example.triviaparty.model.displayedProgress
+import com.example.triviaparty.model.inSpecialRound
 import com.example.triviaparty.model.AnswerValue
 import com.example.triviaparty.model.Question
 import com.example.triviaparty.model.CategoryAnswerMode
@@ -83,12 +85,22 @@ data class TvState(
     /** Name of the team that paused the game. */
     val pausedBy: String? = null,
     /** The vote the teams are asked for, in words. */
-    val contestText: String? = null
+    val contestText: String? = null,
+    /** The Ronde hématophage is in progress: red page, its own cagnotte, volunteers and participants by name. */
+    val special: Boolean = false,
+    val specialVolunteers: List<String> = emptyList(),
+    val specialParticipants: List<String> = emptyList()
 ) {
     fun encode(): String = json.encodeToString(this)
 
     companion object {
         private val json = Json { encodeDefaults = true }
+
+        /** Penalties the current special question put in the cagnotte; the next question can win them. */
+        private fun specialPending(session: GameSession): Int {
+            val result = session.specialRound?.lastResult?.takeIf { it.questionId == session.currentQuestion?.id } ?: return 0
+            return result.penalties.values.sum()
+        }
 
         fun from(session: GameSession, port: Int = 8080): TvState {
             val networkSession = LocalMediaUrls.networkSession(session)
@@ -149,8 +161,11 @@ data class TvState(
                 categoryQuestionTypes = session.currentCategoryQuestionTypes,
                 categoryQuestionCount = session.currentCategoryQuestionCount,
                 picker = session.teams.find { it.id == session.pickerTeamId }?.name,
-                round = session.roundNumber,
-                totalRounds = session.totalRounds,
+                round = session.displayedProgress().first,
+                totalRounds = session.displayedProgress().second,
+                special = session.inSpecialRound,
+                specialVolunteers = if (session.inSpecialRound) session.teams.filter { it.id in session.specialRound!!.volunteerIds }.map { it.name } else emptyList(),
+                specialParticipants = if (session.inSpecialRound) session.teams.filter { it.id in session.specialRound!!.participantIds }.map { it.name } else emptyList(),
                 question = q?.let { TvQuestion.from(it, reveal, session.currentFlipNumber).let { tv ->
                     when {
                         tv.imageRevealMode != null -> tv.copy(answerMode="BUZZER")
@@ -191,8 +206,9 @@ data class TvState(
                 flip = session.currentFlipNumber,
                 secondsRemaining = (config.secondsPerFlip - session.elapsedSecondsInFlip).coerceAtLeast(0),
                 points = q?.reward(session.currentFlipNumber, session.elapsedSecondsInFlip) ?: 0,
-                pot = session.claimablePot(),
-                potPending = session.pot - session.claimablePot(),
+                // In the special round the cagnotte is its own; penalties paid on this question wait for the next.
+                pot = session.specialRound?.takeIf { session.inSpecialRound }?.let { it.cagnotte - specialPending(session) } ?: session.claimablePot(),
+                potPending = if (session.inSpecialRound) specialPending(session) else session.pot - session.claimablePot(),
                 categoryAnswerTimeSeconds = session.currentCategoryAnswerTimeSeconds,
                 submittedAnswer = (reviewSubmission?.answer as? AnswerValue.TextSelection)?.text,
                 submittedAnswerResult = reviewSubmission?.isCorrect,

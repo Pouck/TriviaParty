@@ -14,6 +14,7 @@ import com.example.triviaparty.data.CategoryProfile
 import com.example.triviaparty.data.CategoryFormat
 import com.example.triviaparty.data.HostReviewStore
 import com.example.triviaparty.model.*
+import com.example.triviaparty.data.withCategory
 import com.example.triviaparty.util.LocalMediaUrls
 import com.example.triviaparty.util.NetworkUtils
 import io.ktor.http.ContentType
@@ -380,7 +381,7 @@ class GameServer(
 
         // Browser connections are always players, including before they join.
         if (session in browserPlayers && event !is GameEvent.JoinRoom &&
-            event !is GameEvent.UpdateDraftAnswer && event !is GameEvent.LockAnswer && event !is GameEvent.SubmitCategoryWager && event !is GameEvent.VoteCategoryWager && event !is GameEvent.SubmitSubjectVote && event !is GameEvent.PlayerReady && event !is GameEvent.SetLobbyReady && event !is GameEvent.SubmitBuzzAnswer && event !is GameEvent.DeclineAnswer &&
+            event !is GameEvent.UpdateDraftAnswer && event !is GameEvent.LockAnswer && event !is GameEvent.SubmitCategoryWager && event !is GameEvent.VoteCategoryWager && event !is GameEvent.SubmitSubjectVote && event !is GameEvent.PlayerReady && event !is GameEvent.SetLobbyReady && event !is GameEvent.SpecialVolunteer && event !is GameEvent.SubmitBuzzAnswer && event !is GameEvent.DeclineAnswer &&
             event !is GameEvent.ContestAnswer && event !is GameEvent.CastContestVote &&
             event !is GameEvent.QuitGame && event !is GameEvent.PauseGame && event !is GameEvent.ResumeGame && event !is GameEvent.SubmitFeedback) return
 
@@ -422,6 +423,7 @@ class GameServer(
             is GameEvent.HostRevealAnswer -> if (!clientSessions.containsKey(session)) handleHostRevealAnswer()
             is GameEvent.PlayerReady -> if(clientSessions[session]==event.teamId) handlePlayerReady(event)
             is GameEvent.SetLobbyReady -> if(clientSessions[session]==event.teamId) handleSetLobbyReady(event)
+            is GameEvent.SpecialVolunteer -> if(clientSessions[session]==event.teamId) handleSpecialVolunteer(event)
             is GameEvent.SubmitBuzzAnswer -> if(clientSessions[session]==event.teamId) handleSubmitBuzzAnswer(event)
             is GameEvent.DeclineAnswer -> if(clientSessions[session]==event.teamId) handleDeclineAnswer(event)
             is GameEvent.ContestAnswer -> if(clientSessions[session]==event.teamId) handleContestAnswer(event)
@@ -612,7 +614,7 @@ class GameServer(
             return
         }
 
-        if(currentSession.teams.none { it.id == event.teamId }) return
+        if(currentSession.teams.none { it.id == event.teamId } || !currentSession.mayAnswer(event.teamId)) return
         val acceptedAnswer = event.answer
         if(!claimTeamAnswer(session,event.teamId))return
         val answerSession=_gameSession.value
@@ -629,7 +631,7 @@ class GameServer(
         val newMap = answerSession.submissions + (event.teamId to newSub)
         _gameSession.value = answerSession.copy(submissions = newMap)
 
-        val activeTeams = answerSession.teams.filter { it.isConnected }
+        val activeTeams = answerSession.teams.filter { it.isConnected && answerSession.mayAnswer(it.id) }
         val allLocked = activeTeams.all { team -> newMap[team.id]?.isLocked == true }
         if (allLocked && activeTeams.isNotEmpty()) {
             stopTimer()
@@ -671,9 +673,9 @@ class GameServer(
         }
 
         val selectedCategories = if (event.categories.isNotEmpty()) event.categories else QuestionBankRepository.sampleCategories
-        // Test only: a hostless game with random categories plays packages of the generated pool, one per chosen
-        // category's subject, when kb-pool-test.json sits in the app's files folder.
-        val kbPool = if (event.hostless != null && voting == null)
+        // Test only: a game with random categories (hosted or hostless) plays packages of the generated pool, one per
+        // chosen category's subject, when kb-pool-test.json sits in the app's files folder; otherwise the classic bank.
+        val kbPool = if (voting == null)
             com.example.triviaparty.data.KbPoolSource.loadFrom(importedPackagesDirectory?.parentFile) else null
         val kbPlan = kbPool?.let { pool ->
             val subjectOf = GamePackageRepository.packages.filter { !it.isTestPackage() }
@@ -703,6 +705,8 @@ class GameServer(
         val configuredRounds = if (event.hostless != null && voting == null) totalAvailableQuestions.coerceAtLeast(1)
             else event.totalRounds.coerceIn(1, totalAvailableQuestions.coerceAtLeast(1))
 
+        specialRoundsOn = event.specialRounds
+        QuestionBankRepository.setSpecialPackage(null)
         val freshRoomId = generateRoomId()
         val sessionRevealMode = listOf("PIXELATE", "BLUR", "SHUFFLE", "UNCOVER").random()
         _gameSession.value = _gameSession.value.copy(
@@ -756,8 +760,10 @@ class GameServer(
             answerTimeSeconds = event.answerTimeSeconds.coerceAtLeast(1),
             categoryRules = if (kbPlan != null) kbPlan.packages.associate { it.category to CategoryGameRules(HourglassConfig(), 10) }
                 else event.categoryRules.filterKeys { it in validCategories },
-            playedQuestionIds = emptyList()
+            playedQuestionIds = emptyList(),
+            specialRound = null
         )
+        if (event.specialRounds && voting == null) _gameSession.value = withSpecialRound(_gameSession.value, kbPool)
         broadcastState()
         startLobbyWatcher()
     }
@@ -1041,8 +1047,8 @@ class GameServer(
     private fun finishSubjectVote(vote: SubjectVoting) {
         val reviewFile=importedPackagesDirectory?.parentFile?.let { File(it,"host-review.json") }
         val difficulties=reviewFile?.let { HostReviewStore(it).read().reviews.mapValues { entry -> entry.value.difficulty } }.orEmpty()
-        // Test only: a hostless game (solo or with several players) plays from the generated pool when kb-pool-test.json sits in the app's files folder.
-        val pool=if(_gameSession.value.hostless!=null) com.example.triviaparty.data.KbPoolSource.loadFrom(importedPackagesDirectory?.parentFile) else null
+        // Test only: any game (hosted, hostless or solo) plays from the generated pool when kb-pool-test.json sits in the app's files folder; otherwise the classic bank.
+        val pool=com.example.triviaparty.data.KbPoolSource.loadFrom(importedPackagesDirectory?.parentFile)
         val plan=QuestionBankRepository.generatePackages(vote.selected,vote.settings.setsPerCategory,questionsPerGeneratedPackage,
             difficultyForQuestionId={ difficulties[it] ?: pool?.difficulties?.get(it) },playCountForQuestionId={ playHistory.count(it) },
             source=pool?.files, entitiesForQuestionId={ pool?.entities?.get(it).orEmpty() }, hubEntities=pool?.hubs.orEmpty())
@@ -1053,12 +1059,46 @@ class GameServer(
         }
         _gameSession.value=_gameSession.value.copy(state=GameState.LOBBY,subjectVoting=vote,
             masterCategories=categories,availableCategories=categories,totalRounds=plan.totalQuestions,categoryRules=categoryRules)
+        if (specialRoundsOn) _gameSession.value = withSpecialRound(_gameSession.value, pool)
         broadcastState()
         // Without a host nobody presses "begin": the first category comes straight after the vote.
         if(_gameSession.value.hostless!=null) handleHostBeginCategorySelect()
     }
 
+    /** Whether this game was set up with a Ronde hématophage (kept for the subject-vote path, which plans later). */
+    private var specialRoundsOn = false
+
+    /** Adds the special round: three questions as an extra package, somewhere after the first and before the last. */
+    private fun withSpecialRound(session: GameSession, pool: com.example.triviaparty.data.KbPool?): GameSession {
+        val position = specialRoundPosition(session.masterCategories.size) ?: return session
+        val sources = pool?.files?.flatMap { it.questions } ?: QuestionBankRepository.allClassicQuestions()
+        val inGame = session.masterCategories.flatMap { QuestionBankRepository.getQuestionsForCategory(it) }.map { it.id }.toSet()
+        val questions = pickSpecialQuestions(sources, inGame + session.playedQuestionIds).ifEmpty {
+            pickSpecialQuestions(QuestionBankRepository.allClassicQuestions(), inGame + session.playedQuestionIds)
+        }
+        if (questions.isEmpty()) return session
+        val name = SpecialRoundRules.NAME
+        QuestionBankRepository.setSpecialPackage(CategoryQuestionFile(category = name, answerMode = CategoryAnswerMode.SIMULTANEOUS,
+            questionTypes = listOf("Vrai ou faux"), questions = questions.map { it.withCategory(name) }, subject = name))
+        val order = session.masterCategories.toMutableList().apply { add(position, name) }
+        return session.copy(masterCategories = order, availableCategories = order,
+            totalRounds = session.totalRounds + questions.size,
+            categoryRules = session.categoryRules + (name to CategoryGameRules(HourglassConfig(), 10)),
+            specialRound = SpecialRound(name, questionIds = questions.map { it.id }))
+    }
+
+    @Synchronized private fun handleSpecialVolunteer(event: GameEvent.SpecialVolunteer) {
+        val current = _gameSession.value
+        val updated = current.volunteerForSpecialRound(event.teamId, event.volunteering)
+        if (updated == current) return
+        _gameSession.value = updated
+        broadcastState()
+        hostlessTick()
+    }
+
     private fun unplayedQuestionsInCategory(session: GameSession, category: String): List<Question> {
+        // The special round needs at least two teams still in the game.
+        if (session.specialRound?.category == category && session.teams.count { it.id !in session.quitTeamIds } < SpecialRoundRules.MIN_TEAMS) return emptyList()
         val categoryQuestions = QuestionBankRepository.getQuestionsForCategory(category)
         val alreadyPlayed = categoryQuestions.count { it.id in session.playedQuestionIds }
         val slotsRemaining = session.categoryQuestionLimit?.minus(alreadyPlayed)?.coerceAtLeast(0) ?: Int.MAX_VALUE
@@ -1175,7 +1215,7 @@ class GameServer(
     private fun startQuestion(question: Question, category: String) {
         stopTimer()
         stopAnswerTimer()
-        val currentSession = _gameSession.value
+        val currentSession = _gameSession.value.let { if (it.inSpecialRound) it.fixSpecialParticipants() else it }
         val wagerApplies = currentSession.categoryWagerQuestionId == question.id && !currentSession.categoryWagerSettled
         val updatedPlayedIds = currentSession.playedQuestionIds + question.id
         if (question.id !in currentSession.playedQuestionIds) playHistory.record(question.id)
@@ -1479,7 +1519,7 @@ class GameServer(
             else if ((sub.answer as? AnswerValue.TextSelection)?.text == "BUZZ") sub.copy(isCorrect = sub.isCorrect ?: false)
             else sub.copy(isCorrect = evaluateAnswer(question, sub.answer))
         }
-        val updatedTeams = session.teams.map { team ->
+        val updatedTeams = if (session.inSpecialRound) session.teams else session.teams.map { team ->
             val sub = updatedSubmissions[team.id]
             if (sub != null && sub.isLocked && sub.questionId == question.id) {
                 if (question.isOralBuzzerQuestion() || (sub.answer as? AnswerValue.TextSelection)?.text == "BUZZ") return@map team
@@ -1498,7 +1538,7 @@ class GameServer(
             answerTimerTeamId = null,
             answerTimerRemainingSeconds = null,
             answerTimerRunning = false
-        ).let { it.claimPot(it.correctTeamIds()) }.settleCategoryWagers()
+        ).let { if (it.inSpecialRound) it.settleSpecialQuestion() else it.claimPot(it.correctTeamIds()).settleCategoryWagers() }
         broadcastState()
     }
 
@@ -1598,7 +1638,7 @@ class GameServer(
     @Synchronized
     private fun offerCategoryWager() {
         val session = _gameSession.value
-        if (session.state != GameState.CATEGORY_INTRO) return
+        if (session.state != GameState.CATEGORY_INTRO || session.inSpecialRound) return
         // Nobody has points yet in the very first category, so there is nothing to wager against.
         if (session.playedQuestionIds.isEmpty()) return
         val question = session.currentQuestion ?: return

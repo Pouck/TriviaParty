@@ -12,7 +12,7 @@ fun GameSession.phaseKey(): String = "$state|$roundNumber|$currentCategory|${cur
 /** How long the current wait lasts, or null when the game is not waiting on a deadline. */
 fun GameSession.phaseTimeoutMs(): Long? = when (state) {
     GameState.SUBJECT_VOTING -> HostlessTiming.CATEGORY_VOTE_MS
-    GameState.CATEGORY_INTRO -> HostlessTiming.CATEGORY_INTRO_MS
+    GameState.CATEGORY_INTRO -> if (inSpecialRound) HostlessTiming.SPECIAL_INTRO_MS else HostlessTiming.CATEGORY_INTRO_MS
     GameState.WAGER_OPEN -> HostlessTiming.WAGER_MS
     in READY_GATE_STATES -> HostlessTiming.READY_MS
     else -> null
@@ -33,7 +33,13 @@ fun GameSession.driverStep(nowMs: Long): DriverStep {
                 DriverStep.CLOSE_VOTE else DriverStep.WAIT
         }
         // The first category has no wager: nobody has points to stake yet.
-        GameState.CATEGORY_INTRO -> if (!due) DriverStep.WAIT else if (playedQuestionIds.isEmpty()) DriverStep.START_QUESTION else DriverStep.OFFER_WAGER
+        GameState.CATEGORY_INTRO -> {
+            val special = specialRound?.takeIf { inSpecialRound }
+            val allVolunteered = special != null && present.isNotEmpty() && present.all { it.id in special.volunteerIds }
+            // The special round has no wager; it starts once everyone has volunteered or the wait is over.
+            if (special != null) (if (due || allVolunteered) DriverStep.START_QUESTION else DriverStep.WAIT)
+            else if (!due) DriverStep.WAIT else if (playedQuestionIds.isEmpty()) DriverStep.START_QUESTION else DriverStep.OFFER_WAGER
+        }
         GameState.WAGER_OPEN ->
             if (due || present.isNotEmpty() && present.all { it.id in categoryWagers }) DriverStep.START_QUESTION else DriverStep.WAIT
         GameState.REVEAL_ANSWER -> {

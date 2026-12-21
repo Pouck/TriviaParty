@@ -8,6 +8,8 @@ object HostlessTiming {
     const val CATEGORY_VOTE_MS = 30_000L
     /** The category is shown before wagers open. */
     const val CATEGORY_INTRO_MS = 8_000L
+    /** The special round's introduction also holds the volunteering. */
+    const val SPECIAL_INTRO_MS = 15_000L
     const val WAGER_MS = 15_000L
     /** The ready gate between questions. */
     const val READY_MS = 20_000L

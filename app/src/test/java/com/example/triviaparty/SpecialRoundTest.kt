@@ -1,0 +1,95 @@
+package com.example.triviaparty
+
+import com.example.triviaparty.model.*
+import kotlin.random.Random
+import org.junit.Assert.*
+import org.junit.Test
+
+class SpecialRoundTest {
+    private val q = Question.MultipleChoice("tf1", SpecialRoundRules.NAME, "Vrai ou faux ?", options = listOf("Vrai", "Faux"), correctOptionIndex = 0)
+    private fun team(id: String, score: Int) = Team(id, id, score, sessionToken = "t$id")
+    private fun sub(id: String, correct: Boolean?, at: Long) =
+        AnswerSubmission(id, "tf1", AnswerValue.MultipleChoiceSelection(0), true, at, 0, isCorrect = correct)
+
+    private fun game(scores: List<Int>, cagnotte: Int = 0, vararg answers: AnswerSubmission): GameSession {
+        val teams = scores.mapIndexed { i, s -> team(('a' + i).toString(), s) }
+        return GameSession("r", teams = teams, currentQuestion = q, currentCategory = SpecialRoundRules.NAME,
+            specialRound = SpecialRound(SpecialRoundRules.NAME, participantIds = teams.map { it.id }, cagnotte = cagnotte),
+            submissions = answers.associateBy { it.teamId })
+    }
+
+    @Test fun firstCorrectAnswerTakesTwentyFromTheOthersEvenly() {
+        val settled = game(listOf(50, 50, 50), 0, sub("a", false, 1), sub("b", true, 5), sub("c", true, 3)).settleSpecialQuestion()
+        // c answered correctly first: a and b each pay 10; a's wrong answer also costs 10 into the cagnotte.
+        assertEquals(listOf(30, 40, 70), settled.teams.map { it.score })
+        assertEquals(10, settled.specialRound!!.cagnotte)
+        assertEquals("c", settled.specialRound!!.lastResult!!.winnerId)
+    }
+
+    @Test fun withTwoTeamsTheOtherPaysAll() {
+        val settled = game(listOf(40, 40), 0, sub("a", true, 1), sub("b", false, 2)).settleSpecialQuestion()
+        assertEquals(listOf(60, 10), settled.teams.map { it.score })   // b pays 20 to a, then 10 for the wrong answer
+        assertEquals(10, settled.specialRound!!.cagnotte)
+    }
+
+    @Test fun aTeamNeverPaysBelowZeroAndThePenaltyWaitsForTheNextQuestion() {
+        val settled = game(listOf(0, 5, 100), 30, sub("c", true, 1), sub("b", false, 2)).settleSpecialQuestion()
+        // a has nothing to pay; b pays 10 (its share) but only has 5; the winner also takes the 30 held before this question.
+        assertEquals(listOf(0, 0, 135), settled.teams.map { it.score })
+        // b had 0 left after paying, so no penalty goes in; the cagnotte was claimed.
+        assertEquals(0, settled.specialRound!!.cagnotte)
+    }
+
+    @Test fun nobodyCorrectLeavesPointsAloneAndWrongAnswersFillTheCagnotte() {
+        val settled = game(listOf(30, 30, 30), 5, sub("a", false, 1), sub("b", false, 2)).settleSpecialQuestion()
+        assertEquals(listOf(20, 20, 30), settled.teams.map { it.score })
+        assertEquals(25, settled.specialRound!!.cagnotte)
+        assertNull(settled.specialRound!!.lastResult!!.winnerId)
+    }
+
+    @Test fun teamsOutsideTheRoundNeitherPayNorAnswer() {
+        val base = game(listOf(50, 50, 50), 0, sub("a", true, 1), sub("b", false, 2), sub("c", false, 3))
+        val onlyAB = base.copy(specialRound = base.specialRound!!.copy(participantIds = listOf("a", "b")))
+        val settled = onlyAB.settleSpecialQuestion()
+        assertEquals(listOf(70, 20, 50), settled.teams.map { it.score })
+        assertTrue(onlyAB.mayAnswer("a")); assertFalse(onlyAB.mayAnswer("c"))
+    }
+
+    @Test fun volunteersAreTopUpToTwoByADraw() {
+        val teams = listOf(team("a", 0), team("b", 0), team("c", 0), team("d", 0))
+        val start = GameSession("r", teams = teams, currentCategory = SpecialRoundRules.NAME, specialRound = SpecialRound(SpecialRoundRules.NAME))
+        assertEquals(2, start.fixSpecialParticipants(Random(1)).specialRound!!.participantIds.size)
+        val one = start.volunteerForSpecialRound("c", true).fixSpecialParticipants(Random(2)).specialRound!!.participantIds
+        assertEquals(2, one.size); assertTrue("c" in one)
+        val three = start.volunteerForSpecialRound("a", true).volunteerForSpecialRound("b", true).volunteerForSpecialRound("d", true)
+            .fixSpecialParticipants().specialRound!!.participantIds
+        assertEquals(setOf("a", "b", "d"), three.toSet())
+    }
+
+    private fun tf(id: String) = Question.MultipleChoice(id, "x", "Vrai ou faux $id ?", options = listOf("Vrai", "Faux"), correctOptionIndex = 0)
+    private fun mcq(id: String) = Question.MultipleChoice(id, "x", "Question $id ?", options = listOf("A", "B", "C", "D"), correctOptionIndex = 1)
+
+    @Test fun trueFalseIsPreferredAndMultipleChoiceIsTheFallback() {
+        val both = (1..5).map { tf("t$it") } + (1..5).map { mcq("m$it") }
+        assertTrue(pickSpecialQuestions(both, emptySet(), Random(1)).all { it.isTrueFalseChoice() })
+        val few = listOf(tf("t1"), tf("t2")) + (1..5).map { mcq("m$it") }
+        val picked = pickSpecialQuestions(few, emptySet(), Random(1))
+        assertEquals(3, picked.size); assertTrue(picked.none { it.isTrueFalseChoice() })
+        assertTrue(pickSpecialQuestions(listOf(tf("t1")), emptySet()).isEmpty())
+        assertTrue(pickSpecialQuestions((1..5).map { tf("t$it") }, setOf("t1", "t2", "t3")).isEmpty())
+    }
+
+    @Test fun thePositionLeavesAPackageBeforeAndAfter() {
+        assertNull(specialRoundPosition(2))
+        repeat(50) { assertTrue(specialRoundPosition(4, Random(it))!! in 1..3) }
+    }
+
+    @Test fun specialQuestionsAreOutsideTheNormalCount() {
+        val special = SpecialRound(SpecialRoundRules.NAME, questionIds = listOf("s1", "s2", "s3"))
+        val normal = GameSession("r", specialRound = special, currentCategory = "Arts", roundNumber = 9, totalRounds = 15,
+            playedQuestionIds = listOf("a", "b", "s1", "s2", "s3", "c", "d", "e", "f"))
+        assertEquals(6 to 12, normal.displayedProgress())
+        val inside = normal.copy(currentCategory = SpecialRoundRules.NAME, roundNumber = 4, playedQuestionIds = listOf("a", "b", "s1", "s2"))
+        assertEquals(2 to 3, inside.displayedProgress())
+    }
+}
