@@ -838,6 +838,12 @@
         if (fact) facts.appendChild(node("span", fact));
       });
       scene.appendChild(facts);
+      if (state.special) {
+        scene.appendChild(node("p", "La première bonne réponse prend 20 points aux autres équipes de la ronde, plus la cagnotte. Une mauvaise réponse coûte 10 points, versés à la cagnotte.", "intro-rules"));
+        var taking = state.specialParticipants || [], asking = state.specialVolunteers || [];
+        scene.appendChild(node("p", taking.length ? "Participent\u00a0: " + taking.join(", ")
+          : asking.length ? "Volontaires\u00a0: " + asking.join(", ") : "Touchez « Je participe » sur votre téléphone", "intro-volunteers"));
+      }
       if (root.getComputedStyle && title.clientWidth) {
         shrinkToFit(title, function () { return title.offsetHeight <= 440 && title.scrollWidth <= title.clientWidth + 1; });
         shrinkToFit(facts, function () { return facts.scrollWidth <= facts.clientWidth + 1; });
@@ -1117,7 +1123,7 @@
         return;
       }
       var sceneKey = isQuestion ? JSON.stringify([state.roomId, qid, state.question.prompt, state.question.imageUrl]) :
-        JSON.stringify([state.roomId, state.phase, state.category, state.categoryQuestionTypes, state.categoryAnswerMode, state.categoryQuestionCount, state.categories, state.subjectVote, state.picker, state.wagerResults, state.joinUrl, state.joinQrUrl, state.pictureReveal, state.phase === "LOBBY" ? state.teams.length : state.phase === "GAME_ENDED" ? state.teams.map(function (team) { return [team.name, team.score]; }) : null]);
+        JSON.stringify([state.roomId, state.phase, state.category, state.categoryQuestionTypes, state.categoryAnswerMode, state.categoryQuestionCount, state.categories, state.subjectVote, state.picker, state.wagerResults, state.joinUrl, state.joinQrUrl, state.pictureReveal, state.special, state.specialVolunteers, state.specialParticipants, state.phase === "LOBBY" ? state.teams.length : state.phase === "GAME_ENDED" ? state.teams.map(function (team) { return [team.name, team.score]; }) : null]);
       if (sceneKey === lastScene) return;
       lastScene = sceneKey;
       var scene = doc.getElementById("scene");
@@ -1127,7 +1133,7 @@
       var categoryHash = Array.from(state.category || '').reduce(function (hash, character) { return (hash * 31 + character.charCodeAt(0)) | 0; }, 0);
       var categoryHue = ((categoryHash % 360) + 360) % 360;
       // The round keeps the colour of its first page until the next category.
-      scene.style.background = (isQuestion || ['CATEGORY_INTRO','WAGER_OPEN','ROUND_SUMMARY'].indexOf(state.phase) >= 0) && state.category ? 'linear-gradient(135deg,hsl(' + categoryHue + ',52%,25%),hsl(' + ((categoryHue + 35) % 360) + ',45%,13%))' : '';
+      scene.style.background = (isQuestion || ['CATEGORY_INTRO','WAGER_OPEN','ROUND_SUMMARY'].indexOf(state.phase) >= 0) && state.category ? state.special ? 'linear-gradient(135deg,#7a0c14,#2a0307)' : 'linear-gradient(135deg,hsl(' + categoryHue + ',52%,25%),hsl(' + ((categoryHue + 35) % 360) + ',45%,13%))' : '';
       if (layoutObserver) layoutObserver.disconnect();
       displayedQuestionId = null; displayedImageRevealStep = -1; displayedProgressiveImage = false; questionOptions = []; answerSlot = null; answerText = null;
       questionLayout = null; questionDetails = null; fitKey = '';
