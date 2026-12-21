@@ -134,15 +134,23 @@ fun Question.isTrueFalseChoice(): Boolean =
     this is Question.MultipleChoice && options.map { it.trim().lowercase() }.toSet() == setOf("vrai", "faux")
 
 /**
- * Three questions for the special round: true/false when there are enough, otherwise multiple choice
- * (any choice question that needs no variant or picture). Empty when even those are missing.
+ * Three questions for the special round. In order of preference: true/false from three different
+ * categories, multiple choice from three different categories, true/false with repeated categories,
+ * multiple choice with repeated categories. Multiple choice means any choice question that needs no
+ * variant or picture. Empty when even those are missing. [groupOf] names the category a question comes from.
  */
-fun pickSpecialQuestions(candidates: List<Question>, excludeIds: Set<String>, random: Random = Random.Default): List<Question> {
+fun pickSpecialQuestions(
+    candidates: List<Question>, excludeIds: Set<String>, random: Random = Random.Default,
+    groupOf: (Question) -> String = { it.category },
+): List<Question> {
     val usable = candidates.filter { it.id !in excludeIds }.distinctBy { it.id }
-    val trueFalse = usable.filter { it.isTrueFalseChoice() }
-    if (trueFalse.size >= SpecialRoundRules.QUESTIONS) return trueFalse.shuffled(random).take(SpecialRoundRules.QUESTIONS)
-    val choices = usable.filter { it is Question.MultipleChoice && it.options.size >= 3 && it.imageUrl.isNullOrBlank() && it.randomVariants.isEmpty() }
-    return if (choices.size >= SpecialRoundRules.QUESTIONS) choices.shuffled(random).take(SpecialRoundRules.QUESTIONS) else emptyList()
+    val trueFalse = usable.filter { it.isTrueFalseChoice() }.shuffled(random)
+    val choices = usable.filter { it is Question.MultipleChoice && it.options.size >= 3 && it.imageUrl.isNullOrBlank() && it.randomVariants.isEmpty() }.shuffled(random)
+    fun spread(from: List<Question>) = from.distinctBy(groupOf).take(SpecialRoundRules.QUESTIONS).takeIf { it.size == SpecialRoundRules.QUESTIONS }
+    return spread(trueFalse) ?: spread(choices)
+        ?: trueFalse.take(SpecialRoundRules.QUESTIONS).takeIf { it.size == SpecialRoundRules.QUESTIONS }
+        ?: choices.take(SpecialRoundRules.QUESTIONS).takeIf { it.size == SpecialRoundRules.QUESTIONS }
+        ?: emptyList()
 }
 
 /** Where the special round goes among [count] packages: after at least one and before at least one. */

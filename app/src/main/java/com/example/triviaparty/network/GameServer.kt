@@ -1072,8 +1072,10 @@ class GameServer(
     private fun withSpecialRound(session: GameSession, pool: com.example.triviaparty.data.KbPool?): GameSession {
         val position = specialRoundPosition(session.masterCategories.size) ?: return session
         val sources = pool?.files?.flatMap { it.questions } ?: QuestionBankRepository.allClassicQuestions()
+        val fileOf = pool?.files?.flatMap { f -> f.questions.map { it.id to f.category } }?.toMap().orEmpty()
+        val groupOf: (Question) -> String = { fileOf[it.id] ?: it.category }
         val inGame = session.masterCategories.flatMap { QuestionBankRepository.getQuestionsForCategory(it) }.map { it.id }.toSet()
-        val questions = pickSpecialQuestions(sources, inGame + session.playedQuestionIds).ifEmpty {
+        val questions = pickSpecialQuestions(sources, inGame + session.playedQuestionIds, groupOf = groupOf).ifEmpty {
             pickSpecialQuestions(QuestionBankRepository.allClassicQuestions(), inGame + session.playedQuestionIds)
         }
         if (questions.isEmpty()) return session

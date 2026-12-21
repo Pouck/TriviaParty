@@ -79,6 +79,22 @@ class SpecialRoundTest {
         assertTrue(pickSpecialQuestions((1..5).map { tf("t$it") }, setOf("t1", "t2", "t3")).isEmpty())
     }
 
+    @Test fun theThreeQuestionsComeFromThreeCategories() {
+        val pool = (1..4).flatMap { c -> (1..6).map { tf("c${c}t$it") } }
+        repeat(30) { seed ->
+            val picked = pickSpecialQuestions(pool, emptySet(), Random(seed), groupOf = { it.id.substringBefore('t') })
+            assertEquals(3, picked.size)
+            assertEquals(3, picked.map { it.id.substringBefore('t') }.toSet().size)
+        }
+        // Not enough true/false categories: multiple choice from three categories wins over true/false from one.
+        val mixed = (1..5).map { tf("c1t$it") } + (1..3).flatMap { c -> (1..2).map { mcq("c${c}m$it") } }
+        val picked = pickSpecialQuestions(mixed, emptySet(), Random(3), groupOf = { it.id.substringBefore(if ('m' in it.id) 'm' else 't') })
+        assertTrue(picked.none { it.isTrueFalseChoice() })
+        assertEquals(3, picked.map { it.id.substringBefore('m') }.toSet().size)
+        val oneCategory = (1..5).map { tf("c1t$it") }
+        assertEquals(3, pickSpecialQuestions(oneCategory, emptySet(), Random(1), groupOf = { "c1" }).size)
+    }
+
     @Test fun thePositionLeavesAPackageBeforeAndAfter() {
         assertNull(specialRoundPosition(2))
         repeat(50) { assertTrue(specialRoundPosition(4, Random(it))!! in 1..3) }
