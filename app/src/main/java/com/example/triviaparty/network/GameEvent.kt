@@ -21,6 +21,8 @@ sealed class GameEvent {
     /** A team says it is ready (or not) in the lobby of a hostless game. */
     /** A team asks to take part in the special round (or withdraws). */
     @Serializable data class SpecialVolunteer(val teamId: String, val volunteering: Boolean = true) : GameEvent()
+    /** Ronde Délégation: the team that buzzed hands the answer to [delegateId], or answers itself when it is null. */
+    @Serializable data class ChooseDelegate(val teamId: String, val delegateId: String? = null) : GameEvent()
     @Serializable data class SetLobbyReady(val teamId: String, val ready: Boolean = true) : GameEvent()
     /** The team that buzzed types its answer (hostless games). */
     @Serializable data class SubmitBuzzAnswer(val teamId: String, val questionId: String, val text: String) : GameEvent()

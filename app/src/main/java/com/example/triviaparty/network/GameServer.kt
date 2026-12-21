@@ -381,7 +381,7 @@ class GameServer(
 
         // Browser connections are always players, including before they join.
         if (session in browserPlayers && event !is GameEvent.JoinRoom &&
-            event !is GameEvent.UpdateDraftAnswer && event !is GameEvent.LockAnswer && event !is GameEvent.SubmitCategoryWager && event !is GameEvent.VoteCategoryWager && event !is GameEvent.SubmitSubjectVote && event !is GameEvent.PlayerReady && event !is GameEvent.SetLobbyReady && event !is GameEvent.SpecialVolunteer && event !is GameEvent.SubmitBuzzAnswer && event !is GameEvent.DeclineAnswer &&
+            event !is GameEvent.UpdateDraftAnswer && event !is GameEvent.LockAnswer && event !is GameEvent.SubmitCategoryWager && event !is GameEvent.VoteCategoryWager && event !is GameEvent.SubmitSubjectVote && event !is GameEvent.PlayerReady && event !is GameEvent.SetLobbyReady && event !is GameEvent.SpecialVolunteer && event !is GameEvent.ChooseDelegate && event !is GameEvent.SubmitBuzzAnswer && event !is GameEvent.DeclineAnswer &&
             event !is GameEvent.ContestAnswer && event !is GameEvent.CastContestVote &&
             event !is GameEvent.QuitGame && event !is GameEvent.PauseGame && event !is GameEvent.ResumeGame && event !is GameEvent.SubmitFeedback) return
 
@@ -424,6 +424,7 @@ class GameServer(
             is GameEvent.PlayerReady -> if(clientSessions[session]==event.teamId) handlePlayerReady(event)
             is GameEvent.SetLobbyReady -> if(clientSessions[session]==event.teamId) handleSetLobbyReady(event)
             is GameEvent.SpecialVolunteer -> if(clientSessions[session]==event.teamId) handleSpecialVolunteer(event)
+            is GameEvent.ChooseDelegate -> if(clientSessions[session]==event.teamId) handleChooseDelegate(session,event)
             is GameEvent.SubmitBuzzAnswer -> if(clientSessions[session]==event.teamId) handleSubmitBuzzAnswer(event)
             is GameEvent.DeclineAnswer -> if(clientSessions[session]==event.teamId) handleDeclineAnswer(event)
             is GameEvent.ContestAnswer -> if(clientSessions[session]==event.teamId) handleContestAnswer(event)
@@ -587,9 +588,11 @@ class GameServer(
     private fun handleLockAnswer(session:WebSocketSession,event: GameEvent.LockAnswer) {
         val currentSession = _gameSession.value
         if (currentSession.state != GameState.QUESTION_ACTIVE || currentSession.questionReading || currentSession.currentQuestion?.id != event.questionId) return
-        if (currentSession.submissions[event.teamId]?.isLocked == true) return
+        // The Ronde Délégation checks this itself: the buzzer's own buzz is a locked submission, yet it may still answer.
+        if (currentSession.submissions[event.teamId]?.isLocked == true && !currentSession.inDelegationRound) return
 
         val question = currentSession.currentQuestion
+        if (currentSession.inDelegationRound) { handleDelegationLock(session, event); return }
         if(currentSession.currentCategoryAnswerMode==CategoryAnswerMode.WRITTEN) {
             val text=(event.answer as? AnswerValue.TextSelection)?.text?.trim()?.take(240) ?: return
             if(text.isBlank()) return
@@ -1068,25 +1071,127 @@ class GameServer(
     /** Whether this game was set up with a Ronde hématophage (kept for the subject-vote path, which plans later). */
     private var specialRoundsOn = false
 
-    /** Adds the special round: three questions as an extra package, somewhere after the first and before the last. */
+    /**
+     * Adds the special round: three questions as an extra package, somewhere after the first and before the last.
+     * A game gets the Ronde hématophage or, with at least three teams, possibly the Ronde Délégation.
+     */
     private fun withSpecialRound(session: GameSession, pool: com.example.triviaparty.data.KbPool?): GameSession {
         val position = specialRoundPosition(session.masterCategories.size) ?: return session
         val sources = pool?.files?.flatMap { it.questions } ?: QuestionBankRepository.allClassicQuestions()
         val fileOf = pool?.files?.flatMap { f -> f.questions.map { it.id to f.category } }?.toMap().orEmpty()
         val groupOf: (Question) -> String = { fileOf[it.id] ?: it.category }
         val inGame = session.masterCategories.flatMap { QuestionBankRepository.getQuestionsForCategory(it) }.map { it.id }.toSet()
-        val questions = pickSpecialQuestions(sources, inGame + session.playedQuestionIds, groupOf = groupOf).ifEmpty {
-            pickSpecialQuestions(QuestionBankRepository.allClassicQuestions(), inGame + session.playedQuestionIds)
-        }
-        if (questions.isEmpty()) return session
-        val name = SpecialRoundRules.NAME
-        QuestionBankRepository.setSpecialPackage(CategoryQuestionFile(category = name, answerMode = CategoryAnswerMode.SIMULTANEOUS,
-            questionTypes = listOf("Vrai ou faux"), questions = questions.map { it.withCategory(name) }, subject = name))
+        val excluded = inGame + session.playedQuestionIds
+        val kinds = listOfNotNull(SpecialKind.HEMATOPHAGE,
+            SpecialKind.DELEGATION.takeIf { session.teams.count { it.id !in session.quitTeamIds } >= DelegationRules.MIN_TEAMS })
+        // A kind the pool cannot supply is dropped from the draw.
+        val picks = kinds.shuffled().firstNotNullOfOrNull { kind ->
+            val questions = if (kind == SpecialKind.DELEGATION) pickDelegationQuestions(sources, excluded, groupOf = groupOf)
+                .ifEmpty { pickDelegationQuestions(QuestionBankRepository.allClassicQuestions(), excluded) }
+            else pickSpecialQuestions(sources, excluded, groupOf = groupOf)
+                .ifEmpty { pickSpecialQuestions(QuestionBankRepository.allClassicQuestions(), excluded) }
+            questions.takeIf { it.isNotEmpty() }?.let { kind to it }
+        } ?: return session
+        val (kind, questions) = picks
+        val delegation = kind == SpecialKind.DELEGATION
+        val name = if (delegation) DelegationRules.NAME else SpecialRoundRules.NAME
+        QuestionBankRepository.setSpecialPackage(CategoryQuestionFile(category = name,
+            answerMode = if (delegation) CategoryAnswerMode.BUZZER else CategoryAnswerMode.SIMULTANEOUS,
+            questionTypes = listOf(if (delegation) "Choix multiples" else "Vrai ou faux"),
+            questions = questions.map { it.withCategory(name) }, subject = name))
         val order = session.masterCategories.toMutableList().apply { add(position, name) }
         return session.copy(masterCategories = order, availableCategories = order,
             totalRounds = session.totalRounds + questions.size,
-            categoryRules = session.categoryRules + (name to CategoryGameRules(HourglassConfig(), 10)),
-            specialRound = SpecialRound(name, questionIds = questions.map { it.id }))
+            categoryRules = session.categoryRules + (name to CategoryGameRules(HourglassConfig(), if (delegation) DelegationRules.ANSWER_SECONDS else 10)),
+            specialRound = SpecialRound(name, questionIds = questions.map { it.id }, kind = kind))
+    }
+
+    /** The first team to buzz takes the floor; the answering team then picks an option on its phone. */
+    private fun handleDelegationLock(socket: WebSocketSession, event: GameEvent.LockAnswer) {
+        val current = _gameSession.value
+        val question = current.currentQuestion ?: return
+        val delegation = current.specialRound?.delegation
+        if (delegation == null) {
+            if ((event.answer as? AnswerValue.TextSelection)?.text != "BUZZ" || current.teams.none { it.id == event.teamId && it.isConnected }) return
+            if (!current.mayAnswer(event.teamId) || !claimTeamAnswer(socket, event.teamId)) return
+            val begun = _gameSession.value.beginDelegation(event.teamId)
+            if (begun == _gameSession.value) return
+            val buzz = AnswerSubmission(event.teamId, question.id, AnswerValue.TextSelection("BUZZ"), true,
+                System.currentTimeMillis(), begun.currentFlipNumber, begun.elapsedSecondsInFlip)
+            _gameSession.value = begun.copy(submissions = begun.submissions + (event.teamId to buzz), buzzerSoundId = begun.buzzerSoundId + 1)
+            broadcastBuzzerCue(_gameSession.value)
+            startDelegationClock(event.teamId, DelegationRules.CHOOSE_SECONDS, DelegationPhase.CHOOSING)
+            return
+        }
+        val choice = event.answer as? AnswerValue.MultipleChoiceSelection ?: return
+        if (delegation.phase != DelegationPhase.ANSWERING || delegation.correct != null || event.teamId != delegation.answererId) return
+        if (!claimTeamAnswer(socket, event.teamId)) return
+        val answered = AnswerSubmission(event.teamId, question.id, choice, true, System.currentTimeMillis(),
+            current.currentFlipNumber, current.elapsedSecondsInFlip)
+        _gameSession.value = _gameSession.value.copy(submissions = _gameSession.value.submissions + (event.teamId to answered))
+        finishDelegation(evaluateAnswer(question, choice))
+    }
+
+    /** Same event for tests and direct calls: it stands in for the team's own connection. */
+    @Synchronized private fun handleChooseDelegate(event: GameEvent.ChooseDelegate) {
+        val socket = clientSessions.keys.find { clientSessions[it] == event.teamId }
+            ?: DummyWebSocketSession.also { clientSessions[it] = event.teamId; clientPlayerIds[it] = event.teamId }
+        handleChooseDelegate(socket, event)
+    }
+
+    @Synchronized private fun handleChooseDelegate(socket: WebSocketSession, event: GameEvent.ChooseDelegate) {
+        val current = _gameSession.value
+        val delegation = current.specialRound?.takeIf { current.inDelegationRound }?.delegation ?: return
+        if (current.state != GameState.QUESTION_ACTIVE || delegation.phase != DelegationPhase.CHOOSING || delegation.buzzerId != event.teamId) return
+        if (!claimTeamAnswer(socket, event.teamId)) return
+        val next = _gameSession.value.chooseDelegate(event.teamId, event.delegateId)
+        if (next == _gameSession.value) return
+        _gameSession.value = next
+        val answering = next.specialRound?.delegation ?: return
+        startDelegationClock(answering.answererId, DelegationRules.ANSWER_SECONDS, DelegationPhase.ANSWERING)
+    }
+
+    /** The answer is in (or time ran out): score the question and show the answer. */
+    private fun finishDelegation(correct: Boolean) {
+        var next = _gameSession.value.recordDelegationAnswer(correct)
+        val delegation = next.specialRound?.delegation
+        // The buzzer's own tile follows the verdict even when its delegate answered.
+        if (delegation != null) next.submissions[delegation.buzzerId]?.let { buzz ->
+            if (buzz.isBuzz()) next = next.copy(submissions = next.submissions + (delegation.buzzerId to buzz.copy(isCorrect = correct)))
+        }
+        _gameSession.value = next
+        evaluateQuestionScoresAndReveal()
+    }
+
+    /** Counts down the time of the team on the floor; when it ends the buzzer answers itself or the answer is wrong. */
+    private fun startDelegationClock(teamId: String, seconds: Int, phase: DelegationPhase) {
+        stopAnswerTimer()
+        _gameSession.value = _gameSession.value.copy(answerTimerTeamId = teamId, answerTimerRemainingSeconds = seconds, answerTimerRunning = true)
+        broadcastState()
+        val questionId = _gameSession.value.currentQuestion?.id
+        answerTimerJob = serverScope.launch {
+            repeat(seconds) {
+                delay(1000)
+                synchronized(this@GameServer) {
+                    val current = _gameSession.value
+                    val delegation = current.specialRound?.delegation
+                    if (current.state != GameState.QUESTION_ACTIVE || current.currentQuestion?.id != questionId ||
+                        delegation == null || delegation.phase != phase || !current.answerTimerRunning) return@launch
+                    val remaining = (current.answerTimerRemainingSeconds ?: return@launch) - 1
+                    if (remaining > 0) {
+                        _gameSession.value = current.copy(answerTimerRemainingSeconds = remaining)
+                        broadcastState()
+                    } else {
+                        if (phase == DelegationPhase.CHOOSING) {
+                            val alone = current.chooseDelegate(delegation.buzzerId, null)
+                            _gameSession.value = alone
+                            startDelegationClock(delegation.buzzerId, DelegationRules.ANSWER_SECONDS, DelegationPhase.ANSWERING)
+                        } else finishDelegation(false)
+                        return@launch
+                    }
+                }
+            }
+        }
     }
 
     @Synchronized private fun handleSpecialVolunteer(event: GameEvent.SpecialVolunteer) {
@@ -1100,7 +1205,7 @@ class GameServer(
 
     private fun unplayedQuestionsInCategory(session: GameSession, category: String): List<Question> {
         // The special round needs at least two teams still in the game.
-        if (session.specialRound?.category == category && session.teams.count { it.id !in session.quitTeamIds } < SpecialRoundRules.MIN_TEAMS) return emptyList()
+        if (session.specialRound?.let { it.category == category && session.teams.count { team -> team.id !in session.quitTeamIds } < it.minTeams } == true) return emptyList()
         val categoryQuestions = QuestionBankRepository.getQuestionsForCategory(category)
         val alreadyPlayed = categoryQuestions.count { it.id in session.playedQuestionIds }
         val slotsRemaining = session.categoryQuestionLimit?.minus(alreadyPlayed)?.coerceAtLeast(0) ?: Int.MAX_VALUE
@@ -1217,7 +1322,7 @@ class GameServer(
     private fun startQuestion(question: Question, category: String) {
         stopTimer()
         stopAnswerTimer()
-        val currentSession = _gameSession.value.let { if (it.inSpecialRound) it.fixSpecialParticipants() else it }
+        val currentSession = _gameSession.value.let { if (it.inSpecialRound) it.fixSpecialParticipants().withoutDelegation() else it }
         val wagerApplies = currentSession.categoryWagerQuestionId == question.id && !currentSession.categoryWagerSettled
         val updatedPlayedIds = currentSession.playedQuestionIds + question.id
         if (question.id !in currentSession.playedQuestionIds) playHistory.record(question.id)
@@ -1540,7 +1645,7 @@ class GameServer(
             answerTimerTeamId = null,
             answerTimerRemainingSeconds = null,
             answerTimerRunning = false
-        ).let { if (it.inSpecialRound) it.settleSpecialQuestion() else it.claimPot(it.correctTeamIds()).settleCategoryWagers() }
+        ).let { if (it.inDelegationRound) it.settleDelegationQuestion() else if (it.inSpecialRound) it.settleSpecialQuestion() else it.claimPot(it.correctTeamIds()).settleCategoryWagers() }
         broadcastState()
     }
 

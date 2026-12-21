@@ -83,3 +83,5 @@ header #sound-button { width:auto;min-height:0;padding:3px 12px;font-size:13px;l
 #feedback-panel button.fb-send { margin-top: 8px; }
 :root.special-round { background: #3a0509; }
 :root.special-round .panel { background: #5a0b12; border-color: #8e1a24; }
+:root.special-delegation { background: #3b2a05; }
+:root.special-delegation .panel { background: #5c4208; border-color: #a77c14; }

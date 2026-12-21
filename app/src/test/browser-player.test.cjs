@@ -236,6 +236,40 @@ test('a hostless game lets a team pass, and lets the team that buzzed type its a
   assert.equal(typed.text, 'Paris'); assert.equal(typed.questionId, 'g');
 });
 
+test('Ronde Délégation: buzz, then the buzzer picks a delegate, then the delegate answers', () => {
+  const h = harness(); h.join();
+  const btn = text => h.all().find(el => el.tag === 'button' && el.textContent.startsWith(text));
+  const teams = [{ id: 'a', name: 'Team', score: 50 }, { id: 'b', name: 'Bleus', score: 30 }, { id: 'c', name: 'Rouges', score: 20 }];
+  const special = extra => ({ category: 'Ronde Délégation', kind: 'DELEGATION', participantIds: ['a', 'b', 'c'], volunteerIds: [], cagnotte: 0, ...extra });
+  h.update({ state: 'QUESTION_ACTIVE', currentCategory: 'Ronde Délégation', currentCategoryAnswerMode: 'BUZZER', teams,
+    currentQuestion: { id: 'q', type: 'multipleChoice', options: ['A', 'B', 'C', 'D'] }, specialRound: special({}) });
+  assert.ok(btn('BUZZER') || h.all().some(el => el.textContent === 'BUZZER'));
+  assert.equal(btn('A'), undefined);   // no option before someone has the floor
+  h.all().find(el => el.tag === 'button' && el.textContent === 'BUZZER').click();
+  const buzz = h.socket.sent.at(-1);
+  assert.equal(buzz.type, 'com.example.triviaparty.network.GameEvent.LockAnswer');
+  assert.equal(buzz.answer.text, 'BUZZ');
+  // The buzzer picks among the other teams of the round, or answers itself.
+  h.update({ specialRound: special({ delegation: { buzzerId: 'a', phase: 'CHOOSING' } }) });
+  assert.ok(btn('Bleus')); assert.ok(btn('Rouges')); assert.equal(btn('Team'), undefined);
+  btn('Rouges').click();
+  const chosen = h.socket.sent.at(-1);
+  assert.equal(chosen.type, 'com.example.triviaparty.network.GameEvent.ChooseDelegate');
+  assert.equal(chosen.delegateId, 'c');
+  btn('Nous répondons').click();
+  assert.equal(h.socket.sent.at(-1).delegateId, undefined);
+  // Delegate chosen: the options appear on the delegate's phone only.
+  h.update({ specialRound: special({ delegation: { buzzerId: 'a', phase: 'ANSWERING', delegateId: 'c' } }) });
+  assert.equal(btn('B'), undefined);
+  assert.match(h.$('scene').textContent, /Rouges répond pour Team/);
+  h.update({ specialRound: special({ delegation: { buzzerId: 'b', phase: 'ANSWERING', delegateId: 'a' } }) });
+  assert.match(h.$('scene').textContent, /Vous répondez pour Bleus/);
+  btn('B').click();
+  const answer = h.socket.sent.at(-1);
+  assert.equal(answer.type, 'com.example.triviaparty.network.GameEvent.LockAnswer');
+  assert.equal(answer.answer.optionIndex, 1);
+});
+
 test('hostless panel: contest buttons after the reveal, votes for the other teams, pause and quit', () => {
   const h = harness(); h.join();
   const buttons = text => h.all().filter(el => el.tag === 'button' && el.textContent.startsWith(text));

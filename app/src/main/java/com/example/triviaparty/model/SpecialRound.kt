@@ -18,6 +18,10 @@ object SpecialRoundRules {
     const val MIN_PACKAGES = 3
 }
 
+/** The kinds of special round; a game gets one of them. */
+@Serializable
+enum class SpecialKind { HEMATOPHAGE, DELEGATION }
+
 /** What the last special question did, for the screens. */
 @Serializable
 data class SpecialResult(
@@ -44,8 +48,14 @@ data class SpecialRound(
     val participantIds: List<String> = emptyList(),
     /** Penalties waiting for a correct answer of a later question of the round. */
     val cagnotte: Int = 0,
-    val lastResult: SpecialResult? = null
-)
+    val lastResult: SpecialResult? = null,
+    val kind: SpecialKind = SpecialKind.HEMATOPHAGE,
+    /** Ronde Délégation: who buzzed, whom they chose, and who is answering now. Cleared with each question. */
+    val delegation: Delegation? = null,
+    val delegationResult: DelegationResult? = null
+) {
+    val minTeams: Int get() = if (kind == SpecialKind.DELEGATION) DelegationRules.MIN_TEAMS else SpecialRoundRules.MIN_TEAMS
+}
 
 /**
  * The "Question n sur N" the screens show: the special round's questions are outside the normal count, and inside
@@ -80,14 +90,14 @@ fun GameSession.fixSpecialParticipants(random: Random = Random.Default): GameSes
     if (special.participantIds.isNotEmpty()) return this
     val playing = teams.filter { it.id !in quitTeamIds }
     val volunteers = special.volunteerIds.filter { id -> playing.any { it.id == id } }
-    val missing = (SpecialRoundRules.MIN_TEAMS - volunteers.size).coerceAtLeast(0)
+    val missing = (special.minTeams - volunteers.size).coerceAtLeast(0)
     val drawn = playing.map { it.id }.filter { it !in volunteers }.shuffled(random).take(missing)
     return copy(specialRound = special.copy(participantIds = volunteers + drawn))
 }
 
 /** Whether the special round can be played: enough teams, and it has not been played yet. */
 fun GameSession.canPlaySpecialRound(): Boolean =
-    specialRound?.let { it.participantIds.isEmpty() && teams.count { team -> team.id !in quitTeamIds } >= SpecialRoundRules.MIN_TEAMS } == true
+    specialRound?.let { it.participantIds.isEmpty() && teams.count { team -> team.id !in quitTeamIds } >= it.minTeams } == true
 
 /**
  * Settles the current special question once its answers are in (each submission's isCorrect already set).

@@ -1,6 +1,10 @@
 package com.example.triviaparty.cast
 
 import com.example.triviaparty.model.GameSession
+import com.example.triviaparty.model.DelegationPhase
+import com.example.triviaparty.model.inDelegationRound
+import com.example.triviaparty.model.currentDelegationStakes
+import com.example.triviaparty.model.delegationPhaseSeconds
 import com.example.triviaparty.model.GameState
 import com.example.triviaparty.model.reward
 import com.example.triviaparty.model.claimablePot
@@ -89,7 +93,12 @@ data class TvState(
     /** The Ronde hématophage is in progress: red page, its own cagnotte, volunteers and participants by name. */
     val special: Boolean = false,
     val specialVolunteers: List<String> = emptyList(),
-    val specialParticipants: List<String> = emptyList()
+    val specialParticipants: List<String> = emptyList(),
+    /** "HEMATOPHAGE" or "DELEGATION" while a special round is in progress. */
+    val specialKind: String? = null,
+    /** Ronde Délégation: what the team on the floor is doing, and what the last question did. */
+    val floorNote: String? = null,
+    val specialNote: String? = null
 ) {
     fun encode(): String = json.encodeToString(this)
 
@@ -98,7 +107,9 @@ data class TvState(
 
         /** Penalties the current special question put in the cagnotte; the next question can win them. */
         private fun specialPending(session: GameSession): Int {
-            val result = session.specialRound?.lastResult?.takeIf { it.questionId == session.currentQuestion?.id } ?: return 0
+            val special = session.specialRound ?: return 0
+            special.delegationResult?.takeIf { it.questionId == session.currentQuestion?.id }?.let { return it.cagnotteChange.coerceAtLeast(0) }
+            val result = special.lastResult?.takeIf { it.questionId == session.currentQuestion?.id } ?: return 0
             return result.penalties.values.sum()
         }
 
@@ -130,7 +141,7 @@ data class TvState(
                 imageRevealDurationSeconds = (session.currentQuestion as? Question.GuessWho)
                     ?.takeIf { it.imageRevealMode != com.example.triviaparty.model.ImageRevealMode.NONE }
                     ?.let { ImageRevealTiming.REVEAL_DURATION_SECONDS } ?: 0,
-                answerTimeSeconds = session.answerTimeSeconds,
+                answerTimeSeconds = session.delegationPhaseSeconds() ?: session.answerTimeSeconds,
                 timerPaused = session.timerPaused,
                 subjectVote=session.subjectVoting?.let { TvSubjectVote(it.candidates,it.selected,it.totals(),it.round,it.remainingSlots,it.hostTieBreak,it.completed,it.ballots.size) },
                 answerSoundId=session.answerSoundId,answerSound=session.answerSound,answerSoundClip=session.answerSoundClip,
@@ -164,6 +175,9 @@ data class TvState(
                 round = session.displayedProgress().first,
                 totalRounds = session.displayedProgress().second,
                 special = session.inSpecialRound,
+                specialKind = session.specialRound?.takeIf { session.inSpecialRound }?.kind?.name,
+                floorNote = delegationFloorNote(session),
+                specialNote = if (reveal) delegationResultNote(session) else null,
                 specialVolunteers = if (session.inSpecialRound) session.teams.filter { it.id in session.specialRound!!.volunteerIds }.map { it.name } else emptyList(),
                 specialParticipants = if (session.inSpecialRound) session.teams.filter { it.id in session.specialRound!!.participantIds }.map { it.name } else emptyList(),
                 question = q?.let { TvQuestion.from(it, reveal, session.currentFlipNumber).let { tv ->
@@ -205,7 +219,7 @@ data class TvState(
                 },
                 flip = session.currentFlipNumber,
                 secondsRemaining = (config.secondsPerFlip - session.elapsedSecondsInFlip).coerceAtLeast(0),
-                points = q?.reward(session.currentFlipNumber, session.elapsedSecondsInFlip) ?: 0,
+                points = session.currentDelegationStakes()?.first ?: q?.reward(session.currentFlipNumber, session.elapsedSecondsInFlip) ?: 0,
                 // In the special round the cagnotte is its own; penalties paid on this question wait for the next.
                 pot = session.specialRound?.takeIf { session.inSpecialRound }?.let { it.cagnotte - specialPending(session) } ?: session.claimablePot(),
                 potPending = if (session.inSpecialRound) specialPending(session) else session.pot - session.claimablePot(),
@@ -219,6 +233,32 @@ data class TvState(
             )
         }
     }
+}
+
+private fun nameOf(session: GameSession, teamId: String?) = session.teams.find { it.id == teamId }?.name.orEmpty()
+
+/** What the team on the floor is doing in the Ronde Délégation, under its name. */
+private fun delegationFloorNote(session: GameSession): String? {
+    val delegation = session.specialRound?.takeIf { session.inDelegationRound }?.delegation ?: return null
+    val (x, y) = session.currentDelegationStakes() ?: return null
+    return when {
+        delegation.phase == DelegationPhase.CHOOSING -> "Choisit un délégué ou répond seule \u00b7 enjeu +$x"
+        delegation.delegateId == null -> "Répond seule \u00b7 +${x + y} / \u2212${x + y}"
+        else -> "Délégué par ${nameOf(session, delegation.buzzerId)} \u00b7 +$y / \u2212$x"
+    }
+}
+
+/** The outcome of the last Ronde Délégation question, in a line. */
+private fun delegationResultNote(session: GameSession): String? {
+    val special = session.specialRound?.takeIf { session.inDelegationRound } ?: return null
+    val result = special.delegationResult?.takeIf { it.questionId == session.currentQuestion?.id }
+        ?: return if (special.delegation == null) "Personne n\u2019a buzzé" else null
+    fun signed(delta: Int) = if (delta >= 0) "+$delta" else "\u2212${-delta}"
+    val parts = mutableListOf(if (result.correct) "Bonne réponse" else "Mauvaise réponse",
+        "${nameOf(session, result.buzzerId)} ${signed(result.buzzerDelta)}")
+    result.delegateId?.let { parts += "${nameOf(session, it)} ${signed(result.delegateDelta)}" }
+    parts += if (result.correct) "cagnotte vidée" else "cagnotte +${result.cagnotteChange}"
+    return parts.joinToString(" \u00b7 ")
 }
 
 @Serializable data class TvSubjectVote(val candidates: List<String>, val selected: List<String>, val totals: Map<String,Int>,

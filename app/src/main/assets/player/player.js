@@ -119,6 +119,7 @@
   document.addEventListener('touchend', () => phoneSound.unlock(), true);
   let socket, reconnectTimer, state, teamId = null, questionId = null, joined = false;
   let joinRequested = false, waitingApproval = false, pendingLock = false, lastView = '', playerId=null;
+  let delegationAnsweredId = null;
   let wakeLock;
   let orderQuestionId = null, orderedIds = [];
   let wagerQuestionId = null, wagerDraft = 0;
@@ -258,6 +259,56 @@
     if (send(event('LockAnswer', { teamId, questionId, answer: state.currentQuestion.type === 'mapChoice' ? answer('MapPinSelection', state.currentQuestion.mapOptions[index]) : answer('MultipleChoiceSelection', { optionIndex: index }) }))) {
       pendingLock = true; lastView = ''; render();
     }
+  }
+  // Ronde Délégation: buzz, then the buzzer names a delegate (or answers itself), then that team picks an option.
+  function delegationBuzz() {
+    if (!joined || pendingLock || !online() || state?.state !== 'QUESTION_ACTIVE' || state.specialRound?.delegation) return;
+    if (send(event('LockAnswer', { teamId, questionId, answer: answer('TextSelection', { text: 'BUZZ' }) }))) {
+      if (state.buzzerSoundsEnabled !== false) phoneSound.play();
+      pendingLock = true; lastView = ''; render();
+      setTimeout(() => { pendingLock = false; lastView = ''; render(); }, 1200);
+    }
+  }
+  function delegationScene(scene, special, sittingOut, status) {
+    const delegation = special.delegation;
+    const nameOf = id => state.teams.find(team => team.id === id)?.name || '';
+    if (sittingOut) { scene.append(node('p', 'Vous ne participez pas à la ronde Délégation : regardez le téléviseur.', 'waiting-message')); return; }
+    if (!delegation) {
+      const buzz = button('', delegationBuzz, 'buzz ' + (pendingLock ? 'pressed' : 'ready'), pendingLock);
+      buzz.addEventListener('pointerdown', ev => {
+        if (buzz.disabled || ev.isPrimary === false || (ev.button != null && ev.button !== 0)) return;
+        ev.preventDefault(); delegationBuzz();
+      });
+      buzz.append(node('strong', 'BUZZER'));
+      scene.append(buzz);
+      return;
+    }
+    const mineToChoose = delegation.phase === 'CHOOSING' && delegation.buzzerId === teamId;
+    const answering = delegation.phase === 'ANSWERING' && (delegation.delegateId || delegation.buzzerId) === teamId;
+    if (status === 'teammate') { scene.append(node('p', 'Un coéquipier répond déjà pour votre équipe.', 'waiting-message')); return; }
+    if (mineToChoose) {
+      scene.append(node('h2', 'Qui répond ?'));
+      scene.append(node('p', 'Confiez la réponse à une autre équipe, ou répondez vous-mêmes pour jouer toute la mise.'));
+      const list = node('div', null, 'choices');
+      (special.participantIds || []).filter(id => id !== teamId).forEach(id => {
+        const other = state.teams.find(team => team.id === id);
+        if (other) list.append(button(other.name + ' · ' + other.score + ' pts', () => send(event('ChooseDelegate', { teamId, delegateId: id })), 'option'));
+      });
+      list.append(button('Nous répondons', () => send(event('ChooseDelegate', { teamId })), 'selected'));
+      scene.append(list);
+      return;
+    }
+    if (answering) {
+      scene.append(node('h2', delegation.delegateId ? 'Vous répondez pour ' + nameOf(delegation.buzzerId) : 'À vous de répondre !'));
+      const list = node('div', null, 'choices');
+      (state.currentQuestion.options || []).forEach((text, index) => list.append(button(text, () => {
+        if (send(event('LockAnswer', { teamId, questionId, answer: answer('MultipleChoiceSelection', { optionIndex: index }) }))) { delegationAnsweredId = questionId; lastView = ''; render(); }
+      }, 'option', delegationAnsweredId === questionId)));
+      scene.append(list);
+      return;
+    }
+    scene.append(node('p', delegation.phase === 'CHOOSING' ? nameOf(delegation.buzzerId) + ' choisit qui répondra…'
+      : nameOf(delegation.delegateId || delegation.buzzerId) + ' répond' + (delegation.delegateId ? ' pour ' + nameOf(delegation.buzzerId) : '') + '…', 'waiting-message'));
   }
   function arrange(from, to) {
     if (!joined || state?.state !== 'QUESTION_ACTIVE' || state.currentQuestion?.type !== 'ordering' ||
@@ -472,7 +523,11 @@
     // The Ronde hématophage: a red page, its own cagnotte, and only the teams taking part answer.
     const special = state.specialRound && state.currentCategory === state.specialRound.category ? state.specialRound : null;
     const sittingOut = Boolean(special && special.participantIds.length && !special.participantIds.includes(teamId));
-    if (typeof document !== 'undefined' && document.documentElement?.classList) document.documentElement.classList.toggle('special-round', Boolean(special));
+    const delegating = Boolean(special && special.kind === 'DELEGATION');
+    if (typeof document !== 'undefined' && document.documentElement?.classList) {
+      document.documentElement.classList.toggle('special-round', Boolean(special));
+      document.documentElement.classList.toggle('special-delegation', delegating);
+    }
     // The pot gathers wrong-answer penalties and lost stakes; the next right answer takes all of it.
     const potLine = $('pot');
     const inGame = !['LOBBY', 'GAME_ENDED'].includes(state.state);
@@ -506,7 +561,7 @@
       state.subjectVoting, voteDraft,state.hostless?state.answerTimerTeamId:null,(state.hostless?[state.teams.length,state.hostless.teamSlots]:null),state.questionReading,state.readingQuestionId,state.currentCategoryAnswerMode==='WRITTEN'?0:state.currentFlipNumber,state.readyTeamIds,
       state.submissions?.[teamId]?.isLocked,state.submissions?.[teamId]?.isCorrect,state.submissions?.[teamId]?.answer?.text,
       state.teamMode&&claimOwner!==playerId?claimOwner:null,
-      special ? [special.volunteerIds, special.participantIds, special.cagnotte] : null]);
+      special ? [special.volunteerIds, special.participantIds, special.cagnotte, special.kind, special.delegation, special.delegationResult] : null]);
     if (signature === lastView) return;
     lastView = signature;
     const labels = {
@@ -631,6 +686,10 @@
       scene.append(result);
       return;
     }
+    if (delegating && state.state === 'QUESTION_ACTIVE' && !state.questionReading && state.currentQuestion) {
+      delegationScene(scene, special, sittingOut, status);
+      return;
+    }
     if (choiceMode) {
       const choices = node('div', null, 'choices');
       if (sittingOut) scene.append(node('p', 'Vous ne participez pas à la ronde hématophage : regardez le téléviseur.', 'waiting-message'));
@@ -656,8 +715,10 @@
     }
     if (special && state.state === 'CATEGORY_INTRO' && !special.participantIds.length) {
       const volunteering = (special.volunteerIds || []).includes(teamId);
-      scene.append(node('h2', 'Ronde hématophage'));
-      scene.append(node('p', 'La première bonne réponse prend 20 points aux autres équipes de la ronde, plus la cagnotte. Une mauvaise réponse coûte 10 points. Au moins deux équipes jouent : sans volontaires, elles sont tirées au sort.'));
+      scene.append(node('h2', delegating ? 'Ronde Délégation' : 'Ronde hématophage'));
+      scene.append(node('p', delegating
+        ? 'La première équipe qui buzze peut confier la réponse à une autre équipe de la ronde : bonne réponse, elle gagne le plein tarif et sa déléguée la moitié ; mauvaise réponse, c’est l’inverse. Les points perdus alimentent la cagnotte et gonflent les enjeux. Au moins trois équipes jouent : sans volontaires, elles sont tirées au sort.'
+        : 'La première bonne réponse prend 20 points aux autres équipes de la ronde, plus la cagnotte. Une mauvaise réponse coûte 10 points. Au moins deux équipes jouent : sans volontaires, elles sont tirées au sort.'));
       scene.append(button(volunteering ? 'JE PARTICIPE ✓' : 'JE PARTICIPE', () => send(event('SpecialVolunteer', { teamId, volunteering: !volunteering })), volunteering ? 'selected' : '', !online() || !joined));
       scene.append(node('p', volunteering ? 'Touchez de nouveau pour annuler.' : 'Touchez pour vous porter volontaire.', 'muted'));
       return;

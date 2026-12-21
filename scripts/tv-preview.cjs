@@ -106,6 +106,16 @@ server.listen(0,'127.0.0.1',async()=>{
       let f=await run(collide);if(f)problems.push('floor '+count+': '+f);
       if(!got.every(g=>g.join()===got[0].join()))problems.push('floor '+count+' MOVED '+got[0].filter((v,i)=>v!==got[2][i]).slice(0,4).join(' | '));
     }
+    // Ronde Délégation: the team on the floor with its note, then the outcome line at the reveal.
+    if(wanted('delegation')){
+      await open();const q={id:'deleg',answer:null,...cases.mc.q};
+      const gold={special:true,specialKind:'DELEGATION',category:'Ronde Délégation',pot:30,points:40};
+      await show(base(4,q,{...gold,answeringTeam:names[1],answerSecondsRemaining:8,answerTimeSeconds:10,floorNote:'Choisit un délégué ou répond seule · enjeu +40'}),700);await shot('delegation-choose');
+      await show(base(4,q,{...gold,answeringTeam:names[2],answerSecondsRemaining:25,answerTimeSeconds:30,floorNote:'Délégué par '+names[1]+' · +20 / −40'}),700);await shot('delegation-answer');
+      const rv=teams(4);
+      await show(base(4,{...q,answer:'B',correctOptionIndex:1},{...gold,phase:'REVEAL_ANSWER',teams:rv,specialNote:'Bonne réponse · '+names[1]+' +40 · '+names[2]+' +20 · cagnotte vidée'}),700);await shot('delegation-reveal');
+      const f=await run(collide);if(f)problems.push('delegation: '+f);
+    }
     const others={
       lobby:base(4,null,{phase:'LOBBY',joinUrl:'http://192.168.1.5:8080/play',joinQrUrl:'data:image/svg+xml;base64,'+Buffer.from(map).toString('base64')}),
       lobbyvoted:base(12,null,{phase:'LOBBY',joinUrl:'http://192.168.1.5:8080/play',joinQrUrl:'data:image/svg+xml;base64,'+Buffer.from(map).toString('base64'),
