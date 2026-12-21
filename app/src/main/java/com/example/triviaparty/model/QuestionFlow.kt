@@ -32,8 +32,7 @@ fun GameSession.rejectOralAnswer(teamId: String): GameSession {
     val submission = submissions[teamId] ?: return this
     if (!submission.isLocked || submission.isCorrect != null) return this
     val penalty = Scoring.BUZZER_PENALTY
-    return copy(
-        pot = pot + penalty,
+    return withPenaltyInPot(penalty).copy(
         teams = teams.map { if (it.id == teamId) it.copy(score=it.score-penalty) else it },
         submissions = submissions + (teamId to submission.copy(isCorrect=false)),
         textBuzzedTeamIds = (textBuzzedTeamIds + teamId).distinct(),

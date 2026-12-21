@@ -140,14 +140,14 @@ class JudgementReversalTest {
             repeat(Scoring.CLUE_SECONDS) { tick(s) }
             assertEquals(1, s.gameSession.value.currentFlipNumber)
             buzz(s, q); judgeOral(s, true)
-            assertEquals(15, score(s, 0))                 // -5, then clue 2 pays 15 and the 5 in the pot
-            assertEquals(0, pot(s))
+            assertEquals(10, score(s, 0))                 // -5, then clue 2 pays 15; the 5 lost stays in the pot until the next question
+            assertEquals(5, pot(s))
             reverse(s)
-            assertEquals(-10, score(s, 0))                // the 15 and the pot share taken back, a new 5 penalty
+            assertEquals(-10, score(s, 0))                // the 15 taken back, a new 5 penalty
             assertEquals(10, pot(s))
             reverse(s)
-            assertEquals(15, score(s, 0))                 // clue 2 reward again, not the full 20
-            assertEquals(0, pot(s))
+            assertEquals(10, score(s, 0))                 // clue 2 reward again, not the full 20
+            assertEquals(5, pot(s))
             assertEquals(GameState.REVEAL_ANSWER, s.gameSession.value.state)
         } finally { s.stop() }
     }

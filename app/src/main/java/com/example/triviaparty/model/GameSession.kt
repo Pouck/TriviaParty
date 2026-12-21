@@ -59,6 +59,8 @@ data class GameSession(
     /** Penalties and lost wagers waiting for the next correct answer. */
     val pot: Int = 0,
     val potClaim: PotClaim? = null,
+    /** The pot before this question's penalties went in; those penalties only become claimable on the next question. */
+    val potBeforeQuestion: PotMark? = null,
     /** Set for a game without a host; null for a normal hosted game. */
     val hostless: HostlessSetup? = null,
     /** When the lobby of a hostless game stops waiting for missing teams (epoch milliseconds). */

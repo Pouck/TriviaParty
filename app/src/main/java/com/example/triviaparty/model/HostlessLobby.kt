@@ -16,6 +16,10 @@ object HostlessTiming {
     const val CONTEST_VOTE_MS = 15_000L
     /** Time to read the outcome of a vote before the game moves on. */
     const val RESULT_PAUSE_MS = 5_000L
+    /** The last answers stay on screen at least this long before the final page, whatever the ready taps. */
+    const val LAST_REVEAL_MIN_MS = 10_000L
+    /** Typing an answer takes longer than saying it. */
+    const val MIN_TYPED_ANSWER_SECONDS = 20
     const val MAX_CONTESTS = 3
     /** A team that drops keeps its place in every wait for this long. */
     const val DISCONNECT_GRACE_MS = 45_000L

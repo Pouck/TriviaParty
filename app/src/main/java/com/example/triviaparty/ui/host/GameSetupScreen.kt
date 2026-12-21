@@ -58,7 +58,7 @@ fun GameSetupScreen(
     val canonicalSubjectNames = remember { canonicalSubjects.map { it.label }.distinct().sorted() }
 
     // Selection modes: "random", "vote", "topics"
-    var selectionMode by remember { mutableStateOf("topics") }
+    var selectionMode by remember { mutableStateOf("random") }
     var randomCount by remember { mutableIntStateOf(minOf(5, allCategories.size)) }
     var voteCategoriesCount by remember { mutableIntStateOf(minOf(5, allCategories.size)) }
 

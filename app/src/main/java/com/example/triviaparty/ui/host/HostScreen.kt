@@ -99,14 +99,23 @@ fun HostScreen(
 
     LaunchedEffect(connectionAttempt) {
         startupTimedOut = false
-        server.start()
+        // Right after the previous game ended its port may still be closing: try again instead of failing the first time.
+        var serverUp = false
+        repeat(6) { if (!serverUp) { serverUp = runCatching { server.start() }.isSuccess; if (!serverUp) delay(700) } }
         com.example.triviaparty.network.HostKeepAliveService.start(reviewContext)
         if (shouldStartNewGame || client.connectionState.value != ClientConnectionState.CONNECTED) {
             delay(300)
-            client.connect(hostIp = "127.0.0.1") {
-                if (shouldStartNewGame) {
-                    client.sendEvent(GameEvent.HostStartGame(selectedCategories, totalRounds, timingConfig, answerTimeSeconds, categoryRules,voteSettings,allAudiencesOnly,questionsPerPackage,answerSoundsEnabled,teamMode,buzzerSoundsEnabled,limitQuestionsPerCategory,hostless))
+            var attempts = 0
+            while (true) {
+                client.connect(hostIp = "127.0.0.1") {
+                    if (shouldStartNewGame) {
+                        client.sendEvent(GameEvent.HostStartGame(selectedCategories, totalRounds, timingConfig, answerTimeSeconds, categoryRules,voteSettings,allAudiencesOnly,questionsPerPackage,answerSoundsEnabled,teamMode,buzzerSoundsEnabled,limitQuestionsPerCategory,hostless))
+                    }
                 }
+                delay(1500)
+                if (client.connectionState.value != ClientConnectionState.ERROR || ++attempts >= 4) break
+                delay(700)
+                runCatching { server.start() }
             }
         }
         delay(10000)

@@ -3,6 +3,7 @@
 body { margin: 0; padding: max(18px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
 header { max-width: 560px; margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; letter-spacing: .04em; }
 header strong { color: #ffd54f; }
+#pot { max-width: 560px; margin: 6px auto 0; min-height: 20px; text-align: center; font-size: 14px; color: #ffd54f; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 #connection { text-align: center; font-size: 14px; color: #b8b7cb; min-height: 20px; }
 main { max-width: 560px; margin: 22px auto; }
 .panel { background: #252536; border: 1px solid #39394e; border-radius: 22px; padding: 24px; }
@@ -60,7 +61,8 @@ button.order-submit { margin-top: 18px; }
 .buzz.teammate { background:#55556d; color:white; }
 
 .sound-controls { display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin:0 0 10px; }
-.sound-controls button { width:auto;min-height:40px;padding:8px 14px;font-size:16px;background:#264866;color:white;border:1px solid #5eaade;border-radius:10px; }
+header #sound-button { width:auto;min-height:0;padding:3px 12px;font-size:13px;letter-spacing:0;background:#264866;color:white;border:1px solid #5eaade;border-radius:999px; }
+.sound-controls:has(#sound-status:empty) { display:none; }
 #sound-status { font-size:14px;color:#ddd;text-align:center; }
 
 .contest-card { border: 1px solid #46566c; border-radius: 12px; padding: 12px; margin: 10px 0; }

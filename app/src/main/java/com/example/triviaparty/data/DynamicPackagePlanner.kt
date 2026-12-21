@@ -23,7 +23,13 @@ fun planDynamicPackages(
     random: Random = Random.Default,
     difficultyForQuestionId: (String) -> Int? = { null },
     /** Times a question was played in earlier games; less-played questions are preferred. */
-    playCountForQuestionId: (String) -> Int = { 0 }
+    playCountForQuestionId: (String) -> Int = { 0 },
+    /** False for authored pools whose questions only make sense with their choices (no hidden-choices variant). */
+    openVariants: Boolean = true,
+    /** Entities a question is about (generated pools only); used to keep one game from circling the same subject. */
+    entitiesForQuestionId: (String) -> Set<String> = { emptySet() },
+    /** Franchise-sized entities (Marvel, Pixar...): never counted as shared, and a franchise fills one package per game. */
+    hubEntities: Set<String> = emptySet()
 ): DynamicPackagePlan {
     if (topics.isEmpty() || packagesPerTopic <= 0 || questionsPerPackage <= 0) {
         return DynamicPackagePlan(emptyList(), questionsPerPackage.coerceAtLeast(1))
@@ -54,7 +60,8 @@ fun planDynamicPackages(
                     add(topic, Format(originalType, file.answerMode, question::class.qualifiedName.orEmpty()), file.category, question)
                     // Keep the authored choices for QCM, hide them for free response.
                     // Variants with changing answers and prompts referring to choices need those choices.
-                    if (question.randomVariants.isEmpty() && !Regex("(?i)parmi|suivant|ci-dessous|lequel|laquelle").containsMatchIn(question.prompt)) {
+                    // A vrai-faux (two choices) means nothing without them, and a guess would beat any buzzer round.
+                    if (openVariants && !question.isTrueFalse() && question.randomVariants.isEmpty() && !Regex("(?i)parmi|suivant|ci-dessous|lequel|laquelle").containsMatchIn(question.prompt)) {
                         val answer = question.options.getOrNull(question.correctOptionIndex)?.withoutChoiceLabel().orEmpty()
                         if (answer.isNotBlank()) {
                             val open = Question.TextAnswer(question.id, question.category, question.prompt,
@@ -79,6 +86,16 @@ fun planDynamicPackages(
     }
 
     val slots = topics.flatMap { topic -> List(packagesPerTopic) { topic } }
+    fun entitiesOf(candidate: Candidate) = entitiesForQuestionId(candidate.question.id) - hubEntities
+    fun hubsOf(candidate: Candidate) = entitiesForQuestionId(candidate.question.id).intersect(hubEntities)
+    // A topic belongs to a franchise when one hub entity is in at least half its questions.
+    val franchiseOfTopic = if (hubEntities.isEmpty()) emptyMap() else pools.mapNotNull { (topic, formatPools) ->
+        val all = formatPools.values.flatten().distinctBy { it.question.id }
+        val top = all.flatMap { hubsOf(it) }.groupingBy { it }.eachCount().maxByOrNull { it.value }
+        if (top != null && top.value * 2 >= all.size) topic to top.key else null
+    }.toMap()
+    val usedFranchises = mutableSetOf<String>()
+    val usedEntities = mutableSetOf<String>()
     val useCounts = mutableMapOf<String, Int>()
     val topicUseCounts = mutableMapOf<Pair<String, String>, Int>()
     val sameFormatIndex = mutableMapOf<Pair<String, String>, Int>()
@@ -86,6 +103,8 @@ fun planDynamicPackages(
     val usedConcepts = mutableSetOf<String>()
     val packages = mutableListOf<CategoryQuestionFile>()
     slots.forEach { topic ->
+        val franchise = franchiseOfTopic[topic]
+        if (franchise != null && franchise in usedFranchises) return@forEach
         val topicPools = pools[topic].orEmpty()
         val remaining = topicPools.mapValues { (_, candidates) -> candidates.filter {
             it.question.id !in usedQuestionIds && it.question.semanticKey() !in usedConcepts
@@ -110,14 +129,24 @@ fun planDynamicPackages(
         var easyCount = 0
         var hardCount = 0
         val ordered = unique.shuffled(random).sortedBy { playCountForQuestionId(it.question.id) }.toMutableList()
+        val packageEntities = mutableSetOf<String>()
         while (selected.size < questionsPerPackage && ordered.isNotEmpty()) {
-            val eligibleIndex = ordered.indexOfFirst { candidate ->
+            fun difficultyFits(candidate: Candidate): Boolean {
                 val rating = difficultyForQuestionId(candidate.question.id)
-                (rating != 1 || easyCount == 0) && (rating != 5 || hardCount == 0)
+                return (rating != 1 || easyCount == 0) && (rating != 5 || hardCount == 0)
             }
+            val lastHubs = selected.lastOrNull()?.let(::hubsOf).orEmpty()
+            // Strictest first: fresh entities and not the same franchise as the question before; then relax, so a package still fills.
+            val eligibleIndex = listOf<(Candidate) -> Boolean>(
+                { c -> difficultyFits(c) && entitiesOf(c).none { it in usedEntities || it in packageEntities } && hubsOf(c).none { it in lastHubs } },
+                { c -> difficultyFits(c) && entitiesOf(c).none { it in usedEntities || it in packageEntities } },
+                { c -> difficultyFits(c) && hubsOf(c).none { it in lastHubs } },
+                { c -> difficultyFits(c) }
+            ).firstNotNullOfOrNull { fits -> ordered.indexOfFirst(fits).takeIf { it >= 0 } } ?: -1
             if (eligibleIndex < 0) break
             val candidate = ordered.removeAt(eligibleIndex)
             selected += candidate
+            packageEntities += entitiesOf(candidate)
             when (difficultyForQuestionId(candidate.question.id)) {
                 1 -> easyCount++
                 5 -> hardCount++
@@ -132,6 +161,8 @@ fun planDynamicPackages(
         val questions = selected.map { it.question.withCategory(title) }
         usedQuestionIds += selected.map { it.question.id }
         usedConcepts += selected.map { it.question.semanticKey() }
+        usedEntities += packageEntities
+        if (franchise != null) usedFranchises += franchise
         packages += CategoryQuestionFile(
             category = title,
             answerMode = format.mode,
@@ -168,7 +199,7 @@ private fun Question.semanticKey(): String {
     return "$family|${norm(questionText)}|${norm(answer)}"
 }
 
-private fun Question.withCategory(category: String): Question = when (this) {
+internal fun Question.withCategory(category: String): Question = when (this) {
     is Question.MultipleChoice -> copy(category = category)
     is Question.Ordering -> copy(category = category)
     is Question.TextAnswer -> copy(category = category)
@@ -176,3 +207,7 @@ private fun Question.withCategory(category: String): Question = when (this) {
     is Question.MapPin -> copy(category = category)
     is Question.SpeedRace -> copy(category = category, subQuestion = subQuestion.copy(category = category))
 }
+
+/** Vrai / Faux: it only makes sense with its two choices, and a guess would beat any buzzer round. */
+private fun Question.MultipleChoice.isTrueFalse(): Boolean =
+    options.map { it.trim().lowercase() }.toSet() == setOf("vrai", "faux")

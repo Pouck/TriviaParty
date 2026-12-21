@@ -51,6 +51,22 @@ class ScoringTest {
         assertEquals(before.teams, restored.teams); assertEquals(11, restored.pot); assertNull(restored.potClaim)
     }
 
+    @Test fun penaltiesPaidOnAQuestionWaitForTheNextOne() {
+        fun buzz(s: GameSession, id: String) = s.copy(submissions = s.submissions +
+            (id to AnswerSubmission(id, "g", AnswerValue.TextSelection("BUZZ"), true, 0L, 0)))
+        // Pot of 7 before the question; team a is wrong on two clues, then right on the third.
+        var s = GameSession("r", currentQuestion = clues, pot = 7, teams = listOf(team("a"), team("b")))
+        s = buzz(s, "a").rejectOralAnswer("a")
+        s = buzz(s, "a").rejectOralAnswer("a")
+        assertEquals(17, s.pot)
+        val won = s.claimPot(listOf("a"))
+        assertEquals(7, won.teams[0].score - s.teams[0].score)   // only the old pot comes back, not its own 10
+        assertEquals(10, won.pot)                                  // the new penalties stay for the next question
+        // Next question: they are claimable.
+        val next = won.copy(currentQuestion = picture).claimPot(listOf("b"))
+        assertEquals(10, next.teams[1].score); assertEquals(0, next.pot)
+    }
+
     @Test fun refusedBuzzerAnswersFeedThePotButWrittenOnesDoNot() {
         val buzzing = GameSession("r", currentQuestion = clues, teams = listOf(team("a"), team("b")),
             submissions = mapOf("a" to AnswerSubmission("a", "g", AnswerValue.TextSelection("BUZZ"), true, 0L, 0)))

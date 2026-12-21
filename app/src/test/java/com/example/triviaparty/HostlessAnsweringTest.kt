@@ -51,7 +51,7 @@ class HostlessAnsweringTest {
         try {
             seed(s, CategoryAnswerMode.WRITTEN)
             start(s, written.copy(acceptableAnswers = listOf("Constantinople")))
-            lock(s, "a", "Constantinopel"); lock(s, "b", "Constantinople")
+            lock(s, "a", "Constantinople la ville"); lock(s, "b", "Constantinople")
             tick(s); tick(s)
             assertEquals(listOf(0, 20), listOf(score(s, 0), score(s, 1)))
         } finally { s.stop() }

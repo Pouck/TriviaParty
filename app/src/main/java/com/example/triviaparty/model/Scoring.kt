@@ -46,13 +46,33 @@ data class PotClaim(val questionId: String, val potBefore: Int, val shares: Map<
 fun GameSession.claimPot(winnerIds: Collection<String>): GameSession {
     val question = currentQuestion ?: return this
     val winners = winnerIds.distinct().filter { id -> teams.any { it.id == id } }
-    if (winners.isEmpty() || pot <= 0) return this
-    val share = pot / winners.size
+    // Points lost on this very question only become available from the next one, so a team never wins back its own penalties.
+    val available = claimablePot()
+    if (winners.isEmpty() || available <= 0) return this
+    val share = available / winners.size
     if (share == 0) return this
     return copy(
         teams = teams.map { if (it.id in winners) it.copy(score = it.score + share) else it },
         pot = pot - share * winners.size,
         potClaim = PotClaim(question.id, pot, winners.associateWith { share }))
+}
+
+/** What the pot held before this question's first penalty went in. */
+@Serializable
+data class PotMark(val questionId: String, val amount: Int)
+
+/** Adds a penalty to the pot, remembering what the pot held before this question so the penalty can wait. */
+fun GameSession.withPenaltyInPot(penalty: Int): GameSession {
+    if (penalty <= 0) return this
+    val id = currentQuestion?.id
+    val mark = if (id != null && potBeforeQuestion?.questionId != id) PotMark(id, pot) else potBeforeQuestion
+    return copy(pot = pot + penalty, potBeforeQuestion = mark)
+}
+
+/** The part of the pot a correct answer to this question can take: penalties paid on this question wait for the next one. */
+fun GameSession.claimablePot(): Int {
+    val mark = potBeforeQuestion?.takeIf { it.questionId == currentQuestion?.id } ?: return pot
+    return minOf(pot, mark.amount)
 }
 
 /** Puts a claim made on this question back, so the answer can be judged the other way. */

@@ -18,15 +18,42 @@ class AnswerGradingTest {
         assertEquals(CLEAR_MATCH, grade("l'Oresund", "Øresund"))
     }
 
+    @Test fun ordinalsAndRomanNumeralsAreInterchangeable() {
+        for (typed in listOf("François 1er", "francois 1", "François premier", "francois 1 er", "François Ier", "François I"))
+            assertEquals(typed, CLEAR_MATCH, grade(typed, "François 1er"))
+        assertEquals(CLEAR_MATCH, grade("Louis 14", "Louis XIV"))
+        assertEquals(CLEAR_MATCH, grade("Louis XIV", "Louis 14"))
+        assertEquals(CLEAR_MISS, grade("Louis XIII", "Louis XIV"))
+        assertEquals(CLEAR_MISS, grade("François 2", "François 1er"))
+    }
+
     @Test fun anyAcceptedAnswerCounts() {
         assertEquals(CLEAR_MATCH, grade("Londres", "London", "Londres"))
     }
 
-    @Test fun smallTyposAreNearMisses() {
-        assertEquals(NEAR_MISS, grade("Pariss", "Paris"))
-        assertEquals(NEAR_MISS, grade("Pairs", "Paris"))               // two letters swapped
-        assertEquals(NEAR_MISS, grade("Lisbone", "Lisbonne"))
-        assertEquals(NEAR_MISS, grade("Constantinopel", "Constantinople"))
+    @Test fun smallTyposAreForgiven() {
+        assertEquals(CLEAR_MATCH, grade("Pariss", "Paris"))
+        assertEquals(CLEAR_MATCH, grade("Pairs", "Paris"))             // two letters swapped
+        assertEquals(CLEAR_MATCH, grade("Lisbone", "Lisbonne"))
+        assertEquals(CLEAR_MATCH, grade("Constantinopel", "Constantinople"))
+        assertEquals(CLEAR_MATCH, grade("Dostoievksi", "Dostoïevski"))
+    }
+
+    @Test fun theFamilyNameAloneIsEnoughForAPerson() {
+        assertEquals(CLEAR_MATCH, grade("Einstein", "Albert Einstein"))
+        assertEquals(CLEAR_MATCH, grade("einstien", "Albert Einstein"))
+        assertEquals(CLEAR_MATCH, grade("Sartre", "Jean-Paul Sartre"))
+        assertEquals(CLEAR_MATCH, grade("Hugo", "Victor Hugo"))
+        assertEquals(NEAR_MISS, grade("Albert", "Albert Einstein"))    // a first name is not enough
+        assertEquals(NEAR_MISS, grade("Paris", "Notre-Dame de Paris"))  // a title is not a name: others vote
+    }
+
+    @Test fun linkWordsAndTheHeadOfALongAnswerAreForgiven() {
+        assertEquals(CLEAR_MATCH, grade("hydre", "Hydre de Lerne"))
+        assertEquals(CLEAR_MATCH, grade("Colonne de Trajan", "Colonne Trajane"))
+        assertEquals(CLEAR_MATCH, grade("Colonne Trajan", "Colonne de Trajan"))
+        assertEquals(CLEAR_MISS, grade("Madrid", "Hydre de Lerne"))
+        assertEquals(CLEAR_MISS, grade("de", "Hydre de Lerne"))
     }
 
     @Test fun shortAnswersAllowNoTypo() {
@@ -35,7 +62,7 @@ class AnswerGradingTest {
     }
 
     @Test fun partOfANameIsANearMiss() {
-        assertEquals(NEAR_MISS, grade("Einstein", "Albert Einstein"))
+        assertEquals(NEAR_MISS, grade("Albert", "Albert Einstein"))
         assertEquals(NEAR_MISS, grade("Albert Einstein", "Einstein"))
         assertEquals(NEAR_MISS, grade("Tour", "La Tour Eiffel"))
     }
@@ -68,7 +95,7 @@ class AnswerGradingTest {
         val text = Question.TextAnswer("t", "Test", "Capitale ?", acceptableAnswers = listOf("Paris"))
         val choice = Question.MultipleChoice("m", "Test", "Capitale ?", options = listOf("Paris", "Rome"), correctOptionIndex = 0)
         assertEquals(CLEAR_MATCH, AnswerGrading.match(text, "paris"))
-        assertEquals(NEAR_MISS, AnswerGrading.match(text, "Pariss"))
+        assertEquals(CLEAR_MATCH, AnswerGrading.match(text, "Pariss"))
         assertEquals(AnswerMatch.CLEAR_MISS, AnswerGrading.match(choice, "Paris"))
     }
 }

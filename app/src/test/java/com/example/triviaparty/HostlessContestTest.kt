@@ -155,7 +155,7 @@ class HostlessContestTest {
                 teams = listOf(team("a"), team("b")))
             GameServer::class.java.getDeclaredMethod("startQuestion", Question::class.java, String::class.java).apply { isAccessible = true }
                 .invoke(s, Question.TextAnswer("w", "Test", "Q", acceptableAnswers = listOf("Constantinople")), "Test")
-            call(s, "handleLockAnswer", GameEvent.LockAnswer("a", "w", AnswerValue.TextSelection("Constantinopel")))
+            call(s, "handleLockAnswer", GameEvent.LockAnswer("a", "w", AnswerValue.TextSelection("Constantinople la ville")))
             call(s, "handleLockAnswer", GameEvent.LockAnswer("b", "w", AnswerValue.TextSelection("Constantinople")))
             tick(s); tick(s)                                   // review begins, then it is graded
             assertEquals(GameState.REVEAL_ANSWER, s.gameSession.value.state)
@@ -180,7 +180,7 @@ class HostlessContestTest {
                 teams = listOf(team("a"), team("b")))
             GameServer::class.java.getDeclaredMethod("startQuestion", Question::class.java, String::class.java).apply { isAccessible = true }
                 .invoke(s, Question.TextAnswer("w2", "Test", "Q", acceptableAnswers = listOf("Constantinople")), "Test")
-            call(s, "handleLockAnswer", GameEvent.LockAnswer("a", "w2", AnswerValue.TextSelection("Constantinopel")))
+            call(s, "handleLockAnswer", GameEvent.LockAnswer("a", "w2", AnswerValue.TextSelection("Constantinople la ville")))
             call(s, "handleLockAnswer", GameEvent.LockAnswer("b", "w2", AnswerValue.TextSelection("Constantinople")))
             tick(s); tick(s); tick(s)                          // graded, revealed, vote opened
             t += 10_000                                        // the window (8 s) is over, the vote (15 s) is not

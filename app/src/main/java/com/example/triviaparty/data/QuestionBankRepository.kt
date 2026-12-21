@@ -468,10 +468,14 @@ object QuestionBankRepository {
         questionsPerPackage: Int,
         random: Random = Random.Default,
         difficultyForQuestionId: (String) -> Int? = { null },
-        playCountForQuestionId: (String) -> Int = { 0 }
+        playCountForQuestionId: (String) -> Int = { 0 },
+        /** Test only: plan from these files (a generated pool) instead of the classic bank. */
+        source: Collection<CategoryQuestionFile>? = null,
+        entitiesForQuestionId: (String) -> Set<String> = { emptySet() },
+        hubEntities: Set<String> = emptySet()
     ): DynamicPackagePlan {
         val entries = canonicalBank?.questions?.associateBy { it.id }.orEmpty()
-        val plan = planDynamicPackages(categoryMetadata.values, topics, packagesPerTopic, questionsPerPackage, random, playCountForQuestionId = playCountForQuestionId, difficultyForQuestionId = { id ->
+        val plan = planDynamicPackages(source ?: categoryMetadata.values, topics, packagesPerTopic, questionsPerPackage, random, playCountForQuestionId = playCountForQuestionId, openVariants = source == null, entitiesForQuestionId = entitiesForQuestionId, hubEntities = hubEntities, difficultyForQuestionId = { id ->
             difficultyForQuestionId(id) ?: entries[id]?.let { entry ->
                 entry.review?.rating?.takeIf { it in 1..5 }
                     ?: entry.legacyIds.mapNotNull(difficultyForQuestionId).distinct().singleOrNull()

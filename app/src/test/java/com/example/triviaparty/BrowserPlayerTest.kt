@@ -290,8 +290,8 @@ class BrowserPlayerTest {
                 host.stateWhere { it["submissions"]!!.jsonObject[b]?.jsonObject?.get("isLocked")?.jsonPrimitive?.boolean == true }
                 host.sendEvent(GameEvent.HostJudgeTextBuzz(b, true))
                 browser.stateWhere { it["state"]!!.jsonPrimitive.content == "REVEAL_ANSWER" && (it["currentQuestion"] as? JsonObject)?.get("id")?.jsonPrimitive?.content == "q2" }
-                // B gets the flat 20 plus the 5 points A lost for its refused answer.
-                assertEquals(25, server.gameSession.value.teams.first { it.id == b }.score)
+                // B gets the flat 20; the 5 points A lost wait in the pot for the next question.
+                assertEquals(20, server.gameSession.value.teams.first { it.id == b }.score)
                 assertEquals(15, server.gameSession.value.teams.first { it.id == a }.score)   // 20 for q1, then -5 for the refusal
                 host.close(); browser.close(); android.close()
             }

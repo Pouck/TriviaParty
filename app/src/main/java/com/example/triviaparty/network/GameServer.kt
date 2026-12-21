@@ -671,11 +671,25 @@ class GameServer(
         }
 
         val selectedCategories = if (event.categories.isNotEmpty()) event.categories else QuestionBankRepository.sampleCategories
-        val poolCategories = if(voting!=null) selectedCategories.distinct() else balancedCategoryOrder(
+        // Test only: a hostless game with random categories plays packages of the generated pool, one per chosen
+        // category's subject, when kb-pool-test.json sits in the app's files folder.
+        val kbPool = if (event.hostless != null && voting == null)
+            com.example.triviaparty.data.KbPoolSource.loadFrom(importedPackagesDirectory?.parentFile) else null
+        val kbPlan = kbPool?.let { pool ->
+            val subjectOf = GamePackageRepository.packages.filter { !it.isTestPackage() }
+                .flatMap { pack -> GamePackageRepository.categoryNamesFor(pack).map { it to pack.browseGroup() } }.toMap()
+            val topics = selectedCategories.distinct().mapNotNull { subjectOf[it] }.filter { it in pool.topics }
+            if (topics.isEmpty()) null else QuestionBankRepository.generatePackages(topics, 1, questionsPerGeneratedPackage,
+                difficultyForQuestionId = { pool.difficulties[it] }, playCountForQuestionId = { playHistory.count(it) },
+                source = pool.files, entitiesForQuestionId = { pool.entities[it].orEmpty() }, hubEntities = pool.hubs).takeIf { it.packages.isNotEmpty() }
+        }
+        val poolCategories = if (kbPlan != null) balancedCategoryOrder(kbPlan.categories, ::categoryProfileFor)
+            else if(voting!=null) selectedCategories.distinct() else balancedCategoryOrder(
             getRemainingCategories(selectedCategories.distinct(), emptyList()), ::categoryProfileFor)
         val validCategories = poolCategories
 
-        val categoryQuestionLimit = event.questionsPerPackage.takeIf { event.limitQuestionsPerCategory }
+        // Without a vote the chosen categories are played in packages, never in full (a classic category holds hundreds).
+        val categoryQuestionLimit = event.questionsPerPackage.takeIf { event.limitQuestionsPerCategory || (event.hostless != null && voting == null) }
         val totalAvailableQuestions = poolCategories.sumOf { cat ->
             QuestionBankRepository.getQuestionsForCategory(cat).size.let { count ->
                 categoryQuestionLimit?.let { minOf(count, it) } ?: count
@@ -708,7 +722,7 @@ class GameServer(
             categoryWagerResults = emptyList(),
             categoryWagerSettled = false,
             categoryWagerResultsShown = false,
-            pot = 0, potClaim = null, lastJudgement = null,
+            pot = 0, potClaim = null, potBeforeQuestion = null, lastJudgement = null,
             hostless = event.hostless?.normalized(),
             contests = emptyList(), contestQuotaUsed = emptyMap(), contestWindowEndsMs = null, voteBanners = emptyMap(), wagerForfeitTeamIds = emptyList(),
             phaseId = null, phaseDeadlineMs = null,
@@ -740,7 +754,8 @@ class GameServer(
             categoryQuestionLimit = categoryQuestionLimit,
             timingConfig = event.timingConfig,
             answerTimeSeconds = event.answerTimeSeconds.coerceAtLeast(1),
-            categoryRules = event.categoryRules.filterKeys { it in validCategories },
+            categoryRules = if (kbPlan != null) kbPlan.packages.associate { it.category to CategoryGameRules(HourglassConfig(), 10) }
+                else event.categoryRules.filterKeys { it in validCategories },
             playedQuestionIds = emptyList()
         )
         broadcastState()
@@ -1026,8 +1041,11 @@ class GameServer(
     private fun finishSubjectVote(vote: SubjectVoting) {
         val reviewFile=importedPackagesDirectory?.parentFile?.let { File(it,"host-review.json") }
         val difficulties=reviewFile?.let { HostReviewStore(it).read().reviews.mapValues { entry -> entry.value.difficulty } }.orEmpty()
+        // Test only: a hostless game (solo or with several players) plays from the generated pool when kb-pool-test.json sits in the app's files folder.
+        val pool=if(_gameSession.value.hostless!=null) com.example.triviaparty.data.KbPoolSource.loadFrom(importedPackagesDirectory?.parentFile) else null
         val plan=QuestionBankRepository.generatePackages(vote.selected,vote.settings.setsPerCategory,questionsPerGeneratedPackage,
-            difficultyForQuestionId={ difficulties[it] },playCountForQuestionId={ playHistory.count(it) })
+            difficultyForQuestionId={ difficulties[it] ?: pool?.difficulties?.get(it) },playCountForQuestionId={ playHistory.count(it) },
+            source=pool?.files, entitiesForQuestionId={ pool?.entities?.get(it).orEmpty() }, hubEntities=pool?.hubs.orEmpty())
         val categories=balancedCategoryOrder(plan.categories,::categoryProfileFor)
         val categoryRules=plan.packages.associate { generated ->
             val source=votePackages.firstOrNull { it.browseGroup()==generated.subject }
@@ -1338,8 +1356,7 @@ class GameServer(
         // into the pot like an oral one. A pass costs nothing. The pot is shared once the whole review is done.
         val penalty=if(!event.correct && !submission.declined) question.refusedAnswerPenalty(written=true) else 0
         val reward=if(event.correct) question.reward(submission.flipNumberWhenLocked,submission.elapsedSecondsInFlipWhenLocked) else -penalty
-        _gameSession.value=current.copy(teams=current.teams.map { if(it.id==event.teamId) it.copy(score=it.score+reward) else it },
-            pot=current.pot+penalty,
+        _gameSession.value=current.withPenaltyInPot(penalty).copy(teams=current.teams.map { if(it.id==event.teamId) it.copy(score=it.score+reward) else it },
             wagerForfeitTeamIds=if(event.correct) current.wagerForfeitTeamIds else (current.wagerForfeitTeamIds+event.teamId).distinct(),
             submissions=current.submissions+(event.teamId to submission.copy(isCorrect=event.correct)),validatedWrittenTeamId=event.teamId,
             lastJudgement=LastJudgement(event.teamId,question.id,event.correct,reward,potDelta=penalty,written=true))
@@ -1386,7 +1403,8 @@ class GameServer(
         val session = _gameSession.value
         val question = session.currentQuestion ?: return
         if (session.state != GameState.QUESTION_ACTIVE || session.answerTimerRunning) return
-        val seconds = session.answerTimeSeconds
+        // Typing takes longer than saying: a game without a host gives at least HostlessTiming.MIN_TYPED_ANSWER_SECONDS.
+        val seconds = session.answerTimeSeconds.let { if (session.hostless != null && it > 0) maxOf(it, HostlessTiming.MIN_TYPED_ANSWER_SECONDS) else it }
         if (seconds <= 0) return
         val selected = session.submissions.values.firstOrNull {
             it.isLocked && it.questionId == question.id && it.isCorrect != false && it.isBuzz()
@@ -1413,7 +1431,7 @@ class GameServer(
                         val submission = current.submissions[selected.teamId]
                             ?.takeIf { it.isLocked && it.questionId == question.id && it.isCorrect != false && it.isBuzz() }
                             ?: return@launch
-                        _gameSession.value = current.rejectOralAnswer(selected.teamId).advanceBuzzQueue().let {
+                        _gameSession.value = current.rejectOralAnswer(selected.teamId).withAnswerGrace().advanceBuzzQueue().let {
                             if (it.answerTimerTeamId == null) it.copy(answerTimerRemainingSeconds = 0) else it
                         }
                         startTextAnswerTimer()
@@ -1424,6 +1442,24 @@ class GameServer(
                 }
             }
         }
+    }
+
+    /**
+     * The points clock stands still while a team answers. If it was nearly out when that team failed, the
+     * teams that have not tried yet still get a fair window instead of an instant end.
+     */
+    private val ANSWER_GRACE_SECONDS = 10
+
+    private fun GameSession.withAnswerGrace(): GameSession {
+        if (currentCategoryAnswerMode == CategoryAnswerMode.WRITTEN || currentQuestion is Question.GuessWho) return this
+        val flipSeconds = timingConfig.secondsPerFlip
+        if (flipSeconds <= 0) return this
+        // Flips are numbered from 0, so the clock covers maxFlips + 1 stretches.
+        val total = (timingConfig.maxFlips + 1) * flipSeconds
+        val used = currentFlipNumber * flipSeconds + elapsedSecondsInFlip
+        if (total - used >= ANSWER_GRACE_SECONDS) return this
+        val target = (total - ANSWER_GRACE_SECONDS).coerceAtLeast(0)
+        return copy(currentFlipNumber = (target / flipSeconds).coerceAtMost(timingConfig.maxFlips), elapsedSecondsInFlip = target % flipSeconds)
     }
 
     private fun hasPointsTimerExpired(session: GameSession): Boolean =
@@ -1670,14 +1706,18 @@ class GameServer(
             ).logAnswer(event.teamId, submission.typedText, true).let { it.claimPot(listOf(event.teamId)) }.settleCategoryWagers()
         } else {
             stopAnswerTimer()
-            val rejected = session.rejectOralAnswer(event.teamId).advanceBuzzQueue()
+            val rejected = session.rejectOralAnswer(event.teamId).withAnswerGrace().advanceBuzzQueue()
                 .logAnswer(event.teamId, submission.typedText, false)
                 .copy(lastJudgement = LastJudgement(event.teamId, question.id, false, -Scoring.BUZZER_PENALTY,
                     potDelta = Scoring.BUZZER_PENALTY, written = false))
             _gameSession.value = rejected
             startTextAnswerTimer()
             if (rejected.answerTimerTeamId != null) { broadcastState(); return }
-            if (hasPointsTimerExpired(rejected)) {
+            // Everyone connected has already answered wrongly: nobody is left to buzz, so the question ends now.
+            val everyoneFailed = question !is Question.GuessWho && rejected.teams.filter { it.isConnected }.let { active ->
+                active.isNotEmpty() && active.all { team -> rejected.submissions[team.id]?.isCorrect == false }
+            }
+            if (everyoneFailed || hasPointsTimerExpired(rejected)) {
                 evaluateQuestionScoresAndReveal()
                 return
             }

@@ -38,11 +38,15 @@ fun GameSession.driverStep(nowMs: Long): DriverStep {
             if (due || present.isNotEmpty() && present.all { it.id in categoryWagers }) DriverStep.START_QUESTION else DriverStep.WAIT
         GameState.REVEAL_ANSWER -> {
             val open = contests.filter { it.open }
+            // After the last question the final page follows: everyone gets a few seconds to read the answers first.
+            val lastQuestion = playedQuestionIds.size >= totalRounds
+            val startedMs = phaseDeadlineMs?.minus(HostlessTiming.READY_MS)
+            val readOutcome = !lastQuestion || startedMs == null || nowMs >= startedMs + HostlessTiming.LAST_REVEAL_MIN_MS
             val windowOpen = contestWindowEndsMs?.let { nowMs < it } == true
             when {
                 open.any { it.decided || nowMs >= it.deadlineMs } -> DriverStep.RESOLVE_CONTESTS
                 open.isNotEmpty() || windowOpen -> DriverStep.WAIT
-                due || present.isNotEmpty() && present.all { it.id in readyTeamIds } -> DriverStep.NEXT
+                due || readOutcome && present.isNotEmpty() && present.all { it.id in readyTeamIds } -> DriverStep.NEXT
                 else -> DriverStep.WAIT
             }
         }

@@ -120,7 +120,7 @@ class QuestionFlowFeedbackTest {
             assertEquals(2,server.gameSession.value.buzzerSoundId)
             judge.control(GameEvent.HostJudgeTextBuzz("a",true),q.id)
             judge.snapshot { it["phase"]==JsonPrimitive("REVEAL_ANSWER") }
-            assertEquals(15,server.gameSession.value.teams.single().score)   // -5 for the refusal, then 15 (clue 2) + the 5 in the pot
+            assertEquals(10,server.gameSession.value.teams.single().score)   // -5 for the refusal, then 15 (clue 2); the 5 waits in the pot
             assertEquals("good",server.gameSession.value.answerSound)
             assertTrue(server.gameSession.value.answerSoundClip in AnswerReactions.clips("good"))
             assertEquals(2,server.gameSession.value.answerSoundId)

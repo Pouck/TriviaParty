@@ -97,7 +97,7 @@
   const soundButton = $('sound-button');
   const soundStatus = $('sound-status');
   const phoneSound = makePhoneSoundPlayer(global, (status, detail) => {
-    soundButton.textContent = status === 'playing' ? 'Tester le son' : status === 'error' ? 'Réessayer le son' : 'Activer / tester le son';
+    soundButton.textContent = status === 'playing' ? 'Son ✓' : status === 'error' ? 'Son ✗' : 'Son';
     soundStatus.textContent = status === 'error' ? 'Son indisponible — touchez Réessayer le son.' : status === 'blocked' ? 'Touchez le bouton pour autoriser le son.' : '';
     soundStatus.title = detail || '';
   });
@@ -110,9 +110,9 @@
       activationChime.volume = .42;
       activationChime.currentTime = 0;
       const playback = activationChime.play();
-      if (playback?.then) playback.then(() => { soundButton.textContent = 'Tester le son'; soundStatus.textContent = ''; })
+      if (playback?.then) playback.then(() => { soundButton.textContent = 'Son ✓'; soundStatus.textContent = ''; })
         .catch(() => { soundStatus.textContent = 'Touchez de nouveau pour activer le son.'; });
-      else { soundButton.textContent = 'Tester le son'; soundStatus.textContent = ''; }
+      else { soundButton.textContent = 'Son ✓'; soundStatus.textContent = ''; }
     } catch (_) { soundStatus.textContent = 'Touchez de nouveau pour activer le son.'; }
   });
   document.addEventListener('pointerup', () => phoneSound.unlock(), true);
@@ -469,6 +469,18 @@
     const me = state.teams.find(team => team.id === teamId);
     $('team').textContent = state.teamMode && identity?.playerName ? identity.playerName+' · '+(me?.name||identity.teamName) : me?.name || identity?.teamName || '';
     $('score').textContent = (me?.score || 0) + ' pts';
+    // The pot gathers wrong-answer penalties and lost stakes; the next right answer takes all of it.
+    const potLine = $('pot');
+    const inGame = !['LOBBY', 'GAME_ENDED'].includes(state.state);
+    potLine.style.visibility = inGame ? 'visible' : 'hidden';
+    if (inGame) {
+      // Points lost on this question wait for the next one; only the rest can be won now.
+      const mark = state.potBeforeQuestion;
+      const pot = state.pot || 0;
+      const claimable = mark && mark.questionId === state.currentQuestion?.id ? Math.min(pot, mark.amount) : pot;
+      const pending = pot - claimable;
+      potLine.textContent = 'Cagnotte : ' + claimable + ' pts' + (pending > 0 ? ' \u00b7 +' + pending + ' \u00e0 venir' : '');
+    }
     questionId = state.currentQuestion?.id;
     if (state.currentQuestion?.type === 'ordering' && orderQuestionId !== questionId) {
       orderQuestionId = questionId;

@@ -133,8 +133,8 @@ class ProgressiveCluesTest {
                 host.sendEvent(GameEvent.HostJudgeTextBuzz(bId, true))
                 host.stateWhere { it["state"]!!.jsonPrimitive.content == "REVEAL_ANSWER" }
                 // Clue 2 pays 15, and the 5 points team A lost for its refused answer were waiting in the pot.
-                assertEquals(20, server.gameSession.value.teams.first { it.id == bId }.score)
-                assertEquals(0, server.gameSession.value.pot)
+                assertEquals(15, server.gameSession.value.teams.first { it.id == bId }.score)
+                assertEquals(5, server.gameSession.value.pot)
                 assertEquals(-5, server.gameSession.value.teams.first { it.id == aId }.score)
                 assertEquals("Solution privée", TvState.from(server.gameSession.value).question!!.answer)
                 a.close(); b.close(); host.close()

@@ -12,22 +12,23 @@ enum class AnswerMatch {
 }
 
 /**
- * Strict first version. Only [AnswerMatcher.key] equality counts as correct. A near miss is a small
- * typo, or whole words of the answer given alone or with extra words ("Einstein" for
- * "Albert Einstein"). Anything with a digit has to be exact, so 1914 and 1915 never get close.
+ * Correct: the same [AnswerMatcher.key], a small typo, or the family name alone for a person's name.
+ * A near miss is part of the answer given alone or with extra words (a first name, a longer form): the
+ * other teams decide. Anything with a digit has to be exact, so 1914 and 1915 never get close.
  */
 object AnswerGrading {
     private const val MIN_PART_LENGTH = 3
     private val FILLER_WORDS = setOf("de", "du", "des", "d'", "le", "la", "les", "et", "of", "the", "von", "van", "saint", "sainte", "st")
 
     fun match(typed: String, accepted: Iterable<String>): AnswerMatch {
-        val typedKey = AnswerMatcher.key(typed)
+        val typedKey = canonical(AnswerMatcher.key(typed))
         if (typedKey.isEmpty()) return AnswerMatch.CLEAR_MISS
         var near = false
         for (answer in accepted) {
-            val key = AnswerMatcher.key(answer)
+            val key = canonical(AnswerMatcher.key(answer))
             if (key.isEmpty()) continue
-            if (key == typedKey) return AnswerMatch.CLEAR_MATCH
+            if (key == typedKey || isClose(typedKey, key) || isSurnameOnly(typedKey, key) || isHeadOnly(typedKey, key) ||
+                isClose(withoutLinkWords(typedKey), withoutLinkWords(key))) return AnswerMatch.CLEAR_MATCH
             if (!near && isNear(typedKey, key)) near = true
         }
         return if (near) AnswerMatch.NEAR_MISS else AnswerMatch.CLEAR_MISS
@@ -40,17 +41,89 @@ object AnswerGrading {
         else -> AnswerMatch.CLEAR_MISS
     }
 
+    private val ORDINAL_SUFFIX = Regex("^(er|ere|re|eme|e|nd|nde|st|nd|rd|th)$")
+    private val GLUED_ORDINAL = Regex("^(\\d+)(er|ere|re|eme|e|nd|nde|st|rd|th)$")
+    private val ROMAN = Regex("^(x{0,2})(ix|iv|v?i{0,3})$")
+
+    /**
+     * Ordinals and roman numerals of a name all become digits, so "François 1er", "François I", "François 1 er" and
+     * "François premier" are the same answer.
+     */
+    private fun canonical(key: String): String {
+        val words = key.split(' ').filter { it.isNotEmpty() }
+        val out = ArrayList<String>()
+        words.forEachIndexed { index, word ->
+            val glued = GLUED_ORDINAL.matchEntire(word)
+            when {
+                glued != null -> out += glued.groupValues[1]
+                word == "premier" || word == "premiere" || word == "ier" -> out += "1"
+                word.matches(ORDINAL_SUFFIX) && out.lastOrNull()?.all { it.isDigit() } == true -> Unit
+                index > 0 && index == words.lastIndex && word.isNotEmpty() && ROMAN.matches(word) -> out += romanValue(word).toString()
+                else -> out += word
+            }
+        }
+        return out.joinToString(" ")
+    }
+
+    private fun romanValue(roman: String): Int {
+        val values = mapOf('i' to 1, 'v' to 5, 'x' to 10)
+        var total = 0
+        roman.forEachIndexed { i, c ->
+            val v = values.getValue(c)
+            total += if (i + 1 < roman.length && values.getValue(roman[i + 1]) > v) -v else v
+        }
+        return total
+    }
+
     private fun isNear(typed: String, accepted: String): Boolean {
         if (typed.any { it.isDigit() } || accepted.any { it.isDigit() }) return false
-        return withinTypoDistance(typed, accepted) || sharesWholeWords(typed, accepted)
+        return sharesWholeWords(typed, accepted)
+    }
+
+    /** A small typo is forgiven outright. Answers with a digit have to be exact. */
+    private fun isClose(typed: String, accepted: String): Boolean {
+        if (typed.any { it.isDigit() } || accepted.any { it.isDigit() }) return false
+        return withinTypoDistance(typed, accepted)
+    }
+
+    private val LINK_WORDS = setOf("de", "du", "des", "d'", "le", "la", "les", "et", "of", "the", "von", "van")
+
+    /** "colonne de trajan" and "colonne trajan" are the same once the little link words are dropped. */
+    private fun withoutLinkWords(key: String): String = key.split(' ').filter { it !in LINK_WORDS }.joinToString(" ")
+
+    /**
+     * What comes before the first link word is enough: "Hydre" for "Hydre de Lerne",
+     * The head must be at least four letters.
+     */
+    private fun isHeadOnly(typed: String, accepted: String): Boolean {
+        if (typed.any { it.isDigit() } || accepted.any { it.isDigit() }) return false
+        val words = accepted.split(' ')
+        val cut = words.indexOfFirst { it in LINK_WORDS }
+        if (cut < 1) return false
+        val head = words.take(cut).joinToString(" ")
+        return head.length >= 4 && (typed == head || withinTypoDistance(typed, head))
+    }
+
+    /**
+     * The family name alone is enough for a person ("Einstein" for "Albert Einstein"), unless the question
+     * lists another accepted answer. Only two- or three-word answers with no filler word count as a name,
+     * so "Notre-Dame de Paris" or "Guerre de Cent Ans" never match on their last word.
+     */
+    private fun isSurnameOnly(typed: String, accepted: String): Boolean {
+        val words = accepted.split(' ')
+        if (words.size !in 2..3 || words.any { it in FILLER_WORDS || it.any(Char::isDigit) }) return false
+        val surname = words.last()
+        if (surname.length < MIN_PART_LENGTH || ' ' in typed) return false
+        return typed == surname || withinTypoDistance(typed, surname)
     }
 
     private fun withinTypoDistance(a: String, b: String): Boolean {
         val longest = maxOf(a.length, b.length)
         val allowed = when {
             longest <= 4 -> 0
-            longest <= 8 -> 1
-            else -> 2
+            longest <= 7 -> 1
+            longest <= 12 -> 2
+            else -> 3
         }
         return allowed > 0 && editDistance(a, b) <= allowed
     }

@@ -3,6 +3,7 @@ package com.example.triviaparty.cast
 import com.example.triviaparty.model.GameSession
 import com.example.triviaparty.model.GameState
 import com.example.triviaparty.model.reward
+import com.example.triviaparty.model.claimablePot
 import com.example.triviaparty.model.AnswerValue
 import com.example.triviaparty.model.Question
 import com.example.triviaparty.model.CategoryAnswerMode
@@ -45,6 +46,8 @@ data class TvState(
     val points: Int,
     /** Penalties and lost wagers waiting for the next correct answer. */
     val pot: Int = 0,
+    /** Points in the pot that this question cannot award; they become claimable on the next question. */
+    val potPending: Int = 0,
     val categoryAnswerTimeSeconds: Int = 0,
     val answeringTeam: String? = null,
     val submittedAnswer: String? = null,
@@ -188,7 +191,8 @@ data class TvState(
                 flip = session.currentFlipNumber,
                 secondsRemaining = (config.secondsPerFlip - session.elapsedSecondsInFlip).coerceAtLeast(0),
                 points = q?.reward(session.currentFlipNumber, session.elapsedSecondsInFlip) ?: 0,
-                pot = session.pot,
+                pot = session.claimablePot(),
+                potPending = session.pot - session.claimablePot(),
                 categoryAnswerTimeSeconds = session.currentCategoryAnswerTimeSeconds,
                 submittedAnswer = (reviewSubmission?.answer as? AnswerValue.TextSelection)?.text,
                 submittedAnswerResult = reviewSubmission?.isCorrect,

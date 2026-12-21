@@ -45,8 +45,8 @@ fun GameSession.settleCategoryWagers(): GameSession {
         CategoryWagerResult(team.id, team.name, amount, correct, if (correct) amount else -amount)
     }
     val deltas = results.associate { it.teamId to it.delta }
-    return copy(teams = teams.map { it.copy(score = it.score + (deltas[it.id] ?: 0)) },
-        pot = pot + results.filter { !it.correct }.sumOf { it.amount },
+    // Lost stakes wait in the pot for the next question, like a penalty.
+    return withPenaltyInPot(results.filter { !it.correct }.sumOf { it.amount }).copy(teams = teams.map { it.copy(score = it.score + (deltas[it.id] ?: 0)) },
         // A hostless game shows each stake's outcome above the team's tile instead of stopping on a results screen.
         categoryWagerResults = results, categoryWagerSettled = true,
         categoryWagerResultsShown = categoryWagerResultsShown || hostless != null)
