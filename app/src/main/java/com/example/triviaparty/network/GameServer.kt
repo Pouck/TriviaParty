@@ -1031,7 +1031,7 @@ class GameServer(
         val current=_gameSession.value
         val vote=current.subjectVoting ?: return
         if(current.state!=GameState.SUBJECT_VOTING || vote.hostTieBreak || vote.completed) return
-        val next=if(current.hostless!=null) vote.closeSingleRound() else vote.closeRound()
+        val next=vote.closeSingleRound()
         _gameSession.value=current.copy(subjectVoting=next)
         if(next.completed) finishSubjectVote(next) else broadcastState()
     }

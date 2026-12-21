@@ -38,7 +38,7 @@ class SubjectVotingTest {
         val result=selectBalancedPackages(ids,4,emptyMap(),{ CategoryProfile(CategoryFormat.QCM,it.take(1)) },subjectLimit=2)
         assertTrue(result.groupingBy { it.take(1) }.eachCount().values.all { it<=2 })
     }
-    @Test fun browserVotingPreservesJoinedPlayersAndSelectsRequestedSetsAfterHostTieBreak()=runBlocking {
+    @Test fun browserVotingPreservesJoinedPlayersAndSelectsRequestedSetsAndDrawsTies()=runBlocking {
         val directory=Files.createTempDirectory("vote-packages").toFile()
         val snapshots=listOf(QuestionBankRepository to listOf("fileQuestions","categoryMetadata","generatedMetadata","generatedQuestions"),GamePackageRepository to listOf("loadedPackages","categoryNames"))
             .flatMap { (repo,names) -> names.map { name -> val field=repo.javaClass.getDeclaredField(name).apply { isAccessible=true }; Triple(repo,field,field.get(repo)) } }
@@ -76,21 +76,17 @@ class SubjectVotingTest {
                 assertEquals(1,server.gameSession.value.subjectVoting!!.round)
                 val tv=TvState.from(server.gameSession.value).encode()
                 assertFalse(tv.contains("token-a")); assertFalse(tv.contains(aId)); assertFalse(tv.contains("correctOptionIndex"))
+                // Musique is clearly first; Nature and BD et manga tie for the last slot, which is drawn at random.
                 host.sendEvent(GameEvent.HostCloseSubjectVote)
-                a.stateWhere { it["subjectVoting"]!!.jsonObject["round"]!!.jsonPrimitive.int==2 }
-                a.sendEvent(GameEvent.SubmitSubjectVote(aId,1,listOf("Nature"))) // stale round ignored
-                a.sendEvent(GameEvent.SubmitSubjectVote(aId,2,listOf("Nature")))
-                b.sendEvent(GameEvent.SubmitSubjectVote(bId,2,listOf("BD et manga")))
-                host.stateWhere { it["subjectVoting"]!!.jsonObject["round"]!!.jsonPrimitive.int==2 && it["subjectVoting"]!!.jsonObject["ballots"]!!.jsonObject.size==2 }
-                host.sendEvent(GameEvent.HostCloseSubjectVote)
-                host.stateWhere { it["subjectVoting"]!!.jsonObject["hostTieBreak"]!!.jsonPrimitive.boolean }
-                host.sendEvent(GameEvent.HostBreakSubjectTie(listOf("Nature")))
                 val complete=host.stateWhere { it["subjectVoting"]!!.jsonObject["completed"]!!.jsonPrimitive.boolean }
                 assertEquals(room,complete["roomId"]!!.jsonPrimitive.content)
                 assertEquals(2,complete["teams"]!!.jsonArray.size)
+                assertEquals(1,server.gameSession.value.subjectVoting!!.round)
+                val chosen=server.gameSession.value.subjectVoting!!.selected
+                assertEquals(2,chosen.size); assertTrue("Musique" in chosen); assertTrue(chosen.any { it=="Nature" || it=="BD et manga" })
                 assertEquals(4,server.gameSession.value.masterCategories.size)
                 assertEquals(20,server.gameSession.value.totalRounds)
-                assertEquals(setOf("Musique","Nature"),server.gameSession.value.masterCategories.map { categoryProfileFor(it).subject }.toSet())
+                assertEquals(chosen.toSet(),server.gameSession.value.masterCategories.map { categoryProfileFor(it).subject }.toSet())
                 host.sendEvent(GameEvent.HostBeginCategorySelect)
                 host.stateWhere { it["state"]!!.jsonPrimitive.content=="CATEGORY_INTRO" }
                 a.close(); b.close(); host.close()
