@@ -569,7 +569,7 @@
       state.subjectVoting, voteDraft,state.hostless?state.answerTimerTeamId:null,(state.hostless?[state.teams.length,state.hostless.teamSlots]:null),state.questionReading,state.readingQuestionId,state.currentCategoryAnswerMode==='WRITTEN'?0:state.currentFlipNumber,state.readyTeamIds,
       state.submissions?.[teamId]?.isLocked,state.submissions?.[teamId]?.isCorrect,state.submissions?.[teamId]?.answer?.text,
       state.teamMode&&claimOwner!==playerId?claimOwner:null,
-      special ? [special.volunteerIds, special.participantIds, special.cagnotte, special.kind, special.delegation, special.delegationResult] : null]);
+      special ? [special.volunteerIds, special.declinedIds, special.playerStances, special.participantIds, special.cagnotte, special.kind, special.delegation, special.delegationResult] : null]);
     if (signature === lastView) return;
     lastView = signature;
     const labels = {
@@ -722,13 +722,28 @@
       scene.append(node('p', ready ? 'En attente des autres équipes…' : 'La suite commence quand toutes les équipes sont prêtes, ou dans quelques secondes.'));
     }
     if (special && state.state === 'CATEGORY_INTRO' && !special.participantIds.length) {
-      const volunteering = (special.volunteerIds || []).includes(teamId);
+      // Team mode: this player's own answer, and what the team's majority says; otherwise the team's answer.
+      const stances = special.playerStances || {};
+      const mine = state.teamMode && playerId ? stances[playerId] : undefined;
+      const volunteering = state.teamMode && playerId ? mine === true : (special.volunteerIds || []).includes(teamId);
+      const declining = state.teamMode && playerId ? mine === false : (special.declinedIds || []).includes(teamId);
       scene.append(node('h2', delegating ? 'Ronde Délégation' : 'Ronde hématophage'));
       scene.append(node('p', delegating
         ? 'La première équipe qui buzze peut confier la réponse à une autre équipe de la ronde : bonne réponse, elle gagne le plein tarif et sa déléguée la moitié ; mauvaise réponse, c’est l’inverse. Les points perdus alimentent la cagnotte et gonflent les enjeux. Au moins trois équipes jouent : sans volontaires, elles sont tirées au sort.'
         : 'La première bonne réponse prend 20 points aux autres équipes de la ronde, plus la cagnotte. Une mauvaise réponse coûte 10 points. Au moins deux équipes jouent : sans volontaires, elles sont tirées au sort.'));
-      scene.append(button(volunteering ? 'JE PARTICIPE ✓' : 'JE PARTICIPE', () => send(event('SpecialVolunteer', { teamId, volunteering: !volunteering })), volunteering ? 'selected' : '', !online() || !joined));
-      scene.append(node('p', volunteering ? 'Touchez de nouveau pour annuler.' : 'Touchez pour vous porter volontaire.', 'muted'));
+      const row = node('div', null, 'wager-stakes');
+      row.append(button(volunteering ? 'JE PARTICIPE ✓' : 'JE PARTICIPE', () => send(event('SpecialVolunteer', { teamId, volunteering: !volunteering, declining: false })), volunteering ? 'selected' : '', !online() || !joined));
+      row.append(button(declining ? 'JE PASSE ✓' : 'JE PASSE', () => send(event('SpecialVolunteer', { teamId, volunteering: false, declining: !declining })), declining ? 'selected' : '', !online() || !joined));
+      scene.append(row);
+      scene.append(node('p', volunteering || declining ? 'Touchez de nouveau pour annuler.' : 'Touchez pour vous porter volontaire, ou pour passer.', 'muted'));
+      if (state.teamMode) {
+        const mates = (state.players || []).filter(p => p.teamId === teamId && p.isConnected);
+        const yes = mates.filter(p => stances[p.id] === true).length, no = mates.filter(p => stances[p.id] === false).length;
+        const verdict = (special.volunteerIds || []).includes(teamId) ? 'L’équipe participe' : (special.declinedIds || []).includes(teamId) ? 'L’équipe passe' : 'La majorité de l’équipe décide';
+        scene.append(node('p', verdict + ' (' + yes + ' pour, ' + no + ' contre, ' + mates.length + ' joueurs).', 'muted'));
+      } else if (!volunteering && !declining) {
+        scene.append(node('p', 'Une équipe qui passe n’est tirée au sort que s’il manque des équipes.', 'muted'));
+      }
       return;
     }
     if (awaitingQuestion(state) || !state.currentQuestion) {

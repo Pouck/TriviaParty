@@ -423,7 +423,7 @@ class GameServer(
             is GameEvent.HostRevealAnswer -> if (!clientSessions.containsKey(session)) handleHostRevealAnswer()
             is GameEvent.PlayerReady -> if(clientSessions[session]==event.teamId) handlePlayerReady(event)
             is GameEvent.SetLobbyReady -> if(clientSessions[session]==event.teamId) handleSetLobbyReady(event)
-            is GameEvent.SpecialVolunteer -> if(clientSessions[session]==event.teamId) handleSpecialVolunteer(event)
+            is GameEvent.SpecialVolunteer -> if(clientSessions[session]==event.teamId) handleSpecialVolunteer(event,clientPlayerIds[session])
             is GameEvent.ChooseDelegate -> if(clientSessions[session]==event.teamId) handleChooseDelegate(session,event)
             is GameEvent.SubmitBuzzAnswer -> if(clientSessions[session]==event.teamId) handleSubmitBuzzAnswer(event)
             is GameEvent.DeclineAnswer -> if(clientSessions[session]==event.teamId) handleDeclineAnswer(event)
@@ -904,7 +904,7 @@ class GameServer(
         val playerId = clientPlayerIds[session] ?: return false
         if (current.players.count { it.teamId == teamId } < 2) return false
         var updated = current.afterPlayerConnectionChanged(playerId, false)
-        updated = updated.copy(players = updated.players.filter { it.id != playerId })
+        updated = updated.copy(players = updated.players.filter { it.id != playerId }).resolveSpecialStances()
         // The teammates who stay may all be away already: the game then waits for the team as it does for any dropped team.
         if (teamId !in updated.awaySince && updated.teams.any { it.id == teamId && !it.isConnected }) {
             updated = updated.copy(awaySince = updated.awaySince + (teamId to clock()))
@@ -1242,9 +1242,10 @@ class GameServer(
         }
     }
 
-    @Synchronized private fun handleSpecialVolunteer(event: GameEvent.SpecialVolunteer) {
+    @Synchronized private fun handleSpecialVolunteer(event: GameEvent.SpecialVolunteer, playerId: String? = null) {
         val current = _gameSession.value
-        val updated = current.volunteerForSpecialRound(event.teamId, event.volunteering)
+        val stance = if (event.volunteering) true else if (event.declining) false else null
+        val updated = current.answerSpecialRound(event.teamId, playerId, stance)
         if (updated == current) return
         _gameSession.value = updated
         broadcastState()

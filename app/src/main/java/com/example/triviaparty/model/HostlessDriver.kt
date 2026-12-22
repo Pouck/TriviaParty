@@ -35,9 +35,9 @@ fun GameSession.driverStep(nowMs: Long): DriverStep {
         // The first category has no wager: nobody has points to stake yet.
         GameState.CATEGORY_INTRO -> {
             val special = specialRound?.takeIf { inSpecialRound }
-            val allVolunteered = special != null && present.isNotEmpty() && present.all { it.id in special.volunteerIds }
-            // The special round has no wager; it starts once everyone has volunteered or the wait is over.
-            if (special != null) (if (due || allVolunteered) DriverStep.START_QUESTION else DriverStep.WAIT)
+            val allAnswered = special != null && present.isNotEmpty() && present.all { it.id in special.volunteerIds || it.id in special.declinedIds }
+            // The special round has no wager; it starts once every team has answered (took part or sat out) or the wait is over.
+            if (special != null) (if (due || allAnswered) DriverStep.START_QUESTION else DriverStep.WAIT)
             else if (!due) DriverStep.WAIT else if (playedQuestionIds.isEmpty()) DriverStep.START_QUESTION else DriverStep.OFFER_WAGER
         }
         GameState.WAGER_OPEN ->

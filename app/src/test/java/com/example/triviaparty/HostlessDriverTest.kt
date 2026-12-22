@@ -26,6 +26,17 @@ class HostlessDriverTest {
         assertEquals(START_QUESTION, game(GameState.CATEGORY_INTRO).driverStep(1_000))   // the very first category has no wager
     }
 
+    @Test fun theSpecialRoundStartsOnceEveryTeamHasAnsweredItsInvitation() {
+        fun special(volunteers: List<String>, declined: List<String>) = game(GameState.CATEGORY_INTRO, deadline = 60_000L) {
+            copy(currentCategory = SpecialRoundRules.NAME,
+                specialRound = SpecialRound(SpecialRoundRules.NAME, volunteerIds = volunteers, declinedIds = declined))
+        }
+        assertEquals(WAIT, special(listOf("a"), emptyList()).driverStep(0))
+        assertEquals(START_QUESTION, special(listOf("a", "b"), emptyList()).driverStep(0))
+        assertEquals(START_QUESTION, special(listOf("a"), listOf("b")).driverStep(0))      // sitting out is an answer too
+        assertEquals(START_QUESTION, special(emptyList(), emptyList()).driverStep(60_000))
+    }
+
     @Test fun wagersEndWhenEveryConnectedTeamHasChosenOrAtTheDeadline() {
         assertEquals(WAIT, game(GameState.WAGER_OPEN) { copy(categoryWagers = mapOf("a" to 10)) }.driverStep(0))
         assertEquals(START_QUESTION, game(GameState.WAGER_OPEN) { copy(categoryWagers = mapOf("a" to 10, "b" to 0)) }.driverStep(0))

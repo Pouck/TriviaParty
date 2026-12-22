@@ -261,6 +261,43 @@ test('a hostless game lets a team pass, and lets the team that buzzed type its a
   assert.equal(typed.text, 'Paris'); assert.equal(typed.questionId, 'g');
 });
 
+test('the invitation to a special round has a button to take part and one to sit out', () => {
+  const h = harness(); h.join();
+  const btn = text => h.all().find(el => el.tag === 'button' && el.textContent.startsWith(text));
+  const teams = [{ id: 'a', name: 'Team', score: 0 }, { id: 'b', name: 'Bleus', score: 0 }];
+  h.update({ state: 'CATEGORY_INTRO', currentCategory: 'Ronde hématophage', currentQuestion: null, teams,
+    specialRound: { category: 'Ronde hématophage', kind: 'HEMATOPHAGE', participantIds: [], volunteerIds: [], declinedIds: [], cagnotte: 0 } });
+  btn('JE PASSE').click();
+  let sent = h.socket.sent.at(-1);
+  assert.equal(sent.type, 'com.example.triviaparty.network.GameEvent.SpecialVolunteer');
+  assert.equal(sent.volunteering, false); assert.equal(sent.declining, true);
+  h.update({ specialRound: { category: 'Ronde hématophage', kind: 'HEMATOPHAGE', participantIds: [], volunteerIds: [], declinedIds: ['a'], cagnotte: 0 } });
+  assert.equal(btn('JE PASSE').textContent, 'JE PASSE ✓');
+  btn('JE PARTICIPE').click();
+  sent = h.socket.sent.at(-1);
+  assert.equal(sent.volunteering, true); assert.equal(sent.declining, false);
+  // Tapping the one already chosen takes it back.
+  btn('JE PASSE ✓').click();
+  sent = h.socket.sent.at(-1);
+  assert.equal(sent.volunteering, false); assert.equal(sent.declining, false);
+});
+
+test('team mode: each player votes and the page shows the count for the team', () => {
+  const h = harness(); h.join();
+  h.socket.receive('JoinResponse', { success: true, teamId: 'a', playerId: 'me', message: 'ok' });
+  const btn = text => h.all().find(el => el.tag === 'button' && el.textContent.startsWith(text));
+  const special = extra => ({ category: 'Ronde hématophage', kind: 'HEMATOPHAGE', participantIds: [], volunteerIds: [], declinedIds: [], cagnotte: 0, ...extra });
+  const players = [{ id: 'me', teamId: 'a', isConnected: true }, { id: 'p2', teamId: 'a', isConnected: true }, { id: 'p3', teamId: 'a', isConnected: true }];
+  h.update({ teamMode: true, state: 'CATEGORY_INTRO', currentCategory: 'Ronde hématophage', currentQuestion: null, players,
+    teams: [{ id: 'a', name: 'Team', score: 0 }, { id: 'b', name: 'Bleus', score: 0 }], specialRound: special({ playerStances: { p2: true } }) });
+  assert.equal(btn('JE PARTICIPE').textContent, 'JE PARTICIPE');          // p2's answer is not mine
+  assert.match(h.$('scene').textContent, /1 pour, 0 contre, 3 joueurs/);
+  btn('JE PARTICIPE').click();
+  h.update({ specialRound: special({ playerStances: { p2: true, me: true }, volunteerIds: ['a'] }) });
+  assert.equal(btn('JE PARTICIPE').textContent, 'JE PARTICIPE ✓');
+  assert.match(h.$('scene').textContent, /L’équipe participe \(2 pour/);
+});
+
 test('Ronde Délégation: buzz, then the buzzer picks a delegate, then the delegate answers', () => {
   const h = harness(); h.join();
   const btn = text => h.all().find(el => el.tag === 'button' && el.textContent.startsWith(text));

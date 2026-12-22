@@ -30,7 +30,9 @@ fun GameSession.afterPlayerConnectionChanged(playerId: String, stillConnected: B
     val teamId = player.teamId
     val updatedPlayers = players.map { if (it.id == playerId) it.copy(isConnected = stillConnected) else it }
     val teamConnected = updatedPlayers.any { it.teamId == teamId && it.isConnected }
+    // The players who are away stop counting in the team's volunteering vote for a special round.
     var result = copy(players = updatedPlayers, teams = teams.map { if (it.id == teamId) it.copy(isConnected = teamConnected) else it })
+        .resolveSpecialStances()
     if (stillConnected) return result
 
     if (result.answeringPlayerIds[teamId] == playerId && result.submissions[teamId]?.isLocked != true) {

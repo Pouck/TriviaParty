@@ -66,6 +66,55 @@ class SpecialRoundTest {
         assertEquals(setOf("a", "b", "d"), three.toSet())
     }
 
+    private fun intro(vararg ids: String, teamMode: Boolean = false, players: List<Player> = emptyList()) =
+        GameSession("r", teams = ids.map { team(it, 0) }, currentCategory = SpecialRoundRules.NAME, teamMode = teamMode, players = players,
+            specialRound = SpecialRound(SpecialRoundRules.NAME))
+
+    @Test fun aTeamThatDeclinesIsDrawnOnlyWhenTooFewAreWilling() {
+        val base = intro("a", "b", "c", "d")
+        val declined = base.answerSpecialRound("a", null, false).answerSpecialRound("b", null, false).answerSpecialRound("c", null, true)
+        // One volunteer, two declined, one undecided: the undecided team fills the second place.
+        repeat(20) { seed ->
+            val picked = declined.fixSpecialParticipants(Random(seed)).specialRound!!.participantIds
+            assertEquals(setOf("c", "d"), picked.toSet())
+        }
+        // Not enough willing teams: a decliner is drawn after all.
+        val few = base.answerSpecialRound("a", null, false).answerSpecialRound("b", null, false).answerSpecialRound("c", null, false)
+        val picked = few.fixSpecialParticipants(Random(3)).specialRound!!.participantIds
+        assertEquals(2, picked.size)
+        // Volunteering after declining replaces the answer; tapping again takes it back.
+        val changed = few.answerSpecialRound("a", null, true)
+        assertEquals(listOf("a"), changed.specialRound!!.volunteerIds); assertFalse("a" in changed.specialRound!!.declinedIds)
+        assertTrue(changed.answerSpecialRound("a", null, null).specialRound!!.let { "a" !in it.volunteerIds && "a" !in it.declinedIds })
+    }
+
+    @Test fun inTeamModeTheMajorityOfAPlayersDecides() {
+        val players = listOf("p1", "p2", "p3").map { Player(it, it, "a", "tok$it") } + listOf("q1", "q2").map { Player(it, it, "b", "tok$it") }
+        var g = intro("a", "b", teamMode = true, players = players)
+        g = g.answerSpecialRound("a", "p1", true)
+        assertTrue(g.specialRound!!.volunteerIds.isEmpty())                      // 1 of 3 is no majority
+        g = g.answerSpecialRound("a", "p2", true)
+        assertEquals(listOf("a"), g.specialRound!!.volunteerIds)                 // 2 of 3
+        g = g.answerSpecialRound("a", "p3", false).answerSpecialRound("a", "p2", false)
+        assertTrue(g.specialRound!!.volunteerIds.isEmpty()); assertEquals(listOf("a"), g.specialRound!!.declinedIds)   // now 2 against
+        // Two players need both; one against one is undecided.
+        g = g.answerSpecialRound("b", "q1", true).answerSpecialRound("b", "q2", false)
+        assertFalse("b" in g.specialRound!!.volunteerIds); assertFalse("b" in g.specialRound!!.declinedIds)
+        // Someone else's player cannot vote for the team.
+        assertEquals(g, g.answerSpecialRound("b", "p1", true))
+    }
+
+    @Test fun aPlayerWhoLeavesNoLongerCountsInTheVote() {
+        val players = listOf("p1", "p2", "p3").map { Player(it, it, "a", "tok$it") }
+        var g = intro("a", "b", teamMode = true, players = players)
+        g = g.answerSpecialRound("a", "p1", true).answerSpecialRound("a", "p2", true)
+        g = g.answerSpecialRound("a", "p3", false)
+        assertEquals(listOf("a"), g.specialRound!!.volunteerIds)
+        // The two who agreed drop away: the one left against now decides.
+        g = g.afterPlayerConnectionChanged("p1", false).afterPlayerConnectionChanged("p2", false)
+        assertTrue(g.specialRound!!.volunteerIds.isEmpty()); assertEquals(listOf("a"), g.specialRound!!.declinedIds)
+    }
+
     private fun tf(id: String) = Question.MultipleChoice(id, "x", "Vrai ou faux $id ?", options = listOf("Vrai", "Faux"), correctOptionIndex = 0)
     private fun mcq(id: String) = Question.MultipleChoice(id, "x", "Question $id ?", options = listOf("A", "B", "C", "D"), correctOptionIndex = 1)
 

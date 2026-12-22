@@ -44,6 +44,10 @@ data class SpecialRound(
     val questionIds: List<String> = emptyList(),
     /** Teams that asked to take part. */
     val volunteerIds: List<String> = emptyList(),
+    /** Teams that asked not to take part: they are drawn only when too few teams are willing. */
+    val declinedIds: List<String> = emptyList(),
+    /** Team mode: each player's answer (true: take part, false: sit out). A team's stance is the majority of its players. */
+    val playerStances: Map<String, Boolean> = emptyMap(),
     /** Fixed when its first question starts: the volunteers, topped up by a draw to the minimum. */
     val participantIds: List<String> = emptyList(),
     /** Penalties waiting for a correct answer of a later question of the round. */
@@ -77,11 +81,44 @@ fun GameSession.mayAnswer(teamId: String): Boolean {
     return special.participantIds.isEmpty() || teamId in special.participantIds
 }
 
-fun GameSession.volunteerForSpecialRound(teamId: String, volunteering: Boolean): GameSession {
+fun GameSession.volunteerForSpecialRound(teamId: String, volunteering: Boolean): GameSession =
+    answerSpecialRound(teamId, null, if (volunteering) true else null)
+
+/**
+ * A team (or, in team mode, one of its players) says whether it takes part: true to volunteer, false to sit out,
+ * null to take the answer back. In team mode a team volunteers or declines when a majority of its players say so.
+ */
+fun GameSession.answerSpecialRound(teamId: String, playerId: String?, stance: Boolean?): GameSession {
     val special = specialRound?.takeIf { inSpecialRound && it.participantIds.isEmpty() } ?: return this
     if (teams.none { it.id == teamId }) return this
-    val ids = if (volunteering) (special.volunteerIds + teamId).distinct() else special.volunteerIds - teamId
-    return copy(specialRound = special.copy(volunteerIds = ids))
+    if (teamMode && playerId != null) {
+        if (players.none { it.id == playerId && it.teamId == teamId }) return this
+        val stances = if (stance == null) special.playerStances - playerId else special.playerStances + (playerId to stance)
+        return copy(specialRound = special.copy(playerStances = stances)).resolveSpecialStances()
+    }
+    val volunteers = if (stance == true) (special.volunteerIds + teamId).distinct() else special.volunteerIds - teamId
+    val declined = if (stance == false) (special.declinedIds + teamId).distinct() else special.declinedIds - teamId
+    return copy(specialRound = special.copy(volunteerIds = volunteers, declinedIds = declined))
+}
+
+/**
+ * Team mode: settles each team's stance from its players' answers. The players who count are the connected ones
+ * (all of them if none is connected); a strict majority of them decides, otherwise the team has no stance yet.
+ */
+fun GameSession.resolveSpecialStances(): GameSession {
+    val special = specialRound?.takeIf { teamMode && it.participantIds.isEmpty() } ?: return this
+    val volunteers = mutableListOf<String>()
+    val declined = mutableListOf<String>()
+    teams.forEach { team ->
+        val members = players.filter { it.teamId == team.id }.let { all -> all.filter { it.isConnected }.ifEmpty { all } }
+        if (members.isEmpty()) return@forEach
+        val threshold = members.size / 2 + 1
+        val yes = members.count { special.playerStances[it.id] == true }
+        val no = members.count { special.playerStances[it.id] == false }
+        if (yes >= threshold) volunteers += team.id else if (no >= threshold) declined += team.id
+    }
+    return if (volunteers == special.volunteerIds && declined == special.declinedIds) this
+        else copy(specialRound = special.copy(volunteerIds = volunteers, declinedIds = declined))
 }
 
 /** Volunteers take part; if fewer than the minimum volunteered, other connected teams are drawn to make up the number. */
@@ -91,7 +128,9 @@ fun GameSession.fixSpecialParticipants(random: Random = Random.Default): GameSes
     val playing = teams.filter { it.id !in quitTeamIds }
     val volunteers = special.volunteerIds.filter { id -> playing.any { it.id == id } }
     val missing = (special.minTeams - volunteers.size).coerceAtLeast(0)
-    val drawn = playing.map { it.id }.filter { it !in volunteers }.shuffled(random).take(missing)
+    // Teams that asked to sit out are drawn last, and only when too few teams are willing.
+    val others = playing.map { it.id }.filter { it !in volunteers }.shuffled(random)
+    val drawn = (others.filter { it !in special.declinedIds } + others.filter { it in special.declinedIds }).take(missing)
     return copy(specialRound = special.copy(participantIds = volunteers + drawn))
 }
 
