@@ -780,7 +780,7 @@
         return;
       }
       var name = state.answeringTeam || "";
-      var key = state.roomId + '/' + (state.question && state.question.id || state.round) + '/' + name;
+      var key = state.roomId + '/' + (state.question && state.question.id || state.round) + '/' + name + (state.specialKind === 'DELEGATION' ? '/' + state.answerTimeSeconds : '');
       var fresh = key !== floorKey;
       // A buzzer round hides its question while a team answers, so nobody keeps pounding the buzzer.
       var hideQuestion = !reviewing && state.question && state.question.answerMode === "BUZZER";
@@ -809,9 +809,12 @@
         } else if (floorCounted) setDrain(1);
       }
       var replyKind = reviewing ? "said" : "yours", reply = floorReply.firstChild;
-      var replyText = reviewing ? state.submittedAnswer : "À vous !";
-      if (fresh || !reply || reply.className !== replyKind || reply.textContent !== replyText) {
-        clear(floorReply); reply = node("div", replyText, replyKind); floorReply.appendChild(reply);
+      var replyText = reviewing ? state.submittedAnswer : state.floorNote || "À vous !";
+      if (fresh || !reply || reply.className !== replyKind + (!reviewing && state.floorNote ? " note" : "") || reply.textContent !== replyText) {
+        clear(floorReply); reply = node("div", replyText, replyKind + (!reviewing && state.floorNote ? " note" : "")); floorReply.appendChild(reply);
+        if (!reviewing && state.floorNote && reply.clientWidth && root.getComputedStyle) {
+          shrinkToFit(reply, function () { return reply.scrollWidth <= floorReply.clientWidth + 1; });
+        }
         if (reviewing && reply.clientHeight && root.getComputedStyle) {
           shrinkToFit(reply, function () { return reply.scrollHeight <= reply.clientHeight + 1 && reply.scrollWidth <= reply.clientWidth + 1; });
         }
@@ -839,7 +842,9 @@
       });
       scene.appendChild(facts);
       if (state.special) {
-        scene.appendChild(node("p", "La première bonne réponse prend 20 points aux autres équipes de la ronde, plus la cagnotte. Une mauvaise réponse coûte 10 points, versés à la cagnotte.", "intro-rules"));
+        scene.appendChild(node("p", state.specialKind === "DELEGATION"
+          ? "La première équipe qui buzze peut confier la réponse à une autre équipe. Bonne réponse : plein tarif pour elle, moitié pour sa déléguée ; mauvaise réponse : l\u2019inverse. Les points perdus gonflent la cagnotte et les enjeux."
+          : "La première bonne réponse prend 20 points aux autres équipes de la ronde, plus la cagnotte. Une mauvaise réponse coûte 10 points, versés à la cagnotte.", "intro-rules"));
         var taking = state.specialParticipants || [], asking = state.specialVolunteers || [];
         scene.appendChild(node("p", taking.length ? "Participent\u00a0: " + taking.join(", ")
           : asking.length ? "Volontaires\u00a0: " + asking.join(", ") : "Touchez « Je participe » sur votre téléphone", "intro-volunteers"));
@@ -1068,7 +1073,7 @@
       var gateWait = ['REVEAL_ANSWER','WAGER_RESULTS','ROUND_SUMMARY'].indexOf(state.phase) >= 0;
       var hostlessNote = !state.hostless ? null : state.pausedBy ? '⏸ Partie en pause · ' + state.pausedBy : state.contestText ? state.contestText :
         state.phase === 'ANSWER_REVIEW' ? 'Correction des réponses…' : null;
-      text("answering", hostlessNote ? hostlessNote : state.phase === 'ANSWER_REVIEW' && !reviewing ?
+      text("answering", hostlessNote ? hostlessNote : state.specialNote ? state.specialNote : state.phase === 'ANSWER_REVIEW' && !reviewing ?
         (state.answeringTeam ? state.answeringTeam + ' · Validation' : 'L’hôte valide les réponses écrites…') : "");
       doc.getElementById("answering").className = hostlessNote ? "hostless-note" : "";
       doc.getElementById("scene").style.visibility = onFloor ? "hidden" : "";
@@ -1123,7 +1128,7 @@
         return;
       }
       var sceneKey = isQuestion ? JSON.stringify([state.roomId, qid, state.question.prompt, state.question.imageUrl]) :
-        JSON.stringify([state.roomId, state.phase, state.category, state.categoryQuestionTypes, state.categoryAnswerMode, state.categoryQuestionCount, state.categories, state.subjectVote, state.picker, state.wagerResults, state.joinUrl, state.joinQrUrl, state.pictureReveal, state.special, state.specialVolunteers, state.specialParticipants, state.phase === "LOBBY" ? state.teams.length : state.phase === "GAME_ENDED" ? state.teams.map(function (team) { return [team.name, team.score]; }) : null]);
+        JSON.stringify([state.roomId, state.phase, state.category, state.categoryQuestionTypes, state.categoryAnswerMode, state.categoryQuestionCount, state.categories, state.subjectVote, state.picker, state.wagerResults, state.joinUrl, state.joinQrUrl, state.pictureReveal, state.special, state.specialKind, state.specialVolunteers, state.specialParticipants, state.phase === "LOBBY" ? state.teams.length : state.phase === "GAME_ENDED" ? state.teams.map(function (team) { return [team.name, team.score]; }) : null]);
       if (sceneKey === lastScene) return;
       lastScene = sceneKey;
       var scene = doc.getElementById("scene");
@@ -1133,7 +1138,7 @@
       var categoryHash = Array.from(state.category || '').reduce(function (hash, character) { return (hash * 31 + character.charCodeAt(0)) | 0; }, 0);
       var categoryHue = ((categoryHash % 360) + 360) % 360;
       // The round keeps the colour of its first page until the next category.
-      scene.style.background = (isQuestion || ['CATEGORY_INTRO','WAGER_OPEN','ROUND_SUMMARY'].indexOf(state.phase) >= 0) && state.category ? state.special ? 'linear-gradient(135deg,#7a0c14,#2a0307)' : 'linear-gradient(135deg,hsl(' + categoryHue + ',52%,25%),hsl(' + ((categoryHue + 35) % 360) + ',45%,13%))' : '';
+      scene.style.background = (isQuestion || ['CATEGORY_INTRO','WAGER_OPEN','ROUND_SUMMARY'].indexOf(state.phase) >= 0) && state.category ? state.special ? state.specialKind === 'DELEGATION' ? 'linear-gradient(135deg,#8a6410,#2e2205)' : 'linear-gradient(135deg,#7a0c14,#2a0307)' : 'linear-gradient(135deg,hsl(' + categoryHue + ',52%,25%),hsl(' + ((categoryHue + 35) % 360) + ',45%,13%))' : '';
       if (layoutObserver) layoutObserver.disconnect();
       displayedQuestionId = null; displayedImageRevealStep = -1; displayedProgressiveImage = false; questionOptions = []; answerSlot = null; answerText = null;
       questionLayout = null; questionDetails = null; fitKey = '';
