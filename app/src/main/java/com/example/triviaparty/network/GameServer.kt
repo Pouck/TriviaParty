@@ -164,7 +164,7 @@ class GameServer(
                     } finally {
                         browserPlayers.remove(this)
                         subscribers.remove(this)
-                        pendingPlayers.remove(this)
+                        dropPendingRequest(this)
                         disconnectPlayer(this)
                     }
                 }
@@ -349,7 +349,7 @@ class GameServer(
                         e.printStackTrace()
                     } finally {
                         subscribers.remove(this)
-                        pendingPlayers.remove(this)
+                        dropPendingRequest(this)
                         disconnectPlayer(this)
                     }
                 }
@@ -428,7 +428,7 @@ class GameServer(
             is GameEvent.SubmitBuzzAnswer -> if(clientSessions[session]==event.teamId) handleSubmitBuzzAnswer(event)
             is GameEvent.DeclineAnswer -> if(clientSessions[session]==event.teamId) handleDeclineAnswer(event)
             is GameEvent.ContestAnswer -> if(clientSessions[session]==event.teamId) handleContestAnswer(event)
-            is GameEvent.QuitGame -> if(clientSessions[session]==event.teamId) handleQuitGame(event)
+            is GameEvent.QuitGame -> if(clientSessions[session]==event.teamId && !handleSinglePlayerLeaves(session,event.teamId)) handleQuitGame(event)
             is GameEvent.PauseGame -> if(clientSessions[session]==event.teamId) handlePauseGame(event)
             is GameEvent.ResumeGame -> if(clientSessions[session]==event.teamId) handleResumeGame(event)
             is GameEvent.CastContestVote -> if(clientSessions[session]==event.teamId) handleCastContestVote(event)
@@ -472,10 +472,10 @@ class GameServer(
                 sendToSession(session,GameEvent.JoinResponse(true,"Connection restored",team.id,playerId=player.id))
                 broadcastState();return
             }
-            if(currentSession.requireHostValidation) {
+            if(currentSession.requireHostValidation && currentSession.hostless==null) {
                 val label="${event.playerName.trim()} — ${event.teamName.trim()}"
                 pendingPlayers[session]=event
-                _gameSession.value=currentSession.copy(pendingJoinRequests=currentSession.pendingJoinRequests+label)
+                _gameSession.value=currentSession.copy(pendingJoinRequests=(currentSession.pendingJoinRequests+label).distinct())
                 sendToSession(session,GameEvent.JoinResponse(false,"Host approval required.",requiresHostApproval=true))
                 broadcastState();return
             }
@@ -541,6 +541,26 @@ class GameServer(
         return true
     }
 
+    /** The line the host sees for a join request. */
+    private fun pendingLabel(request: GameEvent.JoinRoom, teamMode: Boolean) =
+        if (teamMode) "${request.playerName.trim()} — ${request.teamName.trim()}" else request.teamName
+
+    /** A player who leaves takes the join request with them, so the host's list never keeps a row nobody can answer. */
+    private suspend fun dropPendingRequest(session: WebSocketSession) = kotlinx.coroutines.withContext(kotlinx.coroutines.NonCancellable) {
+        clientMutationMutex.withLock {
+            val request = pendingPlayers.remove(session) ?: return@withLock
+            val current = _gameSession.value
+            val label = pendingLabel(request, current.teamMode)
+            // Another connection may have asked under the same name.
+            if (pendingPlayers.values.any { pendingLabel(it, current.teamMode).equals(label, ignoreCase = true) }) return@withLock
+            val remaining = current.pendingJoinRequests.filter { !it.equals(label, ignoreCase = true) }
+            if (remaining.size != current.pendingJoinRequests.size) {
+                _gameSession.value = current.copy(pendingJoinRequests = remaining)
+                broadcastState()
+            }
+        }
+    }
+
     /** Runs under the same lock as every client event, so a closing socket cannot overwrite a change made at the same moment. */
     private suspend fun disconnectPlayer(session:WebSocketSession) = kotlinx.coroutines.withContext(kotlinx.coroutines.NonCancellable) {
         clientMutationMutex.withLock {
@@ -550,7 +570,12 @@ class GameServer(
                 if(!clientSessions.containsValue(teamId))markTeamDisconnected(teamId)
                 return@withLock
             }
-            _gameSession.value=_gameSession.value.afterPlayerConnectionChanged(playerId,clientPlayerIds.containsValue(playerId))
+            var updated=_gameSession.value.afterPlayerConnectionChanged(playerId,clientPlayerIds.containsValue(playerId))
+            // A game without a host keeps waiting for a team whose last phone just dropped; the clock starts now.
+            if(updated.hostless!=null && teamId !in updated.awaySince && updated.teams.any { it.id==teamId && !it.isConnected }) {
+                updated=updated.copy(awaySince=updated.awaySince+(teamId to clock()))
+            }
+            _gameSession.value=updated
             broadcastState()
         }
     }
@@ -720,8 +745,8 @@ class GameServer(
             sessionImageRevealMode=sessionRevealMode,
             gameEndSoundClip=endingSoundPicker.choose(),
             state = GameState.LOBBY,
-            // A game without a host is played by teams only, one phone or browser per team.
-            teamMode=event.teamMode && event.hostless==null,players=emptyList(),answeringPlayerIds=emptyMap(),
+            // Team mode also works without a host: a team is then a group of phones sharing one name.
+            teamMode=event.teamMode,players=emptyList(),answeringPlayerIds=emptyMap(),
             categoryWagerQuestionId = null,
             categoryWagerLimits = emptyMap(),
             categoryWagers = emptyMap(),
@@ -869,12 +894,35 @@ class GameServer(
         }
     }
 
+    /**
+     * Team mode: a player who quits while teammates remain leaves alone; the team keeps playing without them.
+     * Returns false when the whole team should quit instead (classic mode, or the last player).
+     */
+    private suspend fun handleSinglePlayerLeaves(session: WebSocketSession, teamId: String): Boolean {
+        val current = _gameSession.value
+        if (current.hostless == null || !current.teamMode || teamId in current.quitTeamIds) return false
+        val playerId = clientPlayerIds[session] ?: return false
+        if (current.players.count { it.teamId == teamId } < 2) return false
+        var updated = current.afterPlayerConnectionChanged(playerId, false)
+        updated = updated.copy(players = updated.players.filter { it.id != playerId })
+        // The teammates who stay may all be away already: the game then waits for the team as it does for any dropped team.
+        if (teamId !in updated.awaySince && updated.teams.any { it.id == teamId && !it.isConnected }) {
+            updated = updated.copy(awaySince = updated.awaySince + (teamId to clock()))
+        }
+        clientSessions.remove(session); clientPlayerIds.remove(session)
+        _gameSession.value = updated
+        sendToSession(session, GameEvent.JoinResponse(false, "Vous avez quitté la partie."))
+        broadcastState()
+        return true
+    }
+
     @Synchronized private fun handleQuitGame(event: GameEvent.QuitGame) {
         val session = _gameSession.value
         if (session.hostless == null || session.teams.none { it.id == event.teamId } || event.teamId in session.quitTeamIds) return
         if (session.state == GameState.LOBBY) {
             // Before the game starts a team that leaves simply frees its slot.
-            _gameSession.value = session.copy(teams = session.teams.filter { it.id != event.teamId }, readyTeamIds = session.readyTeamIds - event.teamId)
+            _gameSession.value = session.copy(teams = session.teams.filter { it.id != event.teamId }, readyTeamIds = session.readyTeamIds - event.teamId,
+                players = session.players.filter { it.teamId != event.teamId })
             broadcastState()
             return
         }
@@ -1927,9 +1975,15 @@ class GameServer(
         if (clientSessions.containsKey(session)) return
         val currentSession = _gameSession.value
         val request = pendingPlayers.entries.firstOrNull {
-            val expected=if(currentSession.teamMode) "${it.value.playerName} — ${it.value.teamName}" else it.value.teamName
-            expected.equals(event.teamName,ignoreCase=true)
-        } ?: return
+            pendingLabel(it.value,currentSession.teamMode).equals(event.teamName,ignoreCase=true)
+        } ?: run {
+            // A row left over from a request that is gone: clear it instead of leaving it on the host's list.
+            val remaining=currentSession.pendingJoinRequests.filter { !it.equals(event.teamName,ignoreCase=true) }
+            if(remaining.size!=currentSession.pendingJoinRequests.size) {
+                _gameSession.value=currentSession.copy(pendingJoinRequests=remaining);broadcastState()
+            }
+            return
+        }
         pendingPlayers.remove(request.key)
         val updatedPending = currentSession.pendingJoinRequests.filter { !it.equals(event.teamName, ignoreCase = true) }
 

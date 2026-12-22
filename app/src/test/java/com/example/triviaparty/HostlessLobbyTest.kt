@@ -44,6 +44,15 @@ class HostlessLobbyTest {
         assertEquals("Nom d’équipe déjà utilisé.", full.hostlessJoinRefusal("Team a", "someone-else"))
     }
 
+    @Test fun teamModeLetsEveryTeammateJoinTheSameTeam() {
+        val full = lobby(2, listOf("a", "b")).copy(teamMode = true)
+        assertNull(full.hostlessJoinRefusal("Team a", "another-phone"))
+        assertNull(full.copy(state = GameState.QUESTION_ACTIVE).hostlessJoinRefusal("Team a", "another-phone"))
+        // A new team still needs a free slot, and a team that quit stays out.
+        assertEquals("La partie est complète.", full.hostlessJoinRefusal("Team c", "token-c"))
+        assertEquals("Vous avez quitté la partie.", full.copy(quitTeamIds = listOf("a")).hostlessJoinRefusal("Team a", "another-phone"))
+    }
+
     @Test fun aHostedGameAcceptsEveryone() {
         assertNull(GameSession("r", teams = listOf(team("a"))).hostlessJoinRefusal("Team z", "t"))
     }
@@ -119,10 +128,12 @@ class HostlessLobbyTest {
         } finally { s.stop() }
     }
 
-    @Test fun hostlessGamesAreAlwaysPlayedByTeamsNotPlayers() {
+    @Test fun hostlessGamesFollowTheTeamModeSetting() {
         val s = GameServer()
         try {
             startGame(s, 3, teamMode = true)
+            assertTrue(s.gameSession.value.teamMode)
+            startGame(s, 3, teamMode = false)
             assertFalse(s.gameSession.value.teamMode)
         } finally { s.stop() }
     }

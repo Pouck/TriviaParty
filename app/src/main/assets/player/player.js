@@ -542,16 +542,24 @@
       potLine.textContent = 'Cagnotte : ' + claimable + ' pts' + (pending > 0 ? ' \u00b7 +' + pending + ' \u00e0 venir' : '');
     }
     questionId = state.currentQuestion?.id;
-    if (state.currentQuestion?.type === 'ordering' && orderQuestionId !== questionId) {
-      orderQuestionId = questionId;
+    const claimOwner=state.answeringPlayerIds?.[teamId];
+    const teammateOwns = Boolean(state.teamMode && claimOwner && claimOwner!==playerId);
+    if (state.currentQuestion?.type === 'ordering') {
       const items = state.currentQuestion.items || [];
       const saved = state.submissions?.[teamId]?.answer?.orderedItemIds;
       const valid = Array.isArray(saved) && saved.length === items.length && new Set(saved).size === items.length &&
         saved.every(id => items.some(item => item.id === id));
-      orderedIds = valid ? saved.slice() : items.map(item => item.id);
+      if (orderQuestionId !== questionId) {
+        orderQuestionId = questionId;
+        orderedIds = valid ? saved.slice() : items.map(item => item.id);
+      } else if (valid && (teammateOwns || state.submissions?.[teamId]?.isLocked)) {
+        // A teammate owns the answer, or it is locked: show the team's order, not a stale local one.
+        orderedIds = saved.slice();
+      }
     }
-    const claimOwner=state.answeringPlayerIds?.[teamId];
-    const status = state.teamMode && claimOwner && claimOwner!==playerId ? 'teammate' : buzzerState(state, teamId, online() && joined, pendingLock);
+    const baseStatus = buzzerState(state, teamId, online() && joined, pendingLock);
+    // The team's own verdict still shows to the teammates who did not answer.
+    const status = teammateOwns && !['correct', 'incorrect', 'ended', 'disconnected'].includes(baseStatus) ? 'teammate' : baseStatus;
     const choiceMode = !awaitingQuestion(state) && hasChoices(state);
     const selectedIndex = state.submissions?.[teamId]?.answer?.optionIndex;
     const signature = JSON.stringify([status, questionId, state.state, state.currentQuestion?.type,

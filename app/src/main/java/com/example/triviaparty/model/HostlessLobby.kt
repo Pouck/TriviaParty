@@ -59,6 +59,8 @@ fun GameSession.hostlessJoinRefusal(teamName: String, sessionToken: String): Str
     val existing = teams.firstOrNull { it.name.equals(teamName.trim(), ignoreCase = true) }
     if (existing != null) {
         if (existing.id in quitTeamIds) return "Vous avez quitté la partie."
+        // In team mode a team name is shared on purpose: every teammate joins it with their own phone.
+        if (teamMode) return null
         return if (existing.sessionToken == sessionToken) null else "Nom d’équipe déjà utilisé."
     }
     if (state != GameState.LOBBY) return "La partie a déjà commencé."

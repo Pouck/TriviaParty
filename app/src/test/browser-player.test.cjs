@@ -102,6 +102,31 @@ test('ordering supports touch dragging, keyboard access, private drafts and one 
   h.update({ state: 'CATEGORY_INTRO' }); assert.equal(list(), undefined);
 });
 
+test('team mode: a teammate follows the owner\'s ordering and still sees the team\'s verdict', () => {
+  const h = harness(); h.join();
+  h.socket.receive('JoinResponse', { success: true, teamId: 'a', playerId: 'me', message: 'ok' });
+  const items = [{ id: 'z', text: 'Z' }, { id: 'x', text: 'X' }, { id: 'y', text: 'Y' }];
+  const list = () => h.all().find(el => el.className === 'ordering-list');
+  const order = () => list().children.map(row => row.children[1].textContent).join('');
+  h.update({ teamMode: true, state: 'QUESTION_ACTIVE', currentCategoryAnswerMode: 'SIMULTANEOUS',
+    currentQuestion: { id: 'o', type: 'ordering', items }, answeringPlayerIds: {} });
+  assert.equal(order(), 'ZXY');
+  // A teammate owns the answer and drags: the order follows theirs, draft after draft.
+  h.update({ answeringPlayerIds: { a: 'other' }, submissions: { a: { isLocked: false, answer: { orderedItemIds: ['x', 'y', 'z'] } } } });
+  assert.equal(order(), 'XYZ');
+  h.update({ submissions: { a: { isLocked: false, answer: { orderedItemIds: ['y', 'x', 'z'] } } } });
+  assert.equal(order(), 'YXZ');
+  h.update({ submissions: { a: { isLocked: true, answer: { orderedItemIds: ['z', 'y', 'x'] } } } });
+  assert.equal(order(), 'ZYX');
+  // The owner buzzes and is refused: the teammates see the verdict, not "a teammate is answering".
+  h.update({ currentCategoryAnswerMode: 'BUZZER', currentQuestion: { id: 'g', type: 'guessWho', clues: ['1'] },
+    submissions: { a: { isLocked: true, isCorrect: false } } });
+  assert.doesNotMatch(h.$('scene').textContent, /coéquipier répond déjà/);
+  assert.ok(h.all().some(el => el.className === 'buzz incorrect'));
+  h.update({ submissions: { a: { isLocked: true, isCorrect: true } } });
+  assert.ok(h.all().some(el => el.className === 'buzz correct'));
+});
+
 test('ordering restores a valid saved private draft on reconnect and disables edits after reveal', () => {
   const h = harness(); h.join();
   h.update({ state: 'QUESTION_ACTIVE', currentQuestion: { id: 'restore', type: 'ordering',
