@@ -2,6 +2,7 @@ package com.example.triviaparty.data
 
 import com.example.triviaparty.model.CategoryAnswerMode
 import com.example.triviaparty.model.CategoryQuestionFile
+import com.example.triviaparty.model.ImageRevealMode
 import com.example.triviaparty.kb.AnswerMatcher
 import com.example.triviaparty.model.Question
 import java.io.File
@@ -56,7 +57,8 @@ object KbPoolSource {
         items.forEach { element ->
             val item = element.jsonObject
             val question = runCatching { toQuestion(item) }.getOrNull()
-            val topics = item.strings("topics")
+            // One primary topic when the item has one; otherwise a copy in every topic it lists.
+            val topics = item["topic"]?.jsonPrimitive?.contentOrNull?.trim()?.takeIf { it.isNotEmpty() }?.let { listOf(it) } ?: item.strings("topics")
             if (question == null || topics.isEmpty()) { skipped++; return@forEach }
             entities[question.id] = item.strings("entities").toSet()
             difficulties[question.id] = ((item["difficulty"]?.jsonPrimitive?.intOrNull ?: 2) + 1).coerceIn(2, 4)
@@ -80,6 +82,13 @@ object KbPoolSource {
         return KbPool(files, difficulties, skipped, entities)
     }
 
+    /**
+     * The generator names its pictures `local-media://kb-seed/media/<file>`; on the phone the same files (full size,
+     * same names) sit in the classic bank's package, `canonical-bank/images/<file>`.
+     */
+    fun phoneMediaPath(path: String) =
+        if (path.startsWith("local-media://kb-seed/media/")) "local-media://canonical-bank/images/" + path.substringAfterLast('/') else path
+
     private fun JsonObject.strings(key: String): List<String> =
         (this[key] as? JsonArray).orEmpty().mapNotNull { (it as? JsonPrimitive)?.contentOrNull?.trim()?.takeIf(String::isNotEmpty) }
 
@@ -100,6 +109,13 @@ object KbPoolSource {
         return when (shape) {
             "qui-suis-je" -> if (clues.size < 2) null else
                 Question.GuessWho(id, "", prompt, clues = clues, acceptableAnswers = accept, conceptId = concept, explanation = reveal)
+            // A picture the TV reveals step by step. The game gives it the session's effect when it starts the question
+            // (PIXELATE here only marks it as a picture); the category hint stays as its text clue.
+            "image" -> {
+                val path = item["imagePath"]?.jsonPrimitive?.contentOrNull?.takeIf { it.isNotBlank() } ?: return null
+                Question.GuessWho(id, "", prompt, imageUrl = phoneMediaPath(path), clues = clues, acceptableAnswers = accept, conceptId = concept,
+                    imageRevealMode = ImageRevealMode.PIXELATE, explanation = reveal)
+            }
             "classement" -> {
                 val ordered = answer.split("→").map { it.trim() }.filter { it.isNotEmpty() }
                 if (ordered.size < 2 || ordered.distinct().size != ordered.size) null else {

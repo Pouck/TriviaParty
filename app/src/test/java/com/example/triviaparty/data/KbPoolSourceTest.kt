@@ -40,6 +40,25 @@ class KbPoolSourceTest {
         assertEquals(2, pool.difficulties["b"])
     }
 
+    @Test fun aPictureItemBecomesARevealQuestionUnderItsPrimaryTopic() {
+        val pool = KbPoolSource.parse("""{"items":[
+            {"id":"p1","shape":"image","topic":"Arts","topics":["Arts","Histoire"],"prompt":"Quel est ce lieu ?","clues":["Peinture"],"options":[],
+             "answer":"Le Cri","accept":["Le Cri"],"entities":[],"difficulty":1,"imagePath":"local-media://kb-seed/media/abc.jpg"},
+            {"id":"p2","shape":"image","topics":["Arts"],"prompt":"Quel est ce lieu ?","clues":[],"answer":"X","accept":[],"entities":[],"difficulty":1},
+            {"id":"p3","shape":"image","topics":["Arts"],"prompt":"Quel est ce lieu ?","clues":[],"answer":"Y","accept":[],"entities":[],"difficulty":1,
+             "imagePath":"local-media://kb-seed/media/def.jpg"}
+        ]}""")
+        val byId = pool.files.flatMap { it.questions }.associateBy { it.id }
+        val p1 = byId.getValue("p1") as Question.GuessWho
+        assertEquals("local-media://canonical-bank/images/abc.jpg", p1.imageUrl)
+        assertEquals(listOf("Le Cri"), p1.acceptableAnswers)
+        assertTrue(p1.imageRevealMode != com.example.triviaparty.model.ImageRevealMode.NONE)
+        assertEquals(setOf("Arts"), pool.topics)          // primary topic only, not a copy under Histoire
+        assertTrue("p2" !in byId)                          // no picture file: skipped
+        assertTrue(byId.getValue("p3") is Question.GuessWho)   // a picture with no clue is fine
+        assertEquals(1, pool.skipped)
+    }
+
     @Test fun questionsWithTheSameAnswerShareAConcept() {
         val pool = KbPoolSource.parse("""{"items":[
             ${item("x1", "qcm", "Le Cri", listOf("Guernica", "Le Cri", "Les Nymphéas", "La Joconde"))},
