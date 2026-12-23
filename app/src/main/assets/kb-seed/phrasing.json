@@ -971,7 +971,7 @@
   "mentor_of": [
    {
     "when": {},
-    "target": "De qui {s} est-il le mentor ?",
+    "target": "Le mentor de qui est {s} ?",
     "subject": "Qui est le mentor {de_t} ?",
     "statement": "{s} est le mentor {de_t}."
    }
@@ -1111,9 +1111,9 @@
      ]
     },
     "target": "De quelle légende fait partie {s} ?",
-    "subject": "Qui ou quoi fait partie de {t} ?",
-    "oddSubject": "Lequel de ces éléments ne fait pas partie de {t} ?",
-    "statement": "{s} fait partie de {t}."
+    "subject": "Qui ou quoi fait partie {de_t} ?",
+    "oddSubject": "Lequel de ces éléments ne fait pas partie {de_t} ?",
+    "statement": "{s} fait partie {de_t}."
    },
    {
     "when": {
@@ -1308,7 +1308,7 @@
       "planet"
      ]
     },
-    "target": "De quelle planète {s} est-il originaire ?",
+    "target": "Quelle est la planète d’origine {de_s} ?",
     "subject": "Quel personnage est originaire {de_t} ?",
     "statement": "{s} est originaire {de_t}."
    },
@@ -1318,7 +1318,7 @@
       "fictional-character"
      ]
     },
-    "target": "De quel pays {s} est-il originaire ?",
+    "target": "Quel est le pays d’origine {de_s} ?",
     "subject": "Quel personnage est originaire {de_t} ?",
     "statement": "{s} est originaire {de_t}."
    },
@@ -1706,7 +1706,7 @@
   "appears_in": [
    {
     "target": "{s} fait partie de mes personnages.||Parmi mes personnages, on trouve {s}.",
-    "subject": "On me rencontre dans {s}.||Je suis un personnage de {s}."
+    "subject": "On me rencontre dans {t}.||Je suis un personnage {de_t}."
    }
   ],
   "member_of": [

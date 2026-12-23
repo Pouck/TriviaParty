@@ -176,8 +176,12 @@ class QuestionGenerator(
         // Members of the answer's circle count whatever their type: "Caton le Jeune" among Romans, typed or not.
         val circleMates = kb.circleOf(answer.id)?.let { c -> kb.circleMembers(c) }.orEmpty()
             .mapNotNull { kb.entitiesById[it] }.filter { sameKind(answer, it) }
+        // "Which character is from DC?": a character with no franchise recorded might be from DC too (Green Lantern,
+        // Clark Kent), so only characters known to belong to another franchise are offered. Absence is no proof.
+        val closedWorld = fact?.predicate == "part_of_franchise" && fact.subjectId == answer.id
         val pool = (byType[phraser.effectiveType(answer)].orEmpty() + circleMates).distinct()
             .filter { it.id !in forbidden && it.id !in owned && normalize(plainName(it)) !in taken && !isPlaceholderName(it) }
+            .filter { !closedWorld || franchises(it.id).let { f -> f.isNotEmpty() && fact!!.targetId !in f } }
             .shuffled(random)
             .sortedByDescending { closeness(answer, it, fact, anchor) }
         var picked = emptyList<KbEntity>()
@@ -219,6 +223,11 @@ class QuestionGenerator(
             // "Who led this country?" has many right answers there; [term] asks about a period instead.
             if (fact.predicate == "leader_of" && phrased.direction == PhrasedQuestion.DIRECTION_SUBJECT &&
                 fact.targetId in termCountries) return@mapNotNull null
+            // "Who is a parent of Son Gohan?" has two right answers and "a child of Oedipus" several: no single answer, no question.
+            if (fact.predicate == "parent_of") {
+                val sameAsked = kb.facts.count { it.predicate == "parent_of" && (if (answerEntity.id == fact.subjectId) it.targetId == fact.targetId else it.subjectId == fact.subjectId) }
+                if (sameAsked > 1) return@mapNotNull null
+            }
             val shown = plainName(answerEntity)
             // A prompt that already contains the answer ("... la Pyramide du Soleil (Teotihuacan) ?") is dropped.
             if (containsName(phrased.question, listOf(shown, answerEntity.displayName))) return@mapNotNull null
@@ -330,6 +339,22 @@ class QuestionGenerator(
             reveal = entity.revealName?.takeIf { !it.equals(shown, ignoreCase = true) },
             pictureHint = hint, revealOnly = isRevealOnly(entity)
         )
+    }
+
+    /**
+     * One "who or what is this?" question per picture, for the pool: the first category the thing can be
+     * shown under is its only clue ([GeneratedQuestion.pictureHint]). The round, the effect and the
+     * steps are the app's to draw; nothing about them is stored.
+     */
+    fun pictureItems(random: Random): List<GeneratedQuestion> {
+        val pictured = kb.media.groupBy { it.subjectId }.mapNotNull { (id, list) -> kb.entitiesById[id]?.let { it to list } }
+            .filter { (e, _) -> !isPlaceholderName(e) && phraser.identifyQuestion(e) != null }
+        return pictured.flatMap { (e, list) ->
+            list.mapNotNull { m ->
+                picture(pictureId(e.id, m.path), e, m.path, hintsOf(e).firstOrNull(), emptySet(), random)
+                    ?.let { it.copy(difficulty = difficultyOf(it)) }
+            }
+        }
     }
 
     /**
@@ -804,6 +829,17 @@ class QuestionGenerator(
         return text.substring(0, cut) + PLURAL_VERBS.getValue(verb) + rest.substring(verb.length)
     }
 
+    /**
+     * "Classez ces événements" is about history: a film or a legend that carries an event date
+     * (Excalibur, Sacré Graal!) must not sit beside the Révolution française.
+     */
+    private fun isOrderable(predicate: String, e: KbEntity): Boolean {
+        if (predicate != "event.date") return true
+        if (e.type !in setOf("event", "law", "document", "question-anchor")) return false
+        return e.categoryIds.none { it.startsWith("cinema") || it.startsWith("folklore") } &&
+            (e.type != "question-anchor" || e.categoryIds.any { it.startsWith("history") })
+    }
+
     /** How each dated relation is worded when four of them are to be put in order. */
     private val ORDER_PROMPTS = mapOf(
         "artwork.creation" to "Classez ces œuvres de la plus ancienne à la plus récente (date de création) :",
@@ -820,7 +856,7 @@ class QuestionGenerator(
         val out = mutableListOf<GeneratedQuestion>()
         for ((predicate, lead) in ORDER_PROMPTS) {
             val items = kb.facts.filter { it.predicate == predicate && it.isDated && !it.approximate && (it.yearEnd ?: 0) == 0 }
-                .mapNotNull { f -> kb.entitiesById[f.subjectId]?.takeIf { !isPlaceholderName(it) && it.id !in NOT_ASKED_DATES }?.let { it to f.year!! } }
+                .mapNotNull { f -> kb.entitiesById[f.subjectId]?.takeIf { !isPlaceholderName(it) && it.id !in NOT_ASKED_DATES && isOrderable(predicate, it) }?.let { it to f.year!! } }
                 .filter { (e, _) -> !Regex("""\d{3,4}""").containsMatchIn(plainName(e)) }
                 .distinctBy { it.first.id }.distinctBy { normalize(plainName(it.first)) }
             if (items.size < 4) continue
@@ -1139,9 +1175,13 @@ class QuestionGenerator(
         val trimmed = if (phraser.effectiveType(e) in TITLED_TYPES) name.replace(SUFFIX, "").ifEmpty { name } else name
         // "mont Rainier", "océan Pacifique" read better as options with a capital.
         val french = if (phraser.effectiveType(e) in LOWERCASE_NOUN_TYPES) trimmed.replaceFirstChar { it.uppercase() } else trimmed
-        // A work originally in another language is shown as "Original (Français)".
+        // A work originally in another language is shown as "Original (Français)"; a character as "Français (Original)".
         val original = e.originalTitle?.takeIf { it.isNotBlank() && !it.equals(french, ignoreCase = true) }
-        return if (original == null) french else "$original ($french)"
+        return when {
+            original == null -> french
+            phraser.isWork(e) -> "$original ($french)"
+            else -> "$french ($original)"
+        }
     }
 
     /**
@@ -1149,7 +1189,7 @@ class QuestionGenerator(
      * stored label, with any disambiguation suffix removed, plus aliases.
      */
     private fun acceptedAnswers(e: KbEntity, shown: String, phrased: String): List<String> {
-        val base = (listOf(shown, phrased) + e.acceptedTitles + e.acceptedTitles.map { it.replace(SUFFIX, "").ifEmpty { it } } + e.aliases)
+        val base = (listOf(shown, phrased) + e.acceptedTitles + e.acceptedTitles.map { it.replace(SUFFIX, "").ifEmpty { it } } + e.aliases + listOfNotNull(e.labelEn))
             .map { it.trim() }.filter { it.isNotEmpty() }.distinct()
         return (base + familyName(e, shown) + base.flatMap(::abbreviated)).distinct()
     }

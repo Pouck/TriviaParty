@@ -25,9 +25,9 @@ LEGEND_RULE = {
     "fw": "legend-rule",
     "when": {"targetType": ["legend"]},
     "target": "De quelle légende fait partie {s} ?",
-    "subject": "Qui ou quoi fait partie de {t} ?",
-    "oddSubject": "Lequel de ces éléments ne fait pas partie de {t} ?",
-    "statement": "{s} fait partie de {t}.",
+    "subject": "Qui ou quoi fait partie {de_t} ?",
+    "oddSubject": "Lequel de ces éléments ne fait pas partie {de_t} ?",
+    "statement": "{s} fait partie {de_t}.",
 }
 
 

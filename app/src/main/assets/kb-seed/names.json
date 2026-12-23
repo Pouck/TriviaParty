@@ -520,8 +520,17 @@
   "id": "30-st-mary-axe",
   "aliases": [
    "The Gherkin",
-   "Le Cornichon"
-  ]
+   "Le Cornichon",
+   "30 St Mary Axe",
+   "30 St. Mary Axe",
+   "30 Saint Mary Axe",
+   "Gherkin",
+   "Le Gherkin",
+   "Cornichon",
+   "Swiss Re Tower",
+   "Tour Swiss Re"
+  ],
+  "labelFr": "30 St Mary Axe"
  },
  {
   "id": "casa-batllo",
@@ -541,8 +550,14 @@
   "id": "gateway-arch",
   "aliases": [
    "Porte de l'Ouest",
-   "Arche de Saint-Louis"
-  ]
+   "Arche de Saint-Louis",
+   "Arche de Gateway",
+   "Arc de Saint-Louis",
+   "Arche Gateway",
+   "L’Arche de Gateway",
+   "Gateway Arch"
+  ],
+  "labelFr": "Gateway Arch"
  },
  {
   "id": "sagrada-familia",
@@ -557,8 +572,13 @@
  {
   "id": "milwaukee-art-museum",
   "aliases": [
-   "[Le] Musée d'Art de Milwaukee"
-  ]
+   "[Le] Musée d'Art de Milwaukee",
+   "Milwaukee Art Museum",
+   "Musée d’art de Milwaukee",
+   "Milwaukee Museum of Art",
+   "Musée de Milwaukee"
+  ],
+  "labelFr": "Musée d’art de Milwaukee"
  },
  {
   "id": "istanbul",
@@ -573,7 +593,9 @@
   ],
   "removeAliases": [
    "Alberta"
-  ]
+  ],
+  "labelFr": "Lac Louise",
+  "article": "le"
  },
  {
   "id": "guitar",
@@ -1147,8 +1169,15 @@
   "id": "moma",
   "aliases": [
    "Musée d’Art moderne de New York",
-   "Museum of Modern Art"
-  ]
+   "Museum of Modern Art",
+   "MoMA",
+   "MOMA",
+   "Moma",
+   "Museum of Modern Art New York",
+   "Musée d’art moderne de New York",
+   "Musée d’art moderne"
+  ],
+  "labelFr": "MoMA"
  },
  {
   "id": "mauritshuis",
@@ -1160,14 +1189,25 @@
   "id": "national-gallery",
   "aliases": [
    "Galerie nationale de Londres",
-   "National Gallery de Londres"
-  ]
+   "National Gallery de Londres",
+   "National Gallery",
+   "La National Gallery",
+   "National Gallery Londres",
+   "Galerie nationale"
+  ],
+  "labelFr": "National Gallery"
  },
  {
   "id": "art-institute-of-chicago",
   "aliases": [
-   "Institut d’art de Chicago"
-  ]
+   "Institut d’art de Chicago",
+   "Art Institute of Chicago",
+   "Art Institute",
+   "Art Institute Chicago",
+   "Institut des arts de Chicago",
+   "Musée d’art de Chicago"
+  ],
+  "labelFr": "Institut d’art de Chicago"
  },
  {
   "id": "belvedere",
@@ -1188,21 +1228,45 @@
   "aliases": [
    "Metropolitan Museum",
    "Met",
-   "Metropolitan Museum de New York"
-  ]
+   "Metropolitan Museum de New York",
+   "Metropolitan Museum of Art",
+   "The Met",
+   "Le Met",
+   "Musée métropolitain d’art",
+   "Musée métropolitain",
+   "Metropolitan Museum of Art de New York",
+   "Metropolitan de New York"
+  ],
+  "labelFr": "Metropolitan Museum of Art"
  },
  {
   "id": "wallace-collection",
   "aliases": [
    "Collection Wallace",
-   "Musée Wallace"
-  ]
+   "Musée Wallace",
+   "Wallace Collection",
+   "La Wallace Collection",
+   "Wallace"
+  ],
+  "labelFr": "Collection Wallace"
  },
  {
   "id": "kunsthistorisches-museum",
   "aliases": [
-   "Musée d’Histoire de l’art de Vienne"
-  ]
+   "Musée d’Histoire de l’art de Vienne",
+   "Kunsthistorisches Museum",
+   "Kunsthistorisches",
+   "Kunsthistorisches Museum Vienne",
+   "Kunsthistorisches Museum Wien",
+   "Kunsthistorische Museum",
+   "Kunsthistorisches Muséum",
+   "KHM",
+   "Musée d’histoire de l’art",
+   "Musée d’histoire de l’art de Vienne",
+   "Musée d’art de Vienne",
+   "Musée des beaux-arts de Vienne"
+  ],
+  "labelFr": "Kunsthistorisches Museum"
  },
  {
   "id": "uffizi-gallery",
@@ -1372,7 +1436,15 @@
  },
  {
   "id": "astro-boy",
-  "type": "fictional-character"
+  "type": "fictional-character",
+  "aliases": [
+   "Astro",
+   "Astro le petit robot",
+   "Astro, le petit robot",
+   "Astroboy",
+   "Astro Boy",
+   "Tetsuwan Atom"
+  ]
  },
  {
   "id": "sailor-moon",
@@ -2808,7 +2880,8 @@
  {
   "id": "puss-in-boots",
   "type": "book",
-  "kind": "un conte"
+  "kind": "un conte",
+  "originalTitle": "Puss in Boots"
  },
  {
   "id": "bluebeard",
@@ -2850,7 +2923,8 @@
  },
  {
   "id": "galahad",
-  "type": "fictional-character"
+  "type": "fictional-character",
+  "labelFr": "Galaad"
  },
  {
   "id": "percival",
@@ -4368,7 +4442,12 @@
  {
   "id": "green-lantern",
   "type": "fictional-character",
-  "article": "-"
+  "article": "-",
+  "aliases": [
+   "La Lanterne verte",
+   "Lanterne verte",
+   "Green Lantern"
+  ]
  },
  {
   "id": "ponyo",
@@ -5030,6 +5109,514 @@
  },
  {
   "id": "the-lord-of-the-rings",
-  "kind": "une trilogie"
+  "kind": "une trilogie",
+  "originalTitle": "The Lord of the Rings"
+ },
+ {
+  "id": "sadness",
+  "labelFr": "Tristesse",
+  "originalTitle": "Sadness"
+ },
+ {
+  "id": "tinker-bell",
+  "labelFr": "Clochette",
+  "originalTitle": "Tinker Bell"
+ },
+ {
+  "id": "the-joker",
+  "labelFr": "Le Joker"
+ },
+ {
+  "id": "snow-white",
+  "labelFr": "Blanche-Neige"
+ },
+ {
+  "id": "maleficent",
+  "labelFr": "Maléfique",
+  "originalTitle": "Maleficent"
+ },
+ {
+  "id": "doctor-strange",
+  "labelFr": "Docteur Strange"
+ },
+ {
+  "id": "volodymyr-zelenskyy",
+  "labelFr": "Volodymyr Zelensky",
+  "aliases": [
+   "Volodymyr Zelenskyy"
+  ]
+ },
+ {
+  "id": "elizabeth-ii",
+  "labelFr": "Élisabeth II"
+ },
+ {
+  "id": "cleopatra",
+  "labelFr": "Cléopâtre"
+ },
+ {
+  "id": "scarlet-witch",
+  "labelFr": "La Sorcière rouge",
+  "originalTitle": "Scarlet Witch"
+ },
+ {
+  "id": "the-penguin",
+  "labelFr": "Le Pingouin"
+ },
+ {
+  "id": "buzz-lightyear",
+  "labelFr": "Buzz l’Éclair",
+  "originalTitle": "Buzz Lightyear"
+ },
+ {
+  "id": "moana",
+  "labelFr": "Vaiana",
+  "originalTitle": "Moana"
+ },
+ {
+  "id": "black-panther",
+  "aliases": [
+   "La Panthère noire",
+   "Panthère noire",
+   "Black Panther"
+  ]
+ },
+ {
+  "id": "sulley",
+  "aliases": [
+   "Sulli",
+   "Sulley",
+   "James P. Sullivan"
+  ]
+ },
+ {
+  "id": "bo-peep",
+  "aliases": [
+   "La Bergère",
+   "Bergère",
+   "Bo Peep",
+   "Bo la Bergère"
+  ]
+ },
+ {
+  "id": "lightning-mcqueen",
+  "aliases": [
+   "Flash McQueen",
+   "Lightning McQueen"
+  ]
+ },
+ {
+  "id": "elastigirl",
+  "aliases": [
+   "Mme Indestructible",
+   "Madame Indestructible",
+   "Hélène Indestructible",
+   "Elastigirl"
+  ]
+ },
+ {
+  "id": "forky",
+  "aliases": [
+   "Fourchette",
+   "Forky"
+  ]
+ },
+ {
+  "id": "dorothy-gale",
+  "aliases": [
+   "Dorothée",
+   "Dorothée Gale",
+   "Dorothy",
+   "Dorothy Gale"
+  ]
+ },
+ {
+  "id": "hawkeye",
+  "aliases": [
+   "Œil-de-faucon",
+   "Oeil-de-faucon",
+   "Œil de faucon",
+   "Hawkeye",
+   "Clint Barton"
+  ]
+ },
+ {
+  "id": "lincoln-memorial",
+  "labelFr": "Mémorial Lincoln",
+  "aliases": [
+   "Lincoln Memorial",
+   "Mémorial de Lincoln",
+   "Mémorial Lincoln",
+   "Monument à Lincoln",
+   "Le Lincoln Memorial"
+  ]
+ },
+ {
+  "id": "detroit-institute-of-arts",
+  "labelFr": "Institut des arts de Détroit",
+  "aliases": [
+   "Detroit Institute of Arts",
+   "Detroit Institute",
+   "DIA",
+   "Institut des arts de Détroit",
+   "Institut des arts de Detroit",
+   "Institut d’art de Détroit",
+   "Musée d’art de Détroit"
+  ]
+ },
+ {
+  "id": "neue-galerie",
+  "labelFr": "Neue Galerie",
+  "aliases": [
+   "Neue Galerie",
+   "Neue Galerie New York",
+   "Neue Galerie de New York",
+   "Neue Gallery",
+   "Nouvelle Galerie",
+   "Nouvelle Galerie de New York"
+  ]
+ },
+ {
+  "id": "one-world-trade-center",
+  "labelFr": "One World Trade Center",
+  "aliases": [
+   "One World Trade Center",
+   "One World Trade",
+   "One WTC",
+   "1 WTC",
+   "Freedom Tower",
+   "Tour de la Liberté",
+   "Tour One World Trade Center",
+   "Tour du One World Trade Center"
+  ]
+ },
+ {
+  "id": "the-shard",
+  "labelFr": "Le Shard",
+  "aliases": [
+   "The Shard",
+   "Shard",
+   "Le Shard",
+   "Shard de Londres",
+   "Shard London Bridge",
+   "Tour Shard"
+  ]
+ },
+ {
+  "id": "tokyo-jujutsu-high",
+  "labelFr": "Lycée de Jujutsu de Tokyo",
+  "aliases": [
+   "Tokyo Jujutsu High",
+   "Jujutsu High Tokyo",
+   "Lycée de Jujutsu de Tokyo",
+   "Lycée Jujutsu de Tokyo",
+   "Lycée de sorcellerie de Tokyo",
+   "École de Jujutsu de Tokyo",
+   "Collège de Jujutsu de Tokyo",
+   "École technique de Jujutsu de Tokyo",
+   "Lycée de Tokyo"
+  ]
+ },
+ {
+  "id": "kyoto-jujutsu-high",
+  "labelFr": "Lycée de Jujutsu de Kyoto",
+  "aliases": [
+   "Kyoto Jujutsu High",
+   "Jujutsu High Kyoto",
+   "Lycée de Jujutsu de Kyoto",
+   "Lycée Jujutsu de Kyoto",
+   "Lycée de sorcellerie de Kyoto",
+   "École de Jujutsu de Kyoto",
+   "Collège de Jujutsu de Kyoto",
+   "École technique de Jujutsu de Kyoto",
+   "Lycée de Kyoto"
+  ]
+ },
+ {
+  "id": "first-lady-of-song",
+  "labelFr": "La Première Dame de la chanson",
+  "aliases": [
+   "First Lady of Song",
+   "First Lady of Jazz",
+   "La Première Dame du jazz",
+   "Première Dame du jazz",
+   "Première Dame de la chanson",
+   "La Première Dame de la chanson",
+   "La Première Dame du Jazz"
+  ]
+ },
+ {
+  "id": "bilbo-baggins",
+  "originalTitle": "Bilbo Baggins"
+ },
+ {
+  "id": "catbus",
+  "originalTitle": "Catbus"
+ },
+ {
+  "id": "darth-vader",
+  "originalTitle": "Darth Vader"
+ },
+ {
+  "id": "goofy",
+  "originalTitle": "Goofy"
+ },
+ {
+  "id": "straw-hat-pirates",
+  "originalTitle": "Straw Hat Pirates"
+ },
+ {
+  "id": "friar-tuck",
+  "originalTitle": "Friar Tuck"
+ },
+ {
+  "id": "joy",
+  "originalTitle": "Joy"
+ },
+ {
+  "id": "aesir",
+  "originalTitle": "Aesir"
+ },
+ {
+  "id": "vanir",
+  "originalTitle": "Vanir"
+ },
+ {
+  "id": "mr-incredible",
+  "originalTitle": "Mr. Incredible"
+ },
+ {
+  "id": "maid-marian",
+  "originalTitle": "Maid Marian"
+ },
+ {
+  "id": "morgan-le-fay",
+  "originalTitle": "Morgan le Fay"
+ },
+ {
+  "id": "black-organization",
+  "originalTitle": "Black Organization",
+  "aliases": [
+   "Men in Black"
+  ]
+ },
+ {
+  "id": "rocket-raccoon",
+  "originalTitle": "Rocket Raccoon"
+ },
+ {
+  "id": "ash-ketchum",
+  "originalTitle": "Ash Ketchum"
+ },
+ {
+  "id": "samwise-gamgee",
+  "originalTitle": "Samwise Gamgee"
+ },
+ {
+  "id": "master-roshi",
+  "originalTitle": "Master Roshi"
+ },
+ {
+  "id": "igraine",
+  "originalTitle": "Igraine"
+ },
+ {
+  "id": "pachelbels-canon",
+  "originalTitle": "Pachelbel's Canon"
+ },
+ {
+  "id": "the-nutcracker",
+  "originalTitle": "The Nutcracker"
+ },
+ {
+  "id": "once-upon-a-time-in-the-west",
+  "originalTitle": "Once Upon a Time in the West"
+ },
+ {
+  "id": "jack-and-the-beanstalk",
+  "originalTitle": "Jack and the Beanstalk"
+ },
+ {
+  "id": "the-scarlet-letter",
+  "originalTitle": "The Scarlet Letter"
+ },
+ {
+  "id": "the-bourne-identity",
+  "originalTitle": "The Bourne Identity"
+ },
+ {
+  "id": "le-morte-darthur",
+  "originalTitle": "Le Morte d'Arthur"
+ },
+ {
+  "id": "thumbelina",
+  "originalTitle": "Thumbelina"
+ },
+ {
+  "id": "the-little-mermaid-book",
+  "originalTitle": "The Little Mermaid"
+ },
+ {
+  "id": "the-snow-queen-book",
+  "originalTitle": "The Snow Queen"
+ },
+ {
+  "id": "the-good-the-bad-and-the-ugly",
+  "originalTitle": "Il buono, il brutto, il cattivo"
+ },
+ {
+  "id": "the-godfather",
+  "originalTitle": "The Godfather"
+ },
+ {
+  "id": "the-picture-of-dorian-gray",
+  "originalTitle": "The Picture of Dorian Gray"
+ },
+ {
+  "id": "spirited-away",
+  "originalTitle": "Spirited Away"
+ },
+ {
+  "id": "jaws",
+  "originalTitle": "Jaws"
+ },
+ {
+  "id": "the-merry-adventures-of-robin-hood",
+  "originalTitle": "The Merry Adventures of Robin Hood"
+ },
+ {
+  "id": "the-crucible",
+  "originalTitle": "The Crucible"
+ },
+ {
+  "id": "fur-elise",
+  "originalTitle": "Für Elise"
+ },
+ {
+  "id": "let-it-go",
+  "originalTitle": "Let It Go"
+ },
+ {
+  "id": "the-sword-in-the-stone-1963-film",
+  "originalTitle": "The Sword in the Stone"
+ },
+ {
+  "id": "rapunzel",
+  "originalTitle": "Rapunzel"
+ },
+ {
+  "id": "rumpelstiltskin",
+  "originalTitle": "Rumpelstiltskin"
+ },
+ {
+  "id": "monty-python-and-the-holy-grail",
+  "originalTitle": "Monty Python and the Holy Grail"
+ },
+ {
+  "id": "robin-hood-men-in-tights",
+  "originalTitle": "Robin Hood: Men in Tights"
+ },
+ {
+  "id": "tarzan-of-the-apes",
+  "originalTitle": "Tarzan of the Apes"
+ },
+ {
+  "id": "a-christmas-carol",
+  "originalTitle": "A Christmas Carol"
+ },
+ {
+  "id": "a-tale-of-two-cities",
+  "originalTitle": "A Tale of Two Cities"
+ },
+ {
+  "id": "a-study-in-scarlet",
+  "originalTitle": "A Study in Scarlet"
+ },
+ {
+  "id": "eine-kleine-nachtmusik",
+  "originalTitle": "Eine kleine Nachtmusik"
+ },
+ {
+  "id": "sperm-whale",
+  "labelFr": "Cachalot",
+  "aliases": [
+   "Sperm whale"
+  ]
+ },
+ {
+  "id": "wombat",
+  "labelFr": "Wombat"
+ },
+ {
+  "id": "aye-aye",
+  "labelFr": "Aye-aye",
+  "aliases": [
+   "Aye aye"
+  ]
+ },
+ {
+  "id": "quokka",
+  "labelFr": "Quokka"
+ },
+ {
+  "id": "okapi",
+  "labelFr": "Okapi"
+ },
+ {
+  "id": "lion",
+  "labelFr": "Lion"
+ },
+ {
+  "id": "axolotl",
+  "labelFr": "Axolotl"
+ },
+ {
+  "id": "cricket",
+  "labelFr": "Grillon",
+  "aliases": [
+   "Cricket"
+  ]
+ },
+ {
+  "id": "grasshopper",
+  "labelFr": "Sauterelle",
+  "aliases": [
+   "Criquet",
+   "Grasshopper"
+  ]
+ },
+ {
+  "id": "koala",
+  "labelFr": "Koala"
+ },
+ {
+  "id": "dog",
+  "labelFr": "Chien",
+  "aliases": [
+   "Dog"
+  ]
+ },
+ {
+  "id": "bull",
+  "labelFr": "Taureau",
+  "aliases": [
+   "Bull"
+  ]
+ },
+ {
+  "id": "fish",
+  "labelFr": "Poissons"
+ },
+ {
+  "id": "reptiles",
+  "labelFr": "Reptiles"
+ },
+ {
+  "id": "amphibians",
+  "labelFr": "Amphibiens"
+ },
+ {
+  "id": "birds",
+  "labelFr": "Oiseaux"
  }
 ]

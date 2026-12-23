@@ -623,12 +623,12 @@
   },
   {
    "s": "thor",
-   "p": "named_after",
+   "p": "adaptation_of",
    "t": "thor-deity"
   },
   {
    "s": "loki",
-   "p": "named_after",
+   "p": "adaptation_of",
    "t": "loki-deity"
   },
   {

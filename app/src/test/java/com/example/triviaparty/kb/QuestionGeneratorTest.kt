@@ -73,8 +73,8 @@ class QuestionGeneratorTest {
     @Test
     fun disambiguationSuffixesNeverAppearInAnswersOrOptions() {
         val all = generator.generateAll(Random(4))
-        // "Original (Français)" is a work's two titles, not a disambiguation suffix.
-        val translated = kb.entities.filter { !it.originalTitle.isNullOrBlank() }.map { "${it.originalTitle} (${it.displayName})" }.toSet()
+        // "Original (Français)" (works) and "Français (Original)" (characters) are two names, not a disambiguation suffix.
+        val translated = kb.entities.filter { !it.originalTitle.isNullOrBlank() }.flatMap { listOf("${it.originalTitle} (${it.displayName})", "${it.displayName} (${it.originalTitle})") }.toSet()
         val leaks = all.flatMap { q -> (q.options + q.answer).filter { Regex("""\([^)]*\)$""").containsMatchIn(it) && !it.contains("attribué") && it !in translated }.map { "${q.id}: $it" } }
         assertTrue(leaks.take(5).toString(), leaks.isEmpty())
         val venus = all.filter { it.fact != null }.first { it.fact!!.subjectId == "the-birth-of-venus-by-sandro-botticelli" || it.fact!!.targetId == "the-birth-of-venus-by-sandro-botticelli" }
@@ -384,5 +384,23 @@ class QuestionGeneratorTest {
             assertEquals(3, picked.size)
             assertTrue(picked.map { it.id }.toString(), picked.all { it.id.startsWith("same") })
         }
+    }
+
+    @Test
+    fun appearsInRiddleClueNamesTheWorkAndNeverTheAnswer() {
+        val phraser = Phraser(rules, kb::sharesName) { kb.entitiesById[it] }
+        val clues = kb.facts.filter { it.predicate == "appears_in" && it.targetId != null }
+            .mapNotNull { f -> phraser.riddleClue(f, answerIsTarget = false)?.let { f to it } }
+        assertTrue("appears_in clues: ${clues.size}", clues.size > 5)
+        // Printed so a person can read how the clue sounds (gradle test report, standard output).
+        clues.take(10).forEach { (f, clue) -> println("appears_in clue: ${f.subjectId} -> $clue") }
+        // A title containing the answer's name ("Alice au pays des merveilles") is filtered later, in the riddle builder;
+        // here the clue is checked for the old mistake: it must name the work (the target), not the answer, and contract "du/des".
+        val bad = clues.filter { (f, clue) ->
+            val work = kb.entitiesById.getValue(f.targetId!!)
+            val title = work.displayName.replace(Regex("""\s*\(.*\)$"""), "").lowercase()
+            !clue.lowercase().contains(title.take(8)) || Regex("""\bde (le|les) """).containsMatchIn(clue)
+        }.map { (f, clue) -> "${f.subjectId}: $clue" }
+        assertTrue(bad.take(5).toString(), bad.isEmpty())
     }
 }

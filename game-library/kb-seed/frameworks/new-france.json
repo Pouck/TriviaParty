@@ -560,13 +560,13 @@
   },
   {
    "s": "louis-jolliet",
-   "p": "companion_of",
+   "p": "related_to",
    "t": "jacques-marquette",
    "role": "exploration du Mississippi en 1673"
   },
   {
    "s": "jacques-marquette",
-   "p": "companion_of",
+   "p": "related_to",
    "t": "louis-jolliet",
    "role": "exploration du Mississippi en 1673"
   },
@@ -683,11 +683,6 @@
   },
   {
    "s": "bonhomme-sept-heures",
-   "p": "part_of_franchise",
-   "t": "quebec-folklore"
-  },
-  {
-   "s": "werewolf",
    "p": "part_of_franchise",
    "t": "quebec-folklore"
   },

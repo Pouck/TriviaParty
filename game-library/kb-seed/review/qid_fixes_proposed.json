@@ -1,0 +1,1509 @@
+{
+ "_note": "Proposed by K2 (tools/qid-audit.mjs). Not applied to the seed: the data session applies them. \"fixes\" = known wrong matches with a replacement checked against Wikidata (apply). \"candidates\" = automatic suggestions for other flagged entities, NOT confirmed by a person (look before applying). \"exclude\" = every entity whose stored item failed an automatic check and has no confirmed fix; verify.mjs counts their facts as no-qid until then.",
+ "fixes": {
+  "loki": {
+   "qid": "Q133147",
+   "previous": "Q1147326",
+   "source": "known wrong match",
+   "checked": {
+    "fr": "Loki",
+    "en": "Loki",
+    "description": "dieu fripon de la mythologie nordique",
+    "frwiki": "Loki",
+    "instanceOf": [
+     "Q16513881",
+     "Q1133563",
+     "Q131743524"
+    ]
+   }
+  },
+  "hulk": {
+   "qid": "Q188760",
+   "previous": "Q24050117",
+   "source": "known wrong match",
+   "checked": {
+    "fr": "Hulk",
+    "en": "Hulk",
+    "description": "personnage de fiction",
+    "frwiki": "Hulk",
+    "instanceOf": [
+     "Q14831768",
+     "Q1114461",
+     "Q96239200",
+     "Q15773347"
+    ]
+   }
+  },
+  "thanos": {
+   "qid": "Q2276627",
+   "previous": "Q64825451",
+   "source": "known wrong match",
+   "checked": {
+    "fr": "Thanos",
+    "en": "Thanos",
+    "description": "personnage de bande dessinée",
+    "frwiki": "Thanos (Marvel Comics)",
+    "instanceOf": [
+     "Q1114461",
+     "Q89050960"
+    ]
+   }
+  },
+  "captain-america": {
+   "qid": "Q190679",
+   "previous": "Q24022098",
+   "source": "known wrong match",
+   "checked": {
+    "fr": "Captain America",
+    "en": "Captain America",
+    "description": "personnage de bande dessinée",
+    "frwiki": "Captain America",
+    "instanceOf": [
+     "Q14831768"
+    ]
+   }
+  },
+  "the-raft-of-the-medusa": {
+   "qid": "Q212616",
+   "previous": "Q29855615",
+   "source": "known wrong match",
+   "checked": {
+    "fr": "Le Radeau de la Méduse",
+    "en": "The Raft of the Medusa",
+    "description": "tableau de Théodore Géricault, peint en 1818-1819",
+    "frwiki": "Le Radeau de la Méduse",
+    "instanceOf": [
+     "Q3305213"
+    ]
+   }
+  },
+  "the-calling-of-saint-matthew": {
+   "qid": "Q969377",
+   "previous": "Q969377",
+   "source": "known wrong match",
+   "checked": {
+    "fr": "La Vocation de saint Matthieu",
+    "en": "The Calling of Saint Matthew",
+    "description": "appel de Lévi (Matthieu) par Jésus",
+    "frwiki": "La Vocation de saint Matthieu",
+    "instanceOf": [
+     "Q3305213"
+    ]
+   }
+  },
+  "bastille": {
+   "qid": "Q1865480",
+   "source": "L4 data errors (Wikidata search by the data session, label and description checked)"
+  },
+  "neoclassicism": {
+   "qid": "Q14378",
+   "source": "L4 data errors (Wikidata search by the data session, label and description checked)"
+  },
+  "theban-cycle": {
+   "qid": "Q971171",
+   "source": "L4 data errors (Wikidata search by the data session, label and description checked)"
+  },
+  "corbenic-castle": {
+   "qid": "Q1731346",
+   "source": "L4 data errors (Wikidata search by the data session, label and description checked)"
+  },
+  "much-the-millers-son": {
+   "qid": "Q2497514",
+   "source": "L4 data errors (Wikidata search by the data session, label and description checked)"
+  },
+  "little-red-riding-hood": {
+   "qid": "Q11838",
+   "source": "L4 data errors (Wikidata search by the data session, label and description checked)"
+  },
+  "voyage-of-odysseus": {
+   "qid": "Q35160",
+   "source": "L4 data errors (Wikidata search by the data session, label and description checked)"
+  },
+  "lac-saint-jean": {
+   "qid": "Q26736679",
+   "source": "L4 data errors (Wikidata search by the data session, label and description checked)"
+  },
+  "racing": {
+   "qid": "Q5386",
+   "source": "L4 data errors (Wikidata search by the data session, label and description checked)"
+  },
+  "chihiro": {
+   "qid": "Q72706771",
+   "source": "Wikidata search by the data session (label and description checked), requested by the fact-check session"
+  },
+  "mei": {
+   "qid": "Q115201440",
+   "source": "Wikidata search by the data session (label and description checked), requested by the fact-check session"
+  },
+  "fisher-king": {
+   "qid": "Q1420120",
+   "source": "Wikidata search by the data session (label and description checked), requested by the fact-check session"
+  },
+  "eighteenth-amendment-to-the-united-states-constitution": {
+   "qid": "Q156784",
+   "source": "Wikidata search by the data session (label and description checked), requested by the fact-check session"
+  },
+  "werewolf": {
+   "qid": "Q9410",
+   "source": "Wikidata search by the data session (label and description checked), requested by the fact-check session"
+  },
+  "the-steadfast-tin-soldier": {
+   "qid": "Q11872",
+   "source": "Wikidata search by the data session (label and description checked), requested by the fact-check session"
+  },
+  "excalibur": {
+   "qid": "Q187880",
+   "source": "Wikidata search by the data session (label and description checked), L4 section E1"
+  },
+  "golden-fleece": {
+   "qid": "Q212262",
+   "source": "Wikidata search by the data session (label and description checked), L4 section E1"
+  },
+  "hochelaga": {
+   "qid": "Q544356",
+   "source": "Wikidata search by the data session (label and description checked), L4 section E1"
+  },
+  "laocoon-and-his-sons": {
+   "qid": "Q465762",
+   "source": "Wikidata search by the data session (label and description checked), L4 section E1"
+  },
+  "charles-best": {
+   "qid": "Q867690",
+   "source": "Wikidata search by the data session (label and description checked), L4 section E1"
+  },
+  "barefoot-in-the-dawn": {
+   "qid": "Q121913012",
+   "source": "Wikidata search by the data session (label and description checked), L4 section E1"
+  },
+  "xiii-franchise": {
+   "qid": "Q1479491",
+   "source": "Wikidata search by the data session fork (label and description checked): XIII, Belgian graphic novel series"
+  },
+  "johan-and-peewit-franchise": {
+   "qid": "Q535457",
+   "source": "Wikidata search by the data session fork (label and description checked): Johan et Pirlouit, série de bande dessinée"
+  },
+  "calvin-and-hobbes-franchise": {
+   "qid": "Q211035",
+   "source": "Wikidata search by the data session fork (label and description checked): Calvin et Hobbes, bande dessinée américaine"
+  },
+  "papyrus-franchise": {
+   "qid": "Q2501228",
+   "source": "Wikidata search by the data session fork (label and description checked): Papyrus, Belgian comic book series"
+  },
+  "alix-fictional-character": {
+   "qid": "Q2837253",
+   "source": "Wikidata search by the data session fork (label and description checked): Alix, personnage de bande dessinée"
+  },
+  "aaricia": {
+   "qid": "Q1916016",
+   "source": "Wikidata search by the data session fork (label and description checked): Aaricia Gandalfdotr, comic character (Thorgal)"
+  },
+  "krypton": {
+   "qid": "Q623138",
+   "source": "Wikidata search by the data session fork (label and description checked): Krypton, fictional planet, native world of Superman"
+  },
+  "averell-dalton": {
+   "qid": "Q101206660",
+   "source": "Wikidata search by the data session fork (label and description checked): Averell Dalton, comics character"
+  },
+  "tony-stark": {
+   "qid": "Q23894967",
+   "source": "Wikidata search by the data session fork (label and description checked): Tony Stark, fictional character"
+  },
+  "sirens": {
+   "qid": "Q150986",
+   "source": "Wikidata search by the data session fork (label and description checked): sirène, créature de la mythologie grecque"
+  },
+  "anna": {
+   "qid": "Q15614636",
+   "source": "Wikidata search by the data session fork (label and description checked): Anna, fictional character from Disney's Frozen"
+  },
+  "stormbreaker": {
+   "qid": "Q2027418",
+   "source": "Wikidata search by the data session fork (label and description checked): Stormbreaker, novel by Anthony Horowitz"
+  },
+  "guardians-of-the-galaxy": {
+   "qid": "Q2545790",
+   "source": "Wikidata search by the data session fork (label and description checked): Gardiens de la Galaxie, 2008 superhero team by Marvel Comics"
+  },
+  "snow-white": {
+   "qid": "Q2739228",
+   "source": "Wikidata search by the data session fork (label and description checked): Snow White, title character of the 1937 Disney film"
+  },
+  "natacha-fictional-character": {
+   "qid": "Q114273330",
+   "source": "Wikidata search by the data session fork (label and description checked): Natacha, personnage de bande dessinée"
+  },
+  "natacha-franchise": {
+   "qid": "Q59667",
+   "source": "Wikidata search by the data session fork (label and description checked): Natacha, série de bande dessinée"
+  },
+  "port-royal": {
+   "qid": "Q3398298",
+   "source": "Wikidata search by the data session fork (label and description checked): Port-Royal, ancienne colonie française d'Acadie"
+  },
+  "remy": {
+   "qid": "Q3456108",
+   "source": "Wikidata / Wikipedia pageprops by the data session (label, description and French article checked)"
+  },
+  "maximus": {
+   "qid": "Q64764989",
+   "source": "Wikidata / Wikipedia pageprops by the data session (label, description and French article checked)"
+  },
+  "captain-marvel": {
+   "qid": "Q726756",
+   "source": "Wikidata / Wikipedia pageprops by the data session (label, description and French article checked)"
+  },
+  "hobbes": {
+   "qid": "Q5874816",
+   "source": "Wikidata / Wikipedia pageprops by the data session (label, description and French article checked)"
+  },
+  "luna": {
+   "qid": "Q1048982",
+   "source": "Wikipedia pageprops by the data session (en: Luna (Sailor Moon), fr: Léonard (série), checked)"
+  },
+  "leonard-fictional-character": {
+   "qid": "Q427480",
+   "source": "Wikipedia pageprops by the data session (en: Luna (Sailor Moon), fr: Léonard (série), checked)"
+  },
+  "joy": {
+   "qid": "Q123398284",
+   "source": "en Wikipedia Joy (Inside Out), checked"
+  },
+  "mathurine": {
+   "qid": "Q427480",
+   "source": "fallback: no item of its own, the series item stands in (Pierre: series is an accepted fallback); confirmed on fr Wikipedia Léonard (bande dessinée)"
+  },
+  "basil": {
+   "qid": "Q427480",
+   "source": "fallback: no item of its own, the series item stands in (Pierre: series is an accepted fallback); confirmed on fr Wikipedia Léonard (bande dessinée)"
+  },
+  "calvin": {
+   "qid": "Q211035",
+   "source": "fallback: no item of its own, the series item stands in (Pierre: series is an accepted fallback) (Calvin and Hobbes)"
+  },
+  "xiii-fictional-character": {
+   "qid": "Q1479491",
+   "source": "fallback: no item of its own, the series item stands in (Pierre: series is an accepted fallback) (XIII)"
+  },
+  "papyrus-fictional-character": {
+   "qid": "Q2501228",
+   "source": "fallback: no item of its own, the series item stands in (Pierre: series is an accepted fallback) (Papyrus, the Belgian comic)"
+  },
+  "little-thunder": {
+   "qid": "Q1516219",
+   "source": "fallback: no item of its own, the series item stands in (Pierre: series is an accepted fallback) (Yakari)"
+  },
+  "astro-boy": {
+   "qid": "Q673036",
+   "source": "fallback: no item of its own, the series item stands in (Pierre: series is an accepted fallback) (Astro Boy manga)"
+  },
+  "sadness": {
+   "qid": "Q6144664",
+   "source": "fallback: no page of its own, the film item stands in (Pierre approved) (Inside Out)"
+  },
+  "miguel": {
+   "qid": "Q5815826",
+   "source": "fallback: no page of its own, the film item stands in (Pierre approved) (Coco)"
+  },
+  "elliott": {
+   "qid": "Q11621",
+   "source": "fallback: no page of its own, the film item stands in (E.T. the Extra-Terrestrial; the seed fact is e-t friend_of elliott)"
+  },
+  "hercules": {
+   "qid": "Q240679",
+   "source": "en Wikipedia Hercules: Roman adaptation of Heracles (own Wikidata item, distinct from Heracles Q122248)"
+  },
+  "pandora-fictional-place": {
+   "qid": "Q2066977",
+   "source": "en/fr Wikipedia Pandora (Avatar): fictional moon in the Avatar franchise"
+  },
+  "the-daltons": {
+   "qid": "Q1211948",
+   "source": "fr Wikipedia Frères Dalton (Lucky Luke): the bandits of the Lucky Luke series"
+  },
+  "maid-marian": {
+   "qid": "Q968748",
+   "source": "en Wikipedia Maid Marian: love interest of Robin Hood in English folklore (seed entity shown in French as Marianne)"
+  },
+  "joe-dalton": {
+   "qid": "Q101206651",
+   "source": "Wikidata search: Joe Dalton, personnage de bande dessinée (sibling of the stored Averell Dalton item Q101206660)"
+  }
+ },
+ "candidates": {
+  "hawkeye": {
+   "qid": "Q19095",
+   "previous": "Q24026688",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Œil-de-faucon",
+    "en": "Hawkeye",
+    "description": "personnage de bandes dessinées",
+    "frwiki": "Clint Barton",
+    "instanceOf": [
+     "Q1114461",
+     "Q15632617"
+    ]
+   },
+   "alternatives": [
+    "Q5685072"
+   ]
+  },
+  "scarlet-witch": {
+   "qid": "Q929285",
+   "previous": "Q24022542",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Sorcière rouge",
+    "en": "Scarlet Witch",
+    "description": "personnage de bande dessinée",
+    "frwiki": "Sorcière rouge",
+    "instanceOf": [
+     "Q14831768"
+    ]
+   },
+   "alternatives": []
+  },
+  "billy-the-kid": {
+   "qid": "Q44200",
+   "previous": "Q2903771",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Billy the Kid",
+    "en": "Billy the Kid",
+    "description": "criminel américain (1859-1881)",
+    "frwiki": "Billy the Kid",
+    "instanceOf": [
+     "Q5"
+    ]
+   },
+   "alternatives": []
+  },
+  "black-panther": {
+   "qid": "Q998220",
+   "previous": "Q23780734",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "La Panthère noire",
+    "en": "Black Panther",
+    "description": "personnage de bande dessinée",
+    "frwiki": "Panthère noire (comics)",
+    "instanceOf": [
+     "Q14831768",
+     "Q1114461"
+    ]
+   },
+   "alternatives": []
+  },
+  "wonder-woman": {
+   "qid": "Q338430",
+   "previous": "Q609436",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Wonder Woman",
+    "en": "Wonder Woman",
+    "description": "super-héroïne de bande dessinée américaine",
+    "frwiki": "Wonder Woman",
+    "instanceOf": [
+     "Q2805205",
+     "Q1114461",
+     "Q15711870",
+     "Q15773317",
+     "Q15773347",
+     "Q64767588"
+    ]
+   },
+   "alternatives": []
+  },
+  "thor": {
+   "qid": "Q42952",
+   "previous": "Q217020",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Thor",
+    "en": "Thor",
+    "description": "dieu du Tonnerre dans la mythologie nordique",
+    "frwiki": "Thor",
+    "instanceOf": [
+     "Q16513881",
+     "Q842697"
+    ]
+   },
+   "alternatives": [
+    "Q717588"
+   ]
+  },
+  "marsupilami-franchise": {
+   "qid": "Q3224333",
+   "previous": "Q841812",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Le Marsupilami",
+    "en": "Marsupilami",
+    "description": "série télévisée d'animation belgo-américaine de 1993 du programme Raw Toonage",
+    "frwiki": "Le Marsupilami (série télévisée d'animation)",
+    "instanceOf": [
+     "Q117467246"
+    ]
+   },
+   "alternatives": [
+    "Q17355379",
+    "Q3295079"
+   ]
+  },
+  "kriss-de-valnor": {
+   "qid": "Q2633687",
+   "previous": "Q2059399",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Kriss de Valnor",
+    "en": "Kriss of Valnor",
+    "description": "personnage fictif",
+    "frwiki": "Kriss de Valnor (personnage)",
+    "instanceOf": [
+     "Q15632617",
+     "Q1114461"
+    ]
+   },
+   "alternatives": []
+  },
+  "self-portrait": {
+   "qid": "Q2546309",
+   "previous": "Q192110",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Autoportrait",
+    "en": "Self-Portrait with Fur-Trimmed Robe",
+    "description": "peinture d'Albrecht Dürer, Alte Pinakothek",
+    "frwiki": "Autoportrait (Dürer, Munich)",
+    "instanceOf": [
+     "Q3305213"
+    ]
+   },
+   "alternatives": [
+    "Q555821",
+    "Q5712837"
+   ]
+  },
+  "moana": {
+   "qid": "Q21233695",
+   "previous": "Q127502289",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Vaiana",
+    "en": "Moana",
+    "description": "personnage de \"Vaiana, la Légende du bout du monde\"",
+    "frwiki": "Vaiana Waialiki (personnage de fiction)",
+    "instanceOf": [
+     "Q15632617",
+     "Q15711870"
+    ]
+   },
+   "alternatives": []
+  },
+  "yoko-tsuno-fictional-character": {
+   "qid": "Q3142641",
+   "previous": "Q1501455",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Yoko Tsuno",
+    "en": "Yoko Tsuno",
+    "description": "personnage de fiction",
+    "frwiki": "Yoko Tsuno (personnage)",
+    "instanceOf": [
+     "Q15632617",
+     "Q1114461"
+    ]
+   },
+   "alternatives": []
+  },
+  "tintin-fictional-character": {
+   "qid": "Q52986",
+   "previous": "Q1031002",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Tintin",
+    "en": "Tintin",
+    "description": "héros de bande dessinée créé par Hergé",
+    "frwiki": "Tintin (personnage)",
+    "instanceOf": [
+     "Q15632617",
+     "Q1114461"
+    ]
+   },
+   "alternatives": []
+  },
+  "aladdin": {
+   "qid": "Q1358109",
+   "previous": "Q27120",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Aladdin",
+    "en": "Aladdin",
+    "description": "personnage de fiction de Disney",
+    "frwiki": "Aladdin (Disney)",
+    "instanceOf": [
+     "Q15632617",
+     "Q15711870",
+     "Q15773347"
+    ]
+   },
+   "alternatives": []
+  },
+  "the-scorpion-fictional-character": {
+   "qid": "Q584674",
+   "previous": "Q94349",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Scorpion",
+    "en": "Scorpion",
+    "description": "personnage de la série de jeux vidéo Mortal Kombat",
+    "frwiki": "Scorpion (Mortal Kombat)",
+    "instanceOf": [
+     "Q1569167",
+     "Q15773317",
+     "Q7317885",
+     "Q15711870"
+    ]
+   },
+   "alternatives": []
+  },
+  "peter-pan": {
+   "qid": "Q107190",
+   "previous": "Q270470",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Peter Pan",
+    "en": "Peter Pan",
+    "description": "personnage de fiction britannique créé par J. M. Barrie",
+    "frwiki": "Peter Pan",
+    "instanceOf": [
+     "Q15632617",
+     "Q3658341",
+     "Q15773347",
+     "Q15773317"
+    ]
+   },
+   "alternatives": []
+  },
+  "deadpool": {
+   "qid": "Q1631090",
+   "previous": "Q29559108",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Deadpool",
+    "en": "Deadpool",
+    "description": "personnage de comics",
+    "frwiki": "Deadpool",
+    "instanceOf": [
+     "Q14831768",
+     "Q15711870",
+     "Q15773347",
+     "Q1569167",
+     "Q1975749"
+    ]
+   },
+   "alternatives": []
+  },
+  "groot": {
+   "qid": "Q3116935",
+   "previous": "Q24050083",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Groot",
+    "en": "Groot",
+    "description": "personnage de bande dessinée",
+    "frwiki": "Groot",
+    "instanceOf": [
+     "Q89050960",
+     "Q111353943",
+     "Q1114461"
+    ]
+   },
+   "alternatives": []
+  },
+  "nemo": {
+   "qid": "Q28113670",
+   "previous": "Q132863",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Nemo",
+    "en": "Nemo",
+    "description": "personne musicienne, chanteuse et rappeuse suisse",
+    "frwiki": "Nemo (personnalité de la musique)",
+    "instanceOf": [
+     "Q5"
+    ]
+   },
+   "alternatives": [
+    "Q3338016"
+   ]
+  },
+  "iznogoud-fictional-character": {
+   "qid": "Q16644187",
+   "previous": "Q845259",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Iznogoud",
+    "en": "Iznogoud",
+    "description": "personnage de bande dessinée",
+    "frwiki": "Iznogoud (personnage)",
+    "instanceOf": [
+     "Q1114461",
+     "Q15632617",
+     "Q15773347",
+     "Q15773317"
+    ]
+   },
+   "alternatives": []
+  },
+  "iron-man": {
+   "qid": "Q180704",
+   "previous": "Q23894967",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Iron Man",
+    "en": "Iron Man",
+    "description": "personnage de bande dessinée",
+    "frwiki": "Iron Man (comics)",
+    "instanceOf": [
+     "Q15632617",
+     "Q15773347",
+     "Q1114461"
+    ]
+   },
+   "alternatives": []
+  },
+  "doctor-strange": {
+   "qid": "Q907767",
+   "previous": "Q18406872",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Docteur Strange",
+    "en": "Doctor Strange",
+    "description": "personnage de fiction (super-héros) de bande dessinée crée par Marvel",
+    "frwiki": "Docteur Strange",
+    "instanceOf": [
+     "Q15632617",
+     "Q1114461",
+     "Q15773347"
+    ]
+   },
+   "alternatives": []
+  },
+  "becassine-franchise": {
+   "qid": "Q39074270",
+   "previous": "Q1019385",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Bécassine !",
+    "en": "Bécassine",
+    "description": "film de Bruno Podalydès, sorti en 2018",
+    "frwiki": "Bécassine ! (film, 2018)",
+    "instanceOf": [
+     "Q11424"
+    ]
+   },
+   "alternatives": [
+    "Q2929665",
+    "Q2929660"
+   ]
+  },
+  "spider-man": {
+   "qid": "Q79037",
+   "previous": "Q23991129",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Spider-Man",
+    "en": "Spider-Man",
+    "description": "personnage de bande dessinée",
+    "frwiki": "Spider-Man",
+    "instanceOf": [
+     "Q14831768",
+     "Q15773347",
+     "Q1114461"
+    ]
+   },
+   "alternatives": []
+  },
+  "daredevil": {
+   "qid": "Q327553",
+   "previous": "Q110414906",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Daredevil",
+    "en": "Daredevil",
+    "description": "personnage de bande dessinée",
+    "frwiki": "Daredevil",
+    "instanceOf": [
+     "Q14831768",
+     "Q15711870",
+     "Q15773347",
+     "Q15773317"
+    ]
+   },
+   "alternatives": []
+  },
+  "forbidden-city": {
+   "qid": "Q80290",
+   "previous": "Q51737",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Cité interdite",
+    "en": "Forbidden City",
+    "description": "palais impérial au sein de la Cité impériale de Pékin",
+    "frwiki": "Cité interdite",
+    "instanceOf": [
+     "Q16560",
+     "Q1497364",
+     "Q33506",
+     "Q6838244",
+     "Q10300916"
+    ]
+   },
+   "alternatives": []
+  },
+  "titus": {
+   "qid": "Q1421",
+   "previous": "Q33800374",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Titus",
+    "en": "Titus",
+    "description": "empereur romain de 79 à 81",
+    "frwiki": "Titus (empereur romain)",
+    "instanceOf": [
+     "Q5"
+    ]
+   },
+   "alternatives": []
+  },
+  "pericles": {
+   "qid": "Q80398",
+   "previous": "Q131386757",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Périclès",
+    "en": "Pericles",
+    "description": "homme d'État, orateur et stratège athénien (vers 495-429 avant JC)",
+    "frwiki": "Périclès",
+    "instanceOf": [
+     "Q5"
+    ]
+   },
+   "alternatives": []
+  },
+  "notre-dame-de-paris": {
+   "qid": "Q2981",
+   "previous": "Q191380",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "cathédrale Notre-Dame de Paris",
+    "en": "Notre-Dame de Paris",
+    "description": "cathédrale située à Paris, en France",
+    "frwiki": "Cathédrale Notre-Dame de Paris",
+    "instanceOf": [
+     "Q56242215",
+     "Q120560"
+    ]
+   },
+   "alternatives": []
+  },
+  "robert-baldwin": {
+   "qid": "Q2093662",
+   "previous": "Q2276949",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Robert Baldwin",
+    "en": "Robert Baldwin",
+    "description": "personnalité politique canadienne",
+    "frwiki": "Robert Baldwin",
+    "instanceOf": [
+     "Q5"
+    ]
+   },
+   "alternatives": [
+    "Q11350594"
+   ]
+  },
+  "joan-of-arc": {
+   "qid": "Q7226",
+   "previous": "Q136559488",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Jeanne d'Arc",
+    "en": "Joan of Arc",
+    "description": "sainte catholique et héroïne de l'histoire de France (1412-1431)",
+    "frwiki": "Jeanne d'Arc",
+    "instanceOf": [
+     "Q5"
+    ]
+   },
+   "alternatives": []
+  },
+  "christopher-columbus": {
+   "qid": "Q7322",
+   "previous": "Q1084704",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Christophe Colomb",
+    "en": "Christopher Columbus",
+    "description": "navigateur et explorateur italien, XVe et début du XVIe siècle",
+    "frwiki": "Christophe Colomb",
+    "instanceOf": [
+     "Q5"
+    ]
+   },
+   "alternatives": []
+  },
+  "corsica": {
+   "qid": "Q14112",
+   "previous": "Q33111",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Corse",
+    "en": "Corsica",
+    "description": "île méditerranéenne et collectivité territoriale unique française",
+    "frwiki": "Corse",
+    "instanceOf": [
+     "Q36784",
+     "Q22923920",
+     "Q3502482"
+    ]
+   },
+   "alternatives": [
+    "Q5173140",
+    "Q2998020"
+   ]
+  },
+  "sicily": {
+   "qid": "Q4951156",
+   "previous": "Q1460",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Sicile",
+    "en": "Sicily",
+    "description": "île dans la Méditerranée",
+    "frwiki": "Sicile (île)",
+    "instanceOf": [
+     "Q23442"
+    ]
+   },
+   "alternatives": []
+  },
+  "ural-mountains": {
+   "qid": "Q35600",
+   "previous": "Q80240",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Oural",
+    "en": "Ural Mountains",
+    "description": "chaîne de montagnes en Russie",
+    "frwiki": "Oural",
+    "instanceOf": [
+     "Q46831"
+    ]
+   },
+   "alternatives": []
+  },
+  "oceania": {
+   "qid": "Q55643",
+   "previous": "Q538",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Océanie",
+    "en": "Oceania",
+    "description": "région géographique comprenant l'Australasie, la Mélanésie, la Micronésie et la Polynésie",
+    "frwiki": "Océanie",
+    "instanceOf": [
+     "Q82794",
+     "Q2418896",
+     "Q5107"
+    ]
+   },
+   "alternatives": []
+  },
+  "north-sea": {
+   "qid": "Q1693",
+   "previous": "Q107554811",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "mer du Nord",
+    "en": "North Sea",
+    "description": "mer de l'océan Atlantique située au nord-ouest de l'Europe",
+    "frwiki": "Mer du Nord",
+    "instanceOf": [
+     "Q165"
+    ]
+   },
+   "alternatives": []
+  },
+  "sherlock-holmes": {
+   "qid": "Q4653",
+   "previous": "Q2316684",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Sherlock Holmes",
+    "en": "Sherlock Holmes",
+    "description": "personnage de fiction (détective) créé par Arthur Conan Doyle",
+    "frwiki": "Sherlock Holmes",
+    "instanceOf": [
+     "Q15632617",
+     "Q3658341",
+     "Q15773347",
+     "Q15773317"
+    ]
+   },
+   "alternatives": []
+  },
+  "pumbaa": {
+   "qid": "Q2469812",
+   "previous": "Q1073705",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Pumbaa",
+    "en": "Pumbaa",
+    "description": "personnage de fiction de l'univers Disney, un phacochère, qui est apparu pour la première fois dans le long métrage d'animation Le Roi lion",
+    "frwiki": "Pumbaa",
+    "instanceOf": [
+     "Q99972219",
+     "Q15711870"
+    ]
+   },
+   "alternatives": []
+  },
+  "the-legend-of-zelda": {
+   "qid": "Q12395",
+   "previous": "Q12393",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "The Legend of Zelda",
+    "en": "The Legend of Zelda",
+    "description": "jeu vidéo de 1986",
+    "frwiki": "The Legend of Zelda (jeu vidéo)",
+    "instanceOf": [
+     "Q7889"
+    ]
+   },
+   "alternatives": []
+  },
+  "mars-deity": {
+   "qid": "Q112",
+   "previous": "Q111",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Mars",
+    "en": "Mars",
+    "description": "dieu romain de la guerre, protecteur de l'agriculture",
+    "frwiki": "Mars (mythologie)",
+    "instanceOf": [
+     "Q11688446",
+     "Q41863069",
+     "Q119840097"
+    ]
+   },
+   "alternatives": []
+  },
+  "sleeping-beauty": {
+   "qid": "Q838051",
+   "previous": "Q4438304",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "La Belle au bois dormant",
+    "en": "The Sleeping Beauty",
+    "description": "ballet de Tchaïkovski",
+    "frwiki": "La Belle au bois dormant (ballet)",
+    "instanceOf": [
+     "Q58483083"
+    ]
+   },
+   "alternatives": [
+    "Q674145"
+   ]
+  },
+  "cinderella-book": {
+   "qid": "Q11841",
+   "previous": "Q15046091",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Cendrillon",
+    "en": "Cinderella",
+    "description": "conte classique européen racontant l'histoire d'une servante, de sa belle-mère et d'un prince charmant",
+    "frwiki": "Cendrillon",
+    "instanceOf": [
+     "Q1221280",
+     "Q47451145"
+    ]
+   },
+   "alternatives": [
+    "Q144545",
+    "Q1371386"
+   ]
+  },
+  "robin-hood": {
+   "qid": "Q122634",
+   "previous": "Q2159851",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Robin des Bois",
+    "en": "Robin Hood",
+    "description": "héros du folklore anglais, archer, hors-la-loi-voleur vers 1400",
+    "frwiki": "Robin des Bois",
+    "instanceOf": [
+     "Q12334344",
+     "Q15632617",
+     "Q15773347",
+     "Q80447738"
+    ]
+   },
+   "alternatives": []
+  },
+  "like-a-prayer": {
+   "qid": "Q1420677",
+   "previous": "Q252447",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Like a Prayer",
+    "en": "Like a Prayer",
+    "description": "chanson de Madonna",
+    "frwiki": "Like a Prayer (chanson de Madonna)",
+    "instanceOf": [
+     "Q7366",
+     "Q134556"
+    ]
+   },
+   "alternatives": []
+  },
+  "born-in-the-u-s-a": {
+   "qid": "Q522215",
+   "previous": "Q40425",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Born in the U.S.A.",
+    "en": "Born in the U.S.A.",
+    "description": "chanson de Bruce Springsteen",
+    "frwiki": "Born in the U.S.A. (chanson)",
+    "instanceOf": [
+     "Q105543609"
+    ]
+   },
+   "alternatives": []
+  },
+  "respect": {
+   "qid": "Q3427745",
+   "previous": "Q79327081",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Respect",
+    "en": "Respect",
+    "description": "chanson d'Alliance Ethnik, sortie en 1995",
+    "frwiki": "Respect (chanson d'Alliance Ethnik)",
+    "instanceOf": [
+     "Q134556",
+     "Q7366"
+    ]
+   },
+   "alternatives": []
+  },
+  "ella-fitzgerald": {
+   "qid": "Q1768",
+   "previous": "Q28732978",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Ella Fitzgerald",
+    "en": "Ella Fitzgerald",
+    "description": "chanteuse américaine de jazz",
+    "frwiki": "Ella Fitzgerald",
+    "instanceOf": [
+     "Q5"
+    ]
+   },
+   "alternatives": []
+  },
+  "kamouraska": {
+   "qid": "Q3192488",
+   "previous": "Q3192486",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Kamouraska",
+    "en": "Kamouraska",
+    "description": "roman d'Anne Hébert, paru en 1970",
+    "frwiki": "Kamouraska (roman)",
+    "instanceOf": [
+     "Q7725634"
+    ]
+   },
+   "alternatives": []
+  },
+  "merlin": {
+   "qid": "Q188044",
+   "previous": "Q1176076",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Merlin",
+    "en": "Merlin",
+    "description": "mage ou druide présent dans les légendes arthuriennes",
+    "frwiki": "Merlin",
+    "instanceOf": [
+     "Q2934676",
+     "Q21070568",
+     "Q13002315",
+     "Q4271324",
+     "Q924827",
+     "Q15773347"
+    ]
+   },
+   "alternatives": []
+  },
+  "bull": {
+   "qid": "Q693690",
+   "previous": "Q2348516",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "taureau",
+    "en": "bull",
+    "description": "mâle des bovins",
+    "frwiki": "Taureau",
+    "instanceOf": [
+     "Q116742203",
+     "Q55983715"
+    ]
+   },
+   "alternatives": [
+    "Q794867"
+   ]
+  },
+  "mercury-deity": {
+   "qid": "Q1150",
+   "previous": "Q308",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Mercure",
+    "en": "Mercury",
+    "description": "dieu romain",
+    "frwiki": "Mercure (mythologie)",
+    "instanceOf": [
+     "Q11688446",
+     "Q106748215"
+    ]
+   },
+   "alternatives": []
+  },
+  "george-iii": {
+   "qid": "Q127318",
+   "previous": "Q137426920",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "George III",
+    "en": "George III of Great Britain",
+    "description": "roi de Grande-Bretagne et d'Irlande de 1760 à 1801 puis roi du Royaume-Uni de 1801 à 1820, ainsi que roi de Hanovre de 1814 à 1820",
+    "frwiki": "George III",
+    "instanceOf": [
+     "Q5"
+    ]
+   },
+   "alternatives": []
+  },
+  "jacob-grimm": {
+   "qid": "Q6701",
+   "previous": "Q2793",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Jacob Grimm",
+    "en": "Jacob Grimm",
+    "description": "linguiste et philologue allemand",
+    "frwiki": "Jacob Grimm",
+    "instanceOf": [
+     "Q5"
+    ]
+   },
+   "alternatives": []
+  },
+  "wilhelm-grimm": {
+   "qid": "Q6714",
+   "previous": "Q2793",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Wilhelm Grimm",
+    "en": "Wilhelm Grimm",
+    "description": "linguiste et philologue allemand",
+    "frwiki": "Wilhelm Grimm",
+    "instanceOf": [
+     "Q5"
+    ]
+   },
+   "alternatives": []
+  },
+  "the-little-mermaid-book": {
+   "qid": "Q11859",
+   "previous": "Q190135",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "La Petite Sirène",
+    "en": "The Little Mermaid",
+    "description": "conte de Hans Christian Andersen",
+    "frwiki": "La Petite Sirène",
+    "instanceOf": [
+     "Q7725634",
+     "Q699"
+    ]
+   },
+   "alternatives": [
+    "Q911906"
+   ]
+  },
+  "beauty-and-the-beast-book": {
+   "qid": "Q495442",
+   "previous": "Q179673",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "La Belle et la Bête",
+    "en": "Beauty and the Beast",
+    "description": "conte français",
+    "frwiki": "La Belle et la Bête",
+    "instanceOf": [
+     "Q47451145",
+     "Q699",
+     "Q1221280"
+    ]
+   },
+   "alternatives": [
+    "Q152715"
+   ]
+  },
+  "cassandra": {
+   "qid": "Q170779",
+   "previous": "Q896376",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Cassandre",
+    "en": "Cassandra",
+    "description": "personnage de la mythologie grecque",
+    "frwiki": "Cassandre",
+    "instanceOf": [
+     "Q22988604"
+    ]
+   },
+   "alternatives": [
+    "Q278945"
+   ]
+  },
+  "lernaean-hydra": {
+   "qid": "Q170379",
+   "previous": "Q24649576",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Hydre de Lerne",
+    "en": "Hydra",
+    "description": "monstre possédant plusieurs têtes qui se régénèrent doublement lorsqu'elles sont tranchées, créature de la mythologie grecque",
+    "frwiki": "Hydre de Lerne",
+    "instanceOf": [
+     "Q16326794",
+     "Q22988604",
+     "Q7559"
+    ]
+   },
+   "alternatives": []
+  },
+  "sphinx": {
+   "qid": "Q151480",
+   "previous": "Q3227400",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "sphinx",
+    "en": "sphinx",
+    "description": "créature mythologique",
+    "frwiki": "Sphinx",
+    "instanceOf": [
+     "Q1387388",
+     "Q4271324"
+    ]
+   },
+   "alternatives": [
+    "Q836789"
+   ]
+  },
+  "ivanhoe": {
+   "qid": "Q840974",
+   "previous": "Q735410",
+   "source": "automatic candidate (exact label, French article and type checked; unconfirmed by a person)",
+   "checked": {
+    "fr": "Ivanhoé",
+    "en": "Ivanhoe",
+    "description": "roman de Walter Scott",
+    "frwiki": "Ivanhoé",
+    "instanceOf": [
+     "Q7725634"
+    ]
+   },
+   "alternatives": [
+    "Q1442168",
+    "Q3156236"
+   ]
+  }
+ },
+ "exclude": [
+  "hawkeye",
+  "sylvette",
+  "scarlet-witch",
+  "disney",
+  "dc",
+  "billy",
+  "yakari-fictional-character",
+  "billy-the-kid",
+  "black-panther",
+  "pixar",
+  "wonder-woman",
+  "thor",
+  "marsupilami-franchise",
+  "blacksad-fictional-character",
+  "cinderella-fictional-character",
+  "kriss-de-valnor",
+  "lucky-luke-fictional-character",
+  "self-portrait",
+  "rainbow",
+  "moana",
+  "le-scrameustache-fictional-character",
+  "peewit",
+  "johan",
+  "rahan-fictional-character",
+  "blueberry-fictional-character",
+  "benny-breakiron-fictional-character",
+  "yoko-tsuno-fictional-character",
+  "thorgal-fictional-character",
+  "tintin-fictional-character",
+  "aladdin",
+  "the-scorpion-fictional-character",
+  "peter-pan",
+  "buddy",
+  "deadpool",
+  "groot",
+  "nemo",
+  "unknown",
+  "achilles-talon-fictional-character",
+  "iznogoud-fictional-character",
+  "iron-man",
+  "doctor-strange",
+  "becassine-franchise",
+  "spider-man",
+  "daredevil",
+  "forbidden-city",
+  "sailor-moon",
+  "satsuki",
+  "national-congress-of-brazil",
+  "titus",
+  "pericles",
+  "notre-dame-de-paris",
+  "sn-hetta",
+  "shreve-lamb-and-harmon",
+  "belvedere",
+  "robert-baldwin",
+  "battle-of-vimy-ridge",
+  "joan-of-arc",
+  "johannes-gutenberg",
+  "christopher-columbus",
+  "corsica",
+  "battle-of-waterloo",
+  "franklin-d-roosevelt",
+  "sicily",
+  "ural-mountains",
+  "oceania",
+  "atlantic-ocean",
+  "pacific-ocean",
+  "north-sea",
+  "sherlock-holmes",
+  "blinding-lights",
+  "la-manifestation",
+  "peter-parker",
+  "pumbaa",
+  "the-legend-of-zelda",
+  "mario-kart",
+  "mars-deity",
+  "sleeping-beauty",
+  "cinderella-book",
+  "robin-hood",
+  "lindberg",
+  "like-a-prayer",
+  "born-in-the-u-s-a",
+  "respect",
+  "ella-fitzgerald",
+  "kamouraska",
+  "hamlet",
+  "hop-o-my-thumb",
+  "merlin",
+  "beast-of-gevaudan",
+  "korrigans",
+  "bull",
+  "mercury-deity",
+  "george-iii",
+  "igraine",
+  "morgause",
+  "the-sword-in-the-stone-1963-film",
+  "jacob-grimm",
+  "wilhelm-grimm",
+  "the-little-mermaid-book",
+  "beauty-and-the-beast-book",
+  "cassandra",
+  "lernaean-hydra",
+  "stymphalian-birds",
+  "labyrinth",
+  "sphinx",
+  "robinson-crusoe",
+  "tarzan-of-the-apes",
+  "treaty-of-paris-1763",
+  "great-peace-of-montreal",
+  "rose-latulipe",
+  "bonhomme-sept-heures",
+  "ti-jean",
+  "ivanhoe",
+  "the-merry-adventures-of-robin-hood",
+  "prince-john",
+  "haku",
+  "jack",
+  "sylvain",
+  "insulin",
+  "john-macleod",
+  "panda",
+  "the-phantom-of-the-opera-musical",
+  "melusine-fictional-character",
+  "robin-hood-legend",
+  "santa-maria-della-vittoria",
+  "first-lady-of-song",
+  "king-of-pop"
+ ],
+ "notes": {
+  "l4": {
+   "fixed": [
+    "bastille",
+    "neoclassicism",
+    "theban-cycle",
+    "corbenic-castle",
+    "much-the-millers-son",
+    "little-red-riding-hood",
+    "voyage-of-odysseus",
+    "lac-saint-jean",
+    "racing"
+   ],
+   "excluded_no_confident_item": [
+    "prince-john",
+    "haku",
+    "joy",
+    "jack",
+    "sylvain",
+    "insulin",
+    "john-macleod",
+    "panda",
+    "the-phantom-of-the-opera-musical",
+    "melusine-fictional-character",
+    "basil",
+    "respect",
+    "robin-hood-legend",
+    "santa-maria-della-vittoria",
+    "first-lady-of-song",
+    "king-of-pop"
+   ]
+  }
+ }
+}

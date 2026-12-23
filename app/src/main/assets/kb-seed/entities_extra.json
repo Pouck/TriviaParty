@@ -8597,9 +8597,21 @@
   "labelEn": "Ellen Ripley in Alien"
  },
  {
+  "id": "maurice-cuvillier",
+  "type": "person",
+  "label": "Maurice Cuvillier",
+  "labelEn": "Maurice Cuvillier",
+  "aliases": [],
+  "categoryIds": [
+   "literature",
+   "literature.comics"
+  ],
+  "verified": false
+ },
+ {
   "id": "arthurian-legend",
   "type": "legend",
-  "label": "Légende arthurienne",
+  "label": "La légende arthurienne",
   "labelEn": "Arthurian legend",
   "article": "la",
   "aliases": [
@@ -11706,7 +11718,7 @@
  {
   "id": "robin-hood-legend",
   "type": "legend",
-  "label": "Légende de Robin des Bois",
+  "label": "La légende de Robin des Bois",
   "labelEn": "Robin Hood legend",
   "article": "la",
   "aliases": [

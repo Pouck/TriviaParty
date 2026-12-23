@@ -10552,7 +10552,7 @@
  },
  {
   "id": "green-lantern",
-  "type": "question-anchor",
+  "type": "fictional-character",
   "label": "Green Lantern",
   "aliases": [
    "La Lanterne verte"
@@ -10563,7 +10563,8 @@
    "culture.superheroes.dc"
   ],
   "verified": false,
-  "labelEn": "Green Lantern"
+  "labelEn": "Green Lantern",
+  "fwOldType": "question-anchor"
  },
  {
   "id": "scat-singing",
@@ -12273,8 +12274,7 @@
   "type": "animal",
   "label": "Cachalot",
   "aliases": [
-   "Le cachalot",
-   "Profil complet d’un cachalot, avec sa grande tête carrée caractéristique"
+   "Le cachalot"
   ],
   "categoryIds": [
    "nature"
@@ -13826,9 +13826,9 @@
  {
   "id": "cinderella-fictional-character",
   "type": "fictional-character",
-  "label": "Cinderella",
+  "label": "Cendrillon",
   "aliases": [
-   "Cendrillon"
+   "Cinderella"
   ],
   "categoryIds": [
    "cinema",
@@ -13838,7 +13838,8 @@
    "culture.animation.disney"
   ],
   "verified": true,
-  "labelEn": "Cinderella"
+  "labelEn": "Cinderella",
+  "article": ""
  },
  {
   "id": "george-washington",
@@ -14696,9 +14697,7 @@
   "aliases": [
    "Jules César",
    "César",
-   "Jules César (buste présumé d’Arles)",
-   "Buste d’Arles, présumé représenter Jules César, découvert dans le Rhône à Arles",
-   "Buste d’Arles, présumé représenter Jules César"
+   "Jules César (buste présumé d’Arles)"
   ],
   "categoryIds": [
    "history"
@@ -16033,7 +16032,7 @@
  {
   "id": "ostrich",
   "type": "animal",
-  "label": "Ostrich close-up",
+  "label": "Ostrich",
   "aliases": [
    "L’autruche",
    "Autruche"

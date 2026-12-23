@@ -339,7 +339,7 @@ class Phraser(
         }
     }
 
-    private fun isWork(e: KbEntity) = effectiveType(e) in WORKS
+    fun isWork(e: KbEntity) = effectiveType(e) in WORKS
 
     /**
      * A work named in a question: « Titre » in French, or « Original » (Titre français) when the

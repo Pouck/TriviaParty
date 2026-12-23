@@ -2273,7 +2273,8 @@
   "predicate": "artwork.creation",
   "year": 1831,
   "basis": "knowledge",
-  "sourceUrl": "https://fr.wikipedia.org/wiki/La_Grande_Vague_de_Kanagawa"
+  "sourceUrl": "https://fr.wikipedia.org/wiki/La_Grande_Vague_de_Kanagawa",
+  "approximate": true
  },
  {
   "subjectId": "the-school-of-athens",
@@ -5462,11 +5463,6 @@
   "targetId": "france"
  },
  {
-  "subjectId": "north-sea",
-  "predicate": "borders",
-  "targetId": "sweden"
- },
- {
   "subjectId": "egypt",
   "predicate": "located_in",
   "targetId": "asia"
@@ -6747,12 +6743,6 @@
   "targetId": "minotaur"
  },
  {
-  "subjectId": "cerberus",
-  "predicate": "companion_of",
-  "targetId": "hades",
-  "role": "chien"
- },
- {
   "subjectId": "pegasus",
   "predicate": "companion_of",
   "targetId": "bellerophon",
@@ -7012,12 +7002,6 @@
   "role": "interprète"
  },
  {
-  "subjectId": "respect",
-  "predicate": "created_by",
-  "targetId": "aretha-franklin",
-  "role": "interprète"
- },
- {
   "subjectId": "redemption-song",
   "predicate": "created_by",
   "targetId": "bob-marley",
@@ -7033,18 +7017,6 @@
   "subjectId": "hound-dog",
   "predicate": "created_by",
   "targetId": "elvis-presley",
-  "role": "interprète"
- },
- {
-  "subjectId": "summertime",
-  "predicate": "created_by",
-  "targetId": "ella-fitzgerald",
-  "role": "interprète"
- },
- {
-  "subjectId": "lindberg",
-  "predicate": "created_by",
-  "targetId": "louise-forestier",
   "role": "interprète"
  },
  {
@@ -7308,11 +7280,6 @@
   "targetId": "dog"
  },
  {
-  "subjectId": "little-red-riding-hood",
-  "predicate": "depicts",
-  "targetId": "wolf"
- },
- {
   "subjectId": "arnolfini-portrait",
   "predicate": "depicts",
   "targetId": "dog"
@@ -7341,11 +7308,6 @@
   "subjectId": "the-nightmare",
   "predicate": "depicts",
   "targetId": "horse"
- },
- {
-  "subjectId": "american-gothic",
-  "predicate": "depicts",
-  "targetId": "iowa"
  },
  {
   "subjectId": "cafe-terrace-at-night",
@@ -7794,6 +7756,13 @@
   "predicate": "building.completed",
   "year": 113,
   "approximate": true,
+  "basis": "knowledge"
+ },
+ {
+  "subjectId": "sylvain-and-sylvette",
+  "predicate": "created_by",
+  "targetId": "maurice-cuvillier",
+  "role": "créateur",
   "basis": "knowledge"
  },
  {
@@ -8607,14 +8576,6 @@
   "subjectId": "the-steadfast-tin-soldier",
   "predicate": "created_by",
   "targetId": "hans-christian-andersen",
-  "role": "conteur",
-  "basis": "knowledge",
-  "fw": "fairy-tales"
- },
- {
-  "subjectId": "beauty-and-the-beast-book",
-  "predicate": "created_by",
-  "targetId": "jeanne-marie-leprince-de-beaumont",
   "role": "conteur",
   "basis": "knowledge",
   "fw": "fairy-tales"
@@ -10476,6 +10437,20 @@
   "fw": "heroes-creators"
  },
  {
+  "subjectId": "green-lantern",
+  "predicate": "part_of_franchise",
+  "targetId": "dc",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
+  "subjectId": "captain-marvel",
+  "predicate": "part_of_franchise",
+  "targetId": "dc",
+  "basis": "knowledge",
+  "fw": "heroes-creators"
+ },
+ {
   "subjectId": "quebec-city",
   "predicate": "founded_by",
   "targetId": "samuel-de-champlain",
@@ -10597,7 +10572,7 @@
  },
  {
   "subjectId": "louis-jolliet",
-  "predicate": "companion_of",
+  "predicate": "related_to",
   "targetId": "jacques-marquette",
   "role": "exploration du Mississippi en 1673",
   "basis": "knowledge",
@@ -10605,7 +10580,7 @@
  },
  {
   "subjectId": "jacques-marquette",
-  "predicate": "companion_of",
+  "predicate": "related_to",
   "targetId": "louis-jolliet",
   "role": "exploration du Mississippi en 1673",
   "basis": "knowledge",
@@ -10764,13 +10739,6 @@
  },
  {
   "subjectId": "bonhomme-sept-heures",
-  "predicate": "part_of_franchise",
-  "targetId": "quebec-folklore",
-  "basis": "knowledge",
-  "fw": "new-france-quebec-folklore"
- },
- {
-  "subjectId": "werewolf",
   "predicate": "part_of_franchise",
   "targetId": "quebec-folklore",
   "basis": "knowledge",
@@ -11206,14 +11174,14 @@
  },
  {
   "subjectId": "thor",
-  "predicate": "named_after",
+  "predicate": "adaptation_of",
   "targetId": "thor-deity",
   "basis": "knowledge",
   "fw": "norse-myth"
  },
  {
   "subjectId": "loki",
-  "predicate": "named_after",
+  "predicate": "adaptation_of",
   "targetId": "loki-deity",
   "basis": "knowledge",
   "fw": "norse-myth"
