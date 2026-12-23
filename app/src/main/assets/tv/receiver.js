@@ -754,7 +754,7 @@
       if (!reveal && progressiveImage) image.hidden = true;
       image.src = url;
       image.alt = "Question illustration";
-      image.onerror = function () { wrapper.textContent = "Image unavailable"; };
+      image.onerror = function () { wrapper.textContent = "Image indisponible"; };
       image.onload = function () { shapeVisual(wrapper, image); applyImageReveal(wrapper, image, question, reveal, state); };
       wrapper.appendChild(image);
       if (reveal) addTarget(wrapper, question.mapTarget);
@@ -847,7 +847,7 @@
           : "La première bonne réponse prend 20 points aux autres équipes de la ronde, plus la cagnotte. Une mauvaise réponse coûte 10 points, versés à la cagnotte.", "intro-rules"));
         var taking = state.specialParticipants || [], asking = state.specialVolunteers || [];
         scene.appendChild(node("p", taking.length ? "Participent\u00a0: " + taking.join(", ")
-          : asking.length ? "Volontaires\u00a0: " + asking.join(", ") : "Touchez « Je participe » sur votre téléphone", "intro-volunteers"));
+          : asking.length ? "Volontaires\u00a0: " + asking.join(", ") : state.specialNoOptIn ? "Toutes les équipes jouent" : "Touchez « Je participe » sur votre téléphone", "intro-volunteers"));
       }
       if (root.getComputedStyle && title.clientWidth) {
         shrinkToFit(title, function () { return title.offsetHeight <= 440 && title.scrollWidth <= title.clientWidth + 1; });
