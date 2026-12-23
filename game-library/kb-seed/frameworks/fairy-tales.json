@@ -233,6 +233,24 @@
    "categoryIds": [
     "folklore"
    ]
+  },
+  {
+   "id": "brothers-grimm",
+   "type": "person",
+   "label": "Les frères Grimm",
+   "labelEn": "Brothers Grimm",
+   "article": "",
+   "aliases": [
+    "Frères Grimm",
+    "Jacob et Wilhelm Grimm",
+    "Jacob Grimm",
+    "Wilhelm Grimm",
+    "Grimm"
+   ],
+   "categoryIds": [
+    "literature",
+    "folklore"
+   ]
   }
  ],
  "facts": [
@@ -244,61 +262,31 @@
   {
    "s": "hansel-and-gretel",
    "p": "created_by",
-   "t": "jacob-grimm",
-   "role": "conteur"
-  },
-  {
-   "s": "hansel-and-gretel",
-   "p": "created_by",
-   "t": "wilhelm-grimm",
+   "t": "brothers-grimm",
    "role": "conteur"
   },
   {
    "s": "rapunzel",
    "p": "created_by",
-   "t": "jacob-grimm",
-   "role": "conteur"
-  },
-  {
-   "s": "rapunzel",
-   "p": "created_by",
-   "t": "wilhelm-grimm",
+   "t": "brothers-grimm",
    "role": "conteur"
   },
   {
    "s": "the-frog-prince",
    "p": "created_by",
-   "t": "jacob-grimm",
-   "role": "conteur"
-  },
-  {
-   "s": "the-frog-prince",
-   "p": "created_by",
-   "t": "wilhelm-grimm",
+   "t": "brothers-grimm",
    "role": "conteur"
   },
   {
    "s": "rumpelstiltskin",
    "p": "created_by",
-   "t": "jacob-grimm",
-   "role": "conteur"
-  },
-  {
-   "s": "rumpelstiltskin",
-   "p": "created_by",
-   "t": "wilhelm-grimm",
+   "t": "brothers-grimm",
    "role": "conteur"
   },
   {
    "s": "the-town-musicians-of-bremen",
    "p": "created_by",
-   "t": "jacob-grimm",
-   "role": "conteur"
-  },
-  {
-   "s": "the-town-musicians-of-bremen",
-   "p": "created_by",
-   "t": "wilhelm-grimm",
+   "t": "brothers-grimm",
    "role": "conteur"
   },
   {

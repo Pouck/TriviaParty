@@ -8439,15 +8439,7 @@
  {
   "subjectId": "hansel-and-gretel",
   "predicate": "created_by",
-  "targetId": "jacob-grimm",
-  "role": "conteur",
-  "basis": "knowledge",
-  "fw": "fairy-tales"
- },
- {
-  "subjectId": "hansel-and-gretel",
-  "predicate": "created_by",
-  "targetId": "wilhelm-grimm",
+  "targetId": "brothers-grimm",
   "role": "conteur",
   "basis": "knowledge",
   "fw": "fairy-tales"
@@ -8455,15 +8447,7 @@
  {
   "subjectId": "rapunzel",
   "predicate": "created_by",
-  "targetId": "jacob-grimm",
-  "role": "conteur",
-  "basis": "knowledge",
-  "fw": "fairy-tales"
- },
- {
-  "subjectId": "rapunzel",
-  "predicate": "created_by",
-  "targetId": "wilhelm-grimm",
+  "targetId": "brothers-grimm",
   "role": "conteur",
   "basis": "knowledge",
   "fw": "fairy-tales"
@@ -8471,15 +8455,7 @@
  {
   "subjectId": "the-frog-prince",
   "predicate": "created_by",
-  "targetId": "jacob-grimm",
-  "role": "conteur",
-  "basis": "knowledge",
-  "fw": "fairy-tales"
- },
- {
-  "subjectId": "the-frog-prince",
-  "predicate": "created_by",
-  "targetId": "wilhelm-grimm",
+  "targetId": "brothers-grimm",
   "role": "conteur",
   "basis": "knowledge",
   "fw": "fairy-tales"
@@ -8487,15 +8463,7 @@
  {
   "subjectId": "rumpelstiltskin",
   "predicate": "created_by",
-  "targetId": "jacob-grimm",
-  "role": "conteur",
-  "basis": "knowledge",
-  "fw": "fairy-tales"
- },
- {
-  "subjectId": "rumpelstiltskin",
-  "predicate": "created_by",
-  "targetId": "wilhelm-grimm",
+  "targetId": "brothers-grimm",
   "role": "conteur",
   "basis": "knowledge",
   "fw": "fairy-tales"
@@ -8503,15 +8471,7 @@
  {
   "subjectId": "the-town-musicians-of-bremen",
   "predicate": "created_by",
-  "targetId": "jacob-grimm",
-  "role": "conteur",
-  "basis": "knowledge",
-  "fw": "fairy-tales"
- },
- {
-  "subjectId": "the-town-musicians-of-bremen",
-  "predicate": "created_by",
-  "targetId": "wilhelm-grimm",
+  "targetId": "brothers-grimm",
   "role": "conteur",
   "basis": "knowledge",
   "fw": "fairy-tales"
@@ -10438,13 +10398,6 @@
  },
  {
   "subjectId": "green-lantern",
-  "predicate": "part_of_franchise",
-  "targetId": "dc",
-  "basis": "knowledge",
-  "fw": "heroes-creators"
- },
- {
-  "subjectId": "captain-marvel",
   "predicate": "part_of_franchise",
   "targetId": "dc",
   "basis": "knowledge",

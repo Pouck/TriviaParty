@@ -5618,5 +5618,13 @@
  {
   "id": "birds",
   "labelFr": "Oiseaux"
+ },
+ {
+  "id": "captain-marvel",
+  "labelFr": "Carol Danvers",
+  "aliases": [
+   "Captain Marvel",
+   "Carol Danvers"
+  ]
  }
 ]

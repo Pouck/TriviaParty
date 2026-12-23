@@ -9359,6 +9359,26 @@
   "fw": "fairy-tales"
  },
  {
+  "id": "brothers-grimm",
+  "type": "person",
+  "label": "Les frères Grimm",
+  "labelEn": "Brothers Grimm",
+  "article": "",
+  "aliases": [
+   "Frères Grimm",
+   "Jacob et Wilhelm Grimm",
+   "Jacob Grimm",
+   "Wilhelm Grimm",
+   "Grimm"
+  ],
+  "categoryIds": [
+   "literature",
+   "folklore"
+  ],
+  "verified": false,
+  "fw": "fairy-tales"
+ },
+ {
   "id": "trojan-war",
   "type": "legend",
   "label": "La guerre de Troie",
