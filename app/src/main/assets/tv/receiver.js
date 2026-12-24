@@ -835,7 +835,7 @@
       var format = state.pictureReveal ? "L\u2019image se d\u00e9voile peu \u00e0 peu"
         : info.types.length === 1 && info.types[0] === "Qui suis-je ?" ? "Des indices un \u00e0 un" : info.types.join(" \u00b7 ");
       var answering = state.pictureReveal || state.categoryAnswerMode === "BUZZER" ? "Au buzzer"
-        : state.categoryAnswerMode === "WRITTEN" ? "R\u00e9ponses \u00e9crites" : "Sur votre t\u00e9l\u00e9phone";
+        : state.categoryAnswerMode === "WRITTEN" ? "R\u00e9ponses \u00e9crites" : "Tout le monde r\u00e9pond";
       var facts = node("div", null, "intro-facts");
       [count + (count === 1 ? " question" : " questions"), format, answering].forEach(function (fact) {
         if (fact) facts.appendChild(node("span", fact));
